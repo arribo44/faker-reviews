@@ -67,7 +67,7 @@ fake.review()
 |--------|---------|
 | `topic` | `"game"`, `"movie"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` (only for `review()` and `reviews()`); any of them by default |
 | `rating` | 1 to 5; 3 always gives a mixed review, with good and bad points |
-| `length` | `"short"` (one sentence, or nearly), `"medium"` (one paragraph), `"long"` (two paragraphs) or `"detailed"` (100 to 200 words, only when asked for, and for every topic in `en_US` but not yet for movies and books in `fr_FR`) |
+| `length` | `"short"` (one sentence, or nearly), `"medium"` (one paragraph), `"long"` (two paragraphs) or `"detailed"` (100 to 200 words, only when asked for, and for every topic in `en_US` but not yet for movies in `fr_FR`) |
 | `subject` | your own name instead of an invented one |
 | `genre` | depends on the topic, see below |
 
@@ -81,7 +81,7 @@ fake.movie_review(genre="comedy")
 |-------|--------|
 | `game` | `rpg`, `action`, `puzzle`, `management`, `platformer`, `horror` |
 | `movie` | `thriller`, `comedy`, `drama`, `scifi`, `horror`, `animation` |
-| `book` | `crime`, `romance`, `fantasy`, `scifi`, `historical`, `literary` |
+| `book` | `crime`, `romance`, `fantasy`, `scifi`, `historical`, `literary`, `children`, `cookbook`, `selfhelp`, `biography` |
 | `restaurant` | `italian`, `indian`, `japanese`, `french`, `bistro`, `burger`, `cafe`, `bar` |
 | `wine` | `red`, `white`, `rose`, `sparkling`, `sweet` |
 | `whisky` | `peated`, `sherried`, `light`, `bourbon`, `japanese`, `blend` |

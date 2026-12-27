@@ -1,6 +1,6 @@
 # 50 book reviews (en_US)
 
-## 1. The Grimoire of the Three Moons ★★★★★
+## 1. A Short History of My Mother ★★★★★
 
 **My book of the year**
 
@@ -12,400 +12,398 @@ They don't write many books like this one.
 
 **What a voice!**
 
-I envy anyone who hasn't read it yet.
+Lucky you, if you still have it ahead of you.
 
 *William J., 2026-04-23, helpful votes: 0*
 
 ## 3. The Drowned of Canal Street ★★★★☆
 
-**Slow start, great ride**
+**Very good**
 
 It brightened my commute all week.
 
 *megan97, 2025-12-18, helpful votes: 4*
 
-## 4. The Inventory of Absence ★★★★★
+## 4. Ten Steps to Doing Nothing ★★★★☆
 
-**A must-read**
+**Sensible**
 
-I have a rule: fifty pages, and if I'm not hooked, I stop. I looked up at page two hundred. What I enjoyed: a perfect ending, a story that rings true, well-handled themes.
+Borrowed it from the library, and I'll probably end up buying it.
 
-*Kyle M., 2025-12-26, helpful votes: 0*
+*Jennifer M., 2025-01-12, helpful votes: 1132*
 
-## 5. Maybe It's Him ★☆☆☆☆
+## 5. The Snail and the Last Pancake ★☆☆☆☆
 
-**The worst book on my shelf**
+**Just awful**
 
-How did this get published?
+The pages fell out on day two.
 
 *Jordan W., 2025-12-19, helpful votes: 0*
 
-## 6. The Prophecy of High Rune ★★★★★
-
-**Already want to reread it**
-
-The good: short chapters, precise writing, a superb cover. Thank you to the author for this journey.
-
-*Robert C., 2026-12-17, helpful votes: 18*
-
-## 7. The Master of Montrevel ★★★★★
-
-**Devoured it**
-
-Someone gave me The Master of Montrevel for Christmas, and it was the best present of the year. The historical detail is meticulous without being heavy.
-
-*Susan L., 2025-12-24, helpful votes: 0*
-
-## 8. The Servant of the Old Bridge ★★★★★
-
-**Magnificent**
-
-My bookseller put it in my hands and said "trust me". Not a word out of place, and it's a real joy.
-
-*Sarah L., 2026-12-09, helpful votes: 0*
-
-## 9. The Mages of High Rune ★★★★★
-
-**A wonder**
-
-Some pages made me laugh out loud on the bus. You can hear the voice of every character.
-
-My copy has thick paper, a proper ribbon and a cover that three strangers have asked me about. 10/10, and I'd like the author to know that I was late for work because of them.
-
-*brandongardner, 2025-04-24, helpful votes: 0*
-
-## 10. The Castaways of Althea ★★★★★
-
-**Where has this author been hiding?**
-
-I got so attached to the housekeeper that I caught myself worrying about him while doing the dishes.
-
-*yparrish, 2026-05-19, helpful votes: 1*
-
-## 11. The Heiress of Eldrim ★★★★☆
-
-**A happy 8/10**
-
-An author I'll be following closely.
-
-*johnsdebbie, 2026-03-05, helpful votes: 0*
-
-## 12. The Riddle of Canal Street ★★★★★
-
-**I'm not okay (in a good way)**
-
-Can a book ruin all other books for you? I'm asking because I've tried to start three since, and nothing works. It's set somewhere I've never been, and I now have strong opinions about the mayor.
-
-*craigbaker, 2025-01-29, helpful votes: 0*
-
-## 13. The Inventory of My Mother ★★☆☆☆
-
-**I expected better**
-
-The book fell out of my hands twice, literally. The hero is handsome, brave, tormented and incapable of finishing a sentence, and I wanted to shake him. Now and then a sentence comes along that's so good it makes you wonder what happened to the others. My reading pile is too tall to insist.
-
-*brownjoe, 2026-05-15, helpful votes: 136*
-
-## 14. The Grimoire of the Three Moons ★★★★★
-
-**A rare book**
-
-I told myself "just one chapter" at nine, and the next time I looked at the clock it was well past one. Even the afterword is fascinating. I'd love to forget it, just to read it again.
-
-*brian60, 2026-06-05, helpful votes: 0*
-
-## 15. The Heiress of Eldrim ★★★★★
-
-**A sleepless night well spent**
-
-You think you can guess what's next, and the author proves you wrong in every chapter. I'm waiting for the next one impatiently.
-
-*candice40, 2026-02-20, helpful votes: 0*
-
-## 16. The Empty Chairs ★★★☆☆
-
-**6/10 on a good day**
-
-A promising start, and then it becomes hard work.
-
-*amber64, 2025-01-27, helpful votes: 0*
-
-## 17. The Rendezvous of Clementine ★★★★★
-
-**Masterpiece**
-
-The writing is very delicate. It's funny and sad at once, a hard balance to strike.
-
-*Erin A., 2025-02-19, helpful votes: 62*
-
-## 18. The Builders of the Square Tower ★★★★☆
-
-**A nice surprise**
-
-While The Builders of the Square Tower takes its sweet time to get going, I'm very glad I trusted it. The good: very human characters, a fresh take on a familiar story, real historical research. What I didn't like: situations that make no sense.
-
-*Danielle M., 2026-03-30, helpful votes: 3*
-
-## 19. 1788, Before the Storm ★★★★☆
-
-**Well constructed**
-
-It gave me back my taste for reading, and that's no small thing.
-
-*qcook, 2026-05-15, helpful votes: 0*
-
-## 20. The Summer of Clementine ★★★★☆
-
-**Almost perfect**
-
-My teenager read it without being asked, which says it all.
-
-*Deborah C., 2026-04-12, helpful votes: 0*
-
-## 21. The Sound of Sorrow ★★★★☆
-
-**A lovely find**
-
-Read in three evenings, with great pleasure.
-
-*carolwright, 2026-10-11, helpful votes: 6*
-
-## 22. The Archive ★★★★★
-
-**A great novel**
-
-It gave me back the feeling of reading under the blankets with a flashlight, and I didn't know how much I'd missed it. A treasure, quite simply.
-
-*maxwellchristopher, 2025-12-31, helpful votes: 0*
-
-## 23. The Letters of Clementine ★★★★☆
-
-**My bookseller was right**
-
-What looked like a throwaway detail in chapter two came back near the end and knocked me sideways. The narrator is deliciously dishonest.
-
-The emotion is there, without an ounce of pathos. It owes a lot to the classics of the genre, although it's the first to wink about it. A book to lend.
-
-*ryanmurphy, 2026-10-02, helpful votes: 0*
-
-## 24. The Summer of Hydrangea House ★★★★☆
-
-**A really good read**
-
-I searched for the places on a map after reading it.
-
-*emily51, 2025-08-19, helpful votes: 0*
-
-## 25. The Code of New Lyon ★★★★★
-
-**Absolutely loved it**
-
-The plot is captivating. The book itself is a beautiful object, with a cover that draws you in. If you've been in a reading slump, this is the one that will pull you out of it!
-
-*todddaisy, 2025-09-01, helpful votes: 4*
-
-## 26. The Weaver's Daughter ★☆☆☆☆
-
-**I don't get it**
-
-The less good: plodding pacing, a simplistic message, a story told better elsewhere. Would I recommend it? To an enemy, maybe, and not even my worst one.
-
-*rjoseph, 2025-10-23, helpful votes: 21*
-
-## 27. The Letters of Hydrangea House ★★★★★
-
-**Give this to everyone you know**
-
-We're still discussing it days later, a sign that the book hit home. I missed the characters as soon as I'd turned the last page.
-
-I could have drawn you a map of that harbor by the end, including the place where the floor creaks. I'm going to buy three for Christmas.
-
-*qlamb, 2025-04-26, helpful votes: 1*
-
-## 28. Flameblade ★★★★★
-
-**A clear 10/10**
-
-I didn't know this author, and what a discovery. It broke my heart in the most polite way possible, and then it made me laugh on the next page. It's a deeply human book that doesn't shout about it.
-
-The story moves along without ever running out of breath. Have some tissues ready, and enjoy.
-
-*Tamara H., 2025-12-07, helpful votes: 0*
-
-## 29. The Riddle of the Pink Villa ★★★★☆
-
-**Plenty to love**
-
-Nobody is perfect in this book, and that's what makes everyone so real. It all fits together without ever feeling forced. It kept me at arm's length for a while, although I did end up swallowing hard.
-
-*Jessica L., 2025-10-11, helpful votes: 0*
-
-## 30. The Days of Sorrow ★★★★★
-
-**Gorgeous**
-
-I missed my stop three days in a row because of this book.
-
-*pottererin, 2026-02-28, helpful votes: 0*
-
-## 31. Shadowlands End ★★★★★
+## 6. The Lady of the Old Bridge ★★★★★
 
 **Cancel your weekend**
 
-One of those books you close in silence.
+The ending broke my heart. A book to reread for a lifetime.
 
-*davisbrenda, 2025-07-31, helpful votes: 3*
+*Mitchell L., 2025-04-11, helpful votes: 0*
 
-## 32. The King's Apothecary ★★★★☆
+## 7. The Missing Girl of the Estuary ★★★★★
+
+**Magnificent**
+
+I dog-eared nearly every page.
+
+*elizabeth97, 2025-08-11, helpful votes: 1*
+
+## 8. The Notebooks of Rosalba Tintori ★☆☆☆☆
+
+**A waste of time**
+
+There are mistakes in the dates, and one person who dies twice. On the e-reader, the footnotes jump around and half the maps can't be read at all. I'd rather reread the phone book.
+
+*Pedro J., 2025-04-28, helpful votes: 0*
+
+## 9. The Drowned of Old Square ★★★★☆
 
 **Recommended**
 
-There's a lot of tenderness in this book. The dialogue is witty. I spotted two or three typos.
+The good: a wonderful heroine, a story that rings true, a series that keeps getting better. Cons: a story told better elsewhere. Not perfect, but very endearing.
 
-*Stephen C., 2026-07-28, helpful votes: 0*
+*hayeskaren, 2026-08-12, helpful votes: 0*
 
-## 33. The Riddle of Old Square ★★★☆☆
+## 10. Stop Tidying, Start Living ★★★★★
 
-**Could do better**
+**Excellent**
 
-This isn't the author's best book. The characters are so true you feel you know them. Unfortunately, the sentences are so long that you forget the beginning before you reach the end.
+Each chapter closes with a five-minute exercise, and I actually did them all, which is a first.
 
-*raymond78, 2026-01-26, helpful votes: 103*
+*mauricebaker, 2025-12-29, helpful votes: 1*
 
-## 34. The Summer of Linden Street ★★★★☆
+## 11. Ten Steps to Spending Less ★★★★★
 
-**A very good book**
+**Clear, kind and useful**
 
-The style is punchy, and perfectly suited to the story. It gets compared to a lot of famous names on the back cover, and for once the famous names should be flattered. The font is on the small side, so keep a good lamp within reach.
+Someone gave me Ten Steps to Spending Less for Christmas, and it was the best present of the year. Pros: practical advice, a very clear layout, elegant prose.
 
-*Kenneth M., 2026-11-27, helpful votes: 0*
+*Michael M., 2025-05-28, helpful votes: 0*
 
-## 35. The Lady of the Square Tower ★★★★★
+## 12. A Short Course to Doing Nothing ★★★★☆
 
-**Impossible to put down**
+**Good book**
 
-Nothing in it is spectacular, and I believed all of it, down to the leaky tap.
+A Short Course to Doing Nothing is a real pleasure to read. It's short, it says what it has to say, and then it lets you get on with your life. Some themes are barely touched on, which is a pity.
 
-*currycharles, 2025-10-14, helpful votes: 0*
+*Jennifer L., 2025-09-24, helpful votes: 6*
 
-## 36. The Taste of Salt ★★★☆☆
+## 13. A Life Sideways ★☆☆☆☆
 
-**I wanted more**
+**The worst book on my shelf**
 
-I took two breaks while reading it, which tells you something. You want to read some passages out loud, which is a good sign. Sadly, I felt nothing, and that's the whole problem. Other readers will probably get more out of it.
+Cons: hollow characters, a clumsy style, a cold atmosphere. Would I recommend it? To an enemy, maybe, and not even my worst one.
 
-*Brittany W., 2026-12-16, helpful votes: 0*
+*plawson, 2025-07-24, helpful votes: 1*
 
-## 37. September, Perhaps ★★★★☆
+## 14. The Little Owl Who Said No ★★★★★
 
-**A page-turner**
+**Great book**
 
-I was expecting a pleasant little story for the train, and I got something I'll be carrying around for years. The cover doesn't do it any favors. A generous book, and that's not so common.
+Our copy of The Little Owl Who Said No is held together with tape, which tells you how often we read it. You can read it without knowing the others, but I dare you not to buy them afterwards. It talks about sharing without ever wagging a finger. Put it on your list for every birthday until they're six.
 
-*Brenda S., 2026-01-28, helpful votes: 0*
+*bflores, 2025-11-27, helpful votes: 3*
 
-## 38. The Last City of Althea ★☆☆☆☆
+## 15. The Prophecy of Astrelune ★★☆☆☆
 
-**Steer clear**
+**I expected better**
 
-Cons: too many slow passages, a heavy style, a blurb that oversells it. I'd rather reread the phone book.
+The Prophecy of Astrelune starts from a good idea, and stops there. The atmosphere is artificial, the story could take place anywhere. One dinner scene is really well done, and I kept hoping that they'd sit down to eat again. I'm done with this series, and it's nobody's fault.
 
-*grandall, 2025-09-23, helpful votes: 0*
+*Kimberly W., 2026-12-07, helpful votes: 1*
 
-## 39. The Color of Absence ★★★★☆
+## 16. Flameblade ★★★★☆
 
-**A very pleasant read**
+**Plenty to love**
 
-You can almost smell the rain on every page.
+I'm a slow reader (two pages and I'm asleep, usually), and I went through this one in four days. Nobody is perfect in this book, and that's what makes everyone so lovable. It owes a lot to the classics of the genre, although it's the first to wink about it.
 
-*charles82, 2025-11-23, helpful votes: 1*
+*brian03, 2026-01-18, helpful votes: 0*
 
-## 40. The Goldsmith of the Old Bridge ★★★★☆
+## 17. The Small Blue Fox in the Teapot ★★★★★
 
-**Worth discovering**
+**A clear 10/10**
 
-Not unforgettable, but really well done.
+I bought The Small Blue Fox in the Teapot for my niece, and the parents now know it by heart, whether they like it or not. I'd like to adopt every single character in it, starting with the grandmother. The pictures tell half the story, and my son "reads" it on his own now. Buy it, read it, lend it, and buy it again.
 
-*Gregory Y., 2025-11-14, helpful votes: 0*
+*clementslisa, 2025-04-27, helpful votes: 0*
 
-## 41. The Archive ★☆☆☆☆
+## 18. September, Perhaps ★★★★★
 
-**I want my bus rides back**
+**A must-read**
 
-I'm told it gets better after page three hundred, but I don't have that kind of faith. What I didn't like: stereotyped characters, artificial dialogue, a predictable plot.
+Loved it. Next one, please.
 
-*Christopher W., 2025-09-24, helpful votes: 22*
+*Stephanie J., 2025-01-23, helpful votes: 0*
 
-## 42. The Art of My Mother ★★★☆☆
+## 19. Do Less, Badly ★★★★★
 
-**Good in parts**
+**Just wow**
 
-My aunt will probably love it.
+It sat in my pile for a year, and I should never have waited. It's a deeply human book that doesn't shout about it. My copy has thick paper, a proper ribbon and a cover that three strangers have asked me about.
 
-*comptonmatthew, 2025-07-08, helpful votes: 0*
+*Jacob B., 2026-12-21, helpful votes: 0*
 
-## 43. The Letters of White Lighthouse ★★★★☆
-
-**Why did nobody tell me about this one?**
-
-Four hundred pages, and I'd have taken twice that.
-
-*stacy60, 2026-02-06, helpful votes: 0*
-
-## 44. The Ark of Year 3000 ★★★★★
-
-**A great novel**
-
-What a book! I'll reread it, if only for everything I missed. The world is incredibly rich, and it all holds together.
-
-It smells of my grandparents' house, and I don't say that about many books. I'm going to read everything this author has written.
-
-*Kelly I., 2024-12-31, helpful votes: 0*
-
-## 45. The Promise of Linden Street ★★☆☆☆
-
-**A shame**
-
-I've seen this author far more inspired. The cover promises "unforgettable", and I had to check the hero's name twice while writing this. Some of the exchanges are well observed.
-
-*benjamin93, 2026-05-22, helpful votes: 0*
-
-## 46. The Dream of Year 3000 ★★★★★
-
-**Impossible to put down**
-
-The atmosphere is incredible, you feel like you're there. I read the last page twice, closed the book, and sat there in the dark like someone who had just missed a train. Treat yourself.
-
-*Alexander F., 2026-03-20, helpful votes: 24*
-
-## 47. The Builders of the Ramparts ★★★★★
-
-**What a voice!**
-
-It says more about money in one scene than some books do in five hundred pages, and it never raises its voice.
-
-*ryanlopez, 2026-12-05, helpful votes: 0*
-
-## 48. The Dream of Ixion ★★★★★
-
-**I'm not okay (in a good way)**
-
-I opened The Dream of Ixion one Sunday morning, and couldn't put it down. The final sentence is a small masterpiece on its own. What else can I say? Clear your evening and turn off your phone.
-
-*ggarcia, 2025-05-03, helpful votes: 0*
-
-## 49. The Prophecy of Astrelune ★★★★☆
+## 20. Your Inbox Is Not Your Life ★★★★☆
 
 **A nice surprise**
 
-A good story, a good armchair, a cat: evening sorted.
+Good book, good price.
 
-*David S., 2026-01-23, helpful votes: 1*
+*carolwright, 2026-10-11, helpful votes: 6*
 
-## 50. The Castaways of New Lyon ★★★★☆
+## 21. Ten Tiny Trombones ★★★★★
+
+**Bedtime is saved**
+
+The pages are thick, and it has already survived the bathtub. 10/10, and I'd like the author to know that I was late for work because of them.
+
+*stokeskimberly, 2026-06-17, helpful votes: 0*
+
+## 22. The Inventory of My Mother ★★★★★
+
+**A great novel**
+
+The Inventory of My Mother followed me around for a whole week, and I miss it already. What I liked: well-handled themes, a bewitching atmosphere, a fresh take on a familiar story.
+
+*mary54, 2025-04-22, helpful votes: 1*
+
+## 23. A Short History of Absence ★★★☆☆
+
+**Good book, wrong length**
+
+I understand its success, without quite sharing the enthusiasm. It's funny and sad at once, a hard balance to strike. That said, the cover promises "unforgettable", and I had to check the hero's name twice while writing this.
+
+*Roger W., 2026-11-14, helpful votes: 0*
+
+## 24. The War of Eldrim ★★★★☆
+
+**A good start to the series**
+
+Fifty pages to find my feet, and then there was no way out. What looked like a throwaway detail in chapter two came back near the end and knocked me sideways. Although the conversations are fun to read, everyone is a little wittier than real people. 8/10, and the next one can't come soon enough.
+
+*Zachary D., 2026-04-02, helpful votes: 4*
+
+## 25. The Dragon of High Rune ★★★☆☆
+
+**Quickly read, quickly forgotten**
+
+The heroine is wonderful. Sadly, the sentences are so convoluted that you forget the beginning before you reach the end. One to borrow rather than buy.
+
+*William H., 2025-02-07, helpful votes: 0*
+
+## 26. The Color of Sorrow ★★★★☆
+
+**A delightful read**
+
+The supporting characters are just as good as the leads. I spotted two or three typos. A book to pass around.
+
+*william64, 2026-07-21, helpful votes: 0*
+
+## 27. Easy Feasts Without a Mixer ★★★★★
+
+**Dinner, sorted**
+
+My bookseller put it in my hands and said "trust me". For what it costs, it's given me more good evenings than any dinner out. I burn toast, and I managed a soufflé on the first try. Treat yourself.
+
+*royfoley, 2026-09-26, helpful votes: 0*
+
+## 28. The Heiress of the Gray Lands ★★★★★
+
+**Already want to reread it**
+
+I missed the characters the very next day. I'm going to give it to everyone.
+
+*shelley22, 2026-06-15, helpful votes: 0*
+
+## 29. The Silence of Redstone ★★★★☆
+
+**8/10**
+
+What a pleasure to read a story that knows where it's going. You grow fond of everyone, even the grumpy ones. The audiobook is a little fast for my taste, but you can slow it down. An ideal novel for the summer.
+
+*ruizbrian, 2026-04-14, helpful votes: 0*
+
+## 30. The Sound of Lost Things ★★★☆☆
+
+**Average**
+
+It's hard to say anything bad about this book, and hard to say anything really good. The city has as much personality as the people in it.
+
+The good: lively dialogue, a wonderful surprise. What held me back: a frustrating ending, a textbook in disguise. Three stars, in all honesty.
+
+*Angelica O., 2025-03-26, helpful votes: 3*
+
+## 31. The Secret Years of Leopold Stravinger ★★★☆☆
+
+**Not what I expected**
+
+The chapters are short and you keep telling yourself "okay, the last one". Sadly, there's a missing word on the very first page, and it's not the last one (I started circling them in red). A holiday read, and nothing more.
+
+*Olivia P., 2026-01-05, helpful votes: 0*
+
+## 32. A Short History of My Mother ★★★★★
+
+**I'm not okay (in a good way)**
+
+I underlined something on every page. You think you can guess what's next, and the author surprises you in every chapter. The emotion is there, without an ounce of pathos.
+
+Even the afterword is worth reading. I'm waiting for the next one impatiently.
+
+*Chad L., 2025-11-11, helpful votes: 0*
+
+## 33. The Life of Leopold Stravinger ★★★★★
+
+**Devoured it**
+
+I teach, and I've used a few pages of it in class: for once, nobody looked at the clock.
+
+*currycharles, 2025-10-14, helpful votes: 0*
+
+## 34. The Mages of Valgor ★★★★☆
+
+**Interesting**
+
+There's an argument over a parking space that made me laugh until I had to put the book down. The rules of magic are simple and original.
+
+The book itself is a superb object, with a cover that draws you in. You have to swallow one enormous coincidence near the start, but after that it goes down easily. A good book, and that's not so common.
+
+*Brianna G., 2026-01-09, helpful votes: 0*
+
+## 35. The Riddle of Canal Street ★★★☆☆
+
+**Not bad**
+
+This one left me divided. The good: a heartbreaking ending, careful delivery. The less good: situations that make no sense, typos everywhere.
+
+*phamlinda, 2026-02-27, helpful votes: 0*
+
+## 36. Your Inbox Is Not Your Life ★☆☆☆☆
+
+**Gave up**
+
+Boring from start to finish.
+
+*Andrea J., 2025-01-26, helpful votes: 0*
+
+## 37. The Ark of New Lyon ★★★★☆
 
 **A lovely find**
 
-The author sets a scene in three sentences, and you're there. Even the worst person in the book gets one page where you understand them, and I resented that a little. I missed a little emotion.
+Even the worst person in the book gets one page where you understand them, and I resented that a little.
+
+*charles82, 2025-11-23, helpful votes: 1*
+
+## 38. Seven Keys to Speaking in Public ★★★★☆
+
+**Almost perfect**
+
+Nice read, I'd try another by the same author.
+
+*Gregory Y., 2025-11-14, helpful votes: 0*
+
+## 39. Salt, Lemon, Repeat ★☆☆☆☆
+
+**The recipes don't work**
+
+Boring, boring, boring. What I didn't like: ingredients nobody can find, recipes for professionals only, vague instructions.
+
+*Christopher W., 2025-09-24, helpful votes: 22*
+
+## 40. The Last Lamplighter of Fairbank ★★★☆☆
+
+**Good in parts**
+
+I bought it used, and it arrived in better shape than some of my new books. On the other hand, the author lectures us in every chapter. An honest book, all things considered.
+
+*Brittany S., 2026-01-17, helpful votes: 0*
+
+## 41. Coffee with You ★★★★★
+
+**A rare book**
+
+Can a book ruin all other books for you? I'm asking because I've tried to start three since, and nothing works. The atmosphere is bewitching, you feel like you're there.
+
+*davismarilyn, 2026-02-06, helpful votes: 0*
+
+## 42. 1788, Before the Storm ★★★★☆
+
+**My bookseller was right**
+
+I wasn't sure I was the right audience for 1788, Before the Storm, and by the third chapter I'd stopped asking myself the question. The court intrigue is delicious. You'll miss a few winks if you haven't read the one before.
+
+*Kathleen P., 2025-04-03, helpful votes: 0*
+
+## 43. The War of Eldrim ★★★★☆
+
+**Worth discovering**
+
+The world is incredibly rich, and it all holds together. I got so attached to the uncle that I caught myself worrying about him while doing the dishes. I was hoping for a glimpse of what comes next.
+
+*kevinabbott, 2025-08-25, helpful votes: 0*
+
+## 44. The Silence of the Estuary ★★★★★
+
+**Such a great read**
+
+I was wary of its reputation, and it turns out that the reputation is too modest. What I liked: real emotion, brisk pacing, a superb cover.
+
+*melissa38, 2025-10-27, helpful votes: 0*
+
+## 45. Two Suitcases ★★★★☆
+
+**A page-turner**
+
+The dialogue is witty. I can't decide what I think of the last chapter, although I haven't stopped thinking about it. I'll happily read the next one.
+
+*ellismichael, 2025-12-16, helpful votes: 0*
+
+## 46. Black Ink ★★★★★
+
+**Where has this author been hiding?**
+
+What a book! The story moves along like a train. The style is simple and direct, and perfectly suited to the story.
+
+*scottsampson, 2025-02-27, helpful votes: 83*
+
+## 47. The Bookshop Across the Street ★★★★☆
+
+**Why did nobody tell me about this one?**
+
+While The Bookshop Across the Street takes its sweet time to get going, I'm very glad I trusted it. It's the third in the series, and the author still isn't coasting.
+
+Pros: an excellent audiobook, well worth the money, a surprising plot. The less good: a simplistic message. A lovely moment, and I wish you the same.
 
 *carriemoody, 2026-06-22, helpful votes: 0*
+
+## 48. The Art of Patience ★★★★★
+
+**Couldn't stop reading**
+
+It gave me back the feeling of reading under the blankets with a flashlight, and I didn't know how much I'd missed it.
+
+*allisonking, 2025-11-17, helpful votes: 0*
+
+## 49. The Dream of Ixion ★★★★☆
+
+**A good read**
+
+What I liked: sensitive writing, endearing characters, a great book to discuss in class. What I didn't like: a hefty price. I'll read the next in the series, no question.
+
+*msalazar, 2026-03-28, helpful votes: 5*
+
+## 50. A Year of Lunches for a Rainy Week ★★★★☆
+
+**Good recipes, tiny print**
+
+My twelve-year-old cooks from it alone now, and does it better than I do. It explains why you do things, so I finally know what browning the onions is for. It makes a lot of dishes, so find someone to wash up.
+
+*Michelle C., 2025-01-14, helpful votes: 0*

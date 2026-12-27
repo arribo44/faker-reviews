@@ -56,6 +56,7 @@ SAMPLES = {
     ("en_US", "book", "detailed"): "book_reviews_detailed_en.md",
     ("en_US", "game", "detailed"): "game_reviews_detailed_en.md",
     ("fr_FR", "game", "detailed"): "avis_jeux_detailles_fr.md",
+    ("fr_FR", "book", "detailed"): "avis_livres_detailles_fr.md",
     ("fr_FR", "restaurant"): "avis_restaurants_fr.md",
     ("fr_FR", "restaurant", "detailed"): "avis_restaurants_detailles_fr.md",
     ("en_US", "restaurant"): "restaurant_reviews_en.md",

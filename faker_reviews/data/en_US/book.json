@@ -36,38 +36,153 @@
       "names": ["Almost Nothing", "The Empty Chairs", "A Life Sideways", "The Taste of Salt", "Forgotten Street", "All This Blue"],
       "heads": ["The Art", "The Sound", "The Days", "The Color", "A Short History", "The Inventory"],
       "complements": ["of Absence", "of Sundays", "of Sorrow", "of Patience", "of Lost Things", "of My Mother"]
+    },
+    "children": {
+      "names": [
+        "Goodnight, Grumpy Badger",
+        "The Sock That Ran Away",
+        "Who Ate the Moon?",
+        "Marguerite and the Enormous Puddle",
+        "Ten Tiny Trombones",
+        "The Dragon Who Hated Baths",
+        "My Hat Is a Boat",
+        "Nobody Wakes the Walrus",
+        "The Very Polite Crocodile",
+        "Pip Has a Cloud",
+        "Shoes for a Centipede",
+        "The Night the Stars Got Lost"
+      ],
+      "heads": ["The Bear", "The Little Owl", "The Hedgehog", "Captain Noodle", "The Snail", "The Small Blue Fox", "Grandpa Turnip", "The Penguin", "Princess Mud", "The Elephant"],
+      "complements": ["Who Couldn't Sleep", "and the Missing Mitten", "Goes to School", "in the Teapot", "and the Last Pancake", "Who Said No", "on the Roof", "and the Loudest Sneeze", "Learns to Whistle", "and the Upside-Down Day"]
+    },
+    "cookbook": {
+      "names": [
+        "Butter First",
+        "The Patient Onion",
+        "Soup Is a Good Idea",
+        "One Pan, No Tears",
+        "The Lazy Baker",
+        "Salt, Lemon, Repeat",
+        "What's Left in the Fridge",
+        "Thirty Ways with a Chickpea",
+        "The Sunday Dough",
+        "Burnt Toast and Other Beginnings",
+        "My Aunt's Seven Pies",
+        "A Pot on the Stove"
+      ],
+      "heads": ["Suppers", "Simple Cooking", "Slow Dishes", "Recipes", "Cakes and Tarts", "Big Salads", "Small Plates", "Bread and Soup", "Easy Feasts", "A Year of Lunches"],
+      "complements": [
+        "from the Old Mill",
+        "for Tired People",
+        "by the Harbor",
+        "from Aunt Odile's Kitchen",
+        "for Two",
+        "from a Tiny Kitchen",
+        "for a Rainy Week",
+        "from the Vegetable Patch",
+        "Without a Mixer",
+        "for Large Families"
+      ]
+    },
+    "selfhelp": {
+      "names": [
+        "Say No on Monday",
+        "The Unhurried Year",
+        "Do Less, Badly",
+        "The Two-Drawer Rule",
+        "Sleep on It",
+        "Your Inbox Is Not Your Life",
+        "The Five O'Clock Walk",
+        "Small Habits, Big Socks",
+        "Stop Tidying, Start Living",
+        "The Kind Alarm Clock",
+        "Fewer Tabs",
+        "Breathe, Then Reply"
+      ],
+      "heads": ["A Gentle Guide", "Ten Steps", "The Quiet Path", "A Short Course", "The Honest Way", "Thirty Days", "A Practical Handbook", "The Lazy Person's Guide", "Seven Keys", "A Beginner's Guide"],
+      "complements": ["to Getting Up Early", "to an Empty Inbox", "to Saying No", "to Better Sleep", "to a Tidy Desk", "to Worrying Less", "to Speaking in Public", "to Finishing Things", "to Spending Less", "to Doing Nothing"]
+    },
+    "biography": {
+      "names": [
+        "The Woman Who Drew Bridges",
+        "A Violin in the Attic",
+        "The Reluctant Admiral",
+        "Nobody Called Her Doctor",
+        "The Last Lamplighter of Fairbank",
+        "Letters to a Lighthouse",
+        "My Father's Three Hats",
+        "The Clockmaker's War",
+        "A Botanist in Boots",
+        "She Sang on Tuesdays",
+        "From the Orchard to the Opera",
+        "Half a Century on Skates"
+      ],
+      "heads": ["The Life", "The Secret Years", "The Two Lives", "A Portrait", "The Letters", "The Rise and Fall", "The Long Road", "The Unfinished Journey", "The Notebooks", "The Quiet Courage"],
+      "complements": [
+        "of Augusta Merriwynd",
+        "of Captain Bellweather",
+        "of Leopold Stravinger",
+        "of Doctor Hazelmere",
+        "of Rosalba Tintori",
+        "of a Mountain Schoolteacher",
+        "of the Orlanov Sisters",
+        "of Ezekiel Thornapple",
+        "of a Forgotten Composer",
+        "of Winifred Oakhanger"
+      ]
     }
   },
   "titles": {
     "5": [
       {"text": "[Loved it|Absolutely loved it]", "about": ["heart"]},
-      {"text": "Impossible to put down", "about": ["pace"]},
+      {"text": "Impossible to put down", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
       "A [wonder|treasure]",
       "Magnificent",
-      {"text": "A must-read", "about": ["advice"]},
-      {"text": "Devoured it", "about": ["pace"]},
-      "[Moving|Luminous|Gorgeous]",
-      "My book of the year",
-      "A great novel",
-      {"text": "What a voice!", "about": ["style"]},
+      {"text": "A must-read", "about": ["advice"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Devoured it", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[Moving|Luminous|Gorgeous]", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "My book of the year", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A great novel", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "What a voice!", "about": ["style"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "Give this to everyone you know", "about": ["advice"]},
-      {"text": "Already want to reread it", "about": ["again"]},
-      {"text": "A sleepless night well spent", "about": ["pace"]},
-      "[Rare and precious|A rare book]",
-      {"text": "Masterpiece", "about": ["masterpiece"]},
-      {"text": "Where has this author been hiding?", "about": ["author"]},
-      "I'm not okay (in a good way)",
+      {"text": "Already want to reread it", "about": ["again"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A sleepless night well spent", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[Rare and precious|A rare book]", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Masterpiece", "about": ["masterpiece"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Where has this author been hiding?", "about": ["author"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I'm not okay (in a good way)", "except": ["children", "cookbook", "selfhelp", "biography"]},
       {"text": "[10/10|A clear 10/10]", "about": ["stars"]},
-      {"text": "Cancel your weekend", "about": ["pace"]}
+      {"text": "Cancel your weekend", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      "Great book",
+      "Excellent",
+      {"text": "[Great read|Such a great read]", "except": ["children", "cookbook"]},
+      "[Wow|Just wow]",
+      "Loved every page",
+      "[Awesome|Awesome book]",
+      {"text": "Couldn't stop reading", "about": ["pace"], "except": ["children", "cookbook"]},
+      "One of the best",
+      {"text": "The whole family loves it", "kinds": ["children", "cookbook"]},
+      {"text": "Bedtime is saved", "about": ["bedtime"], "kinds": ["children"]},
+      {"text": "Again! Again!", "about": ["bedtime"], "kinds": ["children"]},
+      {"text": "Already falling apart from use", "kinds": ["children", "cookbook", "selfhelp"]},
+      {"text": "My most stained cookbook", "kinds": ["cookbook"]},
+      {"text": "Everything I've tried works", "about": ["recipes"], "kinds": ["cookbook"]},
+      {"text": "[Dinner is saved|Dinner, sorted]", "kinds": ["cookbook"]},
+      {"text": "It actually helped", "about": ["effect"], "kinds": ["selfhelp"]},
+      {"text": "[Clear, kind and useful|Useful from page one]", "kinds": ["selfhelp"]},
+      {"text": "I wish I'd read this ten years ago", "kinds": ["selfhelp"]},
+      {"text": "What a life!", "kinds": ["biography"]},
+      {"text": "Better than a novel", "kinds": ["biography"]},
+      {"text": "I feel like we've met", "about": ["portrait"], "kinds": ["biography"]}
     ],
     "4": [
-      "[Very good novel|A very good book]",
+      {"text": "[Very good novel|A very good book]", "except": ["children", "cookbook", "selfhelp", "biography"]},
       {"text": "A lovely find", "about": ["surprise"]},
-      {"text": "[A great read|A really good read]", "about": ["moment"]},
+      {"text": "[A great read|A really good read]", "about": ["moment"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "Recommended", "about": ["advice"]},
-      {"text": "A page-turner", "about": ["pace"]},
-      {"text": "[A delightful|A very pleasant] read", "about": ["moment"]},
-      {"text": "Well constructed", "about": ["plot"]},
+      {"text": "A page-turner", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[A delightful|A very pleasant] read", "about": ["moment"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Well constructed", "about": ["plot"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "A nice surprise", "about": ["surprise"]},
       {"text": "Almost perfect", "about": ["flawless"]},
       "Plenty to love",
@@ -75,7 +190,21 @@
       {"text": "My bookseller was right", "about": ["bookseller"]},
       {"text": "[8/10|A happy 8/10]", "about": ["stars"]},
       {"text": "Why did nobody tell me about this one?", "about": ["surprise"]},
-      {"text": "Slow start, great ride", "about": ["pace"]}
+      {"text": "Slow start, great ride", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      "Good book",
+      {"text": "[Good read|A good read]", "except": ["children", "cookbook"]},
+      "Interesting",
+      "[Pretty good|Very good]",
+      "Enjoyed it",
+      {"text": "A good start to the series", "about": ["series"], "except": ["cookbook", "selfhelp", "biography"]},
+      {"text": "My son approves", "about": ["child"], "kinds": ["children"]},
+      {"text": "Cute", "kinds": ["children"]},
+      {"text": "Good recipes, tiny print", "about": ["edition", "recipes"], "kinds": ["cookbook"]},
+      {"text": "[A solid cookbook|A good weeknight cookbook]", "kinds": ["cookbook"]},
+      {"text": "Good advice, a bit long", "about": ["padding"], "kinds": ["selfhelp"]},
+      {"text": "Sensible", "kinds": ["selfhelp"]},
+      {"text": "A fascinating life", "kinds": ["biography"]},
+      {"text": "Well researched", "about": ["research"], "kinds": ["biography"]}
     ],
     "3": [
       {"text": "Mixed feelings", "about": ["split"]},
@@ -84,21 +213,30 @@
       {"text": "Good in parts", "about": ["split"]},
       "Not bad",
       "Could do better",
-      {"text": "One for the beach", "about": ["beach"]},
+      {"text": "One for the beach", "about": ["beach"], "except": ["children", "cookbook", "selfhelp"]},
       "Something's missing",
-      {"text": "I wanted more", "about": ["hunger"]},
-      {"text": "Quickly read, quickly forgotten", "about": ["pace"]},
+      {"text": "I wanted more", "about": ["hunger"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Quickly read, quickly forgotten", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "Of two minds", "about": ["split"]},
       {"text": "[5/10|6/10 on a good day]", "about": ["stars"]},
-      {"text": "Good book, wrong length", "about": ["length"]},
-      {"text": "Did I like it? Ask me next week", "about": ["split"]}
+      {"text": "Good book, wrong length", "about": ["length"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Did I like it? Ask me next week", "about": ["split"], "except": ["children", "cookbook", "selfhelp"]},
+      "[OK|It's OK]",
+      "Average",
+      "Not what I expected",
+      {"text": "Good for a flight", "except": ["children", "cookbook"]},
+      {"text": "Pretty pictures, thin story", "about": ["pictures"], "kinds": ["children"]},
+      {"text": "Too long for bedtime", "about": ["bedtime"], "kinds": ["children"]},
+      {"text": "Nice photos, fussy recipes", "about": ["pictures", "recipes"], "kinds": ["cookbook"]},
+      {"text": "Common sense, nicely bound", "about": ["learning"], "kinds": ["selfhelp"]},
+      {"text": "Good subject, dry book", "about": ["style"], "kinds": ["biography"]}
     ],
     "2": [
       {"text": "[Disappointing|What a disappointment]", "about": ["letdown"]},
       "Not for me",
-      {"text": "We didn't click", "about": ["aside"]},
-      {"text": "A slog", "about": ["pace"]},
-      {"text": "Lots of pages, not much to say", "about": ["length"]},
+      {"text": "We didn't click", "about": ["aside"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A slog", "about": ["pace"], "except": ["children", "cookbook"]},
+      {"text": "Lots of pages, not much to say", "about": ["length"], "except": ["children", "cookbook"]},
       {"text": "Overrated", "about": ["hype"]},
       {"text": "A good idea wasted", "about": ["paper"]},
       "[Unconvincing|Not convinced]",
@@ -106,318 +244,468 @@
       {"text": "I expected better", "about": ["letdown"]},
       {"text": "[3/10|4/10, reluctantly]", "about": ["stars"]},
       {"text": "What did everyone else see in this?", "about": ["hype"]},
-      {"text": "Great cover, though", "about": ["edition"]}
+      {"text": "Great cover, though", "about": ["edition"]},
+      "Boring",
+      "[Dull|Rather dull]",
+      {"text": "Couldn't get into it", "except": ["children", "cookbook"]},
+      {"text": "Predictable", "about": ["plot"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "Not the best in the series", "about": ["series"], "except": ["cookbook", "selfhelp", "biography"]},
+      {"text": "My kids were bored", "about": ["child"], "kinds": ["children"]},
+      {"text": "Pretty to look at, that's all", "about": ["pictures"], "kinds": ["children", "cookbook"]},
+      {"text": "Nothing new", "about": ["learning"], "kinds": ["selfhelp", "cookbook", "biography"]},
+      {"text": "Could have been a leaflet", "about": ["padding"], "kinds": ["selfhelp"]},
+      {"text": "All dates, no life", "about": ["portrait"], "kinds": ["biography"]}
     ],
     "1": [
-      {"text": "Gave up", "about": ["ending", "plot", "pace", "time"]},
-      {"text": "Unreadable", "about": ["style"]},
+      {"text": "Gave up", "about": ["ending", "plot", "pace", "time"], "except": ["children", "cookbook"]},
+      {"text": "Unreadable", "about": ["style"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "[Avoid|Steer clear]", "about": ["flee"]},
-      {"text": "So boring", "about": ["pace"]},
+      {"text": "So boring", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "A waste of time", "about": ["time"]},
       "Those poor trees",
       "No, no and no",
-      "[Indigestible|Painful|Dreadful]",
+      {"text": "[Indigestible|Painful|Dreadful]", "except": ["children", "cookbook", "selfhelp"]},
       {"text": "I don't get it", "about": ["why"]},
       "The worst book on my shelf",
       {"text": "[1/10|2/10, for the font]", "about": ["stars"]},
       {"text": "How did this get past an editor?", "about": ["why"]},
-      "I want my bus rides back"
+      {"text": "I want my bus rides back", "except": ["children", "cookbook", "selfhelp"]},
+      "Terrible",
+      "[Awful|Just awful]",
+      {"text": "Don't bother", "about": ["advice"]},
+      "Save your money",
+      {"text": "Didn't finish it", "about": ["time"], "except": ["children", "cookbook"]},
+      {"text": "Even the baby walked out", "about": ["child"], "kinds": ["children"]},
+      {"text": "The recipes don't work", "about": ["recipes"], "kinds": ["cookbook"]},
+      {"text": "Someone tested these? Really?", "about": ["recipes"], "kinds": ["cookbook"]},
+      {"text": "A sales pitch", "about": ["padding"], "kinds": ["selfhelp"]},
+      {"text": "Full of mistakes", "about": ["research"], "kinds": ["biography", "cookbook"]}
     ]
   },
   "shorts": {
     "5": [
-      "Started at ten p.m., finished at [four|five] in the morning.",
+      {"text": "Started at ten p.m., finished at [four|five] in the morning.", "except": ["children", "cookbook", "selfhelp"]},
       "[Magnificent|Superb], I have no other word.",
-      "I slowed down for the last few pages so I wouldn't have to leave it.",
+      {"text": "I slowed down for the last few pages so I wouldn't have to leave it.", "except": ["children", "cookbook", "selfhelp"]},
       "I've already given away [three|four] copies.",
-      "I missed my stop [twice|three days in a row] because of this book.",
-      "One of those books you close in silence.",
-      "{subject} has joined the shelf of books I don't lend.",
-      "I hadn't read a novel in one sitting since high school.",
-      "I dog-eared nearly every page.",
-      "[Read it|Give it|Read it, then give it away].",
-      "My whole book club loved it, and that's a first.",
-      "I envy anyone who hasn't read it yet.",
-      "Returned it to the library in the morning, bought my own copy in the afternoon.",
-      "[Sublime|Heartbreaking|Luminous], from beginning to end.",
-      "The book I wish I had [written|read at twenty].",
-      "I closed it, then opened it again at page one.",
-      "My husband asked me three times to turn off the light.",
-      "They don't write many books like this one.",
-      "I read it [on the train|in the sun|under the covers] and didn't notice a thing around me.",
-      "It makes you want to [call your grandmother|quit your job|start writing again].",
-      "There's a before and an after this book.",
-      "Is it too early to call it my favorite book of all time?",
+      {"text": "I missed my stop [twice|three days in a row] because of this book.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "One of those books you close in silence.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "{subject} has joined the shelf of books I don't lend.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I hadn't read a novel in one sitting since high school.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "I dog-eared nearly every page.", "except": ["children", "cookbook"]},
+      {"text": "[Read it|Give it|Read it, then give it away].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "My whole book club loved it, and that's a first.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Lucky you, if you still have it ahead of you.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Returned it to the library in the morning, bought my own copy in the afternoon.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[Sublime|Heartbreaking|Luminous], from beginning to end.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "The book I wish I had [written|read at twenty].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I closed it, then opened it again at page one.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "My husband asked me three times to turn off the light.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "They don't write many books like this one.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I read it [on the train|in the sun|under the covers] and didn't notice a thing around me.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "It makes you want to [call your grandmother|quit your job|start writing again].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "There's a before and an after this book.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Is it too early to call it my favorite book of all time?", "except": ["children", "cookbook", "selfhelp"]},
       {"text": "[10/10|Ten out of ten], and I've already lent it out (I want it back, Karen).", "about": ["stars"]},
-      "I read the last chapter standing up in the kitchen, with the pasta boiling over."
+      {"text": "I read the last chapter standing up in the kitchen, with the pasta boiling over.", "except": ["children", "cookbook", "selfhelp"]},
+      "Great book.",
+      "Loved it. Next one, please.",
+      "Excellent book, fast shipping, happy reader.",
+      {"text": "Best book I've read all year, and it's been a good year.", "except": ["children", "cookbook"]},
+      {"text": "Read it in two days. Would have been one, but I have a job.", "except": ["children", "cookbook"]},
+      {"text": "Bought it for a class, kept it for life.", "kinds": ["literary", "historical", "biography", "scifi"]},
+      {"text": "We're on our fortieth reading, and I still do all the voices.", "kinds": ["children"]},
+      {"text": "My [three|four]-year-old now says goodnight to the badger on the cover.", "kinds": ["children"]},
+      {"text": "Bought one for my granddaughter, then one for each cousin.", "kinds": ["children"]},
+      {"text": "My daughter sleeps with it under her pillow.", "kinds": ["children"]},
+      {"text": "I've made [eleven|fourteen] recipes so far, and not one flop.", "kinds": ["cookbook"]},
+      {"text": "My husband cooked from it. Voluntarily.", "kinds": ["cookbook"]},
+      {"text": "Simple food, clear steps, clean plates.", "kinds": ["cookbook"]},
+      {"text": "There's flour on every page, and that's the best review I can give.", "kinds": ["cookbook"]},
+      {"text": "Short, kind, useful.", "kinds": ["selfhelp"]},
+      {"text": "I tried one idea from it, and my mornings are different.", "kinds": ["selfhelp"]},
+      {"text": "My desk is tidy. My desk has never been tidy.", "kinds": ["selfhelp"]},
+      {"text": "I'd never heard the name, and now I talk about nobody else.", "kinds": ["biography"]},
+      {"text": "Reads like a novel, except that it all happened.", "kinds": ["biography"]}
     ],
     "4": [
-      "[A lovely read|A very good novel], I'd happily recommend it.",
-      "Read in [two|three] evenings, with great pleasure.",
-      "Not unforgettable, but [very enjoyable|really well done].",
-      "The ideal companion for [a long train ride|a rainy weekend].",
+      {"text": "[A lovely read|A very good novel], I'd happily recommend it.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "Read in [two|three] evenings, with great pleasure.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Not unforgettable, but [very enjoyable|really well done].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "The ideal companion for [a long train ride|a rainy weekend].", "except": ["children", "cookbook", "selfhelp"]},
       "Borrowed it from the library, and I'll probably end up buying it.",
-      "It gave me back my taste for reading, and that's no small thing.",
-      "An author I'll be following [closely|with interest].",
-      "You feel at home in it, quite simply.",
-      "A few slow parts, quickly forgiven.",
-      "My mother lent it to me, and I passed it on to my daughter.",
-      "A [smart|delicate|warm] novel you can read in one sitting.",
-      "[Well written, well paced|Well paced, well written], what more could you ask for?",
-      "My teenager read it without being asked, which says it all.",
-      "It [kept me company|brightened my commute] all week.",
-      "A good story, a good armchair, [a cup of tea|a cat]: evening sorted.",
-      "It had been a while since I'd looked forward to getting home to read.",
-      "Did I stay up too late? Yes. Was it worth it? Also yes.",
-      {"text": "[8/10|A solid 8], and a new name on my list of authors to follow.", "about": ["stars"]}
+      {"text": "It gave me back my taste for reading, and that's no small thing.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "An author I'll be following [closely|with interest].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "You feel at home in it, quite simply.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A few slow parts, quickly forgiven.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "My mother lent it to me, and I passed it on to my daughter.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A [smart|delicate|warm] novel you can read in one sitting.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "[Well written, well paced|Well paced, well written], what more could you ask for?", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "My teenager read it without being asked, which says it all.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "It [kept me company|brightened my commute] all week.", "except": ["children", "cookbook"]},
+      {"text": "A good story, a good armchair, [a cup of tea|a cat]: evening sorted.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "It had been a while since I'd looked forward to getting home to read.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Did I stay up too late? Yes. Was it worth it? Also yes.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[8/10|A solid 8], and a new name on my list of authors to follow.", "about": ["stars"], "except": ["children", "cookbook", "selfhelp"]},
+      "Good book, good price.",
+      {"text": "Nice read, I'd try another by the same author.", "except": ["children", "cookbook"]},
+      "Good, not great, but good.",
+      {"text": "Solid second book in the series.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "Lovely drawings, sweet story.", "kinds": ["children"]},
+      {"text": "A little long for a two-year-old, perfect for a four-year-old.", "kinds": ["children"]},
+      {"text": "Good everyday recipes, nothing fancy.", "kinds": ["cookbook"]},
+      {"text": "The soups alone are worth it.", "kinds": ["cookbook"]},
+      {"text": "Mostly common sense, but I needed to hear it.", "kinds": ["selfhelp"]},
+      {"text": "A quick read with two or three really good ideas.", "kinds": ["selfhelp"]},
+      {"text": "Well told, well documented, a touch too long.", "kinds": ["biography"]},
+      {"text": "Interesting life, honest book.", "kinds": ["biography"]}
     ],
     "3": [
-      "[Pleasant|Enjoyable], but [soon forgotten|no surprises].",
-      "Perfect for the beach, less so for long winter evenings.",
-      "A [promising|fascinating] start, and then it becomes hard work.",
-      "It reads [well|easily], and you forget it just as easily.",
+      {"text": "[Pleasant|Enjoyable], but [soon forgotten|no surprises].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Perfect for the beach, less so for long winter evenings.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A [promising|fascinating] start, and then it becomes hard work.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "It reads [well|easily], and you forget it just as easily.", "except": ["children", "cookbook", "selfhelp"]},
       "My coworkers loved it, I'm more skeptical.",
-      "Neither good nor bad, a waiting-room kind of book.",
-      "It took me a month to finish, which is never a great sign.",
-      "Some beautiful pages, and others I skimmed.",
-      "I finished it out of politeness to the friend who gave it to me.",
-      "I was hoping for a feast, it was a decent snack.",
+      {"text": "Neither good nor bad, a waiting-room kind of book.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "It took me a month to finish, which is never a great sign.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Some beautiful pages, and others I skimmed.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I finished it out of politeness to the friend who gave it to me.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I was hoping for a feast, it was a decent snack.", "except": ["children", "cookbook", "selfhelp"]},
       "My aunt will probably love it.",
-      "Would I read it again? No. Am I glad I read it? Sort of.",
-      {"text": "[5/10|6/10]: half of it sings, half of it hums.", "about": ["stars"]}
+      {"text": "Would I read it again? No. Am I glad I read it? Sort of.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[5/10|6/10]: half of it sings, half of it hums.", "about": ["stars"], "except": ["children", "cookbook", "selfhelp"]},
+      "It was OK.",
+      "Fine, I suppose.",
+      "I liked it, my sister didn't.",
+      {"text": "The first book was better.", "except": ["cookbook", "selfhelp", "biography"]},
+      {"text": "Nice pictures, not much else.", "kinds": ["children", "cookbook"]},
+      {"text": "My kids listened once, politely.", "kinds": ["children"]},
+      {"text": "Half the recipes call for something I can't pronounce.", "kinds": ["cookbook"]},
+      {"text": "Good first chapter, the rest I knew.", "kinds": ["selfhelp"]},
+      {"text": "A fine article stretched into a book.", "kinds": ["selfhelp", "biography"]},
+      {"text": "Interesting person, average book.", "kinds": ["biography"]}
     ],
     "2": [
-      "I [struggled|fought] all the way to the last page.",
-      "I never managed to [get into it|care about it].",
+      {"text": "I [struggled|fought] all the way to the last page.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I never managed to [get into it|care about it].", "except": ["children", "cookbook", "selfhelp"]},
       "The blurb is better than the book.",
-      "I ended up skimming.",
-      "It's been gathering dust on my nightstand for [weeks|two months].",
-      "A twenty-page short story would have been enough.",
-      "I didn't find the voice I used to love in this author.",
+      {"text": "I ended up skimming.", "except": ["children", "cookbook"]},
+      {"text": "It's been gathering dust on my nightstand for [weeks|two months].", "except": ["children", "cookbook"]},
+      {"text": "A twenty-page short story would have been enough.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "I didn't find the voice I used to love in this author.", "except": ["children", "cookbook", "selfhelp"]},
       "A lot of noise for [not much|a very ordinary book].",
-      "I counted the pages I had left, [often|at every chapter].",
-      "A book that talks a lot and says little.",
-      "Four hundred pages, and what do I remember? A dog and a staircase.",
-      {"text": "[3/10|4/10], mostly for the map on the inside cover.", "about": ["stars"]}
+      {"text": "I counted the pages I had left, [often|at every chapter].", "except": ["children", "cookbook"]},
+      {"text": "A book that talks a lot and says little.", "except": ["children", "cookbook"]},
+      {"text": "Four hundred pages, and what do I remember? A dog and a staircase.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "[3/10|4/10], mostly for the map on the inside cover.", "about": ["stars"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      "Boring, sorry.",
+      "Not my thing.",
+      {"text": "I guessed the ending on the bus, before page fifty.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "Too long, too slow, too pleased with itself.", "except": ["children", "cookbook"]},
+      {"text": "My son asked for another book. Any other book.", "kinds": ["children"]},
+      {"text": "Cute cover, no story.", "kinds": ["children"]},
+      {"text": "Looks lovely on the counter, and that's where it stays.", "kinds": ["cookbook"]},
+      {"text": "Every recipe takes three hours and nine bowls.", "kinds": ["cookbook"]},
+      {"text": "I've read the same advice on a tea bag.", "kinds": ["selfhelp"]},
+      {"text": "Names, dates, names, dates.", "kinds": ["biography"]}
     ],
     "1": [
-      "Gave up [on page 50|on page 80|in the third chapter].",
+      {"text": "Gave up [on page 50|on page 80|in the third chapter].", "except": ["children", "cookbook"]},
       "It's now propping up [my wardrobe|a table leg], and doing it very well.",
-      "I left it in a little free library, feeling slightly guilty.",
-      "Insomnia is more pleasant.",
-      "I read the first page three times and remembered nothing.",
+      {"text": "I left it in a little free library, feeling slightly guilty.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Insomnia is more pleasant.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I read the first page three times and remembered nothing.", "except": ["children", "cookbook", "selfhelp"]},
       "The paper is good quality.",
-      "I couldn't finish it, and not for lack of trying.",
+      {"text": "I couldn't finish it, and not for lack of trying.", "except": ["children", "cookbook", "selfhelp"]},
       "How did this get published?",
       "I lent it to someone and told them not to give it back.",
-      "[A hundred|Three hundred] pages too long.",
-      "My oldest bookmark is still stuck in chapter two.",
-      "Is there a prize for finishing? There should be.",
-      {"text": "[1/10|1/10], and the bookmark deserves better.", "about": ["stars"]}
+      {"text": "[A hundred|Three hundred] pages too long.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "My oldest bookmark is still stuck in chapter two.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Is there a prize for finishing? There should be.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[1/10|1/10], and the bookmark deserves better.", "about": ["stars"], "except": ["children", "cookbook", "selfhelp"]},
+      "Terrible. Just terrible.",
+      "Waste of money.",
+      {"text": "I want those hours back.", "except": ["children", "cookbook"]},
+      {"text": "Boring from start to finish.", "except": ["cookbook"]},
+      "The pages fell out on day two.",
+      {"text": "My toddler threw it, and I understood.", "kinds": ["children"]},
+      {"text": "The cake didn't rise, the sauce split, and I ordered pizza.", "kinds": ["cookbook"]},
+      {"text": "Two hundred pages to say \"take a deep breath\".", "kinds": ["selfhelp"]},
+      {"text": "The author seems to dislike the subject, and by the end so did I.", "kinds": ["biography"]}
     ]
   },
   "openings": {
     "5": [
-      {"text": "I opened {subject} [one Sunday morning|one evening, to read ten pages], and couldn't put it down.", "about": ["pace"]},
-      "Some books [stay with you for a long time|arrive at just the right moment], and this is one of them.",
-      {"text": "It had been [a long time|months|years] since I'd read anything this [beautiful|powerful].", "about": ["years"]},
+      {"text": "I opened {subject} [one Sunday morning|one evening, to read ten pages], and couldn't put it down.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Some books [stay with you for years|arrive at just the right moment], and this is one of them.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I hadn't read anything this [beautiful|powerful] in [months|years|ages].", "about": ["years"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "My bookseller put it in my hands and said \"trust me\".", "about": ["bookseller"]},
-      "What a [book|novel]!",
-      {"text": "From the very first sentence, I knew I was going to love it.", "about": ["style"]},
-      {"text": "I finished it yesterday and I can't bring myself to start another one.", "about": ["ending"]},
-      {"text": "{subject} [kept me company|followed me around] for a whole week, and I miss it already.", "about": ["pace"]},
-      {"text": "I didn't know this author, [and what a discovery|and that was my loss].", "about": ["author"]},
-      {"text": "I was afraid it wouldn't live up to its reputation, and it surpasses it.", "about": ["hype"]},
-      "I [laughed, cried, and underlined half the book|underlined something on every page].",
-      "Few novels [keep their promises like this|give you this much].",
+      {"text": "What a [book|novel]!", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "One sentence in, and I was already sold.", "about": ["style"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I finished it yesterday and I can't bring myself to start another one.", "about": ["ending"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "{subject} [kept me company|followed me around] for a whole week, and I miss it already.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I didn't know this author, [and what a discovery|and that was my loss].", "about": ["author"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I was wary of its reputation, and it turns out that the reputation is too modest.", "about": ["hype"]},
+      {"text": "I [laughed, cried, and underlined half the book|underlined something on every page].", "except": ["children", "cookbook"]},
+      {"text": "Few novels [keep their promises like this|give you this much].", "except": ["children", "cookbook", "selfhelp", "biography"]},
       {"text": "Someone gave me {subject} for Christmas, and it was the best present of the year.", "about": ["origin"]},
-      "I read about fifty books a year, and this one is [a cut above|at the very top of the pile].",
-      {"text": "I read it twice in a row, which never happens to me.", "about": ["again"]},
-      {"text": "Be warned, once you start, you stop answering the phone.", "about": ["pace"]},
-      "{subject} is one of those books you [close with regret|secretly reread].",
-      {"text": "I started {subject} in the dentist's waiting room, and found myself hoping for a delay.", "about": ["place"]},
-      "Some books are read, this one is [savored|lived].",
+      {"text": "I get through fifty-odd books a year, and this one is [a cut above|at the very top of the pile].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I read it twice in a row, which never happens to me.", "about": ["again"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Be warned, once you start, you stop answering the phone.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "{subject} is one of those books you [close with regret|secretly reread].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I started {subject} in the dentist's waiting room, and found myself hoping for a delay.", "about": ["place"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Some books are read, this one is [savored|lived].", "except": ["children", "cookbook", "selfhelp"]},
       "It sat in my pile for [a year|months], and I should never have waited.",
-      "I didn't think a book could still surprise me [this much|like this].",
+      {"text": "I didn't think a book could still surprise me [this much|like this].", "except": ["children", "cookbook", "selfhelp"]},
       "Where do I begin, when there's so much to love?",
-      {"text": "I listened to the audiobook, then bought a copy so I could reread it.", "about": ["again", "origin"]},
-      {"text": "My daughter lent it to me and said \"you're going to cry\", and she was right.", "about": ["emotion", "origin"]},
-      "Can a book ruin all other books for you? I'm asking because I've tried to start three since, and nothing works.",
-      {"text": "Although I bought {subject} mostly because the shop was about to close, it turned out to be the best thing I've read in a very long time.", "about": ["bookseller", "origin"]},
-      "I underline maybe two sentences a year, and with this one I ran out of pencil.",
-      {"text": "I have a rule: fifty pages, and if I'm not hooked, I stop. I looked up at page two hundred.", "about": ["pace"]},
-      {"text": "Please excuse the state of this review, I finished {subject} an hour ago and I'm still a mess!", "about": ["ending"]}
+      {"text": "I listened to the audiobook, then bought a copy so I could reread it.", "about": ["again", "origin", "edition", "audio"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "My daughter lent it to me and said \"you're going to cry\", and she was right.", "about": ["emotion", "origin"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Can a book ruin all other books for you? I'm asking because I've tried to start three since, and nothing works.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Although I bought {subject} mostly because the shop was about to close, it turned out to be my best purchase of the year.", "about": ["bookseller", "origin"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I underline maybe two sentences a year, and with this one I ran out of pencil.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I have a rule: fifty pages, and if I'm not hooked, I stop. I looked up at page two hundred.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Please excuse the state of this review, I finished {subject} an hour ago and I'm still a mess!", "about": ["ending"], "except": ["children", "cookbook", "selfhelp"]},
+      "I loved this book, plain and simple.",
+      {"text": "{subject} was assigned for a class, and I ended up reading it twice.", "about": ["origin", "again"], "kinds": ["literary", "historical", "biography", "scifi"]},
+      {"text": "This is the third one I've read in the series, and they keep getting better.", "about": ["series"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "Our copy of {subject} is held together with tape, which tells you how often we read it.", "about": ["edition"], "kinds": ["children"]},
+      {"text": "I bought {subject} for my [grandson|niece], and the parents now know it by heart, whether they like it or not.", "kinds": ["children"]},
+      {"text": "We've read a lot of bedtime books in this house, and {subject} is the one that gets asked for by name.", "about": ["bedtime"], "kinds": ["children"]},
+      {"text": "I own far too many cookbooks, and {subject} is the only one that lives next to the stove.", "kinds": ["cookbook"]},
+      {"text": "I'm not a natural cook, and {subject} is the first book that didn't make me feel like it.", "kinds": ["cookbook"]},
+      {"text": "We've been eating out of {subject} for [a month|six weeks], and nobody has asked for takeout.", "about": ["recipes"], "kinds": ["cookbook"]},
+      {"text": "This isn't my usual kind of reading, and I underlined half of it.", "kinds": ["selfhelp"]},
+      {"text": "{subject} landed in my hands in the middle of a rotten month.", "kinds": ["selfhelp"]},
+      {"text": "I'd never heard the name before I opened {subject}, and I feel a little ashamed of that now.", "kinds": ["biography"]},
+      {"text": "I closed {subject} with the feeling of having lost somebody I knew.", "about": ["portrait"], "kinds": ["biography"]}
     ],
     "4": [
-      {"text": "[A lovely read|A very nice surprise], this novel.", "about": ["surprise", "moment"]},
-      {"text": "It took me [fifty pages|a few chapters] to get into it, and then there was no way out.", "about": ["pace"]},
-      "{subject} is [an endearing|an intelligent|a charming] novel.",
-      {"text": "I picked it for the cover and kept it for the story.", "about": ["edition", "plot", "origin"]},
-      "Read it for my book club, and for once we almost all agreed.",
+      {"text": "[A lovely read|A very nice surprise], this novel.", "about": ["surprise", "moment"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "[Fifty pages|A few chapters] to find my feet, and then there was no way out.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "{subject} is [an endearing|an intelligent|a charming] novel.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "I picked it for the cover and kept it for the story.", "about": ["edition", "plot", "origin"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "Read it for my book club, and for once we almost all agreed.", "except": ["children", "cookbook", "selfhelp"], "about": ["origin", "place"]},
       "The blurb doesn't do it justice.",
-      "I don't read much in this genre, and yet [I loved it|it charmed me].",
-      "Here's a book that's [unpretentious but very well done|good for the soul].",
-      {"text": "I'd liked the author's previous novel, and this one is even better.", "about": ["author"]},
-      {"text": "The kind of book you [look forward to|are happy to come back to] every night.", "about": ["pace"]},
+      {"text": "I don't read much in this genre, and yet [I loved it|it charmed me].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "Here's a book that's [unpretentious but very well done|good for the soul].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I'd liked the author's previous novel, and this one is even better.", "about": ["author"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "The kind of book that makes you [look forward to|hurry toward] bedtime.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "Found it by chance in a little free library, and chance has good taste.", "about": ["bookseller", "origin"]},
       {"text": "{subject} is [a real pleasure|a treat] to read.", "about": ["moment"]},
-      {"text": "I'd been told it was addictive, and I can confirm.", "about": ["pace"]},
-      {"text": "I took it away for the weekend, and [barely saw the scenery|the weekend flew by].", "about": ["pace"]},
+      {"text": "I'd been told it was addictive, and I can confirm.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I took it away for the weekend, and [barely saw the scenery|the weekend flew by].", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "{subject} doesn't look like much, and that's [part of its charm|a lovely surprise].", "about": ["surprise"]},
-      "There's a lot of [tenderness|subtlety|mischief] in this book.",
-      {"text": "It's a first novel, apparently, and you'd [never guess|hardly know].", "about": ["author"]},
-      {"text": "I heard about it on the radio, and [I can confirm|the host was right].", "about": ["hype"]},
-      {"text": "What a pleasure to read a story [this well told|that knows where it's going].", "about": ["plot"]},
-      "Do you ever pick up a book just to have something in your bag, and end up missing your stop?",
-      {"text": "While {subject} takes its sweet time to get going, I'm very glad I trusted it.", "about": ["pace"]},
-      {"text": "I'm a slow reader (two pages and I'm asleep, usually), and I went through this one in four days.", "about": ["pace"]},
-      "I wasn't sure I was the right audience for {subject}, and by the third chapter I'd stopped asking myself the question."
+      {"text": "There's a lot of [tenderness|subtlety|mischief] in this book.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "It's a first novel, apparently, and you'd [never guess|hardly know].", "about": ["author"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "I heard about it on the radio, and [I can confirm|the host was right].", "about": ["hype"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "What a pleasure to read a story [this well told|that knows where it's going].", "about": ["plot"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Do you ever pick up a book just to have something in your bag, and end up missing your stop?", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "While {subject} takes its sweet time to get going, I'm very glad I trusted it.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I'm a slow reader (two pages and I'm asleep, usually), and I went through this one in four days.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I wasn't sure I was the right audience for {subject}, and by the third chapter I'd stopped asking myself the question.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Good book, and an easy one to recommend.", "about": ["advice"]},
+      {"text": "I'd read the first in the series, so I knew roughly what I was in for, and I wasn't disappointed.", "about": ["series"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "{subject} is a sweet book, with a good joke for the grown-ups on nearly every page.", "kinds": ["children"]},
+      {"text": "We borrowed {subject} from the library three times before I gave in and bought it.", "about": ["origin"], "kinds": ["children", "cookbook"]},
+      {"text": "{subject} is a good, honest cookbook for people who get home at seven.", "kinds": ["cookbook"]},
+      {"text": "I opened {subject} with my arms crossed, and I uncrossed them somewhere in the second chapter.", "about": ["expectation"], "kinds": ["selfhelp"]},
+      {"text": "{subject} is a careful, friendly portrait of someone who deserved one.", "about": ["portrait"], "kinds": ["biography"]}
     ],
     "3": [
       {"text": "This one left me [with mixed feelings|divided].", "about": ["split"]},
       {"text": "{subject} had [plenty to please me|a lot going for it], and still something was missing.", "about": ["hunger"]},
-      {"text": "I liked [the first half|the beginning], the rest much less.", "about": ["pace"]},
-      "A [pleasant|likable] novel, but not much of it stayed with me.",
+      {"text": "I liked [the first half|the beginning], the rest much less.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A [pleasant|likable] novel, but not much of it stayed with me.", "except": ["children", "cookbook", "selfhelp", "biography"]},
       {"text": "I'd heard [so much|a little too much] about it, so I probably expected too much.", "about": ["hype"]},
       {"text": "It's hard to say anything bad about this book, and hard to say anything really good.", "about": ["split"]},
       {"text": "This isn't the author's best book.", "about": ["author"]},
-      {"text": "There are beautiful things in {subject}, and whole pages I skimmed.", "about": ["split"]},
-      "I read it without displeasure, but without passion.",
-      {"text": "I changed my mind [three times|several times] while reading.", "about": ["split"]},
+      {"text": "There are beautiful things in {subject}, and whole pages I skimmed.", "about": ["split"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I read it without displeasure, but without passion.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I changed my mind [three times|several times] while reading.", "about": ["split"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "I understand its success, without quite sharing the enthusiasm.", "about": ["hype"]},
-      "A book with [charm|ideas], but not always enough breath.",
-      {"text": "I took two breaks while reading it, which tells you something.", "about": ["pace"]},
-      "{subject} is readable, [and that's already something|and that's about it].",
-      {"text": "What do you do with a book that's brilliant every other chapter?", "about": ["split"]},
-      {"text": "Although I admire what {subject} is trying to do, I kept putting it down to go and water the plants.", "about": ["pace"]},
-      {"text": "I've already given this book two different ratings, and I may well change my mind again before I post this.", "about": ["split"]},
-      {"text": "Our book club split right down the middle over this one, and I was the one sitting on the fence.", "about": ["split", "place"]}
+      {"text": "A book with [charm|ideas], but not always enough breath.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I took two breaks while reading it, which tells you something.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "{subject} is readable, [and that's already something|and that's about it].", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "What do you do with a book that's brilliant every other chapter?", "about": ["split"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Although I admire what {subject} is trying to do, I kept putting it down to go and water the plants.", "about": ["pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I've already given this book two different ratings, and I may well change my mind again before I post this.", "about": ["split"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Our book club split right down the middle over this one, and I was the one sitting on the fence.", "about": ["split", "place"], "except": ["children", "cookbook", "selfhelp"]},
+      "It's a decent book, and I doubt that I'll think about it again.",
+      {"text": "The first book in the series had a spark, and {subject} only has the matches.", "about": ["series"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "The grown-ups in this house find {subject} charming, and the children are waiting for something to happen.", "about": ["child"], "kinds": ["children"]},
+      {"text": "{subject} is beautiful, and I've cooked from it exactly [once|twice].", "kinds": ["cookbook"]},
+      {"text": "There are some good ideas in {subject}, and you have to dig for them.", "about": ["padding"], "kinds": ["selfhelp"]},
+      {"text": "The person at the center of {subject} is fascinating, and the book is a little less so.", "about": ["portrait"], "kinds": ["biography"]}
     ],
     "2": [
       {"text": "This book and I [never clicked|just didn't click].", "about": ["aside"]},
       {"text": "Everybody loves it, and I'm still trying to work out why.", "about": ["hype"]},
-      {"text": "I'd been [waiting for this novel|looking forward to this novel], and [the disappointment is just as big|the charm didn't work].", "about": ["letdown"]},
-      {"text": "I nearly gave up [several times|ten times].", "about": ["time"]},
-      "The blurb promised [the moon|a completely different book].",
+      {"text": "I'd been [waiting for this novel|looking forward to this novel], and [the disappointment is just as big|the charm didn't work].", "about": ["letdown"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "I nearly gave up [several times|ten times].", "about": ["time"], "except": ["children", "cookbook"]},
+      {"text": "The blurb promised [the moon|a completely different book].", "except": ["children", "cookbook", "selfhelp"]},
       {"text": "{subject} starts from a good idea, and stops there.", "about": ["paper"]},
-      {"text": "I finished it, but [on principle|out of stubbornness].", "about": ["time"]},
+      {"text": "I finished it, but [on principle|out of stubbornness].", "about": ["time"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "Maybe it just wasn't the right time for me.", "about": ["aside"]},
-      {"text": "I'm not sure what the author was trying to [do|say].", "about": ["plot"]},
-      {"text": "I've seen this author far more inspired.", "about": ["author"]},
+      {"text": "I closed it without knowing what the author wanted to [do|say].", "about": ["plot"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I've seen this author far more inspired.", "about": ["author"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "I reread the blurb to check it was the same book.", "about": ["paper"]},
-      "The book fell out of my hands twice, literally.",
+      {"text": "The book fell out of my hands twice, literally.", "except": ["children", "cookbook", "selfhelp"]},
       {"text": "{subject} surely has its readers, I'm not one of them.", "about": ["aside"]},
-      "Am I the only one who found this exhausting?",
-      {"text": "I read the glowing reviews, I read the prizes on the cover, and then, unfortunately, I read the book.", "about": ["hype"]},
-      {"text": "Although I made it to the end of {subject}, I'd be lying if I said I hadn't skipped a page here and there.", "about": ["time"]},
-      {"text": "There's a good book hiding in {subject}, and I wish somebody had gone in to get it.", "about": ["paper"]}
+      {"text": "Am I alone in finding this exhausting?", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I read the glowing reviews, I read the prizes on the cover, and then, unfortunately, I read the book.", "about": ["hype"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Although I made it to the end of {subject}, I'd be lying if I said I hadn't skipped a page here and there.", "about": ["time"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "There's a good book hiding in {subject}, and I wish somebody had gone in to get it.", "about": ["paper"], "except": ["children", "cookbook", "selfhelp"]},
+      "I was bored, and I don't get bored easily.",
+      {"text": "I read {subject} for a class, and I wouldn't have made it otherwise.", "about": ["origin", "time"], "kinds": ["literary", "historical", "biography"]},
+      {"text": "By the fourth book, I think that this series has run out of things to say.", "about": ["series"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "I bought {subject} for the pictures, and I should have read the words first.", "about": ["pictures"], "kinds": ["children"]},
+      {"text": "I had high hopes for {subject}, and I also had guests, which was a mistake.", "about": ["expectation"], "kinds": ["cookbook"]},
+      {"text": "{subject} says one sensible thing, and then says it again in every chapter.", "about": ["padding"], "kinds": ["selfhelp"]},
+      {"text": "I came to {subject} wanting to know this person better, and I mostly got the train times.", "about": ["portrait"], "kinds": ["biography"]}
     ],
     "1": [
-      {"text": "I [gave up|threw in the towel] after [a hundred|eighty] pages.", "about": ["ending", "time", "pace"]},
-      {"text": "I never abandon a book, and {subject} is the exception.", "about": ["ending", "time", "pace"]},
-      "What [a chore|an ordeal|a slog].",
+      {"text": "I [gave up|threw in the towel] after [a hundred|eighty] pages.", "about": ["ending", "time", "pace"], "except": ["children", "cookbook"]},
+      {"text": "I never abandon a book, and {subject} is the exception.", "about": ["ending", "time", "pace"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "What [a chore|an ordeal|a slog].", "except": ["children", "cookbook", "selfhelp"]},
       {"text": "I still wonder how this book got published.", "about": ["why"]},
       "I wanted to give it a chance, [and that was a mistake|and I regret it].",
       {"text": "I never give one star, but I don't see what else I could do here.", "about": ["stars"]},
-      "{subject} made me angry, and not for good reasons.",
-      {"text": "It takes courage to get to the end.", "about": ["time"]},
+      {"text": "{subject} made me angry, and not for good reasons.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "It takes courage to get to the end.", "about": ["time"], "except": ["children", "cookbook", "selfhelp"]},
       "I didn't like anything about it, and I did look.",
       {"text": "It came highly recommended, and I'm rethinking some friendships.", "about": ["hype"]},
-      "I read it for a book club, there were [nine|ten] of us, and nobody liked it.",
-      "[Rarely|Never] has a book got on my nerves this much.",
-      "{subject} almost made me want to watch TV instead.",
+      {"text": "I read it for a book club, there were [nine|ten] of us, and nobody liked it.", "except": ["children", "cookbook", "selfhelp"], "about": ["origin", "place"]},
+      {"text": "[Rarely|Never] has a book got on my nerves this much.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "{subject} almost made me want to watch TV instead.", "except": ["children", "cookbook", "selfhelp"]},
       "How many trees was that?",
-      {"text": "I took {subject} on vacation as my only book, and I ended up reading the back of the sunscreen.", "about": ["place"]},
-      {"text": "I'm told it gets better after page three hundred, but I don't have that kind of faith.", "about": ["ending", "time", "pace"]},
-      "Although I never throw books away, I did hold this one over the recycling bin for quite a while."
+      {"text": "I took {subject} on vacation as my only book, and I ended up reading the back of the sunscreen.", "about": ["place"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I'm told it gets better after page three hundred, but I don't have that kind of faith.", "about": ["ending", "time", "pace"], "except": ["children", "cookbook", "selfhelp"]},
+      "Although I never throw books away, I did hold this one over the recycling bin for quite a while.",
+      {"text": "Boring, boring, boring.", "about": ["pace"]},
+      {"text": "I've tried to read {subject} aloud three times, and three times I was the one who fell asleep.", "about": ["bedtime"], "kinds": ["children"]},
+      {"text": "I followed {subject} to the letter, and we had toast for dinner.", "about": ["recipes"], "kinds": ["cookbook"]},
+      {"text": "{subject} is a very long advertisement for the author's other books.", "about": ["padding", "author"], "kinds": ["selfhelp"]},
+      {"text": "I know a little about this period, and I started a list of the mistakes in {subject} before the end of the first chapter.", "about": ["research"], "kinds": ["biography"]}
     ]
   },
   "conclusions": {
     "5": [
-      {"text": "[Read it|Read it soon], really.", "about": ["advice"]},
+      {"text": "[Read it|Read it soon], really.", "about": ["advice"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "I'm going to [give it to everyone|buy three for Christmas].", "about": ["gift"]},
-      {"text": "A book to [keep|reread] for a lifetime.", "about": ["again"]},
-      {"text": "I'm waiting for the next one [impatiently|with wild impatience].", "about": ["author"]},
-      "[Thank you|A huge thank you] to the author for this journey.",
+      {"text": "A book to [keep|reread] for a lifetime.", "about": ["again"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I'm waiting for the next one [impatiently|with wild impatience].", "about": ["author"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[Thank you|A huge thank you] to whoever wrote this, and to whoever published it.", "except": ["children", "cookbook", "selfhelp"]},
       "It has found its place on the favorites shelf.",
       {"text": "Five stars, obviously.", "about": ["stars"]},
-      {"text": "I'm going to read everything this author has written.", "about": ["author"]},
-      "A novel that [makes you better|consoles you|stays with you].",
+      {"text": "I'm going to read everything this author has written.", "about": ["author"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A novel that [makes you better|consoles you|stays with you].", "except": ["children", "cookbook", "selfhelp", "biography"]},
       {"text": "Treat yourself.", "about": ["gift"]},
-      {"text": "I still think about the characters when I'm falling asleep.", "about": ["characters"]},
+      {"text": "I still think about the characters when I'm falling asleep.", "about": ["characters"], "except": ["children", "cookbook", "selfhelp", "biography"]},
       {"text": "It deserves [every award|all the praise].", "about": ["hype"]},
-      {"text": "If you read only one book this year, [make it this one|this is it].", "about": ["advice"]},
-      "Have [some tissues|a free weekend] ready, and enjoy.",
-      "It's going to stay on my nightstand [for a long time|forever].",
+      {"text": "If you only have room for one more book, [make it this one|this is it].", "about": ["advice"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Have [some tissues|a free weekend] ready, and enjoy.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "It's going to stay on my nightstand [for a long time|forever].", "except": ["children", "cookbook", "selfhelp"]},
       {"text": "I've already pressed it on [three friends|my best friend|my father].", "about": ["gift"]},
       "[A jewel|A gem|A treasure], quite simply.",
-      {"text": "I'd love to forget it, just to read it again.", "about": ["again"]},
+      {"text": "I'd love to forget it, just to read it again.", "about": ["again"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "10/10, and I'd like the author to know that I was late for work because of them.", "about": ["stars"]},
-      {"text": "What else can I say? Clear your evening and turn off your phone.", "about": ["advice"]},
-      {"text": "If you've been in a reading slump, this is the one that will pull you out of it!", "about": ["advice"]},
-      "I'm jealous of everyone who still has it ahead of them."
+      {"text": "What else can I say? Clear your evening and turn off your phone.", "about": ["advice"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "If you've been in a reading slump, this is the one that will pull you out of it!", "about": ["advice"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I'm jealous of everyone who still has it ahead of them.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Buy it, read it, lend it, and buy it again.", "about": ["advice", "gift"]},
+      {"text": "Great for a book club, provided that someone brings tissues.", "about": ["emotion"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A perfect present for a new parent.", "about": ["gift"], "kinds": ["children"]},
+      {"text": "We're off to read it again, I'm being told.", "about": ["again"], "kinds": ["children"]},
+      {"text": "Put it on your list for every birthday until they're six.", "about": ["gift"], "kinds": ["children"]},
+      {"text": "Buy it for the [bread|stew|lemon tart], and keep it for the rest.", "about": ["recipes"], "kinds": ["cookbook"]},
+      {"text": "I've given a copy to my son, who used to live on cereal.", "about": ["gift"], "kinds": ["cookbook"]},
+      {"text": "I'm keeping it within reach, and I open it whenever things get noisy.", "about": ["again"], "kinds": ["selfhelp"]},
+      {"text": "Read one chapter, try one thing, and see.", "about": ["advice"], "kinds": ["selfhelp"]},
+      {"text": "Somebody should put up a statue.", "kinds": ["biography"]}
     ],
     "4": [
       {"text": "I'd recommend it [gladly|warmly|without hesitation].", "about": ["advice"]},
-      {"text": "I'll [happily read the next one|surely read the author's other novels].", "about": ["author"]},
-      {"text": "An ideal novel for [the holidays|the summer].", "about": ["beach"]},
+      {"text": "I'll [happily read the next one|surely read the author's other novels].", "about": ["author"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "An ideal novel for [the holidays|the summer].", "about": ["beach"], "except": ["children", "cookbook", "selfhelp", "biography"]},
       {"text": "Four stars and a fond memory.", "about": ["stars"]},
       {"text": "Not perfect, but [very endearing|full of promise].", "about": ["flawless"]},
-      {"text": "Good for [a few lovely evenings|an excellent weekend].", "about": ["moment"]},
+      {"text": "Good for [a few lovely evenings|an excellent weekend].", "about": ["moment"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "A book to [lend|pass around].", "about": ["gift"]},
       "Don't let my small reservations stop you.",
-      {"text": "You close it with a smile.", "about": ["ending"]},
-      {"text": "A [lovely|very lovely] moment, and I wish you the same.", "about": ["moment"]},
+      {"text": "You close it with a smile.", "about": ["ending"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "A [lovely|very lovely] moment, and I wish you the same.", "about": ["moment"], "except": ["children", "cookbook", "selfhelp"]},
       "[A good book|A generous book], and that's not so common.",
-      {"text": "Slip it into your suitcase.", "about": ["beach"]},
+      {"text": "Slip it into your suitcase.", "about": ["beach"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "It was [this close|one small step] from a fifth star.", "about": ["stars", "flawless"]},
-      {"text": "[8/10|7/10], and I'll be first in line for the next one.", "about": ["stars", "author"]},
+      {"text": "[8/10|7/10], and the next one can't come soon enough.", "about": ["stars", "author"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "Would I give it to my mother? Yes, and she's harder to please than I am.", "about": ["gift"]},
-      {"text": "If the first chapters don't grab you, hang on, because it pays off.", "about": ["advice", "pace"]}
+      {"text": "If the first chapters don't grab you, hang on, because it pays off.", "about": ["advice", "pace"], "except": ["children", "cookbook", "selfhelp"]},
+      "A good buy.",
+      {"text": "I'll read the next in the series, no question.", "about": ["series", "author"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "A nice one to have on the shelf for rainy afternoons.", "kinds": ["children"]},
+      {"text": "You'll get a good dozen dinners out of it, and that's more than most.", "about": ["recipes"], "kinds": ["cookbook"]},
+      {"text": "Keep the parts that suit you, and leave the rest.", "about": ["advice"], "kinds": ["selfhelp"]},
+      {"text": "Well worth it if the period interests you at all.", "about": ["advice"], "kinds": ["biography"]}
     ],
     "3": [
       {"text": "One to borrow rather than buy.", "about": ["gift"]},
-      {"text": "A holiday read, [no more, no less|and nothing more].", "about": ["beach"]},
+      {"text": "A holiday read, [no more, no less|and nothing more].", "about": ["beach"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "I'll give the author another chance.", "about": ["author"]},
-      "Other readers will probably get more out of it.",
+      {"text": "Other readers will probably get more out of it.", "except": ["children", "cookbook", "selfhelp"]},
       {"text": "[A shame|It's maddening], there was a very good book in there.", "about": ["pity"]},
       {"text": "Three stars, [for the beautiful pages|in all honesty].", "about": ["stars"]},
-      {"text": "I won't reread it, but I don't regret it.", "about": ["again"]},
+      {"text": "I won't reread it, but I don't regret it.", "about": ["again"], "except": ["children", "cookbook", "selfhelp"]},
       "So, it's up to you.",
       "[An honest|A decent] book, all things considered.",
       "It will find [its audience|its readers], no doubt about it.",
       {"text": "[5/10|6/10], and I wouldn't argue with someone who gave it two more, or two less.", "about": ["stars"]},
       {"text": "If you find it at the library, why not? I just wouldn't cross town for it.", "about": ["advice"]},
-      "Should you read it? I suppose that depends on how tall your reading pile is."
+      {"text": "Should you read it? I suppose that depends on how tall your reading pile is.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Try a few pages before you buy.", "about": ["advice"]},
+      {"text": "I might give the series one more chance.", "about": ["series"], "except": ["cookbook", "selfhelp", "biography"]},
+      {"text": "One for the library, not for the bedroom shelf.", "kinds": ["children"]},
+      {"text": "Good for ideas, less good for dinner.", "kinds": ["cookbook"]},
+      {"text": "Go straight to the chapter summaries, and you'll have the essentials.", "about": ["advice"], "kinds": ["selfhelp"]},
+      {"text": "If you already know the story, you won't learn much more here.", "about": ["learning"], "kinds": ["biography"]}
     ],
     "2": [
       "I won't [be keeping|remember much of] this book.",
       {"text": "It'll end up in a little free library, where it may find its reader.", "about": ["bookseller"]},
-      "I won't be reading [the sequel|the next volume].",
+      {"text": "I won't be reading [the sequel|the next volume].", "except": ["children", "cookbook", "selfhelp", "biography"]},
       {"text": "Two stars for [the original idea|the cover].", "about": ["stars", "edition", "paper"]},
       {"text": "Borrow it before you buy it.", "about": ["advice"]},
       "Others may find in it what I was looking for.",
-      "My reading pile is too tall to insist.",
-      {"text": "Another time, maybe.", "about": ["again"]},
-      "I'm going back to my classics.",
+      {"text": "My reading pile is too tall to insist.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "Another time, maybe.", "about": ["again"], "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I'm going back to my classics.", "except": ["children", "cookbook", "selfhelp"]},
       "[No harm done|No hard feelings], these things happen.",
       {"text": "[3/10|4/10], and I feel a little bad about it.", "about": ["stars"]},
       {"text": "If you loved it, I'm happy for you, and slightly puzzled.", "about": ["hype"]},
-      "I'd say wait for the movie, but I'm not sure I'd watch that either."
+      {"text": "I'd say wait for the movie, but I'm not sure I'd watch that either.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "I'm done with this series, and it's nobody's fault.", "about": ["series"], "except": ["children", "cookbook", "selfhelp", "biography"]},
+      {"text": "We've gone back to the old favorites.", "kinds": ["children"]},
+      {"text": "I've gone back to my grandmother's notebook.", "kinds": ["cookbook"]},
+      {"text": "I kept one idea from it, and gave the book away.", "about": ["gift"], "kinds": ["selfhelp"]},
+      {"text": "There must be a better book about this person, and I'd love to read it.", "about": ["portrait"], "kinds": ["biography"]}
     ],
     "1": [
       {"text": "[Move along|On to the next one].", "about": ["flee"]},
-      "There are so many [good|beautiful] books to read instead.",
-      {"text": "[Don't waste your time|Life is too short].", "about": ["time"]},
+      {"text": "The world is full of [good|beautiful] books, and this isn't one of them.", "except": ["children", "cookbook", "selfhelp"]},
+      {"text": "[Don't waste your time|Life is too short].", "about": ["time"], "except": ["children", "cookbook", "selfhelp"]},
       {"text": "One star, out of respect for the printer.", "about": ["stars"]},
       {"text": "I returned it to the library [with relief|and apologized].", "about": ["origin"]},
       {"text": "I feel sorry for the proofreaders.", "about": ["edition"]},
       "Count me out.",
       "Never again.",
-      "I'd rather reread [the phone book|a washing machine manual].",
+      {"text": "I'd rather reread [the phone book|a washing machine manual].", "except": ["children", "cookbook", "selfhelp"]},
       {"text": "[1/10|2/10], and the extra point goes to whoever chose the paper.", "about": ["stars"]},
       {"text": "If you see it on a shelf, admire the spine and keep walking.", "about": ["flee"]},
-      {"text": "Would I recommend it? To an enemy, maybe, and not even my worst one.", "about": ["advice"]}
+      {"text": "Would I recommend it? To an enemy, maybe, and not even my worst one.", "about": ["advice"]},
+      {"text": "I'd ask for my money back, if I hadn't dropped it in the bath.", "about": ["edition"]},
+      {"text": "Give them a cardboard box instead, it has more of a plot.", "about": ["gift"], "kinds": ["children"]},
+      {"text": "Call your mother, she has a better recipe.", "about": ["advice"], "kinds": ["cookbook"]},
+      {"text": "Go for a walk instead, it's free, and it works.", "about": ["advice"], "kinds": ["selfhelp"]},
+      {"text": "The person in question deserved a great deal better.", "about": ["portrait"], "kinds": ["biography"]}
     ]
   },
   "contrasts": [
@@ -444,294 +732,301 @@
   "aspects": {
     "style": {
       "positive": [
-        "The writing is [magnificent|crystal clear|very delicate].",
-        "The prose is [lively|elegant|poetic] without ever being pretentious.",
-        "Every sentence seems [carefully weighed|in its place], and yet it all flows.",
-        "You want to read some passages out loud, [and I did|which is a good sign].",
-        "The author has a gift for [the right phrase|detail], and a real voice.",
-        "I [underlined|copied out] entire sentences in a notebook.",
-        "Not a word [too many|out of place], and it's a real joy.",
+        {"text": "The writing is [magnificent|crystal clear|very delicate].", "except": ["children", "cookbook"]},
+        {"text": "The prose is [lively|elegant|poetic] without ever being pretentious.", "except": ["children", "cookbook"]},
+        {"text": "Every sentence seems [carefully weighed|in its place], and yet it all flows.", "except": ["children", "cookbook"]},
+        {"text": "You want to read some passages out loud, [and I did|which is a good sign].", "except": ["children", "cookbook"]},
+        {"text": "The author has a gift for [the right phrase|detail], and a real voice.", "except": ["children", "cookbook"]},
+        {"text": "I [underlined|copied out] entire sentences in a notebook.", "except": ["children", "cookbook"]},
+        {"text": "Not a word [too many|out of place], and it's a real joy.", "except": ["children", "cookbook"]},
         {"text": "The style is [simple and direct|punchy], and perfectly suited to the story.", "kinds": ["crime", "scifi", "fantasy", "romance"]},
-        "Although the sentences look simple, try taking one word out and the whole paragraph [falls over|goes quiet].",
-        "I kept stopping to read bits aloud to [the cat|my husband, who was trying to watch the game], and that's always a good sign."
+        {"text": "Although the sentences look simple, try taking one word out and the whole paragraph [falls over|goes quiet].", "except": ["children", "cookbook"]},
+        {"text": "I kept stopping to read bits aloud to [the cat|my husband, who was trying to watch the game], and that's always a good sign.", "except": ["children", "cookbook"]}
       ],
       "negative": [
-        "The style is [heavy|pompous|clumsy], with three adjectives for every noun.",
-        "The sentences are so [long|convoluted] that you forget the beginning before you reach the end.",
-        "The writing is [flat|bland|full of clichés].",
-        "The same expressions come back [every ten pages|constantly].",
-        "Was the author paid by the adjective? Nobody just walks in this book, they [stride|glide] through a [velvet|honeyed] dusk.",
-        "Every chapter ends on the kind of sentence you find [on a scented candle|printed on a mug]."
+        {"text": "The style is [heavy|pompous|clumsy], with three adjectives for every noun.", "except": ["children", "cookbook"]},
+        {"text": "The sentences are so [long|convoluted] that you forget the beginning before you reach the end.", "except": ["children", "cookbook"]},
+        {"text": "The writing is [flat|bland|full of clichés].", "except": ["children", "cookbook"]},
+        {"text": "The same expressions come back [every ten pages|constantly].", "except": ["children", "cookbook"]},
+        {"text": "Was the author paid by the adjective? Nobody just walks in this book, they [stride|glide] through a [velvet|honeyed] dusk.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Every chapter ends on the kind of sentence you find [on a scented candle|printed on a mug].", "except": ["children", "cookbook"]}
       ],
       "reservation": [
-        "The style is sometimes a little [heavy|ornate].",
-        "There's some repetition, but it's easily forgiven.",
-        "While the writing is lovely, it does like to [admire itself in the mirror|stop for a photo] from time to time."
+        {"text": "The style is sometimes a little [heavy|ornate].", "except": ["children", "cookbook"]},
+        {"text": "There's some repetition, but it's easily forgiven.", "except": ["children", "cookbook"]},
+        {"text": "While the writing is lovely, it does like to [admire itself in the mirror|stop for a photo] from time to time.", "except": ["children", "cookbook"]}
       ],
       "concession": [
-        "The author can [write|turn a phrase], that's not the issue.",
-        "A few beautiful sentences stay afloat.",
-        "Now and then a sentence comes along that's so good it makes you wonder what happened to the others."
+        {"text": "The author can [write|turn a phrase], that's not the issue.", "except": ["children", "cookbook"]},
+        {"text": "A few beautiful sentences stay afloat.", "except": ["children", "cookbook"]},
+        {"text": "Now and then a sentence comes along that's so good it makes you wonder what happened to the others.", "except": ["children", "cookbook"]}
       ],
       "pros": [
-        "[magnificent|elegant|very fluid] prose",
-        "[sensitive|precise] writing"
+        {"text": "[magnificent|elegant|very fluid] prose", "except": ["children", "cookbook"]},
+        {"text": "[sensitive|precise] writing", "except": ["children", "cookbook"]}
       ],
       "cons": [
-        "a [heavy|clumsy|labored] style",
-        "[flat|affected] writing"
+        {"text": "a [heavy|clumsy|labored] style", "except": ["children", "cookbook"]},
+        {"text": "[flat|affected] writing", "except": ["children", "cookbook"]}
       ]
     },
     "plot": {
       "positive": [
-        "The plot is [perfectly constructed|captivating|as precise as a watch].",
-        "You think you can guess what's next, and the author [proves you wrong|surprises you] in every chapter.",
-        "It all fits together [perfectly|without ever feeling forced].",
-        "You turn the pages [faster and faster|and lose track of time], desperate to know.",
+        {"text": "The plot is [perfectly constructed|captivating|as precise as a watch].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "You think you can guess what's next, and the author [proves you wrong|surprises you] in every chapter.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "It all fits together [perfectly|without ever feeling forced].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "You turn the pages [faster and faster|and lose track of time], desperate to know.", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "The different time periods echo each other [brilliantly|beautifully].", "kinds": ["historical", "literary"]},
         {"text": "The investigation is [fascinating|formidably well handled], and I didn't see any of it coming.", "kinds": ["crime"]},
         {"text": "The author plants clues [with mischief|right under our noses], and you fall into every trap.", "kinds": ["crime", "scifi"]},
         {"text": "The court intrigue is [delicious|fascinating].", "kinds": ["fantasy", "historical"]},
         {"text": "The premise is [dizzying|brilliant], and the author sees it through.", "kinds": ["scifi"]},
         {"text": "You know how these stories go, and you still worry for the two lovers.", "kinds": ["romance"]},
-        "What looked like a throwaway detail in chapter two came back [two hundred pages later|near the end] and knocked me sideways.",
-        "I had a theory, then another one, then a notebook, and I was wrong [every single time|all the way through]."
+        {"text": "What looked like a throwaway detail in chapter two came back [two hundred pages later|near the end] and knocked me sideways.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I had a theory, then another one, then a notebook, and I was wrong [every single time|all the way through].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "The plot is [transparent|nonexistent|far-fetched].",
-        "The coincidences are so [huge|numerous] that you stop believing.",
-        "The author opens ten threads and ties up [none|only two].",
+        {"text": "The plot is [transparent|nonexistent|far-fetched].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The coincidences are so [huge|numerous] that you stop believing.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The author opens ten threads and ties up [none|only two].", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "I spotted the culprit [on page 40|before the detective did], and I'm no Sherlock Holmes.", "kinds": ["crime"]},
         {"text": "One misunderstanding that a simple conversation would fix, stretched over three hundred pages.", "kinds": ["romance"]},
         {"text": "Yet another orphan chosen by a prophecy, [how original|the nerve of it].", "kinds": ["fantasy"]},
-        "How many secret letters can one attic hold? I counted [four|five], and I may have dozed off during one.",
-        "Although the opening is full of promise, the story then spends a hundred pages [looking for its keys|walking in circles]."
+        {"text": "How many secret letters can one attic hold? I counted [four|five], and I may have dozed off during one.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Although the opening is full of promise, the story then spends a hundred pages [looking for its keys|walking in circles].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I saw the twist coming from the [second|third] chapter, and I kept hoping to be wrong.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "There are so many flashbacks that I had to check what year it was, in the book and then in my kitchen.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "The plot is [fairly classic|a little predictable], but you get caught up in it.",
-        "One or two coincidences are a bit much.",
-        "There's a subplot about [an inheritance|a stolen painting] that I could have lived without, although it does pay off eventually."
+        {"text": "The plot is [fairly classic|a little predictable], but you get caught up in it.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "One or two coincidences are a bit much.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "There's a subplot about [an inheritance|a stolen painting] that I could have lived without, although it does pay off eventually.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "The premise was [good|appealing], though.",
+        {"text": "The premise was [good|appealing], though.", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "The mystery at the start is [well set up|intriguing].", "kinds": ["crime", "scifi", "fantasy"]},
-        "The first thirty pages are good enough to make you turn the next [hundred|fifty], out of pure hope."
+        {"text": "The first thirty pages are good enough to make you turn the next [hundred|fifty], out of pure hope.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "pros": [
-        "a [captivating|well-crafted|surprising] plot"
+        {"text": "a [captivating|well-crafted|surprising] plot", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "cons": [
-        "a [predictable|confusing|pointless] plot"
+        {"text": "a [predictable|confusing|pointless] plot", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ]
     },
     "characters": {
       "positive": [
-        "The characters are so [alive|true] you feel you know them.",
-        "The heroine is [wonderful|unforgettable|funny, stubborn and touching].",
-        "You grow fond of [every character|everyone], even the [nasty|grumpy] ones.",
-        "The supporting characters are [just as good as the leads|an absolute treat].",
-        "I missed the characters [the very next day|as soon as I'd turned the last page].",
-        "Nobody is perfect in this book, and that's what makes everyone so [lovable|real].",
+        {"text": "The characters are so [alive|true] you feel you know them.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The heroine is [wonderful|unforgettable|funny, stubborn and touching].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "You grow fond of [every character|everyone], even the [nasty|grumpy] ones.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The supporting characters are [just as good as the leads|an absolute treat].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I missed the characters [the very next day|as soon as I'd turned the last page].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Nobody is perfect in this book, and that's what makes everyone so [lovable|real].", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "The narrator is [irresistible|deliciously dishonest].", "kinds": ["literary", "romance", "crime"]},
         {"text": "The detective is [gruff in all the right ways|worn out, funny and terribly human].", "kinds": ["crime"]},
         {"text": "The way the two leads meet is [incredibly tender|both funny and delicate].", "kinds": ["romance"]},
-        "I got so attached to the [uncle|housekeeper|younger brother] that I caught myself worrying about him while doing the dishes.",
-        "Even the worst person in the book gets one page where you understand them, and I resented that [a little|enormously]."
+        {"text": "I got so attached to the [uncle|housekeeper|younger brother] that I caught myself worrying about him while doing the dishes.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Even the worst person in the book gets one page where you understand them, and I resented that [a little|enormously].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "The characters are [flat|hollow|walking clichés].",
-        "I couldn't bring myself to care about [anyone|a single character].",
-        "The heroine is [annoying|unbearable] from beginning to end.",
-        "There are so many characters that I had to [take notes|draw a family tree].",
-        "Why does everyone in this book speak, think and sulk in exactly the same way?",
-        "The hero is handsome, brave, tormented and [allergic to asking for directions|incapable of finishing a sentence], and I wanted to shake him."
+        {"text": "The characters are [flat|hollow|walking clichés].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I couldn't bring myself to care about [anyone|a single character].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The heroine is [annoying|unbearable] from beginning to end.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "With this many characters, I ended up [taking notes|drawing a family tree].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Why does everyone in this book speak, think and sulk in exactly the same way?", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The hero is handsome, brave, tormented and [allergic to asking for directions|incapable of finishing a sentence], and I wanted to shake him.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "Some characters deserved [one more chapter|more depth].",
-        "You get a little lost among the names at first.",
-        "I sometimes mixed up the two [cousins|brothers|colleagues], although that may say more about me than about the book."
+        {"text": "Some characters deserved [one more chapter|more depth].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "You get a little lost among the names at first.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I sometimes mixed up the two [cousins|brothers|colleagues], although that may say more about me than about the book.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "Only the grandmother [stands out|made me smile].",
-        "One or two of the supporting characters are endearing.",
-        "The [neighbor|old dog|postman] is a delight, and I'd have followed him into a better book."
+        {"text": "Only the grandmother [stands out|made me smile].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "One or two of the supporting characters are endearing.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The [neighbor|old dog|postman] is a delight, and I'd have followed him into a better book.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "pros": [
-        "[endearing|unforgettable|very human] characters",
-        "a [wonderful|strong, funny] heroine"
+        {"text": "[endearing|unforgettable|very human] characters", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "a [wonderful|strong, funny] heroine", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "cons": [
-        "[hollow|stereotyped|unpleasant] characters"
+        {"text": "[hollow|stereotyped|unpleasant] characters", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ]
     },
     "pace": {
       "positive": [
-        "The chapters are short and you keep telling yourself [\"one more\"|\"okay, the last one\"].",
-        "The pace never lets up, [not for a second|not once].",
-        "Four hundred pages, and [I'd have taken twice that|not one too many].",
-        "The story moves along [like a train|without ever running out of breath].",
+        {"text": "The chapters are short and you keep telling yourself [\"one more\"|\"okay, the last one\"].", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "The pace never lets up, [not for a second|not once].", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "Four hundred pages, and [I'd have taken twice that|not one too many].", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "The story moves along [like a train|without ever running out of breath].", "except": ["children", "cookbook", "selfhelp"]},
         {"text": "The book takes its time, and you take yours with it.", "kinds": ["literary", "historical", "romance"]},
-        "I told myself \"just one chapter\" at nine, and the next time I looked at the clock it was [well past one|the wrong side of midnight]."
+        {"text": "I told myself \"just one chapter\" at nine, and the next time I looked at the clock it was [well past one|the wrong side of midnight].", "except": ["children", "cookbook", "selfhelp"]}
       ],
       "negative": [
-        "It's [slow|endless|desperately slow].",
-        "You have to wait until [page 200|halfway through the book] for something to happen.",
-        "The slow passages completely [weigh down|smother] the story.",
-        "The descriptions go on for pages, [down to the last button|curtains included].",
-        "It takes them [sixty|eighty] pages to leave the house, and I started to think that they had the right idea.",
-        "Although each scene is fine on its own, the book has the energy of a [Sunday afternoon in November|queue at the post office]."
+        {"text": "It's [slow|endless|desperately slow].", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "You have to wait until [page 200|halfway through the book] for something to happen.", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "The slow passages completely [weigh down|smother] the story.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The descriptions go on for pages, [down to the last button|curtains included].", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "It takes them [sixty|eighty] pages to leave the house, and I started to think that they had the right idea.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Although each scene is fine on its own, the book has the energy of a [Sunday afternoon in November|queue at the post office].", "except": ["children", "cookbook", "selfhelp"]}
       ],
       "reservation": [
-        "The middle of the book [drags a little|lacks a bit of energy].",
-        "A few [descriptions|slow passages] could have been cut.",
-        "It does slow down around the middle (I put it aside for two days), and then it picks up beautifully."
+        {"text": "The middle of the book [drags a little|lacks a bit of energy].", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "A few [descriptions|slow passages] could have been cut.", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "It does slow down around the middle (I put it aside for two days), and then it picks up beautifully.", "except": ["children", "cookbook", "selfhelp"]}
       ],
       "concession": [
-        "The chapters are short, so there's that.",
-        "It's a quick read, partly because [there's so much white space|you can skip the weather]."
+        {"text": "The chapters are short, so there's that.", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "It's a quick read, partly because [there's so much white space|you can skip the weather].", "except": ["children", "cookbook", "selfhelp"]}
       ],
-      "pros": ["[brisk|perfect] pacing", "short chapters"],
+      "pros": [
+        {"text": "[brisk|perfect] pacing", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "short chapters", "except": ["children", "cookbook", "selfhelp"]}
+      ],
       "cons": [
-        "too many slow passages",
-        "[plodding|very uneven] pacing"
+        {"text": "too many slow passages", "except": ["children", "cookbook", "selfhelp"]},
+        {"text": "[plodding|very uneven] pacing", "except": ["children", "cookbook", "selfhelp"]}
       ]
     },
     "setting": {
       "positive": [
-        "The atmosphere is [bewitching|incredible], you feel like you're there.",
-        "You can almost [smell the rain|feel the wind, the salt and the dust] on every page.",
-        "The author sets a scene in three sentences, and [you're there|it's all there].",
+        {"text": "The atmosphere is [bewitching|incredible], you feel like you're there.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "You can almost [smell the rain|feel the wind, the salt and the dust] on every page.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The author sets a scene in three sentences, and [you're there|it's all there].", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "The historical detail is [remarkable|meticulous] without being heavy.", "kinds": ["historical"]},
         {"text": "The world is [amazingly|incredibly] rich, and it all holds together.", "kinds": ["fantasy", "scifi"]},
-        {"text": "The city is almost a character in its own right.", "kinds": ["crime", "scifi", "literary"]},
+        {"text": "The city has as much personality as the people in it.", "kinds": ["crime", "scifi", "literary"]},
         {"text": "I [looked up train tickets|searched for the places on a map] after reading it.", "kinds": ["crime", "romance", "historical", "literary"]},
         {"text": "The rules of magic are [simple and original|fascinating to discover].", "kinds": ["fantasy"]},
-        "I could have drawn you a map of that [village|harbor|house] by the end, including the place where the floor creaks.",
-        "It's set somewhere I've never been, and I now have strong opinions about [the bakery|the ferry timetable|the mayor]."
+        {"text": "I could have drawn you a map of that [village|harbor|house] by the end, including the place where the floor creaks.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "It's set somewhere I've never been, and I now have strong opinions about [the bakery|the ferry timetable|the mayor].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "The atmosphere is [nonexistent|artificial], the story could take place anywhere.",
+        {"text": "The atmosphere is [nonexistent|artificial], the story could take place anywhere.", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "The world is [a copy of ten others|a pile of ideas we've read before].", "kinds": ["fantasy", "scifi"]},
         {"text": "The anachronisms are [numerous|embarrassing], even to an amateur.", "kinds": ["historical"]},
-        "Where are we, exactly? A village, a coast, some fog: it could be [anywhere|a jigsaw puzzle]."
+        {"text": "Where are we, exactly? A village, a coast, some fog: it could be [anywhere|a jigsaw puzzle].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
         {"text": "I wish we [saw more of this world|had a map at the front of the book].", "kinds": ["fantasy", "scifi"]},
-        "The setting stays a little in the background.",
-        "I'd have loved a little more of the place itself, because the few descriptions we get are [so good|so vivid]."
+        {"text": "The setting stays a little in the background.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I'd have loved a little more of the place itself, because the few descriptions we get are [so good|so vivid].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "The atmosphere of the opening pages is [well done|very beautiful].",
-        "The house, at least, is a great idea, and I'd happily read a book about [the house|its previous owners]."
+        {"text": "The atmosphere of the opening pages is [well done|very beautiful].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The house, at least, is a great idea, and I'd happily read a book about [the house|its previous owners].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "pros": [
-        "a [bewitching|unique] atmosphere",
+        {"text": "a [bewitching|unique] atmosphere", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "a [teeming|very rich] world", "kinds": ["fantasy", "scifi"]},
         {"text": "real historical research", "kinds": ["historical"]}
       ],
       "cons": [
-        "a [cold|nonexistent] atmosphere",
+        {"text": "a [cold|nonexistent] atmosphere", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "a [derivative|poorly explained] world", "kinds": ["fantasy", "scifi"]}
       ]
     },
     "dialogue": {
       "positive": [
-        "The dialogue is [witty|lively and natural|a pure delight].",
-        "The humor is subtle, and it [always lands at the right time|lightens the hardest passages].",
-        "You can hear [the voice|the accent] of every character.",
-        "There's an argument over [a teapot|a parking space|who gets the piano] that is one of the funniest things I've read in years."
+        {"text": "The dialogue is [witty|lively and natural|a pure delight].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The humor is subtle, and it [always lands at the right time|lightens the hardest passages].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "You can hear [the voice|the accent] of every character.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "There's an argument over [a teapot|a parking space|who gets the piano] that made me laugh until I had to put the book down.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "The dialogue sounds [fake|terribly fake], nobody talks like that.",
-        "The characters spend their time telling each other things they already know.",
-        "Do people really call each other by their full names in the middle of a fight?"
+        {"text": "The dialogue sounds [fake|terribly fake], nobody talks like that.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The characters spend their time telling each other things they already know.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Do people really call each other by their full names in the middle of a fight?", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "Some of the dialogue is a little [conventional|overwritten].",
-        "Although the conversations are fun to read, everyone is [a little wittier than real people|surprisingly quick with a comeback]."
+        {"text": "Some of the dialogue is a little [conventional|overwritten].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Although the conversations are fun to read, everyone is [a little wittier than real people|surprisingly quick with a comeback].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "Some of the exchanges are [quite funny|well observed].",
-        "One dinner scene is really well done, and I kept hoping that they'd sit down to eat again."
+        {"text": "Some of the exchanges are [quite funny|well observed].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "One dinner scene is really well done, and I kept hoping that they'd sit down to eat again.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "pros": [
-        "[lively|witty|very true] dialogue"
+        {"text": "[lively|witty|very true] dialogue", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "cons": [
-        "[artificial|hollow] dialogue"
+        {"text": "[artificial|hollow] dialogue", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ]
     },
     "emotion": {
       "positive": [
-        "I [cried on the subway|had a lump in my throat for pages], and I make no apologies.",
-        "The emotion is there, [on every page|without an ounce of pathos].",
-        "It's [funny and sad at once|gentle without being sappy], a hard balance to strike.",
-        "Some pages [put a lump in my throat|made me laugh out loud on the bus].",
+        {"text": "I [cried on the subway|had a lump in my throat for pages], and I make no apologies.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The emotion is there, [on every page|without an ounce of pathos].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "It's [funny and sad at once|gentle without being sappy], a hard balance to strike.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Some pages [put a lump in my throat|had me giggling on the bus].", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "I [looked under my bed|checked my door twice] before going to sleep.", "kinds": ["crime"]},
         {"text": "I grinned like a fool for entire chapters.", "kinds": ["romance"]},
-        "I cried at a paragraph about [a pair of gloves|a shopping list|an empty chair], and I'd like to know how the author did that.",
-        "It broke my heart in the most polite way possible, and then it [handed me a tissue|made me laugh on the next page]."
+        {"text": "I cried at a paragraph about [a pair of gloves|a shopping list|an empty chair], and I'd like to know how the author did that.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "It broke my heart in the most polite way possible, and then it [handed me a tissue|made me laugh on the next page].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I laughed until the person next to me on the train [asked for the title|changed seats].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "I felt [nothing|next to nothing], and that's the whole problem.",
-        "The author pulls on [the heartstrings|every string] with tiresome insistence.",
+        {"text": "I felt [nothing|next to nothing], and that's the whole problem.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The author pulls on [the heartstrings|every string] with tiresome insistence.", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "The suspense is [missing in action|completely absent].", "kinds": ["crime"]},
-        "By the third funeral I felt nothing at all, apart from a mild concern for [the flowers|the caterers].",
-        "Although terrible things happen on nearly every page, I never felt more than [a polite interest|vaguely sorry]."
+        {"text": "By the third funeral I felt nothing at all, apart from a mild concern for [the flowers|the caterers].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Although terrible things happen on nearly every page, I never felt more than [a polite interest|vaguely sorry].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "I missed [a little emotion|a little extra soul].",
-        "It kept me at arm's length for a while, although I did end up [reaching for a handkerchief|swallowing hard]."
+        {"text": "I missed [a little emotion|a little extra soul].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "It kept me at arm's length for a while, although I did end up [reaching for a handkerchief|swallowing hard].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "One chapter is still [moving|very beautiful].",
-        "There's one letter, about halfway through, that got to me [in spite of everything|more than I'd like to admit]."
+        {"text": "One chapter is still [moving|very beautiful].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "There's one letter, about halfway through, that got to me [in spite of everything|more than I'd like to admit].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "pros": [
-        "[a lot of|real] emotion",
+        {"text": "[a lot of|real] emotion", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "[breathless|constant] suspense", "kinds": ["crime"]}
       ],
       "cons": [
-        "no emotion at all",
+        {"text": "no emotion at all", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "zero suspense", "kinds": ["crime"]}
       ]
     },
     "depth": {
       "positive": [
-        "The novel [makes you think|asks real questions] without ever lecturing.",
-        "It's [an intelligent|a deeply human] book that doesn't shout about it.",
-        "We're still discussing it [at home|days later], a sign that the book hit home.",
+        {"text": "The novel [makes you think|asks real questions] without ever lecturing.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "It's [an intelligent|a deeply human] book that doesn't shout about it.", "except": ["children", "cookbook"]},
+        {"text": "We're still discussing it [at home|days later], a sign that the book hit home.", "except": ["children", "cookbook"]},
         {"text": "You learn [a huge amount|a great many things] while having fun.", "kinds": ["historical", "scifi"]},
         {"text": "Behind its simplicity, the book says [profound|very true] things about family.", "kinds": ["literary", "romance", "historical"]},
-        {"text": "I'll reread it, if only for everything I missed.", "about": ["again"]},
-        "It says more about [growing old|money|brothers and sisters] in one scene than some books do in five hundred pages, and it never raises its voice."
+        {"text": "I'll reread it, if only for everything I missed.", "about": ["again"], "except": ["children", "cookbook"]},
+        {"text": "It says more about [growing old|money|brothers and sisters] in one scene than some books do in five hundred pages, and it never raises its voice.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "The message is [simplistic|delivered with a hammer].",
-        "The author lectures us [in every chapter|for the entire book].",
-        "It's hollow, for all its grand airs.",
-        "What is it trying to say? That war is bad and that mothers are important, as far as I could tell."
+        {"text": "The message is [simplistic|delivered with a hammer].", "except": ["children", "cookbook"]},
+        {"text": "The author lectures us [in every chapter|for the entire book].", "except": ["children", "cookbook"]},
+        {"text": "It's hollow, for all its grand airs.", "except": ["children", "cookbook"]},
+        {"text": "What is it trying to say? That war is bad and that mothers are important, as far as I could tell.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "Some themes are [barely touched on|skimmed over], which is a pity.",
-        "It brushes against some big questions, and although it doesn't answer them, I'm still [chewing on them|turning them over]."
+        {"text": "Some themes are [barely touched on|skimmed over], which is a pity.", "except": ["children", "cookbook"]},
+        {"text": "It brushes against some big questions, and although it doesn't answer them, I'm still [chewing on them|turning them over].", "except": ["children", "cookbook"]}
       ],
       "concession": [
-        "The subject matters, and [it needed to be discussed|that's to its credit].",
-        "The author clearly cares about the subject, and that much [comes through|is never in doubt]."
+        {"text": "The subject matters, and [it needed to be discussed|that's to its credit].", "except": ["children", "cookbook"]},
+        {"text": "The author clearly cares about the subject, and that much [comes through|is never in doubt].", "except": ["children", "cookbook"]}
       ],
       "pros": [
-        "[strong|well-handled] themes"
+        {"text": "[strong|well-handled] themes", "except": ["children", "cookbook"]}
       ],
       "cons": [
-        "a [simplistic|preachy] message"
+        {"text": "a [simplistic|preachy] message", "except": ["children", "cookbook"]}
       ]
     },
     "edition": {
       "positive": [
         "The book itself is a [superb|beautiful] object, with a cover that draws you in.",
-        "Even the afterword is [worth reading|fascinating].",
-        "My copy has thick paper, a proper ribbon and a cover that three strangers have asked me about."
+        {"text": "Even the afterword is [worth reading|fascinating].", "except": ["children", "cookbook"]},
+        "My copy has thick paper, a proper ribbon and a cover that three strangers have asked me about.",
+        {"text": "It's light, it fits in a coat pocket, and the print is kind to tired eyes.", "except": ["children", "cookbook"]}
       ],
       "negative": [
         "The text is riddled with typos, [at least one per chapter|as if nobody had proofread it].",
@@ -756,126 +1051,731 @@
     },
     "ending": {
       "positive": [
-        "The ending [took my breath away|broke my heart].",
-        "The last chapter is [a marvel|exceptionally beautiful].",
-        "The final sentence is [perfect|a small masterpiece on its own].",
+        {"text": "The ending [took my breath away|broke my heart].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The last chapter is [a marvel|exceptionally beautiful].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The final sentence is [perfect|a small masterpiece on its own].", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "The final reveal [changes everything|is staggering].", "kinds": ["crime", "scifi", "fantasy"]},
-        "I read the last page twice, closed the book, and sat there in the dark like [a statue|someone who had just missed a train]."
+        {"text": "I read the last page twice, closed the book, and sat there in the dark like [a statue|someone who had just missed a train].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "The ending is [botched|wrapped up in three pages|nonsensical].",
+        {"text": "The ending is [botched|wrapped up in three pages|nonsensical].", "except": ["children", "cookbook", "selfhelp", "biography"]},
         {"text": "All that for no real ending, and the need to buy [the sequel|volume two].", "kinds": ["fantasy", "scifi"]},
-        "The resolution [comes out of nowhere|answers none of our questions].",
-        "After all that waiting, it simply stops, as though the author had [heard the doorbell|run out of ink]."
+        {"text": "The resolution [comes out of nowhere|answers none of our questions].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "After all that waiting, it simply stops, as though the author had [heard the doorbell|run out of ink].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "The ending is a little [quick|too happy for my taste].",
-        "I was hoping for [a longer final chapter|a glimpse of what comes next].",
-        "I'm still not sure what I think of the last chapter, although I haven't stopped [thinking about it|arguing about it]."
+        {"text": "The ending is a little [quick|too happy for my taste].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I was hoping for [a longer final chapter|a glimpse of what comes next].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I can't decide what I think of the last chapter, although I haven't stopped [thinking about it|arguing about it].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "The ending makes up for [some of it|a little of the rest].",
-        "To its credit, the final chapter does [try something|take a risk], even if it comes too late."
+        {"text": "The ending makes up for [some of it|a little of the rest].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "To its credit, the final chapter does [try something|take a risk], even if it comes too late.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "pros": [
-        "a [heartbreaking|perfect|surprising] ending"
+        {"text": "a [heartbreaking|perfect|surprising] ending", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "cons": [
-        "a [botched|frustrating|disappointing] ending"
+        {"text": "a [botched|frustrating|disappointing] ending", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ]
     },
     "comparison": {
       "positive": [
-        "Now I want to dig out all the books I loved at fifteen, just to check whether they were ever [this good|this clever].",
-        "It gets compared to a lot of famous names on the back cover, and for once [they aren't exaggerating|the famous names should be flattered]."
+        {"text": "Now I want to dig out all the books I loved at fifteen, just to check whether they were ever [this good|this clever].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "It gets compared to a lot of famous names on the back cover, and for once [they aren't exaggerating|the famous names should be flattered].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "I've read this book before, with other names, another village and [a better cat|a shorter title]."
+        {"text": "I've read this book before, with other names, another village and [a better cat|a shorter title].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "It owes a lot to the classics of the genre, although it's the first to [say so|wink about it]."
+        {"text": "It owes a lot to the classics of the genre, although it's the first to [say so|wink about it].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "It's no worse than most of the pile by the [airport|supermarket] checkout, if that helps."
+        {"text": "It's no worse than most of the pile by the [airport|supermarket] checkout, if that helps.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "pros": [
-        "a fresh take on a familiar story"
+        {"text": "a fresh take on a familiar story", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "cons": [
-        "a story told better elsewhere"
+        {"text": "a story told better elsewhere", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ]
     },
     "memory": {
       "positive": [
-        "It gave me back the feeling of reading under the blankets with a flashlight, and I didn't know how much I'd missed it.",
-        "It smells of my [grandparents' house|school holidays], and I don't say that about many books."
+        {"text": "It gave me back the feeling of reading under the blankets with a flashlight, and I didn't know how much I'd missed it.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "It smells of my [grandparents' house|school holidays], and I don't say that about many books.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "I read it at the wrong age, perhaps: at [thirteen|sixteen] I might have copied it out by hand, and today I just sighed."
+        {"text": "I read it at the wrong age, perhaps: at [thirteen|sixteen] I might have copied it out by hand, and today I just sighed.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "I probably loved it a little more because it reminded me of [my hometown|an old friend], so adjust accordingly."
+        {"text": "I probably loved it a little more because it reminded me of [my hometown|an old friend], so adjust accordingly.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "It did bring back a few memories of [summer reading lists|rainy afternoons], and those were nice."
+        {"text": "It did bring back a few memories of [summer reading lists|rainy afternoons], and those were nice.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "pros": [],
       "cons": []
     },
     "believability": {
       "positive": [
-        "The author has clearly spent time with [bakers|nurses|fishermen|lawyers], because every small gesture rings true.",
-        "Nothing in it is spectacular, and I believed [every word|all of it], down to the leaky tap."
+        {"text": "The author has clearly spent time with [bakers|nurses|fishermen|lawyers], because every small gesture rings true.", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "Nothing in it is spectacular, and I believed [every word|all of it], down to the leaky tap.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "She survives a fire, a flood and a divorce in a single week, and still finds the time to [bake|repaint the kitchen]?",
-        "I work in [a school|a hospital|an archive], and I laughed in places where I don't think I was supposed to."
+        {"text": "She survives a fire, a flood and a divorce in a single week, and still finds the time to [bake|repaint the kitchen]?", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "I work in [a school|a hospital|an archive], and I laughed in places where I don't think I was supposed to.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "You have to swallow one enormous coincidence near the start, but after that it [goes down easily|all makes sense]."
+        {"text": "You have to swallow one enormous coincidence near the start, but after that it [goes down easily|all makes sense].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "The everyday details are well observed, so I know that the author can do it."
+        {"text": "The everyday details are well observed, so I know that the author can do it.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
-      "pros": ["a story that rings true"],
+      "pros": [
+        {"text": "a story that rings true", "except": ["children", "cookbook", "selfhelp", "biography"]}
+      ],
       "cons": [
-        "situations that make no sense"
+        {"text": "situations that make no sense", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ]
     },
     "expectation": {
       "positive": [
-        "I was expecting a pleasant little story for the train, and I got something I'll be [carrying around for years|pressing on people at parties].",
-        "The prizes on the cover had scared me off a little, and I was wrong, because it's [funny|a joy to read]."
+        {"text": "I was expecting a pleasant little story for the train, and I got something I'll be [carrying around for years|pressing on people at parties].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+        {"text": "The prizes on the cover had scared me off a little, and I was wrong, because it's [funny|a joy to read].", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "negative": [
-        "The cover promises \"unforgettable\", and I had to check the hero's name twice while writing this."
+        {"text": "The cover promises \"unforgettable\", and I had to check the hero's name twice while writing this.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "reservation": [
-        "I'd been told it would change my life, and it changed my [weekend|Tuesday], which is already very good going."
+        {"text": "I'd been told it would change my life, and it changed my [weekend|Tuesday], which is already very good going.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
       "concession": [
-        "My hopes were so low by the middle that the second half came almost as a relief."
+        {"text": "My hopes were so low by the middle that the second half came almost as a relief.", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ],
-      "pros": ["a wonderful surprise"],
+      "pros": [
+        {"text": "a wonderful surprise", "except": ["children", "cookbook", "selfhelp", "biography"]}
+      ],
       "cons": [
-        "a blurb that oversells it"
+        {"text": "a blurb that oversells it", "except": ["children", "cookbook", "selfhelp", "biography"]}
       ]
+    },
+    "series": {
+      "positive": [
+        {"text": "You can read it without knowing the others, but I dare you not to buy them afterwards.", "except": ["cookbook", "selfhelp", "biography"]},
+        {"text": "It's the [third|fourth] in the series, and the author still isn't coasting.", "except": ["cookbook", "selfhelp", "biography"]}
+      ],
+      "negative": [
+        {"text": "It leans so heavily on the earlier books that I spent the first chapters feeling like I'd walked in on someone else's family dinner.", "except": ["cookbook", "selfhelp", "biography"]},
+        {"text": "The series used to surprise me, and now I could write the next one myself.", "except": ["cookbook", "selfhelp", "biography"]}
+      ],
+      "reservation": [
+        {"text": "You'll miss a few winks if you haven't read the one before.", "except": ["cookbook", "selfhelp", "biography"]}
+      ],
+      "concession": [
+        {"text": "I'm attached to this series, so I'll probably forgive it by spring.", "except": ["cookbook", "selfhelp", "biography"]}
+      ],
+      "pros": [
+        {"text": "a series that keeps getting better", "except": ["cookbook", "selfhelp", "biography"]}
+      ],
+      "cons": [
+        {"text": "a series running on empty", "except": ["cookbook", "selfhelp", "biography"]}
+      ]
+    },
+    "audio": {
+      "positive": [
+        {"text": "I listened to the audiobook on long drives, and the reader is so good that I [took the scenic route|sat in the parked car for twenty minutes].", "except": ["children", "cookbook"], "about": ["edition"]},
+        {"text": "The audio version is a treat, with a voice you'd happily follow into [a cave|a tax office].", "except": ["children", "cookbook"], "about": ["edition"]}
+      ],
+      "negative": [
+        {"text": "The narrator of the audiobook [sighs before every sentence|reads it like a safety announcement], and it finished me off.", "except": ["children", "cookbook"], "about": ["edition"]},
+        {"text": "On the e-reader, the footnotes jump around and half the [maps|pictures] can't be read at all.", "except": ["children", "cookbook"], "about": ["edition"]}
+      ],
+      "reservation": [
+        {"text": "The audiobook is a little fast for my taste, but you can slow it down.", "except": ["children", "cookbook"], "about": ["edition"]},
+        {"text": "The e-book has a few layout problems, although nothing that stops you reading.", "except": ["children", "cookbook"], "about": ["edition"]}
+      ],
+      "concession": [
+        {"text": "The audiobook reader does everything possible to save it, and deserves a medal.", "except": ["children", "cookbook"], "about": ["edition"]}
+      ],
+      "pros": [
+        {"text": "an excellent audiobook", "except": ["children", "cookbook"]}
+      ],
+      "cons": [
+        {"text": "a badly made e-book", "except": ["children", "cookbook"]}
+      ]
+    },
+    "delivery": {
+      "positive": [
+        {"text": "I bought it used, and it arrived in better shape than some of my new books.", "about": ["edition", "origin"]},
+        {"text": "It came [the next day|two days early], wrapped as if it were made of glass.", "about": ["edition"]}
+      ],
+      "negative": [
+        {"text": "It was sold as \"very good\", and it came with a [broken spine|coffee ring|missing page].", "about": ["edition"]},
+        {"text": "It arrived bent in half, because someone had tried very hard to get it into the mailbox.", "about": ["edition"]}
+      ],
+      "reservation": [
+        {"text": "The cover was a little dented on arrival, but the pages are fine.", "about": ["edition"]}
+      ],
+      "concession": [
+        {"text": "It did arrive quickly, so I was disappointed ahead of schedule.", "about": ["edition"]}
+      ],
+      "pros": ["careful delivery"],
+      "cons": [
+        "a copy damaged in the mail"
+      ]
+    },
+    "school": {
+      "kinds": ["literary", "historical", "biography", "scifi"],
+      "positive": [
+        "I teach, and I've used a few pages of it in class: for once, nobody looked at the clock.",
+        "I read it for a course, with a pencil in my hand, and forgot about the pencil."
+      ],
+      "negative": [
+        "It reads like something written for [an exam|a committee], and I kept expecting questions at the end of the chapter."
+      ],
+      "reservation": [
+        "It asks for a bit of background knowledge, so keep an encyclopedia nearby."
+      ],
+      "concession": [
+        "It would be useful for a school essay, I'll say that much."
+      ],
+      "pros": [
+        "a great book to discuss in class"
+      ],
+      "cons": ["a textbook in disguise"]
+    },
+    "pictures": {
+      "kinds": ["children", "cookbook", "biography"],
+      "positive": [
+        {"text": "The illustrations are [gorgeous|full of tiny jokes], and we find something new every time.", "kinds": ["children"]},
+        {"text": "The pictures tell half the story, and my son \"reads\" it on his own now.", "about": ["child"], "kinds": ["children"]},
+        {"text": "There's a photo for every recipe, so you know what you're aiming for.", "kinds": ["cookbook"]},
+        {"text": "The photos make you hungry, and they look like real food on real plates.", "kinds": ["cookbook"]},
+        {"text": "The old photographs in the middle are wonderful, and I kept going back to look at the faces.", "kinds": ["biography"]}
+      ],
+      "negative": [
+        {"text": "The drawings are [cold|cluttered], and my daughter found the rabbit scary.", "kinds": ["children"]},
+        {"text": "There are more photos of the author [laughing at a salad|holding a wooden spoon] than of the actual food.", "kinds": ["cookbook"]},
+        {"text": "There are very few photographs, and they're so dark that they could be of anyone.", "kinds": ["biography"]}
+      ],
+      "reservation": [
+        {"text": "A few of the pictures are a bit dark, but the children don't seem to mind.", "kinds": ["children"]},
+        {"text": "I'd have liked a photo of every dish, and there's only one for every three or four.", "kinds": ["cookbook"]},
+        {"text": "I missed a few maps and a family tree.", "kinds": ["biography"]}
+      ],
+      "concession": [
+        {"text": "The pictures are lovely, and we now mostly make up our own story.", "kinds": ["children"]},
+        {"text": "The photos are magnificent, I'll give it that.", "kinds": ["cookbook", "biography"]}
+      ],
+      "pros": [
+        "beautiful pictures",
+        "images that you want to linger over"
+      ],
+      "cons": ["disappointing pictures"]
+    },
+    "bedtime": {
+      "kinds": ["children"],
+      "positive": [
+        "It's exactly the right length for bedtime, and it ends on a yawn, which is genius.",
+        "It calms everybody down by the last page, including me.",
+        "We read it [every night|twice a night], and I still look forward to it, which is a miracle."
+      ],
+      "negative": [
+        "It's far too long for the evening, and skipping pages gets you caught.",
+        "It ends on such an exciting note that nobody wanted to sleep, and we were up until ten."
+      ],
+      "reservation": [
+        "It's a bit long at the end of the day, so we read it in two parts."
+      ],
+      "concession": [
+        "It does put the children to sleep, so it isn't entirely useless."
+      ],
+      "pros": ["perfect for bedtime"],
+      "cons": [
+        "much too long to read aloud"
+      ]
+    },
+    "words": {
+      "kinds": ["children"],
+      "positive": [
+        "It's a joy to read aloud, with [rhymes that bounce|a refrain that everyone shouts].",
+        {"text": "The vocabulary is rich without showing off, and my son now says \"nevertheless\" at breakfast.", "about": ["child"]}
+      ],
+      "negative": [
+        "The rhymes limp, and you trip over the same line every single night.",
+        "The text talks down to children, and mine noticed."
+      ],
+      "reservation": [
+        "A few of the rhymes are a little forced, but a silly voice fixes that."
+      ],
+      "concession": [
+        "There's one good joke about [a sock|a potato], and we do laugh every time."
+      ],
+      "pros": [
+        "a text that's fun to read aloud"
+      ],
+      "cons": ["clumsy rhymes"]
+    },
+    "child": {
+      "kinds": ["children"],
+      "positive": [
+        "My [two|three]-year-old turns the pages alone, and comments on everything, including the page numbers.",
+        "My children fight over who gets to hold it, and I've decided to take that as praise.",
+        "My niece knows it by heart, and corrects me when I skip a word."
+      ],
+      "negative": [
+        "My daughter shut the book on page four and handed it back to me, without a word.",
+        "It says ages three to six, and neither my three-year-old nor my six-year-old was convinced."
+      ],
+      "reservation": [
+        "My youngest is still a bit small for it, so it's waiting on the shelf."
+      ],
+      "concession": [
+        "My son does like the [snail|bus driver] on page twelve, and nothing else."
+      ],
+      "pros": ["a hit with children"],
+      "cons": [
+        "a book that bored the children"
+      ]
+    },
+    "lesson": {
+      "kinds": ["children"],
+      "positive": [
+        "It talks about [being afraid of the dark|sharing|losing a pet] without ever wagging a finger.",
+        "It started a long conversation about [courage|jealousy|new schools], and I hadn't planned on that at eight in the evening."
+      ],
+      "negative": [
+        "The moral arrives with a megaphone, and even the hedgehog seems embarrassed.",
+        "I still don't know what it's trying to teach, unless it's that lying works."
+      ],
+      "reservation": [
+        "The message is a little obvious for a grown-up, but it lands just right at four."
+      ],
+      "concession": [
+        "The idea behind it is a kind one."
+      ],
+      "pros": ["a gentle message"],
+      "cons": ["a heavy-handed moral"]
+    },
+    "sturdiness": {
+      "kinds": ["children"],
+      "positive": [
+        "The pages are thick, and it has already survived [orange juice|a teething puppy|the bathtub].",
+        "It's solid, with rounded corners, and it's been through two children already."
+      ],
+      "negative": [
+        "The flaps tore off [on the first evening|within an hour], and we never did find out what was behind the door.",
+        "The binding gave up after a week, and we now have a book in three volumes."
+      ],
+      "reservation": [
+        "The flaps are a bit fragile, so stay close by with the tape."
+      ],
+      "concession": [
+        "It's sturdy, I can confirm, because it's been thrown several times."
+      ],
+      "pros": ["sturdy pages"],
+      "cons": ["pages that tear easily"]
+    },
+    "recipes": {
+      "kinds": ["cookbook"],
+      "positive": [
+        "I've made the [lentil soup|roast chicken|plum tart] four times already, and people have started to invite themselves.",
+        "The recipes work the first time, and I can't say that about many cookbooks.",
+        "There's something for a Tuesday night and something for showing off on Saturday."
+      ],
+      "negative": [
+        "I followed the recipe to the gram, and got [a brick|soup instead of a cake].",
+        "Half the recipes are really just [toast with something on it|a salad with a long name].",
+        "The cooking times are pure fiction, unless your oven is a volcano."
+      ],
+      "reservation": [
+        "There aren't many vegetarian dishes, but the few you get are really good.",
+        "The desserts are on the sweet side, so I cut the sugar by a third."
+      ],
+      "concession": [
+        {"text": "The [pancakes|roast potatoes] are good, and I'd have paid for that page alone.", "about": ["price"]}
+      ],
+      "pros": [
+        "recipes that really work",
+        "plenty of weeknight ideas"
+      ],
+      "cons": [
+        "recipes that don't work",
+        "dishes that all look alike"
+      ]
+    },
+    "ingredients": {
+      "kinds": ["cookbook"],
+      "positive": [
+        "I had almost everything in the cupboard already, and that never happens to me.",
+        "It tells you what to use instead when you're out of something, and that's real kindness."
+      ],
+      "negative": [
+        "You need [eleven spices|three kinds of vinegar] to boil an egg.",
+        "The shopping list for one dinner took me to four stores, and I came home with the wrong seaweed."
+      ],
+      "reservation": [
+        "A few ingredients are hard to find outside a big city, but you can do without them."
+      ],
+      "concession": [
+        "It did get me to clean out my spice drawer."
+      ],
+      "pros": [
+        "ingredients you already have"
+      ],
+      "cons": [
+        "ingredients nobody can find"
+      ]
+    },
+    "instructions": {
+      "kinds": ["cookbook"],
+      "positive": [
+        "The steps are clear, short and in the right order, as if someone were standing next to you.",
+        "It explains why you do things, so I finally know what [resting the dough|browning the onions] is for."
+      ],
+      "negative": [
+        "It says \"cook until done\", and thank you, that's very helpful.",
+        "Step six mentions a sauce you were supposed to start the day before."
+      ],
+      "reservation": [
+        "You have to read each recipe through to the end before you begin, and I learned that the hard way."
+      ],
+      "concession": [
+        "The chapter on [knives|stocks] is well explained, and I'll keep that one."
+      ],
+      "pros": [
+        "crystal-clear instructions"
+      ],
+      "cons": ["vague instructions"]
+    },
+    "layout": {
+      "kinds": ["cookbook", "selfhelp"],
+      "positive": [
+        "It's very well organized, and I always find what I need in ten seconds.",
+        {"text": "It lies flat when it's open, and I'd like to shake hands with whoever thought of that.", "kinds": ["cookbook"]}
+      ],
+      "negative": [
+        "There's no index, so good luck finding anything twice.",
+        "Everything is in boxes, arrows and three different fonts, and I got a headache."
+      ],
+      "reservation": [
+        "I'd have liked a better index, but sticky notes do the job."
+      ],
+      "concession": [
+        "The table of contents is excellent, and very promising."
+      ],
+      "pros": ["a very clear layout"],
+      "cons": ["no index at all"]
+    },
+    "kitchen": {
+      "kinds": ["cookbook"],
+      "positive": [
+        "My kids helped, they ate what they'd made, and I took a picture as evidence.",
+        "I served two of the dishes to my mother-in-law, and she asked for the title of the book."
+      ],
+      "negative": [
+        "My kitchen looked like a crime scene, and all that for [a flan|six meatballs].",
+        "We ate at [ten|half past nine] that evening, and nobody was speaking to me by then."
+      ],
+      "reservation": [
+        "It makes a lot of dishes, so find someone to wash up."
+      ],
+      "concession": [
+        "The smell was wonderful, right up to the end."
+      ],
+      "pros": [
+        "dinners that impress the guests"
+      ],
+      "cons": [
+        "a mountain of dirty dishes"
+      ]
+    },
+    "method": {
+      "kinds": ["selfhelp"],
+      "positive": [
+        "The advice is concrete, and you can start [the same evening|before you've finished the chapter].",
+        "It never makes you feel guilty, and that's a relief in this kind of book.",
+        "It suggests small steps, really small ones, and that's exactly why it works."
+      ],
+      "negative": [
+        "The advice boils down to [getting up at five|drinking water|having more money], and I'd thought of that.",
+        "It's written for people without [children|a boss|a commute], and I have the full set.",
+        "The author has a morning routine that lasts until lunchtime."
+      ],
+      "reservation": [
+        "Some of the advice is hard to apply when you have a family, but you can adapt it.",
+        "Not everything will suit everybody, so pick and choose."
+      ],
+      "concession": [
+        "The basic idea is a good one, and it fits on a sticky note."
+      ],
+      "pros": ["practical advice"],
+      "cons": ["unrealistic advice"]
+    },
+    "learning": {
+      "kinds": ["selfhelp", "biography"],
+      "positive": [
+        "I learned something in every chapter, and I've been boring my family with it ever since.",
+        "I took so many notes that I ended up with a second, smaller book."
+      ],
+      "negative": [
+        "I didn't learn anything I couldn't have picked up [at the hairdresser's|from the back of a cereal box].",
+        "It explains the obvious at length, and rushes past everything I wanted to know."
+      ],
+      "reservation": [
+        "If you've read a lot on the subject, you'll already know some of it."
+      ],
+      "concession": [
+        "I did pick up one good story to tell at dinner."
+      ],
+      "pros": ["a lot to learn"],
+      "cons": [
+        "nothing you didn't already know"
+      ]
+    },
+    "exercises": {
+      "kinds": ["selfhelp"],
+      "positive": [
+        "Each chapter closes with a five-minute exercise, and I actually did them all, which is a first.",
+        "The examples come from real life, with real mess in it, and I recognized [my brother|my office|myself] on every page."
+      ],
+      "negative": [
+        "The exercises ask you to [write a letter to your knee|draw your anger], and I put the pencil down.",
+        "The examples are all about [a certain Brad|a very successful friend], who fixes everything by page thirty."
+      ],
+      "reservation": [
+        "A few of the exercises are a little silly, but nobody's watching."
+      ],
+      "concession": [
+        "One exercise did me some good, on a day when it was raining."
+      ],
+      "pros": [
+        "exercises you actually do"
+      ],
+      "cons": ["silly exercises"]
+    },
+    "padding": {
+      "kinds": ["selfhelp"],
+      "positive": [
+        "It's short, it says what it has to say, and then it lets you get on with your life."
+      ],
+      "negative": [
+        "There are twenty good pages in it, and unfortunately they're scattered among [two|three] hundred.",
+        "Every chapter ends by announcing the next one, and the last one announces a seminar."
+      ],
+      "reservation": [
+        "It repeats itself a bit, but some of us need to hear things twice."
+      ],
+      "concession": [
+        "You can read it quickly, because you're allowed to skip."
+      ],
+      "pros": ["short and to the point"],
+      "cons": ["endless repetition"]
+    },
+    "effect": {
+      "kinds": ["selfhelp"],
+      "positive": [
+        "I've kept up one of its ideas for [two months|a whole winter], and people have started asking me if I've changed something.",
+        "I sleep better, I answer fewer messages, and I've started humming."
+      ],
+      "negative": [
+        "I did everything it says for three weeks, and the only thing that changed was my mood, for the worse.",
+        "I finished it more tired than when I'd started, and it's supposed to make me feel better."
+      ],
+      "reservation": [
+        "It isn't a miracle, but I do feel a little lighter."
+      ],
+      "concession": [
+        "I did tidy one drawer, and it's still tidy."
+      ],
+      "pros": ["results you can feel"],
+      "cons": ["no effect whatsoever"]
+    },
+    "portrait": {
+      "kinds": ["biography"],
+      "positive": [
+        "You see the whole person, with the [bad temper|unpaid debts|terrible hats], and you like them all the more for it.",
+        "The childhood chapters are extraordinary, and they explain everything that comes later.",
+        "By the end I could almost hear the voice, and I [looked for recordings|visited the grave]."
+      ],
+      "negative": [
+        "After five hundred pages I know what they ate and where they slept, and I still have no idea who they were.",
+        "It's a long list of [prizes and dinners|meetings and train rides], with a birth at one end and a funeral at the other."
+      ],
+      "reservation": [
+        "The last years are told a bit quickly, just when it was getting interesting.",
+        "There are a great many cousins to keep track of, but it's worth the effort."
+      ],
+      "concession": [
+        "The life itself is so remarkable that even this book can't quite flatten it."
+      ],
+      "pros": ["a very human portrait"],
+      "cons": [
+        "a portrait without any life in it"
+      ]
+    },
+    "research": {
+      "kinds": ["biography"],
+      "positive": [
+        "The research is impressive, and you never trip over it.",
+        {"text": "The author has read every letter, every diary and probably every laundry list, and picks out only the good bits.", "about": ["author"]}
+      ],
+      "negative": [
+        "There are mistakes in the dates, and one person who dies twice.",
+        "There isn't a single source for the juiciest stories, and I began to wonder."
+      ],
+      "reservation": [
+        "There are a lot of footnotes, but you can live without them."
+      ],
+      "concession": [
+        "The bibliography is excellent, and I've already ordered something else from it."
+      ],
+      "pros": ["serious research"],
+      "cons": ["careless mistakes"]
+    },
+    "fairness": {
+      "kinds": ["biography"],
+      "positive": [
+        "It doesn't hide the faults, and it doesn't enjoy them either, and that's rare."
+      ],
+      "negative": [
+        {"text": "The author is so much in love with the subject that every mistake becomes [a stroke of genius|someone else's fault].", "about": ["author"]},
+        "It settles scores on every page, and I started to feel sorry for people I'd never liked."
+      ],
+      "reservation": [
+        {"text": "You can tell which side the author is on, but at least it's out in the open.", "about": ["author"]}
+      ],
+      "concession": [
+        "It does let the other side speak, for a page or two."
+      ],
+      "pros": ["a balanced account"],
+      "cons": [
+        "a very one-sided account"
+      ]
+    },
+    "price": {
+      "positive": [
+        "For what it costs, it's given me more good evenings than any dinner out.",
+        "I paid the price of two coffees for it, and I feel as if I owe somebody money."
+      ],
+      "negative": [
+        "It costs as much as a decent pair of shoes, and the shoes would have taken me further.",
+        "At this price, I was expecting something thicker, or at least something better."
+      ],
+      "reservation": [
+        "It's a little expensive for its size, so keep an eye out for a used copy."
+      ],
+      "concession": [
+        "I got it on sale, so my wallet and I are still on speaking terms."
+      ],
+      "pros": ["well worth the money"],
+      "cons": ["a hefty price"]
+    },
+    "portions": {
+      "kinds": ["cookbook"],
+      "positive": [
+        "The quantities are right, and for once \"serves four\" means four real people with real appetites.",
+        "Everything is given by weight and by cup, so I didn't have to do any math with butter on my hands."
+      ],
+      "negative": [
+        "It says \"serves six\", and it might, if five of them have already eaten.",
+        "The quantities make no sense: who needs [four pounds of parsley|half an egg]?"
+      ],
+      "reservation": [
+        "The portions are generous, so expect leftovers until Thursday."
+      ],
+      "concession": [
+        "The leftovers were better than the dinner, oddly enough."
+      ],
+      "pros": ["generous portions"],
+      "cons": ["baffling quantities"]
+    },
+    "chatter": {
+      "kinds": ["cookbook"],
+      "positive": [
+        "Each recipe starts with a short story about [an aunt|a market|a kitchen fire], and I read them in bed like a novel.",
+        "The author is funny, and admits to having burned the [rice|same cake] for ten years."
+      ],
+      "negative": [
+        "You have to get through two pages about a sunset in [the hills|a fishing village] before you find out how long to boil the potatoes.",
+        "The author never misses a chance to remind us about the restaurant, the TV show and the line of saucepans."
+      ],
+      "reservation": [
+        "The introductions are a bit long, although one or two of them made me laugh."
+      ],
+      "concession": [
+        "The story about the grandmother and the goose is a good one, and it isn't a recipe."
+      ],
+      "pros": ["a warm, funny voice"],
+      "cons": [
+        "too much chatter between the recipes"
+      ]
+    },
+    "skill": {
+      "kinds": ["cookbook"],
+      "positive": [
+        "I burn toast, and I managed [a soufflé|fresh pasta] on the first try.",
+        "My [twelve|fourteen]-year-old cooks from it alone now, and does it better than I do."
+      ],
+      "negative": [
+        "It's called \"easy\", and by page ten you're expected to [debone a duck|make your own cheese].",
+        "It explains how to boil water, and then leaves you alone with a live crab."
+      ],
+      "reservation": [
+        "Beginners may struggle with a few of the sauces, but the rest is within reach."
+      ],
+      "concession": [
+        "It did teach me how to hold a knife, and I still have all my fingers."
+      ],
+      "pros": ["recipes for all levels"],
+      "cons": [
+        "recipes for professionals only"
+      ]
+    },
+    "hero": {
+      "kinds": ["children"],
+      "positive": [
+        "The hero is grumpy, brave and a little bit ridiculous, and my children adore that.",
+        "I'd like to adopt every single character in it, starting with the [tortoise|grandmother]."
+      ],
+      "negative": [
+        "The hero whines from the first page to the last, and I have enough of that at home.",
+        "Nobody in this story is very nice, not even the [duck|baby rabbit]."
+      ],
+      "reservation": [
+        "The hero takes a while to win you over, but by the third reading we were fans."
+      ],
+      "concession": [
+        "The [frog|baker] in the background is a lot more interesting than the hero."
+      ],
+      "pros": ["an adorable hero"],
+      "cons": ["an unbearable hero"]
     }
   },
   "contexts": [
-    {"text": "I read it [on my commute|during my lunch breaks], [ten pages at a time|standing up most days], which may not be what the author had in mind.", "about": ["place"]},
-    {"text": "It came with me on [a week by the lake|a camping trip|a long weekend at my in-laws'], and it has the [sand|coffee stains|bent corners] to prove it.", "about": ["place"]},
-    {"text": "We picked it for our book club, where [nobody ever agrees|half of us only come for the cake].", "about": ["place", "origin"]},
-    {"text": "My [grandmother|sister|neighbor|son] left it on my kitchen table with a note saying [\"no excuses\"|\"trust me\"|\"read this, then call me\"].", "about": ["place", "gift", "origin"]},
-    {"text": "I found my copy [at a yard sale|in a charity shop|on a train seat], with [someone else's notes in the margins|a grocery list still inside].", "about": ["place", "bookseller", "origin"]},
-    {"text": "I read most of it [in a hospital waiting room|during a power cut, by flashlight|with a newborn asleep on my arm], so my concentration wasn't always at its best.", "about": ["place"]},
-    {"text": "I alternated between [the paper copy and the audiobook|the e-reader and my old paperback], depending on [the light|how tired my eyes were].", "about": ["place"]},
-    {"text": "I bought it [three years ago|last winter], put it on a shelf, and [forgot I owned it|dusted it regularly without ever opening it].", "about": ["place", "origin"]}
+    {"text": "I read it [on my commute|during my lunch breaks], [ten pages at a time|standing up most days], which may not be what the author had in mind.", "about": ["place"], "except": ["children", "cookbook"]},
+    {"text": "It came with me on [a week by the lake|a camping trip|a long weekend at my in-laws'], and it has the [sand|coffee stains|bent corners] to prove it.", "about": ["place"], "except": ["children", "cookbook"]},
+    {"text": "We picked it for our book club, where [nobody ever agrees|half of us only come for the cake].", "about": ["place", "origin"], "except": ["children", "cookbook"]},
+    {"text": "My [grandmother|sister|neighbor|son] left it on my kitchen table with a note saying [\"no excuses\"|\"trust me\"|\"read this, then call me\"].", "about": ["place", "gift", "origin"], "except": ["children", "cookbook"]},
+    {"text": "I found my copy [at a yard sale|in a charity shop|on a train seat], with [someone else's notes in the margins|a grocery list still inside].", "about": ["place", "bookseller", "origin"], "except": ["children", "cookbook"]},
+    {"text": "I read most of it [in a hospital waiting room|during a power cut, by flashlight|with a newborn asleep on my arm], so my concentration wasn't always at its best.", "about": ["place"], "except": ["children", "cookbook"]},
+    {"text": "I alternated between [the paper copy and the audiobook|the e-reader and my old paperback], depending on [the light|how tired my eyes were].", "about": ["place"], "except": ["children", "cookbook"]},
+    {"text": "I bought it [three years ago|last winter], put it on a shelf, and [forgot I owned it|dusted it regularly without ever opening it].", "about": ["place", "origin"], "except": ["children", "cookbook"]},
+    {"text": "I read it for [a class|an evening course], with [a pencil in hand|a deadline on Friday], and I was expecting homework.", "about": ["place", "origin", "school"], "kinds": ["literary", "historical", "biography", "scifi"]},
+    {"text": "There's a [two|three|four]-year-old in this house with very firm opinions, and we go through [five|seven] books a week.", "about": ["place", "child"], "kinds": ["children"]},
+    {"text": "I'm a [grandmother of five|preschool teacher|librarian], so I've read a few hundred of these out loud.", "about": ["place"], "kinds": ["children"]},
+    {"text": "It was a present for [my godson's third birthday|a new baby|my niece], and I read it first, to be sure.", "about": ["place", "gift", "origin"], "kinds": ["children"]},
+    {"text": "I cook for [two|five] every evening, in a kitchen the size of [a closet|a phone booth], with [one good pan|an oven that lies].", "about": ["place"], "kinds": ["cookbook"]},
+    {"text": "I'd promised myself I'd cook one new thing every [Sunday|week], and [my family was warned|I've kept it up since January].", "about": ["place"], "kinds": ["cookbook"]},
+    {"text": "It was a gift from [my daughter|a colleague], and I'm still wondering whether it was a hint.", "about": ["place", "gift", "origin"], "kinds": ["selfhelp", "cookbook"]},
+    {"text": "I read it in [January, like everyone else|the middle of a very messy spring], [with a highlighter|one chapter every morning].", "about": ["place"], "kinds": ["selfhelp"]},
+    {"text": "I've always loved reading about other people's lives, and I get through [one a month|a good dozen every winter].", "about": ["place"], "kinds": ["biography"]}
   ],
   "premises": [
-    "I'll keep quiet about the story, since [the back cover already says too much|half the fun is working it out].",
-    "Everything starts with [a letter that was never meant to be opened|a key that fits nothing|an argument about a garden wall], and [everything spreads from there|it only gets stranger after that].",
-    "The story moves between [two periods|three voices|a city and a very small island], and [you soon stop noticing the joins|each one holds a piece of the puzzle].",
+    {"text": "I'll keep quiet about the story, since [the back cover already says too much|half the fun is working it out].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+    {"text": "Everything starts with [a letter that was never meant to be opened|a key that fits nothing|an argument about a garden wall], and [everything spreads from there|it only gets stranger after that].", "except": ["children", "cookbook", "selfhelp", "biography"]},
+    {"text": "The story moves between [two periods|three voices|a city and a very small island], and [you soon stop noticing the joins|each one holds a piece of the puzzle].", "except": ["children", "cookbook", "selfhelp", "biography"]},
     {"text": "A [retired teacher|ferry captain|locksmith] is found [at the bottom of a dry well|in a locked greenhouse], and the only detective available is [about to resign|allergic to the countryside|the victim's former son-in-law].", "kinds": ["crime"]},
     {"text": "An inspector on [her last week|sick leave] reopens [a file everyone had agreed to lose|a drowning that was never really explained].", "kinds": ["crime"]},
     {"text": "She runs [a failing bakery|a flower stall|a ferry company], he [has come to close it down|only came in to get out of the rain], and [neither of them is looking for anything|they can't stand each other for a good hundred pages].", "kinds": ["romance"]},
@@ -887,7 +1787,15 @@
     {"text": "It follows [a wigmaker|a midwife|a printer's apprentice] through [one terrible winter|the year the river froze|the last months of a siege], when [paper was worth more than bread|the wrong word could get you hanged].", "kinds": ["historical"]},
     {"text": "A [stonemason|governess] arrives in [a town that is building a cathedral|a house with too many portraits], with [a false name|a secret sewn into a coat].", "kinds": ["historical"]},
     {"text": "It's about [a man who sorts his late father's tools|two sisters who no longer speak|a woman who stops answering her phone], and [not much more than that|everything that never gets said at dinner].", "kinds": ["literary"]},
-    {"text": "A family meets every [August|New Year's Eve] in [the same rented house|the same bad restaurant], and we watch them [grow older|run out of excuses] one year at a time.", "kinds": ["literary"]}
+    {"text": "A family meets every [August|New Year's Eve] in [the same rented house|the same bad restaurant], and we watch them [grow older|run out of excuses] one year at a time.", "kinds": ["literary"]},
+    {"text": "The hero [has lost a button|can't fall asleep|doesn't want to share], asks [everyone in the forest|six neighbors] for help, and [finds the answer at home|gets some very bad advice].", "kinds": ["children"]},
+    {"text": "It's about [a cloud who's afraid of heights|a whale who wants to go to school|a very small giant], and it all happens in [one night|twelve pages|a single bathtub].", "kinds": ["children"]},
+    {"text": "It covers [the whole week, from Monday soup to Sunday roast|all four seasons], with about [eighty|a hundred] recipes and [a chapter on leftovers|a few family stories in between].", "kinds": ["cookbook"]},
+    {"text": "The author learned to cook [on a fishing boat|in a school cafeteria|from three stubborn aunts], and the recipes [show it|get straight to the point].", "kinds": ["cookbook"]},
+    {"text": "The idea is simple: [one small change a week|do less, but do it properly|start with the drawer nearest to you], and the book takes you through it [step by step|over thirty days].", "kinds": ["selfhelp"]},
+    {"text": "Each chapter takes one [bad habit|ordinary worry], looks at where it comes from, and [suggests a way out|gives you something to try the next day].", "kinds": ["selfhelp"]},
+    {"text": "It's a whole life, from [a farm with no road|a noisy apartment above a bakery] to [the great stages of Europe|dinners you could only attend by invitation], with [two wars|three marriages and a parrot] along the way.", "kinds": ["biography"]},
+    {"text": "It starts at the end, with [an empty house|a badly attended funeral], and goes back to find out how [a legend gets made|such a famous name could be forgotten].", "kinds": ["biography"]}
   ],
   "upturns": [
     "That said,",

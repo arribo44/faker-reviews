@@ -20,6 +20,7 @@ FILES = {
     ("en_US", "movie", "detailed"): ("movie_reviews_detailed_en.md", "50 detailed movie reviews"),
     ("en_US", "book", "detailed"): ("book_reviews_detailed_en.md", "50 detailed book reviews"),
     ("fr_FR", "game", "detailed"): ("avis_jeux_detailles_fr.md", "50 avis détaillés de jeux vidéo"),
+    ("fr_FR", "book", "detailed"): ("avis_livres_detailles_fr.md", "50 avis détaillés de livres"),
     ("en_US", "game", "detailed"): ("game_reviews_detailed_en.md", "50 detailed game reviews"),
     ("fr_FR", "restaurant", None): ("avis_restaurants_fr.md", "50 avis de restaurants"),
     ("fr_FR", "restaurant", "detailed"): ("avis_restaurants_detailles_fr.md", "50 avis détaillés de restaurants"),
