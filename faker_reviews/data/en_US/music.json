@@ -1,0 +1,1220 @@
+{
+  "subjects": {
+    "rock": {
+      "names": [
+        "Garage Door Open",
+        "Grandpa's Amps",
+        "Up All Night in Wexcombe",
+        "Last Bus Home",
+        "Too Loud for the Neighbors",
+        "Wet Leather",
+        "Four Chords and a Truck",
+        "Rust Belt Buckle",
+        "Morrell Boulevard",
+        "We Go Again Tomorrow",
+        "Electric, Tired",
+        "The Basement at Number 12"
+      ],
+      "heads": ["Feedback", "Guitars", "Blacktop", "Thunder", "Racket", "One Night", "Engines", "Dust"],
+      "complements": ["on the Coast", "at Harbor Point", "at Dusk", "on Pier Nine", "Without a License", "in the Rain", "in the Basement", "Past Midnight"]
+    },
+    "metal": {
+      "names": [
+        "Anvil Weather",
+        "The Hammer and the Bell",
+        "Black Cinder",
+        "Northern Forge",
+        "Screaming at the Snow",
+        "The Ninth Crow",
+        "Pale Steel",
+        "Throne of Soot",
+        "Nothing Under the Storm",
+        "Bones and Thunder",
+        "The Iron Pack",
+        "Requiem for an Amplifier"
+      ],
+      "heads": ["The Throne", "The Forge", "The Ashes", "The March", "The Bells", "The Oath", "The Tempest", "The Abyss"],
+      "complements": ["of Iron", "of Karn", "of the Damned", "of the North", "of Mournvale", "of Crows", "of No Return", "of Ice"]
+    },
+    "pop": {
+      "names": ["Monday Glitter", "Heart on Airplane Mode", "Dancing in the Kitchen", "Sugar and Neon", "One More Summer", "Call Me Never", "Bubbles", "Three Minutes of Joy", "Mirror, My Hit", "Hot Pink Weather", "Confetti Budget", "We Said Midnight"],
+      "heads": ["One Summer", "Kisses", "One Dance", "Neon Lights", "A Chorus", "Sparks", "Slow Songs", "Colors"],
+      "complements": ["in Bellmarin", "Without You", "on the Roof", "in My Room", "for Tomorrow", "in Midwinter", "by the Water", "for Two"]
+    },
+    "hiphop": {
+      "names": [
+        "Left Building",
+        "Subway Notebook",
+        "Cash Register Receipts",
+        "Freestyle at the Dry Cleaner's",
+        "Four Twelve A.M.",
+        "Syrup and Concrete",
+        "Lobby Voice",
+        "Low Voltage",
+        "Funny Money, Straight Face",
+        "Two Pages, One Pen",
+        "Elevator Out of Order",
+        "Tower C"
+      ],
+      "heads": ["Chronicles", "Rhymes", "Notebooks", "Letters", "Stories", "Freestyles", "Lessons", "News"],
+      "complements": ["from Lobby 4", "from the Nine Train", "from the Top Floor", "with No Filter", "from the North Side", "After Dark", "from the Parking Lot", "from Downstairs"]
+    },
+    "electronic": {
+      "names": ["Short Circuit Season", "Loop 303", "Paradoxical Sleep", "Liquid Neon", "Modular Weather", "Slow Frequency", "Two A.M., Warehouse", "Phosphene", "Silent Station", "Point Cloud", "Continuous Voltage", "Kilohertz"],
+      "heads": ["Loops", "Signals", "Frequencies", "Pulses", "Waves", "Machines", "Impulses", "Echoes"],
+      "complements": ["at Night", "in Zero Gravity", "from Zone 7", "from the Big Warehouse", "Under Glass", "at Dawn", "in Low Light", "from Titanis"]
+    },
+    "jazz": {
+      "names": ["Trio for a Round Table", "The Last Set", "Kitchen Blue", "Double Bass in the Rain", "Quarter to Swing", "After Closing", "The Canal Quintet", "Five Empty Chairs", "The Neighbor's Trumpet", "Late, and Slowly", "One Brush, One Snare", "Standards in Slippers"],
+      "heads": ["One Night", "Ballads", "Improvisations", "Conversations", "A Trio", "A Quintet", "Sessions", "Variations"],
+      "complements": ["at Club Morrell", "for Odile", "on the Ground Floor", "in Three", "by the Canal", "After Midnight", "in Blue", "on Bend Street"]
+    },
+    "classical": {
+      "names": [
+        "The Clear Hours, Piano Works",
+        "Four Seasons in Hawcombe",
+        "The Solitary Cello",
+        "Brancourt Nocturnes",
+        "Suites for a Winter",
+        "The Saint Orme Mass",
+        "The Organ of the High Moors",
+        "East Winds, Quintets",
+        "Dances for Harpsichord",
+        "The Marsh Symphony",
+        "Small Evening Pieces",
+        "Merlander Elegies"
+      ],
+      "heads": ["Sonatas", "Concertos", "Quartets", "Preludes", "Suites", "Nocturnes", "Fantasias", "Trios"],
+      "complements": ["by Merlander", "by Brancourt", "by Orlanova", "from Hawcombe", "by Tintori", "from Lost Valley", "by Ysmeral", "by Vaslin"]
+    },
+    "folk": {
+      "names": [
+        "The Rowboat and the Banjo",
+        "Bread Oven Songs",
+        "Three Sheep, One Guitar",
+        "West Wind Letters",
+        "Linden Road",
+        "A Fire, Some Friends",
+        "New Clogs",
+        "Letters to the Mailman",
+        "The House at the End of the Field",
+        "Strings and Wool",
+        "Under the Walnut Tree",
+        "Low River"
+      ],
+      "heads": ["Songs", "Ballads", "Lullabies", "Laments", "Evenings", "Refrains", "Letters", "Stories"],
+      "complements": ["from the Mill", "from Wexcombe", "for Martha", "from the River", "from Three Hills", "for Winter", "from the Old Bridge", "from My Street"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Great album|Awesome album]",
+      "[Beautiful|Gorgeous]",
+      "Love it",
+      "[A masterpiece|Masterpiece]",
+      {"text": "On repeat", "about": ["repeat"]},
+      {"text": "Goosebumps", "about": ["emotion"]},
+      {"text": "All killer, no filler", "about": ["tracks"]},
+      "[Wow|Amazing]",
+      "A record for life",
+      "Album of the year",
+      {"text": "What a voice!", "about": ["voice"], "except": ["classical", "electronic", "jazz"]},
+      "An instant classic",
+      {"text": "[Ten|Twelve] tracks of pure joy", "about": ["tracks"]},
+      {"text": "My car is asking for more", "about": ["car"]},
+      {"text": "[10/10|A perfect ten]", "about": ["stars"]},
+      {"text": "Turn it up", "about": ["loud"], "kinds": ["rock", "metal", "hiphop", "electronic"]},
+      {"text": "My neck remembers", "about": ["loud"], "kinds": ["metal"]},
+      {"text": "Can't sit still", "about": ["dance"], "kinds": ["pop", "electronic"]},
+      {"text": "What a writer", "about": ["lyrics"], "kinds": ["hiphop", "folk"]},
+      {"text": "You can almost see the smoke in the club", "about": ["mood"], "kinds": ["jazz"]},
+      {"text": "A piano that breathes", "about": ["playing"], "kinds": ["classical"]},
+      {"text": "A blanket and this record", "about": ["mood"], "kinds": ["folk"]}
+    ],
+    "4": [
+      "[Good album|Very good album]",
+      "[Very pleasant|Really nice]",
+      {"text": "A lovely find", "about": ["surprise"]},
+      {"text": "Grows on you", "about": ["repeat"]},
+      {"text": "Some very good songs", "about": ["tracks"]},
+      "Nearly perfect",
+      {"text": "Recommended", "about": ["advice"]},
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      "Well made and sincere",
+      {"text": "Good road music", "about": ["car"]},
+      {"text": "Good and loud", "about": ["loud"], "kinds": ["rock", "metal"]},
+      {"text": "Fresh and well put together", "kinds": ["pop"]},
+      {"text": "Sharp rhymes", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "Ideal for working", "about": ["work"], "kinds": ["electronic", "jazz", "classical"]},
+      {"text": "Fine performance", "about": ["playing"], "kinds": ["classical"]},
+      {"text": "Soft and warm", "about": ["mood"], "kinds": ["folk"]}
+    ],
+    "3": [
+      "[Meh|It's okay]",
+      "Not bad, not great",
+      {"text": "Three good songs", "about": ["tracks"]},
+      "Uneven",
+      {"text": "I hoped for a bit more", "about": ["letdown"]},
+      "Fine in the background",
+      {"text": "Torn", "about": ["split"]},
+      {"text": "The last one was better", "about": ["career"]},
+      {"text": "[5/10|6/10 on a good day]", "about": ["stars"]},
+      "Pretty, soon forgotten",
+      {"text": "Well played, a bit cold", "about": ["playing"], "kinds": ["classical", "jazz", "electronic"]},
+      {"text": "Nice chorus, and then?", "about": ["melody"], "kinds": ["pop"]},
+      {"text": "A little too polite", "kinds": ["rock", "metal"]}
+    ],
+    "2": [
+      {"text": "[Disappointing|What a letdown]", "about": ["letdown"]},
+      "Bored",
+      {"text": "It all sounds the same", "about": ["tracks"]},
+      {"text": "[Overrated|Very overrated]", "about": ["hype"]},
+      {"text": "One good track isn't enough", "about": ["tracks"]},
+      {"text": "Where did the songs go?", "about": ["melody"], "except": ["classical", "electronic", "jazz"]},
+      {"text": "Overproduced", "about": ["production"]},
+      {"text": "[3/10|4/10, reluctantly]", "about": ["stars"]},
+      {"text": "Nice cover, though", "about": ["cover"]},
+      {"text": "One solo too many", "about": ["solo"], "kinds": ["rock", "metal", "jazz"]},
+      {"text": "Too much bass, too few ideas", "about": ["production"], "kinds": ["electronic", "hiphop"]}
+    ],
+    "1": [
+      "[Awful|Terrible]",
+      "Unlistenable",
+      "My ears have filed a complaint",
+      {"text": "Skip it", "about": ["advice"]},
+      "I'd like my silence back",
+      "What a waste",
+      {"text": "Stopped at track three", "about": ["quit"]},
+      {"text": "[1/10|2/10, for the cover]", "about": ["stars"]},
+      {"text": "Packaged noise", "kinds": ["electronic", "metal", "rock"]},
+      {"text": "My neighbor tunes up better than this", "about": ["playing"], "kinds": ["classical", "jazz"]},
+      {"text": "Even elevators would refuse", "kinds": ["pop"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "[Great album|Excellent record], I play it [every day|on repeat].", "about": ["repeat"]},
+      {"text": "Loved it, including the track that nobody talks about.", "about": ["tracks"]},
+      {"text": "I already know the whole thing by heart.", "about": ["repeat"]},
+      {"text": "It hasn't left the car since.", "about": ["car"]},
+      {"text": "My kids ask for it, and so do I.", "about": ["family"]},
+      "What a beauty.",
+      {"text": "I bought it for one song, and kept the other eleven.", "except": ["classical"], "about": ["tracks"]},
+      {"text": "Goosebumps within a minute.", "about": ["emotion"]},
+      {"text": "I've given it to three people, and then had to buy mine again.", "about": ["gift"]},
+      "Exactly what my ears were asking for.",
+      {"text": "The housework has never gone so fast.", "about": ["work"], "except": ["classical", "folk", "jazz"]},
+      {"text": "I used to play it when I was [sixteen|seventeen], and it has aged better than I have.", "about": ["memory"]},
+      "Even my dog tilts his head at the right moment.",
+      {"text": "I'd follow that voice anywhere.", "about": ["voice"], "except": ["classical", "electronic", "jazz"]},
+      {"text": "The volume stayed all the way up, and in the end the neighbors danced.", "about": ["loud"], "kinds": ["rock", "pop", "electronic", "hiphop"]},
+      {"text": "My neck hurts, so it did its job.", "about": ["loud"], "kinds": ["metal"]},
+      {"text": "Three minutes per song, three days in your head.", "about": ["melody"], "kinds": ["pop"]},
+      {"text": "I catch a new rhyme every time I play it.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "I close my eyes, and I'm in the club, at the table in the back.", "about": ["mood"], "kinds": ["jazz"]},
+      {"text": "I stopped chopping carrots to listen to the slow movement.", "about": ["emotion"], "kinds": ["classical"]},
+      {"text": "A fire, some soup, this record, and winter can do what it likes.", "about": ["mood"], "kinds": ["folk"]},
+      "Great art, and I don't use the word often.",
+      {"text": "I put it on once. It's still playing.", "about": ["repeat"]},
+      "Doctors should be allowed to prescribe it.",
+      "Everything about it is beautiful, the silences included."
+    ],
+    "4": [
+      {"text": "Good album, with two or three real gems.", "about": ["tracks"]},
+      {"text": "Very pleasant, and I often play it while I cook.", "about": ["work"]},
+      {"text": "Give it two listens, and by the third you're caught.", "about": ["repeat"]},
+      {"text": "Solid, sincere and nicely recorded.", "about": ["production"]},
+      "Not a revolution, but a real pleasure.",
+      {"text": "A little short, but all of it is good.", "about": ["length"]},
+      {"text": "Recommended, above all the second half.", "about": ["tracks"]},
+      {"text": "Rock the way we like it, with some dust on top.", "kinds": ["rock"]},
+      {"text": "Heavy, precise, and almost tuneful in places.", "kinds": ["metal"]},
+      {"text": "Canned sunshine.", "about": ["mood"], "kinds": ["pop"]},
+      {"text": "Good writing, and loops that stay with you.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "Perfect for driving at night.", "about": ["car"], "kinds": ["electronic"]},
+      {"text": "A record for the end of the evening, and of a good evening.", "about": ["mood"], "kinds": ["jazz"]},
+      {"text": "A fine performance, clear and free of fuss.", "about": ["playing"], "kinds": ["classical"]},
+      {"text": "Simple, warm, and that's plenty.", "kinds": ["folk"]},
+      {"text": "Good music and good spirits.", "except": ["metal", "classical"]},
+      "Well played, well recorded, and well placed at the front of my shelf.",
+      "An honest record that keeps its word."
+    ],
+    "3": [
+      "It's pleasant enough, that's all.",
+      {"text": "Three good songs, with a lot of wallpaper around them.", "about": ["tracks"]},
+      "All right in the background, while you do the dishes.",
+      "Not bad, but I haven't put it on again.",
+      {"text": "The single is very good, and the rest keeps it company.", "about": ["tracks"], "except": ["classical", "jazz"]},
+      {"text": "I like it, and everyone else has asked me to wear headphones.", "about": ["family"]},
+      {"text": "Good riff, and then the same one again.", "about": ["melody"], "kinds": ["rock", "metal"]},
+      {"text": "Very pretty, and already gone.", "kinds": ["pop"]},
+      {"text": "Good loops, tired words.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "You can leave it running, it doesn't bother anybody.", "kinds": ["electronic", "jazz"]},
+      {"text": "Everything is in its place, except the feeling.", "about": ["emotion"], "kinds": ["classical"]},
+      {"text": "Pretty songs, all of them more or less the same one.", "about": ["tracks"], "kinds": ["folk"]},
+      "It does nobody any harm.",
+      "I liked it, then I forgot it, then I liked it again a little."
+    ],
+    "2": [
+      {"text": "Only one good track, and it's the shortest.", "about": ["tracks"]},
+      {"text": "I tried three times, and three times I started thinking about something else.", "about": ["repeat"]},
+      {"text": "Too smooth, too long, too everything.", "about": ["production"]},
+      {"text": "This band used to have ideas.", "about": ["career"], "except": ["classical", "jazz"]},
+      {"text": "The cover is very nice. There you go.", "about": ["cover"]},
+      {"text": "Plenty of guitars, no songs.", "about": ["melody"], "kinds": ["rock", "metal"]},
+      {"text": "The chorus insists, and I don't.", "about": ["melody"], "kinds": ["pop"]},
+      {"text": "It's mostly about his car.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "One loop, then the same loop, then my bus stop.", "kinds": ["electronic"]},
+      {"text": "Everyone plays in his own corner, and I wait in mine.", "about": ["playing"], "kinds": ["jazz"]},
+      {"text": "An orchestra in a hurry to get home.", "about": ["playing"], "kinds": ["classical"]},
+      {"text": "He has a guitar and a lot of regrets, and we get all of them.", "about": ["lyrics"], "kinds": ["folk"]},
+      {"text": "I was expecting music, and I got gift wrap.", "about": ["letdown"]},
+      "It isn't dreadful, it's just unnecessary."
+    ],
+    "1": [
+      "Just awful.",
+      {"text": "I lasted four tracks.", "about": ["quit"]},
+      "The silence between the tracks was my favorite part.",
+      {"text": "I lent it to somebody I don't like very much.", "about": ["gift"]},
+      {"text": "Recorded, by the sound of it, from the room next door.", "about": ["production"]},
+      {"text": "I thought that my speaker was broken.", "about": ["production"]},
+      {"text": "Noise, followed by more of the noise.", "kinds": ["metal", "electronic"]},
+      {"text": "A love song written by a vending machine.", "about": ["lyrics"], "kinds": ["pop"]},
+      {"text": "Eighteen tracks and not one sentence.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "The drummer seems to be looking for his keys.", "about": ["playing"], "kinds": ["rock", "jazz"]},
+      {"text": "The poor composer can't even defend himself.", "about": ["playing"], "kinds": ["classical"]},
+      {"text": "My neighbor does better with a power drill.", "about": ["loud"], "kinds": ["rock", "metal"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I put it on to [cook|tidy the kitchen|repaint the hallway], and an hour later I was on the floor, just listening.", "about": ["work"]},
+      {"text": "{subject} has been playing in my house for [two weeks|a month], and nobody has complained.", "about": ["repeat"]},
+      "There are records you listen to, and there are records you move into.",
+      {"text": "A few notes in, I put my phone down.", "about": ["surprise"]},
+      {"text": "I hardly ever give five stars, but I couldn't find the track to skip.", "about": ["stars", "tracks"]},
+      {"text": "I first heard it [on the radio, in the back of a cab|at a friend's house|in a café], and I asked for the title before I asked for the check.", "about": ["surprise"]},
+      "What an album!",
+      {"text": "It had been [years|ages] since I'd listened to a whole record, in order, without doing anything else.", "about": ["tracks"]},
+      {"text": "I wore it out on cassette, and hearing it again made me [fifteen|twenty] for an hour.", "about": ["memory"]},
+      {"text": "{subject} is one of those albums that get better whenever you think you know them.", "about": ["repeat"]},
+      {"text": "I took the advice of a man in a record store, and I owe him a coffee.", "about": ["hype"]},
+      {"text": "It's Monday, it's raining, and {subject} puts me in a good mood anyway.", "about": ["mood"], "except": ["metal", "classical"]},
+      {"text": "I'm writing this during my fourth listen of the day.", "about": ["repeat"]},
+      {"text": "{subject} sounds like a band that came to play in your living room and decided to stay.", "about": ["production"], "kinds": ["rock"]},
+      {"text": "The first minute rearranged my hair.", "about": ["loud"], "kinds": ["rock", "metal"]},
+      {"text": "I'm not much of a metal person, and {subject} has settled the matter.", "about": ["surprise"], "kinds": ["metal"]},
+      {"text": "{subject} has at least five hits on it, and I've sung every one of them out of tune.", "about": ["melody"], "kinds": ["pop"]},
+      {"text": "I put on {subject} for a walk, and did five miles without noticing.", "about": ["work"], "kinds": ["hiphop", "electronic", "pop"]},
+      {"text": "He describes his street, and you feel you grew up on it.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "With headphones, in the dark, {subject} is a trip.", "about": ["mood"], "kinds": ["electronic"]},
+      {"text": "Four musicians who listen to each other, and that alone is rare.", "about": ["playing"], "kinds": ["jazz"]},
+      {"text": "I knew these pieces, or rather I thought I did.", "about": ["playing"], "kinds": ["classical"]},
+      {"text": "One voice, one guitar, and a room that goes quiet.", "about": ["voice"], "kinds": ["folk"]},
+      "{subject} has been with me since [the fall|the spring], and it's been a better season for it.",
+      {"text": "I wanted to hear one track before leaving the house, and now I'm late.", "about": ["tracks"]},
+      {"text": "It's simple, I don't feel like listening to anything else.", "about": ["repeat"]},
+      "Who wrote this, and where do I send the thank-you card?",
+      "{subject} came along at the right time, and it stayed."
+    ],
+    "4": [
+      {"text": "A very good record that [takes its time|rewards a second listen].", "about": ["repeat"]},
+      {"text": "The first time I shrugged, and the third time I was humming.", "about": ["repeat"]},
+      "{subject} doesn't reinvent anything, but its heart is in the right place.",
+      "{subject} is two steps away from being a great album.",
+      {"text": "I only knew the single, and the rest is well worth the detour.", "about": ["tracks"], "except": ["classical", "jazz"]},
+      {"text": "A lovely surprise, found [in a bargain bin|by accident, in a playlist].", "about": ["surprise"]},
+      {"text": "This is what I put on when friends come for dinner, and somebody always asks what it is.", "about": ["family"], "except": ["metal"]},
+      {"text": "I've been following them for a long time, and my loyalty has paid off.", "about": ["career"], "except": ["classical"]},
+      "You can hear that these people love what they do.",
+      {"text": "{subject} has two sides, one for dancing and one for the taxi home.", "about": ["mood"], "kinds": ["pop", "electronic"]},
+      {"text": "It starts strong, it ends strong, and in the middle you catch your breath.", "kinds": ["rock", "metal"]},
+      {"text": "Real stories, with a beginning and an end, and rhymes in between.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "A musicians' record that hasn't forgotten the listeners.", "about": ["playing"], "kinds": ["jazz"]},
+      {"text": "A good way in, if classical music scares you a little.", "about": ["advice"], "kinds": ["classical"]},
+      {"text": "Simple songs that smell of wood and rain.", "about": ["mood"], "kinds": ["folk"]},
+      {"text": "Nothing flashy here, just [a job well done|good music], and it's restful.", "except": ["metal"]},
+      {"text": "My first review was lukewarm, and I ended up throwing it out.", "about": ["repeat"]},
+      {"text": "{subject} has charm, craft, and two or three surprises.", "about": ["surprise"]}
+    ],
+    "3": [
+      {"text": "I can't make up my mind about {subject}.", "about": ["split"]},
+      {"text": "The first half is very good, and the second half seems to be apologizing for it.", "about": ["tracks"]},
+      {"text": "I was hoping to love it, and I like it.", "about": ["letdown"]},
+      {"text": "There's a very good six-track album hiding in this fourteen-track album.", "about": ["tracks", "length"]},
+      "{subject} is pleasant, and there my notes come to an end.",
+      {"text": "I've played it [four|five] times, and I couldn't hum you a single bar.", "about": ["melody"]},
+      {"text": "It's good, but I know this band, and they can do better.", "about": ["career"], "except": ["classical", "jazz", "electronic"]},
+      {"text": "Lovely guitars, and songs that are still looking for themselves.", "about": ["melody"], "kinds": ["rock", "folk"]},
+      {"text": "You nod along, and then you look at the clock.", "kinds": ["metal", "electronic", "hiphop"]},
+      {"text": "The chorus is irresistible, and the verses are waiting for the chorus.", "about": ["melody"], "kinds": ["pop"]},
+      {"text": "Technically superb, and a little far away from me.", "about": ["emotion"], "kinds": ["classical", "jazz"]},
+      "{subject} does its job, and never puts in any overtime.",
+      "I have nothing against this record, and that's the problem."
+    ],
+    "2": [
+      {"text": "I'd been waiting for {subject} for [months|two years], and I could have waited longer.", "about": ["letdown"]},
+      {"text": "I'd heard so much praise that I checked whether I was playing the right record.", "about": ["hype"]},
+      {"text": "A lot of studio money went into {subject}, and you can hear every dollar.", "about": ["production"]},
+      {"text": "I made an effort, and the album didn't meet me halfway.", "about": ["repeat"]},
+      {"text": "The old albums had some life in them, and this one has a marketing department.", "about": ["career"], "except": ["classical"]},
+      {"text": "It's clean, it's polite, and none of it stayed with me.", "about": ["melody"]},
+      {"text": "Every knob is at eleven, except the one for ideas.", "about": ["loud"], "kinds": ["rock", "metal"]},
+      {"text": "{subject} sounds like the playlist in a shoe store.", "kinds": ["pop"]},
+      {"text": "Lots of guests, and nobody to clean up afterwards.", "kinds": ["hiphop"]},
+      {"text": "{subject} keeps waiting for a drop that never comes.", "kinds": ["electronic"]},
+      {"text": "Each solo lasts as long as a cup of coffee, and I'd run out of coffee.", "about": ["solo"], "kinds": ["jazz"]},
+      {"text": "They play all the notes, and the music is missing.", "about": ["playing"], "kinds": ["classical"]},
+      {"text": "Sad songs, sung to a glass of water.", "about": ["mood"], "kinds": ["folk"]},
+      "{subject} makes me think of a train station on a Sunday night.",
+      "I'm still looking for the moment when it really begins."
+    ],
+    "1": [
+      {"text": "I played [three|four] tracks, then opened the window to let them out.", "about": ["quit"]},
+      "Where to begin?",
+      {"text": "I'm still trying to find out who said yes to this recording.", "about": ["production"]},
+      "Since {subject}, I've learned to appreciate the sound of my refrigerator.",
+      {"text": "I've owned everything they've done since their first single, and maybe that's why it hurts.", "about": ["career"], "except": ["classical"]},
+      {"text": "It sounds like a rehearsal, taped by somebody who was walking down the hall.", "about": ["production"]},
+      "The end of the record came as good news.",
+      {"text": "The first track is bad, and it's the best one.", "about": ["tracks"]},
+      {"text": "They scream, they pound, and nobody thought of writing a song.", "about": ["melody"], "kinds": ["metal", "rock"]},
+      {"text": "A computer would have refused to sign this.", "kinds": ["pop", "electronic"]},
+      {"text": "He keeps repeating his own name, in case we'd like to complain.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "The pianist and the bass player don't seem to have spoken in years.", "about": ["playing"], "kinds": ["jazz"]},
+      {"text": "It moves at the pace of a funeral, even in the dances.", "about": ["playing"], "kinds": ["classical"]},
+      {"text": "Eleven songs about the same breakup, and I'm beginning to understand the breakup.", "about": ["lyrics"], "kinds": ["folk"]},
+      "It took courage to release this record, and it takes some to play it.",
+      "{subject} has one merit, which is that you know right away."
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "[Buy it|Play it], and switch off your phone.", "about": ["advice"]},
+      {"text": "Five stars, and a sixth one for [the third track|the last one].", "about": ["stars"]},
+      "It's coming to the desert island with me.",
+      {"text": "Put it on when the morning is a hard one, and you'll see.", "about": ["mood", "advice"]},
+      "I keep it within reach, like all good things.",
+      "Thank you for the music, I mean it.",
+      {"text": "The next one can't come soon enough for me.", "about": ["career"], "except": ["classical"]},
+      "They don't make many records like this one.",
+      {"text": "If they play anywhere near you, run.", "about": ["live"], "except": ["classical"]},
+      {"text": "Best played loud, with the windows open.", "about": ["loud", "advice"], "kinds": ["rock", "pop", "hiphop"]},
+      {"text": "Warn the neighbors, or invite them.", "about": ["loud"], "kinds": ["metal", "rock", "electronic"]},
+      {"text": "The track stops, and you keep dancing.", "about": ["dance"], "kinds": ["pop", "electronic"]},
+      {"text": "Play it once for the sound, once for the words, and then start over.", "about": ["lyrics"], "kinds": ["hiphop"]},
+      {"text": "Turn down the lights, pour yourself something, and let it work.", "about": ["mood"], "kinds": ["jazz"]},
+      {"text": "You come out of it calmer and slightly taller.", "about": ["mood"], "kinds": ["classical"]},
+      {"text": "A record to share around a big table.", "about": ["family"], "kinds": ["folk"]},
+      "There's before this record and there's after it, and I prefer after.",
+      "Happiness sometimes comes in a square sleeve.",
+      {"text": "It has earned its five stars and a shelf of its own.", "about": ["stars"]},
+      "I take it everywhere, and it weighs nothing."
+    ],
+    "4": [
+      {"text": "This one is going to stay.", "about": ["repeat"]},
+      {"text": "Give it three listens, it deserves them.", "about": ["repeat", "advice"]},
+      {"text": "Four stars, and probably five a year from now.", "about": ["stars", "repeat"]},
+      {"text": "I'll be watching for the next one.", "about": ["career"]},
+      {"text": "A very good traveling companion.", "about": ["car"]},
+      {"text": "Two songs fewer, and it would have been perfect.", "about": ["tracks", "length"]},
+      {"text": "I recommend it without a second thought.", "about": ["advice"]},
+      {"text": "A safe bet if this is your kind of music.", "about": ["advice"]},
+      {"text": "Enough to tide me over until the next show.", "about": ["live"], "kinds": ["rock", "metal", "pop", "hiphop"]},
+      {"text": "A fine way to end the day.", "about": ["mood"], "kinds": ["jazz", "classical", "folk"]},
+      {"text": "Good fuel for a run.", "about": ["work"], "kinds": ["electronic", "hiphop", "pop"]},
+      "A lovely piece of work.",
+      "It has found its place in my house, and a good place too.",
+      "You'd be silly to go without it.",
+      "It isn't perfect, and it's all the more likable for that."
+    ],
+    "3": [
+      {"text": "Take the three best tracks, and let the others sleep.", "about": ["tracks", "advice"]},
+      {"text": "Three stars, one for each good song.", "about": ["stars", "tracks"], "except": ["classical", "jazz", "electronic"]},
+      {"text": "Listen before you buy.", "about": ["advice"]},
+      {"text": "No regrets, and no tune in my head either.", "about": ["melody"]},
+      {"text": "One for the fans, who already own it.", "about": ["advice"]},
+      "It'll find its place on the shelf, somewhere between two others.",
+      {"text": "The next one may well be the good one.", "about": ["career"], "except": ["classical"]},
+      "I've heard worse, and I've heard better.",
+      "An average record, for an average Tuesday.",
+      "I won't give it away, and I won't sing its praises."
+    ],
+    "2": [
+      {"text": "Go back to their early records instead.", "about": ["career", "advice"], "except": ["classical"]},
+      {"text": "Two stars, for the sound engineer and his patience.", "about": ["stars", "production"]},
+      "It's just the right size to steady [a table|a window].",
+      {"text": "I'm donating it to the next yard sale.", "about": ["gift"]},
+      {"text": "It's a pity, because there was an idea in the intro.", "about": ["letdown", "opening"]},
+      {"text": "Wait for the greatest hits, it'll be very short.", "about": ["tracks"], "except": ["classical", "jazz"]},
+      {"text": "There are so many other records in the world.", "about": ["advice"]},
+      "I'll sit this one out.",
+      "Next, please."
+    ],
+    "1": [
+      {"text": "Give it to someone who owes you money.", "about": ["gift", "advice"]},
+      {"text": "One star, because the case opens nicely.", "about": ["stars"]},
+      "You can't go wrong with silence.",
+      {"text": "I deleted it, and then I checked that it was really deleted.", "about": ["quit"]},
+      {"text": "Even for free, it takes up room.", "about": ["price"]},
+      "I'll get over it, but not right away.",
+      "My plants look relieved.",
+      "Fool me once.",
+      "Please return the instruments."
+    ]
+  },
+  "contrasts": [
+    "On the other hand,",
+    "However,",
+    "Unfortunately,",
+    "Sadly,",
+    "That said,"
+  ],
+  "lists": {
+    "pros": [
+      "Pros: {}.",
+      "The good: {}.",
+      "What I liked: {}.",
+      "High notes: {}."
+    ],
+    "cons": [
+      "Cons: {}.",
+      "The bad: {}.",
+      "What didn't work: {}.",
+      "Wrong notes: {}."
+    ]
+  },
+  "contexts": [
+    {"text": "I first played it [on headphones, on the train|in the car, in the rain|while peeling vegetables], and then [on the good speakers in the living room|a second time, doing nothing else].", "about": ["place", "car", "work"]},
+    {"text": "[My brother|A coworker|The man upstairs|My daughter] [lent it to me|sent it to me|sat me down in front of it], saying [\"just listen to track three\"|\"you'll thank me\"|\"this isn't your kind of thing at all\"].", "about": ["place", "hype"]},
+    {"text": "I bought it [after a concert|on a whim|for the cover, I admit it], and it stayed in its wrapper for [a week|a month].", "about": ["place", "cover"]},
+    {"text": "We had it on [while we were moving house|on a rainy Sunday|for a long drive to the sea], and the [hours|day] flew by.", "about": ["place", "car", "work"]},
+    {"text": "For context: I listen to [a bit of everything|mostly old records|the same ten albums I've always listened to], and this genre isn't [my usual territory|the one I know best].", "about": ["place", "surprise"]},
+    {"text": "I waited until I'd heard it [five|six|ten] times before writing this, because [the first time didn't tell me everything|I kept changing my mind].", "about": ["place", "repeat"]},
+    {"text": "It was a [birthday|Christmas|retirement] present, picked by somebody who [knows my taste|doesn't know my taste at all].", "about": ["place", "gift"]},
+    {"text": "I play it [at work|in my workshop|while I do my accounts], so [several times a week|often, and for hours].", "about": ["place", "work", "repeat"]},
+    {"text": "I'd lost my copy [in a move|by lending it to a cousin], and I've just bought it again.", "about": ["place", "memory"]},
+    {"text": "My old stereo has just died, and this record had the honor of [christening the new one|testing the speakers].", "about": ["place", "production"]}
+  ],
+  "premises": [
+    {"text": "There are [nine|ten|eleven|twelve] tracks, and they go [from the calmest to the wildest|from dawn to midnight|from one tiny idea to something much bigger].", "about": ["length"]},
+    "It's a record for [the end of summer|the change of seasons|the day after a party], and every track [adds a color|circles around the same question].",
+    {"text": "It was recorded in [nine days|a single week|two winters], in [an old dairy|a closed-down school|a house by a lake], and [you can almost hear the walls|the place matters as much as the players].", "except": ["electronic"]},
+    {"text": "The band [picks up where it left off|has a new singer|has gone from five to three], and tells the story of [a tour that goes wrong|a small town that everyone wants to leave|one whole night, hour by hour].", "kinds": ["rock"]},
+    {"text": "It's a concept album about [a cursed forge|a winter that won't end|a king without a kingdom], with [two drum kits|a children's choir|a church bell] for scenery.", "kinds": ["metal"]},
+    {"text": "It's about [a summer romance|a breakup by text message|a night that refuses to end], over [shiny keyboards|round bass lines|finger snaps].", "kinds": ["pop"]},
+    {"text": "He talks about [his years as a delivery driver|the block he grew up on|a year without sleep], over [loops of old soul records|a broken piano|next to nothing].", "kinds": ["hiphop"]},
+    {"text": "The whole thing unrolls in one go, [with no gaps between the tracks|like a drive at night], and it's built from [train station noises|old synths brought back to life|a single held note].", "kinds": ["electronic"]},
+    {"text": "A [trio|quartet|quintet] plays [some half-forgotten standards|tunes from old movies|its own material], recorded [in one evening|in front of thirty people|without a single edit].", "kinds": ["jazz"]},
+    {"text": "The program brings together [rarely heard pieces|early works|three big works and two miniatures], played on [an old piano|period instruments|a village organ].", "kinds": ["classical"]},
+    {"text": "These are songs [for sailors|about family|written in a kitchen], with [a banjo|a fiddle|an accordion], and [stories about rivers|people who leave and people who stay].", "kinds": ["folk"]}
+  ],
+  "upturns": [
+    "That said,",
+    "Still,",
+    "On the other hand,",
+    "To be fair,"
+  ],
+  "aspects": {
+    "voice": {
+      "positive": [
+        {"text": "The voice is [warm|a little rough|clear as water], and it could read me the phone book.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "When it whispers you lean in, and when it rises you sit up straight.", "except": ["metal", "classical", "electronic", "jazz"]},
+        {"text": "You can hear every breath, and you end up breathing along.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "It isn't a perfect voice, it's something much better, a voice you recognize in two seconds.", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "negative": [
+        {"text": "The voice has been corrected so much that it might have been ironed.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "The singing floats [slightly beside|one step above] the note, with great confidence.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "Every word is pushed out as if the singer were ordering in a noisy restaurant.", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "reservation": [
+        {"text": "The voice takes a little getting used to, and two songs were enough for me.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "The singing sometimes drowns behind the instruments, which is a shame, because it has things to say.", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "concession": [
+        {"text": "The voice is beautiful, and it deserves other songs.", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "pros": [
+        {"text": "a voice that gives you goosebumps", "except": ["classical", "electronic", "jazz"]},
+        {"text": "singing full of character", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "cons": [
+        {"text": "an overprocessed voice", "except": ["classical", "electronic", "jazz"]},
+        {"text": "monotonous singing", "except": ["classical", "electronic", "jazz"]}
+      ]
+    },
+    "lyrics": {
+      "positive": [
+        {"text": "The words say simple things that I had never heard put quite like that.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "There's a line [in the second song|just before the end] that I've copied out and stuck on the fridge.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "You can read the words without the music, and they stand up all by themselves.", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "negative": [
+        {"text": "The words rhyme, and that's their only ambition.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "The word \"forever\" comes up [forty|sixty] times, and I had time to count.", "except": ["classical", "electronic", "jazz"]},
+        {"text": "I read the lyrics so that I'd understand, and I shouldn't have.", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "reservation": [
+        {"text": "Some of the words are a bit naive, but sung like that, you believe them.", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "concession": [
+        {"text": "One song is very well written, the one about [the train station|the father|the rain].", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "pros": [
+        {"text": "beautifully written lyrics", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "cons": [
+        {"text": "hollow lyrics", "except": ["classical", "electronic", "jazz"]}
+      ]
+    },
+    "melody": {
+      "positive": [
+        "The tunes move in without knocking, and I've been whistling [the fourth one|the last one] since Tuesday.",
+        "You think you know what's coming, and the tune turns a corner you hadn't noticed.",
+        "It takes four notes, and you know you'll be keeping them for a long time.",
+        "My son is humming it, my coworker is humming it, and I'm guilty in both cases."
+      ],
+      "negative": [
+        "None of the tunes stay with you, not even for as long as it takes to remove your headphones.",
+        "The tune from the first track comes back in the fifth, wearing a fake mustache.",
+        "I looked for a tune to hum, and ended up humming something else."
+      ],
+      "reservation": [
+        "The tunes don't jump out at you, they turn up later, in the shower."
+      ],
+      "concession": [
+        "One tune, just one, is really pretty, and it's kind enough to come back."
+      ],
+      "pros": [
+        "tunes that stay in your head"
+      ],
+      "cons": [
+        "tunes you forget at once"
+      ]
+    },
+    "tracks": {
+      "positive": [
+        "There isn't a track to skip, and my finger is used to skipping.",
+        "The running order is perfect, as if it were telling you something.",
+        "My favorite track changes every [two|three] days, and I still haven't run out.",
+        "Even the little pieces between two big tracks have something to say."
+      ],
+      "negative": [
+        "Three of the tracks are good, and the others are standing in line behind them.",
+        "All the tracks sound alike, and I thought that the player was stuck on one.",
+        "The best track comes first, and then you wait for it to come back."
+      ],
+      "reservation": [
+        "One or two tracks are only there to make up the numbers, and you forgive them.",
+        "The middle of the album sags a little, and the last third makes up for it."
+      ],
+      "concession": [
+        "The [third|fifth|last] track is magnificent, and I wonder what it's doing here."
+      ],
+      "pros": [
+        "not one weak track",
+        "a real sense of direction"
+      ],
+      "cons": ["a lot of filler", "interchangeable tracks"]
+    },
+    "production": {
+      "positive": [
+        "The sound is wide and clear, and you could point to where each instrument is standing.",
+        "The recording is so lifelike that I turned to look at the door.",
+        "Nothing is too loud, nothing is too clean, and I'd like to shake hands with whoever was at the controls.",
+        "I can hear things that my old copy had been keeping to itself, and it's like cleaning your glasses."
+      ],
+      "negative": [
+        "Everything is pushed to the maximum, and my ears are asking for a chair.",
+        "The sound is as flat as a pancake, without the syrup.",
+        "You hear more echo than music, as if they'd recorded it in a public swimming pool."
+      ],
+      "reservation": [
+        "The sound is a bit raw, but you get used to it, and then you get to like it.",
+        "The bass takes up a lot of room, and one small adjustment sorts it out."
+      ],
+      "concession": [
+        "At least it's well recorded, so you don't miss anything that's wrong with it."
+      ],
+      "pros": ["magnificent sound"],
+      "cons": [
+        "muffled sound",
+        "production that's far too smooth"
+      ]
+    },
+    "repeat": {
+      "positive": [
+        "I find something new every time, [a little bell|a distant choir|a breath], and I must be on my twentieth listen.",
+        "I was going to play it once, and the afternoon disappeared.",
+        "The record ends, the silence bothers me, and I start it again."
+      ],
+      "negative": [
+        "I've tried several times to love it, and it goes a little worse every time.",
+        "One listen was enough, and the second was good manners.",
+        "It wears out quickly, like a joke you've already understood."
+      ],
+      "reservation": [
+        "You need to hear it a few times, because the first one doesn't do it justice."
+      ],
+      "concession": [
+        "I may play one of the tracks again, on a day when I've lost all the others."
+      ],
+      "pros": [
+        "a record that grows on you"
+      ],
+      "cons": [
+        "no wish to hear it again"
+      ]
+    },
+    "emotion": {
+      "positive": [
+        "I cried at a red light, and the car behind me had to honk.",
+        "The hair on my arms stands up at the same [spot|second] every time, and I wait for it like an appointment.",
+        "I played it for my mother, she didn't say a word, and she kept the record.",
+        "This is music that knows things about you, and keeps them to itself."
+      ],
+      "negative": [
+        "You can hear the sadness being measured out with a ruler, and my handkerchief stayed in my pocket.",
+        "I felt nothing at all, apart from a craving for toast.",
+        "It's all very pretty and nothing tugs at the heart, although mine was available."
+      ],
+      "reservation": [
+        "It's very beautiful and a little sad, so stay away from it on Sunday evenings."
+      ],
+      "concession": [
+        "The next-to-last track almost got a tear out of me, and it was a close call."
+      ],
+      "pros": ["real feeling"],
+      "cons": ["feelings made to order"]
+    },
+    "car": {
+      "positive": [
+        {"text": "It turned [a traffic jam|two hours of highway|my commute] into a good time, and no other record had managed that.", "about": ["work"]},
+        {"text": "I drove around the block once more to finish a song.", "about": ["work"]}
+      ],
+      "negative": [
+        {"text": "In the car, even the GPS seemed eager to talk over it.", "about": ["work"]}
+      ],
+      "reservation": [
+        {"text": "A little too calm for driving at night, and very good in the morning.", "except": ["metal", "rock"], "about": ["work"]}
+      ],
+      "concession": [
+        {"text": "It does a good job of covering the windshield wipers.", "about": ["work"]}
+      ],
+      "pros": [
+        {"text": "perfect for long drives", "about": ["work"]}
+      ],
+      "cons": [
+        {"text": "dangerous behind the wheel, because you nod off", "except": ["metal"], "about": ["work"]}
+      ]
+    },
+    "work": {
+      "positive": [
+        {"text": "It kept me company through [a house move|piles of grading|the whole living room paint job], and I owe it one.", "about": ["car"]},
+        {"text": "With this in my ears I tidied the garage, and the garage had been waiting for six years.", "about": ["car"]}
+      ],
+      "negative": [
+        {"text": "I put it on to help me work, and I found it easier to work without.", "about": ["car"]}
+      ],
+      "reservation": [
+        {"text": "It's too good to use as background music, and I didn't get a line written.", "about": ["car"]}
+      ],
+      "concession": [
+        {"text": "It has the merit of not bothering anyone during the dishes.", "except": ["metal", "rock"], "about": ["car"]}
+      ],
+      "pros": [
+        {"text": "excellent company while you work", "about": ["car"]}
+      ],
+      "cons": [
+        {"text": "nothing more than background noise", "about": ["car"]}
+      ]
+    },
+    "family": {
+      "positive": [
+        "My [six|eight]-year-old and my father both ask for it, and they agree on nothing else.",
+        "We play it at breakfast, and the whole house gets up in a better mood.",
+        "My husband claims that he doesn't like it, and I've heard him whistling it in the garage."
+      ],
+      "negative": [
+        "Everyone in my family has bought me headphones, separately, in the same week.",
+        "My cat, who likes everything, moved to another room."
+      ],
+      "reservation": [
+        "I like it more than the other people in this house do, so we've drawn up a schedule."
+      ],
+      "concession": [
+        {"text": "The baby fell asleep, you have to give it that.", "except": ["metal"]}
+      ],
+      "pros": [
+        "a whole house under its spell"
+      ],
+      "cons": ["a house that empties"]
+    },
+    "memory": {
+      "positive": [
+        "It takes me straight back to [my first car|the summer I was sixteen|my big sister's bedroom], smells and all.",
+        "I thought that I'd been idealizing it, and no, it really was that good.",
+        {"text": "Four of us used to play it in a small red car, and the other three were back by the first chorus.", "except": ["classical", "electronic", "jazz"]}
+      ],
+      "negative": [
+        "In my memory it was wonderful, and I should have left it in my memory."
+      ],
+      "reservation": [
+        "It has aged a little in places, and so have I, so we get along."
+      ],
+      "concession": [
+        "It reminded me of some good times, which happened to a different record."
+      ],
+      "pros": ["a trip back to my teens"],
+      "cons": [
+        "an album that hasn't aged well"
+      ]
+    },
+    "career": {
+      "positive": [
+        {"text": "The band could have made the same record again, they took a chance instead, and they were right.", "except": ["hiphop", "pop", "folk", "classical"]},
+        {"text": "For a first album, it's astonishingly sure of itself.", "except": ["classical"]},
+        {"text": "It's by far the best thing they've done, and I've been there since the early days.", "except": ["classical"]}
+      ],
+      "negative": [
+        {"text": "They changed direction, and I missed the turn.", "except": ["classical"]},
+        {"text": "It sounds like an album of leftovers, made from the leftovers of the album before.", "except": ["classical"]}
+      ],
+      "reservation": [
+        {"text": "It isn't quite as strong as the last one, but the last one had put the bar on the ceiling.", "except": ["classical"]}
+      ],
+      "concession": [
+        {"text": "We know what they can do, and that's what makes you forgiving.", "except": ["classical"]}
+      ],
+      "pros": [
+        {"text": "a real fresh start", "except": ["classical"]}
+      ],
+      "cons": [
+        {"text": "a band on autopilot", "except": ["classical"]}
+      ]
+    },
+    "live": {
+      "positive": [
+        {"text": "I've seen them on stage since, and the record holds its own, which is rare.", "except": ["classical"]},
+        {"text": "You can tell that they're playing together, in one room, looking at each other.", "except": ["electronic"]},
+        {"text": "It's alive, you can hear a chair creak, and I wouldn't remove that creak for the world.", "except": ["electronic"]}
+      ],
+      "negative": [
+        {"text": "The applause between the songs is the most convincing part.", "except": ["electronic", "classical"]}
+      ],
+      "reservation": [
+        "I imagine that it takes on another life on stage, because here it's still a little shy."
+      ],
+      "concession": [
+        "In concert, I'm told, it's very good."
+      ],
+      "pros": ["the energy of a concert"],
+      "cons": ["a lifeless recording"]
+    },
+    "cover": {
+      "positive": [
+        "The cover is so handsome that it's framed in my hallway now, and the record plays right next to it.",
+        "The booklet is done with care, with [the lyrics|photographs|little notes on each track], and I've read it twice.",
+        "I chose this record by its cover, the way I choose wine, and for once I chose well."
+      ],
+      "negative": [
+        "The print in the booklet is so small that I had to borrow a twelve-year-old from next door."
+      ],
+      "reservation": [
+        "The cover does it no favors, so don't let that stop you."
+      ],
+      "concession": [
+        "The cover is superb, and I've kept the cover."
+      ],
+      "pros": ["a magnificent cover"],
+      "cons": ["a sloppy booklet"]
+    },
+    "format": {
+      "positive": [
+        "The vinyl arrived in perfect shape, well packed, and the first crackle made me smile.",
+        "I downloaded it in two minutes, it filed itself in the right place, and I was listening before my tea was ready."
+      ],
+      "negative": [
+        {"text": "The case arrived in three pieces, which is two more than the number of good songs.", "except": ["classical", "electronic", "jazz"]},
+        "The files have names like \"Track 04\", and number seven is missing.",
+        "The disc skips on the fourth track, which is where I was starting to have fun."
+      ],
+      "reservation": [
+        "The case had a small crack and the disc is fine, so I won't make a fuss."
+      ],
+      "concession": [
+        "It arrived in two days, so I didn't have to wait long to be disappointed."
+      ],
+      "pros": ["fast, careful delivery"],
+      "cons": [
+        "a disc that arrived scratched"
+      ]
+    },
+    "price": {
+      "positive": [
+        "For the price of a sandwich I have years of music, and the sandwich wasn't even good.",
+        "I compared it with the cost of a concert ticket, and I think I'm being very sensible.",
+        "It costs half as much as a trip to the movies, and I've been about thirty times now."
+      ],
+      "negative": [
+        "The price of a full album for one good track makes that an expensive track.",
+        {"text": "The \"deluxe\" edition adds two demos and ten dollars.", "except": ["classical"]}
+      ],
+      "reservation": [
+        "A bit expensive for [thirty|thirty-five] minutes, so wait for a sale."
+      ],
+      "concession": [
+        "I got it on sale, and I believe I see why."
+      ],
+      "pros": ["a tiny price"],
+      "cons": ["a silly price"]
+    },
+    "length": {
+      "positive": [
+        "[Thirty-eight|Forty-two] minutes, not one too many, and you want to go again.",
+        "It lasts exactly as long as [my commute|a hot bath|a pie in the oven], and I've arranged my life around that."
+      ],
+      "negative": [
+        "It runs for over seventy minutes, and I saw each of them go by.",
+        "It's barely half an hour long, including an intro and the sound of a door."
+      ],
+      "reservation": [
+        "It's a little long, so I take it in two sittings, like a good novel."
+      ],
+      "concession": [
+        "It's short, and I salute that decision."
+      ],
+      "pros": ["just the right length"],
+      "cons": ["an endless album"]
+    },
+    "surprise": {
+      "positive": [
+        "This isn't my kind of music at all, so I've had to change my kind of music.",
+        "I played it by mistake, and it's my best mistake of the year.",
+        "It was a present, I said a polite thank you, and I've been saying a real one ever since."
+      ],
+      "negative": [
+        {"text": "The ads promised a revolution, and I heard the demo button on a keyboard.", "except": ["classical", "jazz"]}
+      ],
+      "reservation": [
+        "It threw me at first, because I was expecting it somewhere else, and in the end we found each other."
+      ],
+      "concession": [
+        "I was afraid that it would be worse, and I was only half wrong."
+      ],
+      "pros": ["a real discovery"],
+      "cons": ["high hopes, dashed"]
+    },
+    "comparison": {
+      "positive": [
+        "You hear its influences, you wave to them, and then you forget them, because it has a voice of its own.",
+        "I filed it next to my five favorite records, and the five of them made room.",
+        "You'll find ten that resemble it from a distance, and none that do up close."
+      ],
+      "negative": [
+        "You'd swear it was another album, an older and better one, played by the cousins.",
+        "It imitates everybody very carefully, and nobody very well."
+      ],
+      "reservation": [
+        "It reminds you of its heroes a little too often, but they're good heroes to have."
+      ],
+      "concession": [
+        "It still beats what the radio plays in my office."
+      ],
+      "pros": ["a style all its own"],
+      "cons": ["a flat copy"]
+    },
+    "mood": {
+      "positive": [
+        "It sets a mood in ten seconds, and you want to turn the lights down.",
+        "It changes the air in the room, and I can't explain it any better than that.",
+        "It's the same room, with the same furniture, and yet you're not quite at home anymore."
+      ],
+      "negative": [
+        "The atmosphere is that of a waiting room, down to the old magazines."
+      ],
+      "reservation": [
+        "The mood is a bit dark, so I keep it for rainy days."
+      ],
+      "concession": [
+        "For two or three minutes there's a real atmosphere, and then somebody switches on the strip light."
+      ],
+      "pros": [
+        "a mood you won't find elsewhere"
+      ],
+      "cons": [
+        "the charm of a waiting room"
+      ]
+    },
+    "loud": {
+      "kinds": ["rock", "metal"],
+      "positive": [
+        "The riff in [the second song|the opener] should be banned in residential areas.",
+        "The drums hit as if they had something to prove, and they prove it.",
+        "They play fast, they play loud, and you can still hear everything that's going on."
+      ],
+      "negative": [
+        "It's loud from start to finish, and when everything is loud, nothing is.",
+        "The wall of guitars is very solid, and I spent forty minutes looking for the door."
+      ],
+      "reservation": [
+        "A little more silence between the blows would make them hurt even more."
+      ],
+      "concession": [
+        "The drumming is excellent, and does its best to wake up the others."
+      ],
+      "pros": ["crazy energy"],
+      "cons": ["a shapeless din"]
+    },
+    "solo": {
+      "kinds": ["rock", "metal", "jazz"],
+      "positive": [
+        "The solo [in the fourth track|just before the end] tells an entire story, with a punch line."
+      ],
+      "negative": [
+        "A solo can be long or it can be pointless, and this one couldn't choose."
+      ],
+      "reservation": [
+        "Two or three of the solos stretch out a bit, just long enough to go and get a drink."
+      ],
+      "concession": [
+        "The bass player is terrific, and nobody seems to have told him."
+      ],
+      "pros": ["inspired solos"],
+      "cons": ["endless solos"]
+    },
+    "dance": {
+      "kinds": ["pop", "electronic", "hiphop"],
+      "positive": [
+        "I danced [while waiting for the pasta|in front of the washing machine|in the elevator], and I wasn't my usual self, I was cheerful.",
+        "The rhythm gets you in the shoulders first, then the knees, then the reputation."
+      ],
+      "negative": [
+        "You keep waiting for takeoff, and the plane just sits there with everybody on board."
+      ],
+      "reservation": [
+        "It's mostly slow songs, so dancers will need to look elsewhere."
+      ],
+      "concession": [
+        "The rhythm is good, and all it needs is a song on top."
+      ],
+      "pros": ["an irresistible beat"],
+      "cons": ["a mechanical beat"]
+    },
+    "chorus": {
+      "kinds": ["pop", "rock", "folk"],
+      "positive": [
+        "The choruses turn up exactly when you need them, and the whole car joins in."
+      ],
+      "negative": [
+        "The chorus comes around eight times per song, like a salesman with his foot in the door."
+      ],
+      "reservation": [
+        "Some of the choruses are a bit easy, and I sing them anyway."
+      ],
+      "concession": [
+        "One chorus in ten is excellent, and you just have to make it that far."
+      ],
+      "pros": [
+        "choruses made for singing in the shower"
+      ],
+      "cons": ["worn-out choruses"]
+    },
+    "flow": {
+      "kinds": ["hiphop"],
+      "positive": [
+        "The delivery changes with every verse, relaxed and then rushed, and not one word lands in the wrong place.",
+        "He fits a joke, a confession and three rhymes into one sentence, without taking a breath."
+      ],
+      "negative": [
+        "He's running after the beat, and the beat isn't waiting."
+      ],
+      "reservation": [
+        "There are a lot of guests, and I'd have liked to hear a bit more of the host."
+      ],
+      "concession": [
+        "One of the guests is excellent, and leaves after sixteen bars."
+      ],
+      "pros": ["flawless flow"],
+      "cons": ["a one-speed flow"]
+    },
+    "beats": {
+      "kinds": ["hiphop", "electronic"],
+      "positive": [
+        "The bass is round and deep, and the glasses in my cupboard shake in time.",
+        "There are little sounds hidden everywhere, [a drop of water|a lighter|a door], and headphones turn it into a game."
+      ],
+      "negative": [
+        "It's the same snare sound on the entire album, and I believe it came with the software."
+      ],
+      "reservation": [
+        "On headphones it's superb, and on small speakers you lose half of it."
+      ],
+      "concession": [
+        "One track has a beautiful bass line, and nothing to keep it company."
+      ],
+      "pros": ["superb bass"],
+      "cons": ["factory-setting sounds"]
+    },
+    "journey": {
+      "kinds": ["electronic"],
+      "positive": [
+        "The tracks change so gradually that you can't tell when you crossed the border."
+      ],
+      "negative": [
+        "We get nine minutes, two chords, and a buildup that must have missed its train."
+      ],
+      "reservation": [
+        "The intros are long, and you have to be willing to settle in."
+      ],
+      "concession": [
+        "The last track is very beautiful, for those who get that far."
+      ],
+      "pros": ["a real journey"],
+      "cons": [
+        "long stretches of nothing"
+      ]
+    },
+    "playing": {
+      "kinds": ["jazz", "classical"],
+      "positive": [
+        "The touch is incredibly delicate, and you can hear the weight of each finger.",
+        "The musicians answer each other like old friends, and even finish each other's sentences.",
+        "The tempo breathes, with nothing rushed and nothing dragging.",
+        "There are years of work behind every phrase, and still it all sounds as if they'd made it up on the spot."
+      ],
+      "negative": [
+        "It's played without a mistake, and without a reason to listen.",
+        "The musicians sound as if they'd been handed the music on the stairs.",
+        "Every nuance is announced, underlined and then repeated, like at the airport."
+      ],
+      "reservation": [
+        "The tempo is a little cautious for my taste, but it's all very clear.",
+        "You sometimes hear somebody humming behind the notes, and you grow fond of them."
+      ],
+      "concession": [
+        "The [clarinet|cello|bass] is remarkable, and deserves better neighbors."
+      ],
+      "pros": ["magnificent playing"],
+      "cons": ["schoolroom playing"]
+    },
+    "programme": {
+      "kinds": ["classical"],
+      "positive": [
+        "The program mixes the famous and the forgotten, and it's the forgotten that I keep playing.",
+        "The pieces follow each other so naturally that they might have been written to hold hands."
+      ],
+      "negative": [
+        "The works are chopped into excerpts, always just before the best part.",
+        "They're the works that everybody records, in the order in which everybody records them."
+      ],
+      "reservation": [
+        "The booklet says very little about the works, and a good dictionary fills the gap nicely."
+      ],
+      "concession": [
+        "The choice of works is excellent, and I'll look for them in another recording."
+      ],
+      "pros": ["a beautiful program"],
+      "cons": [
+        "works chopped into pieces"
+      ]
+    },
+    "swing": {
+      "kinds": ["jazz"],
+      "positive": [
+        "It swings without trying, and my foot had started before I did."
+      ],
+      "negative": [
+        "Everybody improvises, and nobody seems to have been told the tune."
+      ],
+      "reservation": [
+        "One or two tracks call for trained ears, and the others take you by the hand."
+      ],
+      "concession": [
+        "The opening theme is lovely, and they leave it far too soon."
+      ],
+      "pros": ["effortless swing"],
+      "cons": [
+        "improvisation without end"
+      ]
+    },
+    "strings": {
+      "kinds": ["folk"],
+      "positive": [
+        "You hear the fingers slide on the strings, and you'd swear that a fire was crackling.",
+        "The [fiddle|accordion|banjo] comes in on the second verse, and the song takes off its coat."
+      ],
+      "negative": [
+        "It's the same guitar, the same chord, and the same rain on the same roof."
+      ],
+      "reservation": [
+        "It's very bare, and you have to like the silence around the notes."
+      ],
+      "concession": [
+        "The string arrangements are very pretty, and they don't get to say much."
+      ],
+      "pros": ["delicate arrangements"],
+      "cons": [
+        "arrangements that are far too thin"
+      ]
+    },
+    "instruments": {
+      "positive": [
+        "Every instrument gets its moment, and none of them step on the others' toes.",
+        "There's a [clarinet|cello|small organ] at the very back of one track, and since I noticed it, I can't hear anything else.",
+        {"text": "You can sense the wood, the strings and the skins, and you almost want to reach out and touch the music.", "except": ["electronic"]}
+      ],
+      "negative": [
+        "The instruments all talk at once, like children telling you about their day.",
+        "They invited an entire orchestra and gave it one note to hold."
+      ],
+      "reservation": [
+        "The arrangements are a bit busy at times, and the room gets crowded."
+      ],
+      "concession": [
+        "The players are very good, and they have my sympathy."
+      ],
+      "pros": ["superb arrangements"],
+      "cons": [
+        "overcrowded arrangements"
+      ]
+    },
+    "opening": {
+      "positive": [
+        "The first track grabs your sleeve after three seconds, and you don't get your arm back.",
+        "The intro is so beautiful that it took me a while to discover the rest."
+      ],
+      "negative": [
+        "The album takes [twenty|twenty-five] minutes to get going, like my first car in January."
+      ],
+      "reservation": [
+        "The first track isn't the strongest, so start with the second."
+      ],
+      "concession": [
+        "The intro works very well, and you're already missing it by the next track."
+      ],
+      "pros": ["a superb opening"],
+      "cons": ["a sluggish start"]
+    },
+    "finale": {
+      "positive": [
+        {"text": "The last track fades out so gently that I held my breath so as not to disturb it.", "except": ["metal"]},
+        "The whole record leads up to its last four minutes, and they're worth the trip."
+      ],
+      "negative": [
+        "The last track stops dead, as if somebody had tripped over the plug."
+      ],
+      "reservation": [
+        "The end is a little sudden, and I'd have liked one more minute to say goodbye."
+      ],
+      "concession": [
+        "The last track is very beautiful, and it's a pity that you have to go through the others to get there."
+      ],
+      "pros": ["a sumptuous finale"],
+      "cons": [
+        "an ending done in a hurry"
+      ]
+    }
+  }
+}

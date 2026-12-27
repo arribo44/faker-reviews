@@ -6,7 +6,7 @@
 **A custom [Faker](https://faker.readthedocs.io/) provider that writes believable reviews, for mockups and demos where *Lorem ipsum* looks empty.**
 Every review is *coherent*: its rating, title and text agree, a sentence about boss fights never lands in a puzzle game, and a review does not praise and criticize the same thing.
 
-> **Status**: early development, not on PyPI yet. Games, movies, TV series, books, restaurants, wines, whiskies and hotels, in English (`en_US`) and French (`fr_FR`).
+> **Status**: early development, not on PyPI yet. Games, movies, TV series, music albums, books, restaurants, wines, whiskies and hotels, in English (`en_US`) and French (`fr_FR`).
 
 ---
 
@@ -49,7 +49,7 @@ fake.review()
 
 | Key | Type | Description |
 |-----|------|-------------|
-| `topic` | `str` | What is reviewed: `"game"`, `"movie"`, `"series"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` |
+| `topic` | `str` | What is reviewed: `"game"`, `"movie"`, `"series"`, `"music"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` |
 | `subject` | `str` | Name of the reviewed work, invented unless you give one |
 | `rating` | `int` | 1 to 5; mostly 4 and 5, like on a real site |
 | `title` | `str` | Title of the review |
@@ -61,11 +61,11 @@ fake.review()
 
 ### Options
 
-`review()`, `game_review()`, `movie_review()`, `series_review()`, `book_review()`, `restaurant_review()`, `wine_review()`, `whisky_review()`, `hotel_review()` and `reviews()` accept the same options:
+`review()`, `game_review()`, `movie_review()`, `series_review()`, `music_review()`, `book_review()`, `restaurant_review()`, `wine_review()`, `whisky_review()`, `hotel_review()` and `reviews()` accept the same options:
 
 | Option | Meaning |
 |--------|---------|
-| `topic` | `"game"`, `"movie"`, `"series"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` (only for `review()` and `reviews()`); any of them by default |
+| `topic` | `"game"`, `"movie"`, `"series"`, `"music"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` (only for `review()` and `reviews()`); any of them by default |
 | `rating` | 1 to 5; 3 always gives a mixed review, with good and bad points |
 | `length` | `"short"` (one sentence, or nearly), `"medium"` (one paragraph), `"long"` (two paragraphs) or `"detailed"` (100 to 200 words, only when asked for) |
 | `subject` | your own name instead of an invented one |
@@ -82,6 +82,7 @@ fake.movie_review(genre="comedy")
 | `game` | `rpg`, `action`, `puzzle`, `management`, `platformer`, `horror` |
 | `movie` | `thriller`, `comedy`, `drama`, `scifi`, `horror`, `animation`, `action`, `romance`, `historical`, `documentary` |
 | `series` | `crime`, `sitcom`, `drama`, `fantasy`, `scifi`, `historical`, `reality`, `animation` |
+| `music` | `rock`, `metal`, `pop`, `hiphop`, `electronic`, `jazz`, `classical`, `folk` |
 | `book` | `crime`, `romance`, `fantasy`, `scifi`, `historical`, `literary`, `children`, `cookbook`, `selfhelp`, `biography` |
 | `restaurant` | `italian`, `indian`, `japanese`, `french`, `bistro`, `burger`, `cafe`, `bar` |
 | `wine` | `red`, `white`, `rose`, `sparkling`, `sweet` |
@@ -122,7 +123,7 @@ write_file("reviews.csv", fake.iter_reviews(500_000), "csv")  # or "json", "json
 ### Listing the possible values
 
 ```python
-fake.all_topics()  # ['book', 'game', 'hotel', 'movie', 'restaurant', 'series', 'whisky', 'wine']
+fake.all_topics()  # ['book', 'game', 'hotel', 'movie', 'music', 'restaurant', 'series', 'whisky', 'wine']
 fake.all_genres("game")  # ['action', 'horror', 'management', 'platformer', 'puzzle', 'rpg']
 fake.all_lengths("game")  # ['short', 'medium', 'long']
 fake.all_subjects(genre="horror")  # every name that can be invented for a genre
@@ -171,7 +172,7 @@ python playground/app.py    # http://127.0.0.1:8001
 
 ## ⚠️ Fair Use
 
-These reviews are test data. Do not publish them as real customer opinions: fake reviews are illegal in many countries. The invented game names were not checked against existing games, nor the restaurants, wines, whiskies and hotels against existing ones.
+These reviews are test data. Do not publish them as real customer opinions: fake reviews are illegal in many countries. The invented game names were not checked against existing games, nor the albums, restaurants, wines, whiskies and hotels against existing ones.
 
 ---
 

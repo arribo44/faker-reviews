@@ -26,7 +26,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--version", action="version", version=f"faker-reviews {__version__}")
     parser.add_argument("-n", type=int, default=3, help="number of reviews (default: 3)")
     parser.add_argument(
-        "--topic", help="game, movie, series, book, restaurant, wine, whisky or hotel (see --list; default: any)"
+        "--topic", help="game, movie, series, music, book, restaurant, wine, whisky or hotel (see --list; default: any)"
     )
     parser.add_argument("--rating", type=int, choices=RATINGS)
     parser.add_argument("--length", choices=LENGTHS)
