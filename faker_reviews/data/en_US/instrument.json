@@ -1,0 +1,1187 @@
+{
+  "subjects": {
+    "guitar": {
+      "names": ["Fallbrook Folk 200", "Corwell Junior 3/4", "Osterhal Bass 4", "Tamberlin Classical C5", "Morvane Red Electric", "Quillard Twelve-String", "Fallbrook Traveler", "Larkmoor Semi-Hollow", "Brisdale Parlor", "Corwell Nylon 1", "Osterhal Matte Black", "Morvane Starter Pack"],
+      "heads": ["Fallbrook", "Corwell", "Osterhal", "Tamberlin", "Morvane", "Quillard", "Larkmoor", "Brisdale"],
+      "complements": ["Folk 40", "Acoustic-Electric", "Classical 4/4", "Dreadnought D3", "Electric S1", "Bass B4", "Left-Handed", "Solid Spruce"]
+    },
+    "ukulele": {
+      "names": [
+        "Tilowan Soprano",
+        "Marlune Concert Mahogany",
+        "Little Lagoon",
+        "Tilowan Pineapple",
+        "Oveanna Tenor",
+        "Marlune Sky Blue",
+        "Coco Four",
+        "Breezine Koa",
+        "Oveanna Beach Pack",
+        "Lagoon Mini",
+        "Tilowan Electric",
+        "Driftling Baritone"
+      ],
+      "heads": ["Tilowan", "Marlune", "Oveanna", "Breezine", "Driftling", "Palmarine", "Miraboo", "Sandlark"],
+      "complements": ["Soprano 21", "Concert 23", "Tenor 26", "Baritone", "Mahogany", "Bamboo", "Travel", "Complete Pack"]
+    },
+    "keyboard": {
+      "names": ["Orlane Piano 88", "Claverton 61", "Orlane Stage 73", "Nocturia Synth 4", "Claverton Junior", "Sirelle Controller 88", "Pianelle P1", "Nocturia Mono", "Sirelle Compact 61", "Pianelle Parlor", "Vibrane Organ", "Orlane Foldaway"],
+      "heads": ["Orlane", "Claverton", "Nocturia", "Sirelle", "Pianelle", "Vibrane", "Tocklin", "Harmonel"],
+      "complements": ["88-Key", "61-Key", "Compact 49", "Weighted", "Synth X2", "Studio 76", "Arranger", "Stage Pro"]
+    },
+    "drums": {
+      "names": ["Tambrook Studio 5", "Boomling Junior", "Bossard Carousel", "Tambrook Electronic", "Black Racket", "Bossard Studio 14", "Rattleby Compact", "Racket Fusion", "Orsone Stage", "Calabow Midnight Blue", "Rattleby Hush", "Kalouma Red"],
+      "heads": ["Tambrook", "Racket", "Bossard", "Rattleby", "Orsone", "Calabow", "Kalouma", "Coopersmith"],
+      "complements": ["Five-Piece", "Electronic E1", "Junior", "Fusion 20", "Compact", "Starter Kit", "Jazz 18", "Rock 22"]
+    },
+    "wind": {
+      "names": ["Brasswick Trumpet 2", "Aubrey Flute", "Sorbelin Clarinet", "Brasswick Alto", "Merlayne Sax", "Tillet Oboe", "Tillet Soprano", "Sorbelin Student", "Garland Trombone", "Merlayne Tenor", "Pistachio Clarinet", "Vaubrun Cornet"],
+      "heads": ["Brasswick", "Aubrey", "Sorbelin", "Merlayne", "Tillet", "Garland", "Vaubrun", "Windermoor"],
+      "complements": ["Alto Sax", "B-Flat Trumpet", "Clarinet", "Concert Flute", "Tenor Sax", "Student", "Brass", "Concert 3"]
+    },
+    "violin": {
+      "names": ["Vaslin 4/4", "Marel Violin", "Brancourt Student", "Tintori Viola 15", "Ysmeral Red", "Vaslin Youth 1/2", "Orlanova Amber Varnish", "Brancourt Electric", "Merlander Workshop", "Tintori 3/4", "Ysmeral Silent", "Orlanova Case Set"],
+      "heads": ["Vaslin", "Brancourt", "Tintori", "Ysmeral", "Orlanova", "Merlander", "Archenal", "Hawcombe"],
+      "complements": ["Violin 4/4", "Violin 1/2", "Viola 16", "Violin 3/4", "Student", "Solid Maple", "Conservatory", "Complete Outfit"]
+    },
+    "audio": {
+      "names": ["Voxane V5 Mic", "Grumbler 15 Amp", "Mist Pedal", "Voxane USB", "Grumbler Tube 5", "Two-Channel Interface", "Burnt Honey Pedal", "Voxane Vocal", "Flea Pocket Amp", "Slow Echo Pedal", "Mixline 6 Mixer", "Hush Headset"],
+      "heads": ["Voxane", "Grumbler", "Mixline", "Ondelis", "Overvolt", "Larsenne", "Decibelle", "Mothwing"],
+      "complements": ["M1 Mic", "Amp 20", "Delay Pedal", "USB Mic", "Interface 2x2", "Overdrive Pedal", "Bass Amp 40", "Studio Monitor"]
+    },
+    "accessory": {
+      "names": ["Pinch Me Tuner", "Filombre String Set", "Tripodal Stand", "Clack Capo", "Bundleby Gig Bag", "Longhaul Strap", "Serpentine Cable 20 ft", "Foldflat Music Stand", "Tick Metronome", "Confetti Pick Tin", "Sitwell Bench", "Crookhook Wall Mount"],
+      "heads": ["Filombre", "Tripodal", "Bundleby", "Foldflat", "Serpentine", "Crookhook", "Longhaul", "Pinchley"],
+      "complements": ["Tuner", "Stand", "Gig Bag", "Capo", "Cable 10 ft", "Music Stand", "Strap", "Care Kit"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Excellent|Excellent purchase]",
+      "[Perfect|Simply perfect]",
+      "Love it",
+      {"text": "Way better than I expected", "about": ["surprise"]},
+      {"text": "[Unbeatable for the money|Can't argue at this price]", "about": ["price"]},
+      {"text": "My neighbors know all about it", "except": ["accessory"], "about": ["neighbors"]},
+      {"text": "What a sound!", "about": ["sound"], "except": ["accessory"]},
+      {"text": "[10/10|A solid 10]", "about": ["stars"]},
+      "The ideal companion",
+      "Exactly what I needed",
+      {"text": "Can't put it down", "about": ["repeat"]},
+      {"text": "Beats my old one, which cost more", "about": ["price", "comparison"]},
+      {"text": "A terrific first instrument", "about": ["beginner"], "except": ["audio", "accessory"]},
+      {"text": "My fingers say thank you", "about": ["comfort"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "Sunshine in a box", "kinds": ["ukulele"]},
+      {"text": "Feels like a real piano", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "The living room is shaking", "about": ["sound"], "kinds": ["drums"]},
+      {"text": "A lovely brassy voice", "about": ["sound"], "kinds": ["wind"]},
+      {"text": "It practically sings by itself", "about": ["sound"], "kinds": ["violin"]},
+      {"text": "No hiss, no fuss", "about": ["noise"], "kinds": ["audio"]},
+      {"text": "Small thing, big help", "kinds": ["accessory"]}
+    ],
+    "4": [
+      "[Very good|Very good product]",
+      {"text": "Good value", "about": ["price"]},
+      "Does the job very well",
+      {"text": "[A nice surprise|A pleasant surprise]", "about": ["surprise"]},
+      "Nearly perfect",
+      {"text": "Recommended", "about": ["advice"]},
+      {"text": "[8/10|A strong 8/10]", "about": ["stars"]},
+      "The real thing",
+      {"text": "Great for beginners", "about": ["beginner"], "except": ["audio", "accessory"]},
+      {"text": "One small setup and away you go", "about": ["setup"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "Nice touch", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "Plenty of punch", "about": ["sound"], "kinds": ["drums", "audio"]},
+      {"text": "Plays without a fight", "about": ["comfort"], "kinds": ["wind"]},
+      {"text": "Pretty tone", "about": ["sound"], "kinds": ["violin", "wind"]},
+      {"text": "Simple and handy", "kinds": ["accessory"]}
+    ],
+    "3": [
+      "[Decent|It's okay]",
+      {"text": "Fair for the price", "about": ["price"]},
+      "Not bad, not great",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "Mixed feelings", "about": ["split"]},
+      {"text": "I hoped for a bit more", "about": ["letdown"]},
+      "It'll do for now",
+      "Ups and downs",
+      {"text": "Good, once it's been set up", "about": ["setup"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "Nice piece of furniture", "about": ["looks"], "kinds": ["keyboard", "drums"]},
+      {"text": "Bring your own lungs", "about": ["comfort"], "kinds": ["wind"]},
+      {"text": "Good sound, odd hiss", "about": ["noise"], "kinds": ["audio"]},
+      {"text": "Useful but fragile", "about": ["durability"], "kinds": ["accessory"]}
+    ],
+    "2": [
+      {"text": "[Disappointing|Rather disappointing]", "about": ["letdown"]},
+      {"text": "You get what you pay for, sadly", "about": ["price"]},
+      {"text": "Looks good from across the room", "about": ["looks"]},
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Too fragile", "about": ["durability"]},
+      "I expected better",
+      {"text": "Not for everyday playing", "except": ["accessory"]},
+      {"text": "Goes out of tune if you look at it", "about": ["tuning"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "Cardboard keys", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "More kitchen than drum kit", "about": ["sound"], "kinds": ["drums"]},
+      {"text": "There's a duck in there", "about": ["sound"], "kinds": ["wind"]},
+      {"text": "Mostly hiss, with some sound", "about": ["noise"], "kinds": ["audio"]},
+      {"text": "It holds when it feels like it", "kinds": ["accessory"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Stay away]", "about": ["advice"]},
+      "[Awful|Just awful]",
+      {"text": "Return to sender", "about": ["service"]},
+      {"text": "Broken within a week", "about": ["durability"]},
+      {"text": "[1/10|2/10, for the box]", "about": ["stars"]},
+      {"text": "Money down the drain", "about": ["price"]},
+      "What a waste of time",
+      {"text": "A toy, and barely that", "except": ["accessory"]},
+      {"text": "Good for the fireplace", "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "Silent by day two", "about": ["durability"], "kinds": ["keyboard", "audio"]},
+      {"text": "My saucepans sound better", "about": ["sound"], "kinds": ["drums"]},
+      {"text": "This is plumbing", "kinds": ["wind"]},
+      {"text": "Good for nothing", "kinds": ["accessory"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      "[Perfect|Flawless], and I'd buy it again tomorrow.",
+      {"text": "It came on Tuesday, and I've done nothing else since.", "about": ["repeat", "delivery"]},
+      {"text": "At this price, I'm still looking for the catch.", "about": ["price"]},
+      {"text": "My daughter borrowed it, so I'm ordering a second one.", "about": ["family"]},
+      {"text": "I've had it for [a year|two years], and it's as good as on day one.", "about": ["durability"]},
+      "No complaints, and I'm usually full of them.",
+      "It does exactly what you ask, and does it well.",
+      {"text": "My teacher wanted to know where I'd found it.", "about": ["teacher"], "except": ["audio"]},
+      {"text": "I'd wanted one since I was twelve, and it was worth the wait.", "about": ["memory"], "except": ["accessory"]},
+      {"text": "It has already survived [three|four] gigs and a county fair.", "about": ["stage"]},
+      {"text": "I play better on it, or else I'm listening more kindly.", "about": ["sound"], "except": ["audio", "accessory"]},
+      {"text": "My chords finally sound like chords.", "about": ["sound"], "kinds": ["guitar", "ukulele"]},
+      {"text": "You can't be in a bad mood while holding one of these.", "about": ["mood"], "kinds": ["ukulele"]},
+      {"text": "The keys respond so well that I've gone back to my scales.", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "My back, my arms and my spirits are better, and the neighbors a little less so.", "about": ["neighbors"], "kinds": ["drums"]},
+      {"text": "A clear note on the very first try, and I can't take the credit.", "about": ["sound"], "kinds": ["wind"]},
+      {"text": "The cat stayed in the room, which is a first.", "about": ["family"], "kinds": ["violin"]},
+      {"text": "At last I can hear myself without apologizing.", "about": ["sound"], "kinds": ["audio"]},
+      {"text": "I forget that it's there, and that's the highest praise I have.", "kinds": ["accessory"]},
+      {"text": "There's one in every room now.", "about": ["repeat"], "kinds": ["accessory"]},
+      "I tell people about it, and they haven't even asked.",
+      {"text": "It has used up all my excuses for not playing.", "except": ["accessory"]},
+      {"text": "My case finally has something useful in it.", "kinds": ["accessory"]},
+      {"text": "You forget about it for the whole show, and that's its job.", "about": ["stage"], "kinds": ["accessory"]}
+    ],
+    "4": [
+      {"text": "A very good buy, give or take one detail.", "about": ["price"]},
+      {"text": "Well made, well packed, and quickly adopted.", "about": ["build", "delivery"]},
+      {"text": "It's a bit heavy, and that's the worst I could come up with.", "about": ["weight"]},
+      "Sturdy and simple, the way I like them.",
+      {"text": "Worth every penny, and maybe a few more.", "about": ["price"]},
+      {"text": "A nice surprise, especially after the photo.", "about": ["surprise", "looks"]},
+      {"text": "The instructions are useless, and everything else is very good.", "about": ["instructions"]},
+      {"text": "Good for learning, and good for fooling around.", "about": ["beginner"], "except": ["accessory"]},
+      {"text": "It needed a small setup, and now it never leaves the couch.", "about": ["setup"], "kinds": ["guitar", "ukulele"]},
+      {"text": "Put new strings on it, and it moves up a class.", "about": ["strings"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "A fine apartment piano that knows how to keep quiet.", "about": ["neighbors"], "kinds": ["keyboard"]},
+      {"text": "It cracks, it bounces, and it beats therapy.", "about": ["sound"], "kinds": ["drums"]},
+      {"text": "A slightly better mouthpiece, and the whole thing lights up.", "about": ["strings"], "kinds": ["wind"]},
+      {"text": "Pretty tone, a little shy for the first few weeks.", "about": ["sound"], "kinds": ["violin", "wind"]},
+      {"text": "A clean sound, without spending your life on the settings.", "about": ["sound"], "kinds": ["audio"]},
+      {"text": "It holds, it folds, and it stays out of the way.", "kinds": ["accessory"]},
+      {"text": "One small scratch on arrival, and one big smile anyway.", "about": ["delivery"]},
+      {"text": "Well designed, well finished, and a hair too expensive.", "about": ["price"]},
+      {"text": "Handy every day, with a slightly nervous spring.", "kinds": ["accessory"]},
+      {"text": "It stands up by itself, and on Mondays I envy that.", "kinds": ["accessory"]}
+    ],
+    "3": [
+      "Decent enough for what I do with it.",
+      "It's neither good nor bad, it's just here, and so am I.",
+      "It fills in until something better comes along.",
+      "It works, once you know its habits.",
+      {"text": "For the money, I won't make a scene.", "about": ["price"]},
+      {"text": "Pretty in the living room, average in the ears.", "about": ["looks", "sound"], "except": ["accessory"]},
+      "Half of what's in the box is great, and the other half is still in the box.",
+      {"text": "It stays in tune for one short song.", "about": ["tuning"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "The sound is good, and the keys clatter like a typewriter.", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "The drums are fine, and the cymbals now live in the basement.", "about": ["sound"], "kinds": ["drums"]},
+      {"text": "The low notes show up, and the high ones think about it.", "about": ["sound"], "kinds": ["wind"]},
+      {"text": "The instrument passes, and the bow does not.", "about": ["strings"], "kinds": ["violin"]},
+      {"text": "Very good until ten at night, when you start to hear it breathing.", "about": ["noise"], "kinds": ["audio"]},
+      {"text": "It does the work, without much enthusiasm.", "kinds": ["accessory"]},
+      "I won't say anything bad about it, and I won't say much.",
+      "It has its good side, and you just have to turn it a little.",
+      {"text": "It works on the table, and less so on stage.", "about": ["stage"], "kinds": ["accessory"]},
+      {"text": "It's useful, mostly when I can find it.", "about": ["size"], "kinds": ["accessory"]}
+    ],
+    "2": [
+      {"text": "Very pretty in the photo.", "about": ["looks"]},
+      "I put it away somewhere safe, and forgot where on purpose.",
+      {"text": "I tried to save money, so I'll be buying two of them.", "about": ["price"]},
+      {"text": "It smells like a tire, and sounds a lot like one.", "about": ["smell"], "except": ["accessory"]},
+      {"text": "Three screws, and it needed four.", "about": ["durability"]},
+      {"text": "I tune it more than I play it.", "about": ["tuning"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "Middle C has handed in its notice.", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "The pedal squeaks louder than the bass drum.", "about": ["noise"], "kinds": ["drums"]},
+      {"text": "You have to blow like it's somebody's hundredth birthday.", "about": ["comfort"], "kinds": ["wind"]},
+      {"text": "It picks up the refrigerator beautifully.", "about": ["noise"], "kinds": ["audio"]},
+      {"text": "It slips, which is the one thing it was hired not to do.", "kinds": ["accessory"]},
+      {"text": "I've gone back to the old one, and the old one is broken.", "about": ["comparison"], "kinds": ["accessory"]},
+      "It took me ten minutes to like it less.",
+      {"text": "It looks tired, and it's fresh out of the box.", "about": ["delivery"]},
+      {"text": "The screw came undone as a matter of principle.", "about": ["durability"], "kinds": ["accessory"]},
+      {"text": "It complicates everything it touches.", "kinds": ["accessory"]}
+    ],
+    "1": [
+      {"text": "Broken in [two|three] days, and I hadn't even played loud.", "about": ["durability"], "except": ["accessory"]},
+      {"text": "The box was very good.", "about": ["delivery"]},
+      {"text": "Sent back the same afternoon.", "about": ["service"]},
+      {"text": "It arrived dead, and it has been consistent.", "about": ["durability"], "kinds": ["keyboard", "audio"]},
+      "I couldn't find a use for it, and I did look.",
+      {"text": "Even my four-year-old nephew put it down again.", "about": ["family"]},
+      {"text": "The neck points left, and the strings point right.", "about": ["setup"], "kinds": ["guitar", "ukulele"]},
+      {"text": "Every other key works, which makes for a lot of silence.", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "The bass drum sat down at the first kick.", "about": ["durability"], "kinds": ["drums"]},
+      {"text": "I blew, and it coughed.", "about": ["sound"], "kinds": ["wind"]},
+      {"text": "The bridge fell over, and took my enthusiasm with it.", "about": ["setup"], "kinds": ["violin"]},
+      {"text": "It's a crackle with an on switch.", "about": ["noise"], "kinds": ["audio"]},
+      {"text": "It lasted one rehearsal, and I'm rounding up.", "about": ["durability"], "kinds": ["accessory"]},
+      {"text": "I looked for the instructions, and then for the exit.", "about": ["instructions"]},
+      {"text": "Zero, with honors for the packaging.", "about": ["delivery"]},
+      {"text": "Two pieces of plastic that are no longer on speaking terms.", "about": ["durability"], "kinds": ["accessory"]},
+      {"text": "A rubber band does it better, and the rubber band was free.", "about": ["price"], "kinds": ["accessory"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I opened the box at [six|seven] in the evening, and forgot about dinner.", "about": ["repeat"]},
+      {"text": "I compared models for [weeks|two months], and {subject} was worth the homework.", "about": ["comparison", "gift"]},
+      {"text": "I'm stingy with five stars, but I can't see what to take off.", "about": ["stars"]},
+      {"text": "What a lovely surprise!", "about": ["surprise"]},
+      {"text": "{subject} goes far beyond what I was hoping for at this price.", "about": ["price"]},
+      "I gave myself a week to find something wrong with it, and the week is over.",
+      {"text": "It's [Tuesday|Thursday], it's raining, and {subject} has just rescued my evening.", "about": ["mood"]},
+      {"text": "Three people told me to get {subject}, and I owe all three of them a coffee.", "about": ["hype", "gift"]},
+      {"text": "I've come back to music after [fifteen|twenty] years, and the only thing I regret is the years.", "about": ["memory"], "except": ["accessory"]},
+      "I was looking for something simple that works, and here it is.",
+      "{subject} is one of those purchases I'd make again with my eyes shut.",
+      {"text": "I've owned [five|six] others, and this one sent them all to the closet.", "about": ["comparison"]},
+      {"text": "After the first few notes, I stopped reading the manual.", "about": ["instructions"], "except": ["accessory"]},
+      {"text": "It took one chord for my old guitar to be put away.", "about": ["comparison"], "kinds": ["guitar"]},
+      {"text": "{subject} lives on the couch, and everybody picks it up on their way past.", "about": ["family"], "kinds": ["ukulele", "guitar"]},
+      {"text": "I grew up with a real piano, and I didn't expect to get that back [in an apartment|on the fourth floor].", "about": ["memory"], "kinds": ["keyboard"]},
+      {"text": "Half an hour of drums, and the day at the office never happened.", "about": ["mood"], "kinds": ["drums"]},
+      {"text": "The first note came out round and clear, and I looked behind me.", "about": ["surprise"], "kinds": ["wind"]},
+      {"text": "The varnish is gorgeous, and for once the sound keeps up.", "about": ["looks"], "kinds": ["violin"]},
+      {"text": "I plugged in {subject}, said \"one, two\", and grinned.", "about": ["setup"], "kinds": ["audio"]},
+      {"text": "Nobody thinks about these things, until the day they find a good one.", "kinds": ["accessory"]},
+      "{subject} has restored my faith in online shopping.",
+      {"text": "I took it out of its box for a quick test, and it has never been back.", "about": ["repeat"]},
+      "I'm hard to please, and {subject} worked that out right away.",
+      {"text": "Some things save you time, and {subject} paid mine back with interest.", "kinds": ["accessory"]},
+      {"text": "I felt guilty about buying yet another accessory, and then I stopped feeling guilty.", "kinds": ["accessory"]}
+    ],
+    "4": [
+      "A very good purchase, apart from one detail.",
+      {"text": "{subject} won't make you dream on paper, and then you pick it up.", "about": ["looks"]},
+      {"text": "I've been using it for [three|four|six] months, and so far the news is good.", "about": ["durability"]},
+      {"text": "For the price, it's hard to do better.", "about": ["price"]},
+      {"text": "I had my doubts going in, and only a small one is left.", "about": ["surprise"]},
+      "{subject} does what it promises, and doesn't go on about it.",
+      {"text": "It's serious work, with one or two savings that you spot in the end.", "about": ["build"]},
+      "It isn't a luxury item, it's an item that gets used, which is much better.",
+      {"text": "I bought it as a stopgap, and it kept the job.", "about": ["surprise", "gift"]},
+      {"text": "A good guitar that was fifteen minutes of setup away from being itself.", "about": ["setup"], "kinds": ["guitar"]},
+      {"text": "You aren't buying an orchestra, you're buying a smile, and {subject} delivers.", "about": ["mood"], "kinds": ["ukulele"]},
+      {"text": "The touch is very good and the sounds are good, in that order.", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "Good drums, with cymbals that you'll replace some day.", "about": ["strings"], "kinds": ["drums"]},
+      {"text": "It wants a little breath at first, and then it turns generous.", "about": ["comfort"], "kinds": ["wind"]},
+      {"text": "A handsome student instrument that doesn't pretend to be anything else.", "about": ["beginner"], "kinds": ["violin", "wind"]},
+      {"text": "The sound is clean and warm, and it forgives a lot.", "about": ["sound"], "kinds": ["audio"]},
+      {"text": "Small, simple and effective, with a finish that was done in a hurry.", "about": ["build"], "kinds": ["accessory"]},
+      "{subject} has two small faults, and I've already forgiven both.",
+      "Nothing spectacular, but it's all well thought out, and it shows once you use it.",
+      {"text": "A modest thing that does its work without waiting for applause.", "kinds": ["accessory"]}
+    ],
+    "3": [
+      {"text": "I'm of two minds about {subject}.", "about": ["split"]},
+      "There's some good and some not so good, and they came in the same box.",
+      "{subject} is fine as a stopgap, as long as you don't ask it for more.",
+      "It's decent, and I'm still looking for a warmer word.",
+      {"text": "I wanted to love it, and we get along.", "about": ["letdown"]},
+      {"text": "On the first day I'd have said five stars, and by the tenth a few had wandered off.", "about": ["stars"]},
+      {"text": "Given the price, I knew what to expect, and that's roughly what I got.", "about": ["price"]},
+      {"text": "The photo is flattering, and the object is honest.", "about": ["looks"]},
+      {"text": "It has a lovely voice and a difficult personality.", "about": ["sound"], "kinds": ["guitar", "violin", "wind"]},
+      {"text": "Cute as a button, and a little flat.", "about": ["tuning"], "kinds": ["ukulele"]},
+      {"text": "Two hundred sounds, and about ten that you'd want to hear again.", "about": ["sound"], "kinds": ["keyboard"]},
+      {"text": "It's a lot of fun, and every Sunday I tighten everything again.", "about": ["durability"], "kinds": ["drums"]},
+      {"text": "It's useful, with a faint hiss for company.", "about": ["noise"], "kinds": ["audio"]},
+      {"text": "It does its job, and every other day it does it gladly.", "kinds": ["accessory"]},
+      "{subject} is like the weather in March, and you have to catch the right day.",
+      {"text": "I've put my high hopes away, and things have gone better since.", "about": ["letdown"]},
+      {"text": "A good idea that needed two or three more tries.", "kinds": ["accessory"]}
+    ],
+    "2": [
+      {"text": "I couldn't wait for {subject} to arrive, and I should have enjoyed the wait.", "about": ["letdown"]},
+      {"text": "I'd heard so many good things that I checked the model number.", "about": ["hype"]},
+      {"text": "It looks very good, and looking is what it does best.", "about": ["looks"]},
+      "I wanted to give it a chance, and it asked for [five|six].",
+      {"text": "{subject} feels as if it was finished at five o'clock on a Friday.", "about": ["build"]},
+      {"text": "Everything that matters has been replaced with something cheaper.", "about": ["build"]},
+      "It works, in the most modest sense of the word.",
+      {"text": "What {subject} mostly taught me is to read the reviews first.", "about": ["advice"]},
+      {"text": "I spend more time turning the pegs than playing.", "about": ["tuning"], "kinds": ["guitar", "ukulele"]},
+      {"text": "The keys sink like an old mattress.", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "Every beat moves the kit four inches forward, and I follow it.", "about": ["durability"], "kinds": ["drums"]},
+      {"text": "The mechanism squeaks, and it sounds as if somebody is opening a cupboard during the concert.", "about": ["noise"], "kinds": ["wind"]},
+      {"text": "It comes with a bow that doesn't care for strings.", "about": ["strings"], "kinds": ["violin"]},
+      {"text": "To get a little sound out of it, you have to accept a lot of noise.", "about": ["noise"], "kinds": ["audio"]},
+      {"text": "It had one thing to do, and it hesitates.", "kinds": ["accessory"]},
+      "I thought that the settings were wrong, and those were the settings.",
+      "{subject} is doing its best, and it's a little sad to watch.",
+      {"text": "The old one was crooked, and so is this one, but this one is new.", "about": ["comparison"], "kinds": ["accessory"]}
+    ],
+    "1": [
+      "Where to begin?",
+      "I'm still trying to work out what {subject} is supposed to do.",
+      {"text": "It lasted [four|five] days, and I'm counting the day it was delivered.", "about": ["durability"]},
+      "I've made bad purchases before, but this one has a gift for it.",
+      {"text": "What stings is that the reviews had told me the truth.", "about": ["hype"]},
+      {"text": "{subject} came, disappointed, and went back.", "about": ["service"]},
+      {"text": "The high point was opening the box.", "about": ["delivery"]},
+      {"text": "A piece fell off while I was reading the instructions.", "about": ["durability", "instructions"]},
+      {"text": "The first string snapped, and the others went out in sympathy.", "about": ["strings"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "Some of the keys play two notes, and others have retired.", "about": ["keys"], "kinds": ["keyboard"]},
+      {"text": "Ten minutes in, I was missing one leg, one screw and my patience.", "about": ["durability"], "kinds": ["drums"]},
+      {"text": "I took lessons for a month before I understood that I wasn't the problem.", "about": ["sound"], "kinds": ["wind", "violin", "guitar"]},
+      {"text": "I plugged it in, and the whole house asked what was burning.", "about": ["smell"], "kinds": ["audio"]},
+      {"text": "Such a simple thing, and they still got it wrong.", "kinds": ["accessory"]},
+      "I tried it three times, to be fair, and the third time was one too many.",
+      "{subject} pulls off a rare feat, which is to do nothing, badly.",
+      {"text": "One clip, one spring, and somehow two breakdowns.", "about": ["durability"], "kinds": ["accessory"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Buy it, and plan on some late nights.", "about": ["advice"]},
+      {"text": "Five stars, and I counted them twice.", "about": ["stars"]},
+      "It's mine, I'm not lending it, and I feel fine about that.",
+      "My one regret is that I didn't do this sooner.",
+      "If mine disappeared, I'd get the same one the next day.",
+      "Thank you to whoever made this, because the care shows.",
+      {"text": "It's on my desk as I write, and it's looking at me.", "except": ["drums", "keyboard"]},
+      "I talk about this purchase too much.",
+      {"text": "You'd have to pry it out of my hands.", "except": ["drums", "keyboard"]},
+      {"text": "They don't make many like this at the price.", "about": ["price"]},
+      {"text": "Go for it, and say hello to your neighbors.", "about": ["neighbors", "advice"], "except": ["accessory"]},
+      {"text": "You'll have to excuse me, I have a piece to practice.", "except": ["audio", "accessory"]},
+      {"text": "Get one, and play it outdoors as soon as the sun's out.", "about": ["advice"], "kinds": ["ukulele", "guitar"]},
+      {"text": "The piano in the parlor had better watch out.", "about": ["comparison"], "kinds": ["keyboard"]},
+      {"text": "Warn the building, or invite the building.", "about": ["neighbors"], "kinds": ["drums"]},
+      {"text": "All that's missing now is the orchestra.", "kinds": ["violin", "wind"]},
+      {"text": "Tested, approved and recorded.", "kinds": ["audio"]},
+      {"text": "A small purchase, and a real relief.", "kinds": ["accessory"]},
+      "If you're still hesitating, go back and read the beginning.",
+      {"text": "That was money well parked.", "about": ["price"]},
+      "I wish it a long life, and the same to me."
+    ],
+    "4": [
+      {"text": "I'd recommend it without a second thought.", "about": ["advice"]},
+      {"text": "Four stars, with the fifth one just around the corner.", "about": ["stars"]},
+      "A sensible purchase, which is rare for me.",
+      "All in all, a lot of pleasure for very little trouble.",
+      "It has earned its spot, and a good spot too.",
+      "Nothing serious on the bad side, and plenty on the good one.",
+      "I'd buy it again, with a tiny bit of grumbling.",
+      "A safe bet, with no frills.",
+      "The faults take a minute to list, and the good points take a month.",
+      {"text": "Very good to start on, and good to stay on.", "about": ["beginner"], "except": ["audio", "accessory"]},
+      {"text": "Have it set up at a proper shop, and it'll follow you for years.", "about": ["setup", "advice"], "kinds": ["guitar", "ukulele", "violin"]},
+      {"text": "Enough to keep you playing for a long while before you want a bigger one.", "about": ["beginner"], "kinds": ["keyboard", "drums", "wind"]},
+      {"text": "Plenty for the house, and for small rooms.", "about": ["stage"], "kinds": ["audio"]},
+      {"text": "I've adopted it, and so has my bag.", "kinds": ["accessory"]},
+      "I'm giving it a good grade, and it did the work.",
+      "A good choice, and I don't say that often.",
+      "It does me a service, so I'm returning the favor."
+    ],
+    "3": [
+      "It'll do, until the next one.",
+      {"text": "Three stars, one for each good reason.", "about": ["stars"]},
+      {"text": "Get it on sale, and don't kid yourself.", "about": ["price", "advice"]},
+      "No regrets, and no fireworks.",
+      "I've seen worse, and I've seen better.",
+      {"text": "I'm keeping it, because sending it back takes effort.", "about": ["service"]},
+      {"text": "Try it before you buy, if you can.", "about": ["advice"]},
+      "It's average, with good days.",
+      {"text": "Good for trying things out, and less so for settling down.", "about": ["beginner"], "except": ["accessory"]},
+      "It can go to the cabin, where we're less picky.",
+      {"text": "If somebody gives you one, say thank you.", "about": ["gift"]},
+      "It's here, it more or less works, and we manage.",
+      "A passing grade, with a note about effort."
+    ],
+    "2": [
+      {"text": "Spend a little more, and you'll spend less.", "about": ["price", "advice"]},
+      {"text": "Two stars, and one of them is for the delivery driver.", "about": ["stars", "delivery"]},
+      {"text": "It's going to the attic, with my other good ideas.", "about": ["service"]},
+      {"text": "The next one will be another brand.", "about": ["comparison"]},
+      {"text": "I'm keeping it for parts.", "about": ["service"]},
+      "It's a pity, because the idea was a good one.",
+      {"text": "It all started so well, in the photo.", "about": ["looks"]},
+      {"text": "I don't recommend it, even as an experiment.", "about": ["advice"]},
+      {"text": "It makes a very nice ornament.", "about": ["looks"], "except": ["accessory", "audio"]},
+      {"text": "My old one is laughing in the closet.", "about": ["comparison"]},
+      "I'm going to pretend that we never met.",
+      "This is where we part ways, by mutual agreement.",
+      {"text": "Put it down gently, and step back.", "about": ["advice"]}
+    ],
+    "1": [
+      {"text": "Keep your money, and sing.", "about": ["price", "advice"]},
+      {"text": "One star, because zero isn't on the menu.", "about": ["stars"]},
+      {"text": "The only thing I kept is the box, which is excellent.", "about": ["delivery"]},
+      "It's gone, and the house can breathe again.",
+      "Never again, and I'm choosing my words carefully.",
+      "I'll get over it, just not today.",
+      {"text": "Even for free, it would be taking up space.", "about": ["price"]},
+      {"text": "Silence never breaks down.", "except": ["accessory"]},
+      {"text": "It has found its calling as a doorstop.", "about": ["service"]},
+      {"text": "Keep walking, and walk fast.", "about": ["advice"]},
+      "Lesson learned.",
+      "There, I've written it down, and I feel better already.",
+      "I've known more dependable umbrellas.",
+      {"text": "Leave it in the store, where it's happy.", "about": ["advice"]}
+    ]
+  },
+  "contrasts": [
+    "On the other hand,",
+    "However,",
+    "Sadly,",
+    "That said,",
+    "Unfortunately,"
+  ],
+  "lists": {
+    "pros": [
+      "Pros: {}.",
+      "Strong points: {}.",
+      "What I liked: {}.",
+      "On the plus side: {}."
+    ],
+    "cons": [
+      "Cons: {}.",
+      "Weak points: {}.",
+      "What doesn't work: {}.",
+      "Sour notes: {}."
+    ]
+  },
+  "contexts": [
+    {"text": "I bought it [to replace one that had died of old age|on the advice of a coworker|after three evenings of reading reviews], and I've been using it for [a month|six weeks|most of the fall].", "about": ["place", "comparison", "hype", "durability", "service", "gift"]},
+    {"text": "For context: I've been playing [for two years|since middle school|mostly on Sundays], [never for more than six people|in a small band with friends|for myself, and a little for the dog].", "about": ["place", "family"]},
+    {"text": "It was a [birthday|Christmas|retirement] present, picked by [the whole family|somebody who knows my taste|some very patient friends].", "about": ["place", "gift"]},
+    {"text": "I ordered it [late one night|on vacation|on a Monday morning], and it turned up [two days|a week] later.", "about": ["place", "delivery"]},
+    {"text": "I use it [at home|at rehearsals|in a very small bedroom], usually [for half an hour a day|in the evening|three times a week].", "about": ["place", "home"]},
+    {"text": "I waited [a month|fifty days|an entire season] before writing this, because [everything looks wonderful on day one|I kept changing my mind].", "about": ["place", "durability"]},
+    {"text": "I already have [two|three] at home, [one expensive and one very old|all of them secondhand|and yes, I know], so I can compare.", "about": ["place", "comparison"]},
+    {"text": "I got it for [my son, who wanted to try|my eleven-year-old niece|my father, who's taking it up again], and I admit that I borrow it.", "about": ["place", "family"], "except": ["audio", "accessory"]},
+    {"text": "I record [podcasts|my own songs|a neighborhood choir] in [a coat closet|a badly insulated office|the kitchen], with whatever I have.", "about": ["place", "home"], "kinds": ["audio"]},
+    {"text": "I carry my gear [on the subway|by bike|in a small car], so [every ounce counts|everything takes a few knocks sooner or later].", "about": ["place", "weight"], "kinds": ["accessory", "audio"]}
+  ],
+  "premises": [
+    {"text": "In the box you get [the essentials, neatly packed|instructions in nine languages|a little bag of spare screws], and [no surprises|a sticker with the logo].", "about": ["delivery", "instructions"]},
+    {"text": "It comes in [two|three|four] colors, and I took [the plainest one|the red one|the natural wood, or something close to it].", "about": ["looks"], "except": ["accessory", "wind", "violin"]},
+    {"text": "It's [an entry-level|a mid-range|a fairly basic] model with a [two|three]-year warranty and [no gimmicks|no frills].", "about": ["service", "price"]},
+    {"text": "The body is [maple|mahogany|varnished plywood], the neck is [fairly slim|on the wide side], and [a gig bag is included|two picks are included].", "about": ["build", "bag"], "kinds": ["guitar"]},
+    {"text": "It has four nylon strings and a [mahogany|bamboo|painted basswood] body, and it comes with [a bag|a little tuner|a booklet of chords].", "about": ["build", "bag"], "kinds": ["ukulele"]},
+    {"text": "It has [about a hundred sounds|twelve sounds and not one more|two hundred sounds], a headphone jack and [a pedal|a music rest|a computer connection].", "about": ["usb"], "kinds": ["keyboard"]},
+    {"text": "The set includes [stands and sticks|a stool and two cymbals|a drum key and a rug], and it goes together in [an hour|a morning|an afternoon].", "about": ["assembly"], "kinds": ["drums"]},
+    {"text": "It comes in [a hard case|a blue case|a backpack], with [a cloth|a small brush|a little bottle of oil].", "about": ["bag"], "kinds": ["wind"]},
+    {"text": "The top is spruce, the back is maple, and the case contains [a bow and some rosin|two bows|a shoulder rest and a mute].", "about": ["bag", "strings"], "kinds": ["violin"]},
+    {"text": "It hooks up in [one minute|two minutes], with [three knobs|two knobs and a light|a single large knob] and [a metal housing|a small stand included].", "about": ["setup", "build"], "kinds": ["audio"]},
+    {"text": "It's [metal and rubber|black all over|smaller than in the photo], and it stores [in the pocket of a gig bag|behind a door|anywhere].", "about": ["size", "looks"], "kinds": ["accessory"]}
+  ],
+  "upturns": [
+    "That said,",
+    "Still,",
+    "On the other hand,",
+    "To be fair,"
+  ],
+  "aspects": {
+    "sound": {
+      "positive": [
+        {"text": "The sound is warm and full, and it fills the room without moving the furniture.", "except": ["accessory"]},
+        {"text": "Every note is clear, including the ones I hadn't planned.", "except": ["audio", "accessory"]},
+        {"text": "I ran a blind test against a model that costs three times more, and my family picked this one.", "except": ["accessory"]},
+        {"text": "The tone has some character to it, and it's forgiving on tired evenings.", "except": ["accessory"]},
+        {"text": "The sound is round and it has some bite, and I didn't know that the two could live together.", "except": ["accessory"]}
+      ],
+      "negative": [
+        {"text": "The sound is as thin as hotel ham, and I've tried it in every room of the house.", "except": ["accessory"]},
+        {"text": "It's as if the music were coming from the apartment next door, with the door shut and a blanket over it.", "except": ["accessory"]},
+        {"text": "The low end stayed behind at the factory, and the high end sounds as if it would like to go back.", "except": ["accessory"]},
+        {"text": "I've changed rooms, settings and moods, and the sound has stayed the same.", "except": ["accessory"]}
+      ],
+      "reservation": [
+        {"text": "The sound is a bit dry for the first few days, and then it opens up.", "except": ["accessory"]},
+        {"text": "The low end could use a little more belly, especially in a big room.", "except": ["accessory"]}
+      ],
+      "concession": [
+        {"text": "The sound is honest when you play softly.", "except": ["accessory"]}
+      ],
+      "pros": [
+        {"text": "a warm sound", "except": ["accessory"]},
+        {"text": "a lovely tone", "except": ["accessory"]}
+      ],
+      "cons": [
+        {"text": "a pinched sound", "except": ["accessory"]},
+        {"text": "no low end", "except": ["accessory"]}
+      ]
+    },
+    "build": {
+      "positive": [
+        "Everything fits, nothing wobbles, and you can tell that somebody checked before closing the box.",
+        "The finish belongs on a much more expensive model, even in the places where nobody looks.",
+        "It's heavy where it should be and solid all over, and you trust it as soon as you pick it up.",
+        "I went looking for a flaw with an actual magnifying glass, and all I found was my own fingerprints."
+      ],
+      "negative": [
+        "The plastic creaks when you look at it, so it's better not to look at it for long.",
+        "There are traces of glue all over it, like on a present from a kindergarten.",
+        "One screw was spinning freely on the first day, and another one was touring the inside.",
+        "Nothing on it is quite straight, and after staring at it for a while, I've started to lean too."
+      ],
+      "reservation": [
+        "One or two details were finished in a hurry, but you have to go looking for them.",
+        "There's nothing noble about the plastic, and yet it does its job."
+      ],
+      "concession": [
+        "It's all a little less fragile than it looks."
+      ],
+      "pros": ["careful workmanship", "solid materials"],
+      "cons": ["a sloppy finish", "plastic everywhere"]
+    },
+    "price": {
+      "positive": [
+        {"text": "At this price I was expecting a toy, and what came was a proper working partner.", "about": ["comparison"]},
+        {"text": "I paid about as much as for [a good dinner out|two tanks of gas], and I use it every day.", "about": ["gift", "comparison"]},
+        {"text": "You can find pricier ones and more famous ones, and I haven't found a better one.", "about": ["comparison"]},
+        {"text": "I worked out the cost per hour of use, and we're down to a few cents.", "about": ["gift", "comparison"]}
+      ],
+      "negative": [
+        {"text": "The price is low, and it doesn't take long to find out where they made their savings.", "about": ["comparison"]},
+        {"text": "For ten dollars more you can have one that works, and I think about those ten dollars a lot.", "about": ["comparison"]},
+        {"text": "It isn't expensive, and it's still too much for something I'm afraid to use.", "about": ["comparison"]},
+        {"text": "I paid for the photo, and they threw in the object for free.", "about": ["gift", "comparison"]}
+      ],
+      "reservation": [
+        {"text": "The price has crept up since last year, and it's still a good deal.", "about": ["comparison"]}
+      ],
+      "concession": [
+        {"text": "At that price, you can't really call it a scandal.", "about": ["comparison"]}
+      ],
+      "pros": [
+        {"text": "a very gentle price", "about": ["comparison"]}
+      ],
+      "cons": [
+        {"text": "an inflated price", "about": ["comparison"]},
+        {"text": "a false economy", "about": ["comparison"]}
+      ]
+    },
+    "tuning": {
+      "kinds": ["guitar", "ukulele", "violin"],
+      "positive": [
+        "It stays in tune from one day to the next, and the rest of the band could learn from it.",
+        "After two days the strings had settled down, and I haven't touched the pegs since."
+      ],
+      "negative": [
+        "It goes out of tune between the verse and the chorus, and short songs don't help.",
+        "The pegs turn and the notes turn, though seldom in the same direction."
+      ],
+      "reservation": [
+        "It needs a lot of tuning in the first week, while the strings stretch."
+      ],
+      "concession": [
+        {"text": "One of the four strings stays in tune, and I play that one a lot.", "kinds": ["ukulele", "violin"]},
+        "The lowest string holds its pitch, and I lean on it."
+      ],
+      "pros": ["good tuning stability"],
+      "cons": ["tuning that never lasts"]
+    },
+    "setup": {
+      "kinds": ["guitar", "ukulele", "violin"],
+      "positive": [
+        "It arrived so well set up that the man at the repair shop had nothing to sell me.",
+        "The strings are low, nothing buzzes, and you can play right away without a fight."
+      ],
+      "negative": [
+        "The strings are so high that you could dry laundry on them, and my fingers noticed.",
+        "It took [forty|fifty] dollars of adjustments, which is half the price, to make it playable."
+      ],
+      "reservation": [
+        "A small setup helps at the start, so allow half an hour or one patient friend."
+      ],
+      "concession": [
+        "The repair shop said that they'd seen worse, once."
+      ],
+      "pros": [
+        "ready to play out of the box"
+      ],
+      "cons": [
+        "strings set far too high"
+      ]
+    },
+    "keys": {
+      "kinds": ["keyboard"],
+      "positive": [
+        "The keys have weight and spring to them, and my fingers found an old sonatina all by themselves.",
+        "You can play very softly or bang with your fists, and it understands the difference.",
+        "With headphones on, the touch is so natural that I forget about the plastic and the power outlet."
+      ],
+      "negative": [
+        "The keys clack so loudly that when I wear headphones, all my family hears is typing.",
+        "You press gently and nothing happens, you press a little harder and here comes the marching band.",
+        "The middle E stays down, and you have to go in after it with a butter knife."
+      ],
+      "reservation": [
+        "The keys are a little light if you're coming from a real piano, and it takes a week to adjust."
+      ],
+      "concession": [
+        "The black keys, I have to say, are beyond reproach."
+      ],
+      "pros": ["a very pleasant touch"],
+      "cons": ["noisy keys"]
+    },
+    "pads": {
+      "kinds": ["drums"],
+      "positive": [
+        "The rebound is lively, the sticks come back up by themselves, and my wrists have written to thank me.",
+        "The bass drum has a belly, the snare has opinions, and between the two of them you can fix the world.",
+        "Each head takes five minutes to tune, and then it stays where you put it."
+      ],
+      "negative": [
+        "The cymbals sound exactly like a falling saucepan lid, and I compared them with mine.",
+        "The heads go slack within one song, and by the chorus you're hitting a tablecloth.",
+        "The stool sinks slowly while you play, and I finish every song at floor level."
+      ],
+      "reservation": [
+        "The cymbals in the set are there to learn on, and you'll be happy to replace them later."
+      ],
+      "concession": [
+        "The snare holds its own, all alone against the others."
+      ],
+      "pros": ["an excellent rebound"],
+      "cons": ["tin-can cymbals"]
+    },
+    "assembly": {
+      "kinds": ["drums"],
+      "positive": [
+        "Putting it together took an hour and a single argument, and everything was in its place."
+      ],
+      "negative": [
+        "Putting it together took a whole Sunday, four screws were left over, and nobody wants to know where they belong."
+      ],
+      "reservation": [
+        "Putting it together takes some patience and a second pair of hands."
+      ],
+      "concession": [
+        "Once you've taken it apart, it hardly takes up any space."
+      ],
+      "pros": ["quick to put together"],
+      "cons": ["an endless assembly"]
+    },
+    "breath": {
+      "kinds": ["wind"],
+      "positive": [
+        "It answers to the lightest breath, and long notes really do stay long.",
+        "Everything falls right under the fingers, and you can jump an octave without warning the neighborhood.",
+        "The mouthpiece that comes with it is surprisingly good, and I didn't rush out to buy another."
+      ],
+      "negative": [
+        "You have to blow so hard that I see stars, and they aren't the ones I'm giving it.",
+        "The mechanism jams every other time, always right before the difficult passage.",
+        "The high notes come out like a barn door, and the dog across the street answers."
+      ],
+      "reservation": [
+        "The highest notes take a little practice and some goodwill."
+      ],
+      "concession": [
+        "The first three notes are pretty, and you can do quite a lot with three notes."
+      ],
+      "pros": ["an easy response"],
+      "cons": ["a sticky mechanism"]
+    },
+    "bow": {
+      "kinds": ["violin"],
+      "positive": [
+        "The bow grips well, it's nicely balanced, and you soon forget that it was the free one.",
+        "You can feel the top vibrating in your shoulder, and you finally understand why violinists close their eyes."
+      ],
+      "negative": [
+        "The bow is shedding hair as you watch, and I feel sorry for the horse.",
+        "The bridge came lying flat in the case without a word of explanation, like a clue."
+      ],
+      "reservation": [
+        "The rosin in the case isn't worth much, and a good one only costs a few dollars."
+      ],
+      "concession": [
+        "The case is superb, and it does a fine job of protecting something that didn't need it."
+      ],
+      "pros": ["a well-balanced bow"],
+      "cons": ["an unusable bow"]
+    },
+    "fingers": {
+      "kinds": ["guitar", "ukulele"],
+      "positive": [
+        "The neck is slim and nicely sanded, and difficult chords have become merely annoying.",
+        "After an hour of playing I still have ten fingers, and they're all in a good mood."
+      ],
+      "negative": [
+        "The frets stick out on the side, and I needed a bandage before I needed a capo.",
+        "The neck is as thick as a banister, and my hand goes around it in two stages."
+      ],
+      "reservation": [
+        "The neck feels a bit wide at first, and then your hand gets the idea."
+      ],
+      "concession": [
+        "The neck is straight, and I'd like that to be on record."
+      ],
+      "pros": ["a comfortable neck"],
+      "cons": ["scratchy frets"]
+    },
+    "noise": {
+      "kinds": ["audio"],
+      "positive": [
+        "There's no hiss and no crackle, and for the first time all you hear is what I'm playing.",
+        "Even when I push the volume the sound stays clean, and the silence stays silent."
+      ],
+      "negative": [
+        "It picks up the radio, the neighbor and the elevator, and my voice comes in fourth.",
+        "It starts to hum as soon as you switch it on, and it only knows the one note."
+      ],
+      "reservation": [
+        "There's a faint hiss when you push it hard, but nothing that a sensible setting won't hide."
+      ],
+      "concession": [
+        "The background noise goes away if you play loud enough."
+      ],
+      "pros": ["a very clean signal"],
+      "cons": ["a constant hiss"]
+    },
+    "knobs": {
+      "kinds": ["audio"],
+      "positive": [
+        "There are only a few knobs, they're in the right place, and each one really changes something.",
+        "I plugged it in, turned one knob, and never felt the need to touch the others.",
+        "It goes from very gentle to hair-raising, and you never get lost along the way."
+      ],
+      "negative": [
+        "The volume knob has two positions, which are nothing at all and the whole building.",
+        "The labels are gray on black, and you need a flashlight to turn down the treble."
+      ],
+      "reservation": [
+        "The knobs are a little close together, so big fingers will have to take aim."
+      ],
+      "concession": [
+        "The red light is very pretty."
+      ],
+      "pros": ["simple controls"],
+      "cons": ["moody controls"]
+    },
+    "usb": {
+      "kinds": ["audio", "keyboard"],
+      "positive": [
+        "My computer recognized it at once, which is more than some of my cousins do."
+      ],
+      "negative": [
+        "My computer recognizes it every other day, and never on the day I want to record."
+      ],
+      "reservation": [
+        "Setting it up on the computer takes ten minutes, nine of which go to finding the right cable."
+      ],
+      "concession": [],
+      "pros": [
+        "a trouble-free connection"
+      ],
+      "cons": [
+        "a temperamental connection"
+      ]
+    },
+    "grip": {
+      "kinds": ["accessory"],
+      "positive": [
+        "It goes on with one hand, it stays where you put it, and it comes off when you ask.",
+        "It hasn't moved a hair in [three|four] rehearsals, in spite of a very expressive drummer.",
+        "It's in place within two seconds, even in the dark, even between songs.",
+        "I can attach it with one hand and hold my coffee in the other, and that's the true meaning of comfort."
+      ],
+      "negative": [
+        "It slips in the middle of every song, and I've learned to finish the chorus with one hand.",
+        "You tighten it, it loosens, you tighten it again, and the concert is over.",
+        "You need three hands to put it on, and I had to borrow one from the bass player.",
+        "It leaves a mark wherever it's been, like a bad memory."
+      ],
+      "reservation": [
+        "It's a little stiff for the first few days, and then it relaxes.",
+        "It grips a bit hard at first, so keep a cloth nearby."
+      ],
+      "concession": [
+        "It holds very well as long as nobody moves."
+      ],
+      "pros": ["a good grip"],
+      "cons": ["an awkward grip"]
+    },
+    "use": {
+      "kinds": ["accessory"],
+      "positive": [
+        "I use it every day without thinking about it, and I don't have a better compliment in stock.",
+        "It does a single thing, it does it well, and it has never asked me to create an account.",
+        "In five seconds it solved a problem that I'd been working around for five years.",
+        {"text": "I bought it for a single evening, and every evening has belonged to it since.", "about": ["gift"]}
+      ],
+      "negative": [
+        "It complicates something that used to be simple, and it's very consistent about it.",
+        "I've spent more time figuring out what it's for than using it.",
+        "In theory it does three things at once, and in practice it misses all three.",
+        "What it does best is remind me where I'd put the old one."
+      ],
+      "reservation": [
+        "There's a knack to it, so allow for two or three tries."
+      ],
+      "concession": [
+        "Once a week it comes in handy, and that day I forgive it."
+      ],
+      "pros": ["an obvious use"],
+      "cons": ["a doubtful use"]
+    },
+    "size": {
+      "kinds": ["accessory", "audio"],
+      "positive": [
+        "It's tiny, it goes anywhere, and I've already found it in three different jackets.",
+        {"text": "Folded up, it fits in the front pocket of a gig bag, and it stays there without making a bulge.", "except": ["audio"]}
+      ],
+      "negative": [
+        "It takes up as much room as a toaster, and at least the toaster makes toast.",
+        "It's too big for the pocket and too small for the bag, so it lives on the floor."
+      ],
+      "reservation": [
+        "It's slightly bigger than in the photo, so measure before you order."
+      ],
+      "concession": [
+        "It is, at least, the right size."
+      ],
+      "pros": ["a very handy size"],
+      "cons": ["a bulky shape"]
+    },
+    "durability": {
+      "positive": [
+        {"text": "It has fallen off [a table|a stage|the stairs], I took it harder than it did, and it still works.", "except": ["drums"], "about": ["build"]},
+        {"text": "After [a year|two years] of daily use it has one small scratch, and the scratch is my fault.", "about": ["build"]},
+        {"text": "My youngest tested it in his own way, with a toy truck, and nothing moved.", "about": ["build"]}
+      ],
+      "negative": [
+        {"text": "It gave out after [three weeks|a month|twelve days], in the middle of the only evening when anybody was listening.", "about": ["build"]},
+        {"text": "One part broke in the first week, and I fixed it with duct tape, which is now the solid part.", "about": ["build"]},
+        {"text": "It aged ten years in a week, and I hadn't said anything to it.", "about": ["build"]}
+      ],
+      "reservation": [
+        {"text": "I can't tell yet whether it'll last ten years, but it made it through the winter.", "about": ["build"]},
+        {"text": "The paint is flaking a little in one corner, and it gives it a past.", "about": ["build"]}
+      ],
+      "concession": [
+        {"text": "Duct tape sticks to it very well.", "about": ["build"]}
+      ],
+      "pros": [
+        {"text": "really sturdy", "about": ["build"]}
+      ],
+      "cons": [
+        {"text": "a very short life", "about": ["build"]}
+      ]
+    },
+    "delivery": {
+      "positive": [
+        "It came in two days, packed so well that unwrapping it took longer than learning to use it.",
+        "The box was intact, so were the contents, and the delivery driver asked if I was taking lessons.",
+        "Ordered on Monday, delivered on Wednesday, and tried out on Wednesday, one minute later."
+      ],
+      "negative": [
+        "The box arrived in the shape of a question mark, and the contents had no answers either.",
+        "One part was missing from the box, and there was a large drawing of it on page one of the instructions.",
+        "It came in a box the size of a wardrobe, with nothing to stop it from traveling around inside."
+      ],
+      "reservation": [
+        "Delivery took a week longer than promised, and all is forgiven.",
+        "One corner of the box had taken a knock, and the contents never noticed."
+      ],
+      "concession": [
+        "Delivery was fast, and it was downhill from there."
+      ],
+      "pros": ["fast, careful delivery"],
+      "cons": ["far too little padding"]
+    },
+    "instructions": {
+      "positive": [
+        "The instructions fit on one page, they're clear, and I didn't need them.",
+        "It's all so logical that the instructions are now a bookmark."
+      ],
+      "negative": [
+        "The instructions were translated by somebody who had fallen out with both languages, and the drawings don't help.",
+        "Step four sends you to step seven, which sends you to the website, which no longer exists."
+      ],
+      "reservation": [
+        "The instructions are rather vague, and one short video takes care of that."
+      ],
+      "concession": [
+        "The instructions are funny, though not on purpose."
+      ],
+      "pros": [
+        "easy to get started with"
+      ],
+      "cons": ["baffling instructions"]
+    },
+    "service": {
+      "positive": [
+        "I had a silly question, the seller answered within the hour, and they didn't laugh.",
+        {"text": "A small part was missing, and they sent it the next day with a handwritten note.", "about": ["delivery"]},
+        "They sent me a message to ask if everything was all right, and everything was."
+      ],
+      "negative": [
+        "Customer service sent me the same sentence three times, more politely each time.",
+        "I have to pay for the return, and it costs nearly as much as the mistake did.",
+        "I've written to the seller four times, and I now have a very quiet pen pal."
+      ],
+      "reservation": [
+        "The seller takes a while to answer, but the answers are good."
+      ],
+      "concession": [
+        "The refund came quickly, and it was the best part."
+      ],
+      "pros": [
+        "a very responsive seller"
+      ],
+      "cons": [
+        "customer service in hiding"
+      ]
+    },
+    "looks": {
+      "positive": [
+        "It's even prettier than in the photo, and I keep it where guests can see it.",
+        {"text": "The color is superb, and my living room looks as if it's been taking lessons.", "except": ["accessory"]},
+        "People often ask me where it's from, and I put on a mysterious face."
+      ],
+      "negative": [
+        "The color is nothing like the photo, because they promised me honey and sent me mustard.",
+        "The logo is huge and already crooked, which sums things up rather well.",
+        "In person, the color can't decide between beige and an apology."
+      ],
+      "reservation": [
+        "The color is a little brighter in real life, so at least it's easy to find in the dark."
+      ],
+      "concession": [
+        "It's very good-looking, you have to give it that."
+      ],
+      "pros": ["a beautiful finish"],
+      "cons": ["a misleading color"]
+    },
+    "weight": {
+      "positive": [
+        {"text": "It's light, you can carry it with one hand, and it has my back's vote.", "except": ["drums", "keyboard"]},
+        {"text": "I take it everywhere, on trains, on vacation, and once to the dentist.", "except": ["drums", "keyboard"]},
+        {"text": "I forget that it's in my bag, and then my bag reminds me.", "except": ["drums", "keyboard"]}
+      ],
+      "negative": [
+        {"text": "It weighs as much as a small fridge, and it's about as keen on being carried.", "except": ["accessory", "ukulele", "violin", "wind"]},
+        "It's badly balanced, and it always leans toward the side where you aren't expecting it."
+      ],
+      "reservation": [
+        "It's a bit heavy to carry around, but at least it won't blow away."
+      ],
+      "concession": [
+        {"text": "It's light, which makes it easy to send back.", "except": ["drums", "keyboard"]}
+      ],
+      "pros": [
+        {"text": "easy to carry", "except": ["drums", "keyboard"]}
+      ],
+      "cons": ["a discouraging weight"]
+    },
+    "beginner": {
+      "positive": [
+        {"text": "It's ideal to start on, because it encourages you instead of punishing you.", "except": ["audio", "accessory"]},
+        {"text": "I started at [fifty|sixty], and I was playing an actual song three weeks later.", "except": ["audio", "accessory"]}
+      ],
+      "negative": [
+        {"text": "They sell it to beginners, who are going to think that it's their fault.", "except": ["audio", "accessory"]},
+        {"text": "A beginner will give up within a week, and a good player within five minutes.", "except": ["audio", "accessory"]}
+      ],
+      "reservation": [
+        {"text": "A beginner will need some help on the first day, and after that it's plain sailing.", "except": ["audio", "accessory"]}
+      ],
+      "concession": [
+        {"text": "It's enough to find out whether you like this sort of thing.", "except": ["audio", "accessory"]}
+      ],
+      "pros": [
+        {"text": "perfect for beginners", "except": ["audio", "accessory"]}
+      ],
+      "cons": [
+        {"text": "discouraging for beginners", "except": ["audio", "accessory"]}
+      ]
+    },
+    "family": {
+      "positive": [
+        {"text": "My son was supposed to practice for ten minutes a day, and now I'm the one waiting for a turn.", "except": ["audio", "accessory"]},
+        "My kids have adopted it, and I have to ask permission to get it back.",
+        "My sister, who never compliments anything, asked me for the link.",
+        "My grandson got it going for me, and then he wanted one just like it."
+      ],
+      "negative": [
+        {"text": "My family gave me a very long walk as a present, since it's the only time I'm not playing it.", "except": ["accessory"]},
+        "I lent it to my brother-in-law, who brought it back the same evening, with a look.",
+        "My wife has given it a name, and I can't write the name here."
+      ],
+      "reservation": [
+        "My kids like it a little too much, so plan on a high shelf."
+      ],
+      "concession": [
+        "The cat is very fond of it, and sleeps on top."
+      ],
+      "pros": [
+        "loved by the whole family"
+      ],
+      "cons": [
+        "shunned by the whole family"
+      ]
+    },
+    "neighbors": {
+      "positive": [
+        {"text": "I play it quietly in the evening, and my neighbor asked me for the name of the tune.", "except": ["drums", "wind", "violin", "accessory"]},
+        {"text": "The man downstairs has stopped banging on the ceiling, or else he's banging in time.", "except": ["accessory"]}
+      ],
+      "negative": [
+        {"text": "My neighbor has moved out, and I don't think it's a coincidence.", "except": ["accessory"]}
+      ],
+      "reservation": [
+        {"text": "It's pretty powerful for an apartment, so stay on good terms with the building.", "except": ["accessory"]}
+      ],
+      "concession": [
+        {"text": "You can play it late at night, because you can barely hear it.", "except": ["drums", "wind", "violin", "accessory"]}
+      ],
+      "pros": [
+        {"text": "neighbor-approved", "except": ["accessory"]}
+      ],
+      "cons": [
+        {"text": "hard on the neighbors", "except": ["accessory"]}
+      ]
+    },
+    "stage": {
+      "positive": [
+        "I took it to a show in a noisy bar, and it coped better than the singer did.",
+        "At rehearsal everybody wanted a go, and I had to get it back at the door.",
+        "It went on a four-date tour in a packed trunk, and it was the first one out, without a scratch."
+      ],
+      "negative": [
+        "It gave up in the middle of the second song, in front of thirty people and my mother-in-law.",
+        "At rehearsal the whole band stopped to look at it, and it wasn't out of admiration."
+      ],
+      "reservation": [
+        "It's perfect at home, and a little short of breath on a big stage."
+      ],
+      "concession": [
+        "It looks the part on stage, as long as it stays at the back."
+      ],
+      "pros": ["at ease in rehearsal"],
+      "cons": ["unreliable on stage"]
+    },
+    "repeat": {
+      "positive": [
+        {"text": "I pick it up for five minutes, and an hour later the pasta has dissolved.", "except": ["accessory"]},
+        {"text": "I've played every day since it came, whereas the old one was mostly a coat rack.", "except": ["accessory"]},
+        {"text": "I moved the couch to make room for it, and nobody misses the couch.", "except": ["accessory"]}
+      ],
+      "negative": [
+        {"text": "Every evening I find an excellent reason to do the dishes instead.", "except": ["accessory"]},
+        {"text": "It's stored behind the door, and the door closes better than it plays.", "except": ["audio", "accessory"]}
+      ],
+      "reservation": [
+        {"text": "It's so enjoyable that the housework has fallen behind.", "except": ["accessory"]}
+      ],
+      "concession": [
+        {"text": "I take it out now and then, when I've forgotten why I put it away.", "except": ["accessory"]}
+      ],
+      "pros": [
+        {"text": "it makes you want to play", "except": ["accessory"]}
+      ],
+      "cons": [
+        {"text": "no wish to pick it up again", "except": ["accessory"]}
+      ]
+    },
+    "surprise": {
+      "positive": [
+        "I wasn't expecting much, and I ended up writing to the seller to apologize.",
+        "There's one small detail that nobody mentions, and after a week it makes all the difference.",
+        "I thought I'd use it once a month, and I'm using it at breakfast."
+      ],
+      "negative": [
+        {"text": "I'd read the bad reviews and assumed that people were exaggerating, and I owe them an apology.", "about": ["gift"]},
+        "I discover a new fault every day, and I'm beginning to admire its imagination."
+      ],
+      "reservation": [
+        "You discover its little quirks over time, and end up liking them."
+      ],
+      "concession": [
+        {"text": "There was one good surprise, which is that the batteries were included.", "kinds": ["audio", "accessory"]},
+        "There was one good surprise, which is that the warranty really exists."
+      ],
+      "pros": ["pleasant surprises"],
+      "cons": ["unpleasant surprises"]
+    },
+    "comparison": {
+      "positive": [
+        {"text": "I sent back a much better-known model to keep this one, and you're the first people I've told.", "about": ["price"]},
+        {"text": "I tried four others before this one, and I now know my post office very well.", "about": ["service", "price"]}
+      ],
+      "negative": [
+        {"text": "My old one was fifteen years old with a crack in it, and I was relieved to get it out again.", "about": ["price"]},
+        {"text": "I compared it with a children's model, and the child kept the children's model.", "except": ["accessory"], "about": ["price"]},
+        {"text": "I dug out a three-dollar model from a yard sale, and it wins on every count.", "about": ["price"]}
+      ],
+      "reservation": [
+        {"text": "The next model up is slightly better, for twice the money.", "about": ["price"]}
+      ],
+      "concession": [
+        {"text": "It's still better than the one I had at summer camp.", "about": ["price"]}
+      ],
+      "pros": [
+        {"text": "on a par with pricier models", "about": ["price"]}
+      ],
+      "cons": [
+        {"text": "far behind the competition", "about": ["price"]}
+      ]
+    },
+    "smell": {
+      "positive": [],
+      "negative": [
+        "It had a new-tire smell that lasted for three weeks, which is longer than the rest of it did."
+      ],
+      "reservation": [
+        "There's a slight smell of varnish when you unpack it, and one night by an open window takes care of it."
+      ],
+      "concession": [],
+      "pros": ["no smell out of the box"],
+      "cons": ["a stubborn smell"]
+    },
+    "mood": {
+      "positive": [
+        {"text": "Twenty minutes every evening, and my workdays have become shorter by the same amount.", "except": ["accessory"]},
+        {"text": "I bought it to learn three songs, and what I really learned was how to switch off the television.", "about": ["gift"], "except": ["audio", "accessory"]}
+      ],
+      "negative": [
+        {"text": "I bought it to relax, and I've never sworn so much in a single week.", "about": ["gift"], "except": ["accessory"]}
+      ],
+      "reservation": [
+        {"text": "It makes you want to play, and a little less to work on your scales.", "except": ["audio", "accessory"]}
+      ],
+      "concession": [
+        {"text": "It has taught me patience, if nothing else.", "except": ["accessory"]}
+      ],
+      "pros": [
+        {"text": "a daily pleasure", "except": ["accessory"]}
+      ],
+      "cons": [
+        {"text": "more irritation than fun", "except": ["accessory"]}
+      ]
+    }
+  }
+}

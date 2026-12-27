@@ -27,6 +27,16 @@ FILES = {
     ("fr_FR", "series", "detailed"): ("avis_series_detailles_fr.md", "50 avis détaillés de séries"),
     ("en_US", "series", None): ("series_reviews_en.md", "50 TV series reviews"),
     ("en_US", "series", "detailed"): ("series_reviews_detailed_en.md", "50 detailed TV series reviews"),
+    ("fr_FR", "instrument", None): ("avis_instruments_fr.md", "50 avis d'instruments de musique"),
+    ("fr_FR", "instrument", "detailed"): (
+        "avis_instruments_detailles_fr.md",
+        "50 avis détaillés d'instruments de musique",
+    ),
+    ("en_US", "instrument", None): ("instrument_reviews_en.md", "50 musical instrument reviews"),
+    ("en_US", "instrument", "detailed"): (
+        "instrument_reviews_detailed_en.md",
+        "50 detailed musical instrument reviews",
+    ),
     ("fr_FR", "music", None): ("avis_musique_fr.md", "50 avis de musique"),
     ("fr_FR", "music", "detailed"): ("avis_musique_detailles_fr.md", "50 avis détaillés de musique"),
     ("en_US", "music", None): ("music_reviews_en.md", "50 music reviews"),

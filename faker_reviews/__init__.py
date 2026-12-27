@@ -132,6 +132,10 @@ class ReviewProvider(BaseProvider):
         """``review()`` of a music album."""
         return self.review(topic="music", **options)
 
+    def instrument_review(self, **options: Any) -> Review:
+        """``review()`` of a musical instrument, or of the gear around it."""
+        return self.review(topic="instrument", **options)
+
     def book_review(self, **options: Any) -> Review:
         """``review()`` of a book."""
         return self.review(topic="book", **options)

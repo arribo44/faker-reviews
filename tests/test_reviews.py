@@ -26,7 +26,7 @@ def fake(shared_fake):
 
 
 TOPICS = {
-    locale: ["book", "game", "hotel", "movie", "music", "restaurant", "series", "whisky", "wine"]
+    locale: ["book", "game", "hotel", "instrument", "movie", "music", "restaurant", "series", "whisky", "wine"]
     for locale in ReviewProvider.SUPPORTED_LOCALES
 }
 KINDS = {topic: load_content("en_US", topic).kinds for topic in TOPICS["en_US"]}
