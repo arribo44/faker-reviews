@@ -29,6 +29,87 @@
       "names": ["Pépin le Hérisson", "Zouzou et la Lune", "Mission Noisette", "Le Petit Phare", "Plume", "Bao et les Nuages"],
       "heads": ["Le Voyage", "La Forêt", "Les Aventures", "Le Royaume", "La Chanson", "L'Étoile"],
       "complements": ["de Lila", "du Petit Ours", "des Lucioles", "de Timoté", "de la Souris Verte", "des Mille Couleurs"]
+    },
+    "action": {
+      "names": [
+        "Rien à déclarer, tout à casser",
+        "Zone Rouge 12",
+        "Sans Freins",
+        "Le Convoi de minuit",
+        "Dernier Plein",
+        "Poids Lourd",
+        "Tir à vue sur Valmorin",
+        "Vingt Minutes d'avance",
+        "Le Coffre et la Grue",
+        "Double Fond",
+        "Plein Gaz sur Oranville",
+        "L'Homme au bidon"
+      ],
+      "heads": ["Opération", "Course-poursuite", "Le Casse", "Panique", "Évasion", "Dernier Round", "Les Têtes brûlées", "Braquage"],
+      "complements": ["à Port-Navire", "sur l'autoroute 9", "au quai 14", "à Karsovie", "sous le tunnel", "à trois mille mètres", "avant l'aube", "à la frontière"]
+    },
+    "romance": {
+      "names": [
+        "Un parapluie pour deux",
+        "La Voisine du sixième",
+        "Tu descends où ?",
+        "Le Fleuriste de la gare",
+        "On s'était dit mardi",
+        "Deux cafés, un sucre",
+        "L'Amour en correspondance",
+        "Le Témoin de la mariée",
+        "Promis, je reste",
+        "Une valse à Belmarine",
+        "La Lettre au mauvais étage",
+        "Presque toi"
+      ],
+      "heads": ["Un baiser", "Rendez-vous", "Un été", "Coup de foudre", "Un hiver", "Une danse", "Dernier train", "Retrouvailles"],
+      "complements": ["à Montclairval", "sous les étoiles", "au bord du canal", "chez le pâtissier", "avant septembre", "sur le ferry", "à l'heure bleue", "au phare"]
+    },
+    "historical": {
+      "names": [
+        "Le Régiment des oubliés",
+        "La Dame de Hautecombe",
+        "Les Cartes du colonel",
+        "L'Hiver des tisserands",
+        "Une couronne trop lourde",
+        "Le Dernier Télégraphe",
+        "Pain noir",
+        "La Tranchée des musiciens",
+        "L'Apothicaire du roi",
+        "Le Pont d'Arvelles",
+        "Les Couturières de 1917",
+        "Sel et poudre"
+      ],
+      "heads": ["Le Siège", "La Reine", "Les Soldats", "Le Serment", "La Bataille", "Les Exilés", "Le Duc", "L'Armistice"],
+      "complements": ["d'Arvelles", "de Hautecombe", "des Trois Rivières", "de la Côte noire", "de Sainte-Orme", "du Val-Perdu", "de Brancourt", "des Hautes Terres"]
+    },
+    "documentary": {
+      "names": [
+        "Une année chez les castors",
+        "Le Dernier Fromager",
+        "Sous la glace, le bruit",
+        "Les Horlogers de la nuit",
+        "Trente mille abeilles",
+        "Le Village qui votait deux fois",
+        "Un fleuve à pied",
+        "Ceux qui réparent les phares",
+        "La Guerre du sel",
+        "Portrait d'un trombone",
+        "Mille kilomètres de rails",
+        "Le Potager du monde"
+      ],
+      "heads": ["Voyage", "Enquête", "Une saison", "Coulisses", "La Vie secrète", "Les Géants", "Plongée", "Un siècle"],
+      "complements": [
+        "au pays des loutres",
+        "sur la banquise",
+        "au cœur des grands chantiers",
+        "dans les forêts du Nord",
+        "dans une petite boulangerie",
+        "au pied des volcans",
+        "avec un orchestre de province",
+        "au fond des mers"
+      ]
     }
   },
   "titles": {
@@ -48,7 +129,25 @@
       "Une merveille",
       {"text": "Le meilleur film que j'ai vu depuis longtemps", "about": ["years"]},
       {"text": "Courez-y !", "about": ["advice"]},
-      "Inoubliable"
+      "Inoubliable",
+      "[Super film|Génial]",
+      "J'ai adoré",
+      "Excellent",
+      "[Wahou|Waouh]",
+      {"text": "Toute la famille a adoré", "about": ["family"], "kinds": ["animation", "comedy", "action", "documentary"]},
+      {"text": "Vu trois fois, déjà", "about": ["again"]},
+      {"text": "Un classique de la maison", "about": ["again"]},
+      {"text": "Prévoyez des mouchoirs", "about": ["emotion"], "kinds": ["drama", "romance"]},
+      {"text": "Tellement drôle", "kinds": ["comedy"]},
+      {"text": "Des frissons du début à la fin", "kinds": ["horror"]},
+      {"text": "Ça ne s'arrête jamais", "about": ["pace"], "kinds": ["action"]},
+      {"text": "Quelle poursuite !", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Le couple de l'année", "about": ["chemistry"], "kinds": ["romance"]},
+      {"text": "J'ai fondu", "kinds": ["romance"]},
+      {"text": "On s'y croirait", "about": ["period"], "kinds": ["historical", "documentary"]},
+      {"text": "Passionnant", "kinds": ["documentary", "historical", "thriller"]},
+      {"text": "J'ai appris plein de choses", "about": ["learning"], "kinds": ["documentary"]},
+      {"text": "[10/10|20/20]", "about": ["stars"]}
     ],
     "4": [
       "[Très bon film|Vraiment très bon]",
@@ -63,7 +162,19 @@
       {"text": "Meilleur que prévu", "about": ["surprise"]},
       {"text": "À découvrir", "about": ["advice"]},
       "De belles qualités",
-      {"text": "On passe une bonne soirée", "about": ["moment"]}
+      {"text": "On passe une bonne soirée", "about": ["moment"]},
+      "Bon film",
+      "[Très sympa|Vraiment sympa]",
+      "Bien fait",
+      "Ça m'a plu",
+      {"text": "Parfait pour un soir de semaine", "about": ["venue"]},
+      {"text": "Les enfants ont adoré", "about": ["family"], "kinds": ["animation", "comedy", "documentary"]},
+      {"text": "[On rit bien|Très drôle]", "kinds": ["comedy"]},
+      {"text": "Du bon gros spectacle", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Tout doux", "kinds": ["romance", "animation"]},
+      {"text": "Belle reconstitution", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Instructif et jamais ennuyeux", "about": ["learning"], "kinds": ["documentary"]},
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]}
     ],
     "3": [
       {"text": "Mitigé", "about": ["split"]},
@@ -77,7 +188,16 @@
       {"text": "Pour un dimanche pluvieux", "about": ["sunday"]},
       "Moyen",
       "Entre deux",
-      {"text": "Je reste sur ma faim", "about": ["hunger"]}
+      {"text": "Je reste sur ma faim", "about": ["hunger"]},
+      "[Bof|Ça va]",
+      "Pas mal",
+      {"text": "Ça passe le temps", "about": ["time"]},
+      {"text": "Mignon, sans plus", "kinds": ["romance", "animation", "comedy"]},
+      {"text": "De belles explosions, et c'est tout", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Beaux costumes, film un peu long", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Beau sujet, traité trop vite", "about": ["learning"], "kinds": ["documentary"]},
+      {"text": "[5/10|6/10, un bon jour]", "about": ["stars"]},
+      {"text": "Le premier était mieux", "about": ["sequel"], "except": ["documentary"]}
     ],
     "2": [
       {"text": "[Déception|Grosse déception|Quelle déception]", "about": ["letdown"]},
@@ -91,7 +211,18 @@
       {"text": "La bande-annonce était meilleure", "about": ["trailer"]},
       "Surestimé",
       "Sans intérêt, ou presque",
-      {"text": "On s'ennuie", "about": ["pace"]}
+      {"text": "On s'ennuie", "about": ["pace"]},
+      {"text": "[Ennuyeux|Quel ennui]", "about": ["pace"]},
+      "[Bof, bof|Vraiment bof]",
+      {"text": "Trop long", "about": ["pace"]},
+      {"text": "Pas drôle", "kinds": ["comedy"]},
+      {"text": "Même pas peur", "kinds": ["horror"]},
+      {"text": "Du bruit et des vitres cassées", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Aucune étincelle", "about": ["chemistry"], "kinds": ["romance"]},
+      {"text": "Un cours d'histoire un lundi matin", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Dix minutes d'idées, une heure et demie de film", "except": ["action"]},
+      {"text": "[3/10|4/10, à regret]", "about": ["stars"]},
+      {"text": "Le générique m'a tiré du sommeil", "about": ["sleep"]}
     ],
     "1": [
       {"text": "[À fuir|Fuyez]", "about": ["flee"]},
@@ -105,32 +236,55 @@
       "Rien à sauver",
       "Un calvaire",
       {"text": "Mais pourquoi ?", "about": ["why"]},
-      "Zéro"
+      "Zéro",
+      "[Nul|Archi nul]",
+      "Affreux",
+      {"text": "Pas terminé", "about": ["time"]},
+      {"text": "Remboursez", "about": ["price"]},
+      {"text": "Même le chat est parti", "about": ["why"]},
+      "Du grand n'importe quoi",
+      {"text": "Rien n'est vrai là-dedans", "about": ["facts"], "kinds": ["documentary", "historical"]},
+      {"text": "[1/10|2/10, pour le générique]", "about": ["stars"]}
     ]
   },
   "shorts": {
     "5": [
       {"text": "[Magnifique|Superbe|Splendide], je n'ai pas vu le temps passer.", "about": ["pace"]},
       {"text": "J'y ai emmené ma sœur la semaine suivante, et elle a pleuré autant que moi.", "kinds": ["drama", "animation"]},
-      "Le genre de film qu'on conseille à tout le monde en sortant de la salle.",
+      {"text": "Le genre de film qu'on conseille à tout le monde en sortant de la salle.", "except": ["documentary"], "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
       "Il y a longtemps que je n'avais pas vibré comme ça au cinéma.",
       "On en a parlé pendant tout le trajet du retour.",
       "[Foncez|Allez-y|Courez-y], et n'en lisez pas trop avant.",
-      "Toute la salle a applaudi, et c'était mérité.",
+      {"text": "Toute la salle a applaudi, et c'était mérité.", "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
       "J'y repense [tous les jours|encore] depuis que je l'ai vu.",
       "Même mon père, qui s'endort devant tout, est resté éveillé jusqu'au bout.",
       "Voilà pourquoi j'aime le cinéma.",
       {"text": "Trois générations dans le canapé, et tout le monde a adoré.", "kinds": ["animation", "comedy"]},
       "Si vous ne devez voir qu'un film cette année, prenez celui-là.",
-      "{subject} entre directement dans mon top 10.",
+      {"text": "{subject} entre directement dans mon top 10.", "except": ["documentary"]},
       "J'ai fait un détour à pied en rentrant, juste pour prolonger le film.",
       "Un film qui donne envie d'appeler [ses parents|un vieil ami|quelqu'un qu'on aime].",
       "Personne n'a bougé pendant [le générique|de longues minutes après la fin].",
       "[Parfait|Impeccable|Irréprochable], du premier au dernier plan.",
       "J'ai acheté [l'affiche|la bande originale] en rentrant.",
-      "On devrait le montrer dans toutes les écoles de cinéma.",
+      {"text": "On devrait le montrer dans toutes les écoles de cinéma.", "except": ["documentary"]},
       "Mon fils veut déjà y retourner, et moi aussi.",
-      "Le cinéma sert exactement à ça."
+      "Le cinéma sert exactement à ça.",
+      "Super film.",
+      "[J'ai adoré|On a adoré], du début à la fin.",
+      {"text": "Excellent, à regarder en famille.", "about": ["family"], "kinds": ["animation", "comedy", "documentary"]},
+      {"text": "Vu hier soir, revu ce matin.", "about": ["again"]},
+      {"text": "Drôle, tendre, et jamais bête.", "kinds": ["comedy", "romance", "animation"]},
+      {"text": "Mon mari ne regarde jamais ce genre de films, et c'est lui qui veut le revoir.", "about": ["again"]},
+      {"text": "On a mis pause une seule fois, pour aller chercher les mouchoirs.", "about": ["emotion"], "kinds": ["drama", "romance"]},
+      {"text": "Ma fille connaît déjà toutes les répliques, et moi aussi.", "kinds": ["animation"]},
+      {"text": "Accrochez-vous au canapé.", "kinds": ["action", "horror", "thriller"]},
+      {"text": "La poursuite sur les toits vaut le film à elle seule.", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "J'ai souri bêtement pendant une heure et demie.", "kinds": ["romance", "comedy"]},
+      {"text": "J'ai passé la nuit à lire tout ce que je trouvais sur l'époque.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Je ne savais pas que ce sujet pouvait me passionner.", "about": ["learning"], "kinds": ["documentary"]},
+      {"text": "Mon neveu de dix ans et ma grand-mère ont posé des questions pendant tout le film.", "about": ["learning"], "kinds": ["documentary"]},
+      {"text": "On voulait regarder dix minutes avant de dormir. Il est deux heures du matin.", "about": ["pace"]}
     ],
     "4": [
       "Un très bon film, [à un ou deux détails près|malgré deux ou trois longueurs].",
@@ -141,7 +295,7 @@
       "Ça fait du bien de voir un film aussi [sincère|soigné|généreux].",
       "Mieux que ce que laissait penser l'affiche.",
       "Mes ados ont levé les yeux de leur téléphone, c'est dire.",
-      "Il lui manque un petit grain de folie pour être parfait.",
+      {"text": "Il lui manque un petit grain de folie pour être parfait.", "except": ["documentary"]},
       "Un film qui gagne à être connu.",
       "Je le reverrai avec plaisir.",
       "Un film [malin|élégant|chaleureux], qui ne prend personne pour un idiot.",
@@ -149,7 +303,19 @@
       "Une séance [improvisée|de dernière minute], et une vraie bonne pioche.",
       "[Deux heures|Une soirée] bien remplies, rien à regretter.",
       "Pas de temps mort, pas d'esbroufe, [du beau travail|juste un bon film].",
-      "Je l'ai conseillé à ma sœur, elle me l'a déjà [reproché puis pardonné|conseillé à son tour]."
+      "Je l'ai conseillé à ma sœur, elle me l'a déjà [reproché puis pardonné|conseillé à son tour].",
+      "Bon film, bonne soirée.",
+      {"text": "[Très sympa|Bien sympa], je le reverrais volontiers.", "about": ["again"]},
+      "Un bon film pour le vendredi soir, avec une pizza.",
+      "Simple, bien fait, agréable.",
+      {"text": "On rit de bon cœur, et parfois un peu fort.", "kinds": ["comedy"]},
+      {"text": "Deux ou trois vrais sursauts, dont un qui a coûté un verre à la maison.", "kinds": ["horror"]},
+      {"text": "Ça casse, ça court, ça saute, et je n'en demandais pas plus.", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "On sait comment ça finit, et on veut quand même y être.", "about": ["ending"], "kinds": ["romance"]},
+      {"text": "De beaux costumes et une vraie histoire.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Clair, bien raconté, et pas trop long.", "kinds": ["documentary"]},
+      {"text": "J'ai appris trois choses à table le lendemain à toute la famille.", "about": ["learning"], "kinds": ["documentary"]},
+      {"text": "Mes enfants l'ont regardé sans bouger, un petit événement.", "about": ["family"], "kinds": ["animation", "documentary"]}
     ],
     "3": [
       "Ça se regarde, mais [ça s'oublie vite|on n'en garde pas grand-chose].",
@@ -161,7 +327,17 @@
       "Attendez qu'il passe à la télé.",
       "J'ai souri deux fois et regardé l'heure trois fois.",
       "Je l'ai vu hier et j'ai déjà oublié la moitié.",
-      "Regardable, à défaut d'être mémorable."
+      "Regardable, à défaut d'être mémorable.",
+      "C'était bien, sans plus.",
+      "Ça va, je suppose.",
+      "Moi j'ai aimé, mon mari a joué sur son téléphone.",
+      "Correct pour repasser devant.",
+      {"text": "Le premier était meilleur.", "about": ["sequel"], "except": ["documentary"]},
+      {"text": "Quelques bons gags, et de longues minutes entre les deux.", "kinds": ["comedy"]},
+      {"text": "Beaucoup d'explosions, peu de raisons.", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Mignon, mais je l'ai déjà vu avec un autre titre.", "kinds": ["romance"]},
+      {"text": "Les uniformes sont superbes, les conversations beaucoup moins.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Intéressant, mais un article aurait suffi.", "about": ["learning"], "kinds": ["documentary"]}
     ],
     "2": [
       "[Tout était dans la bande-annonce|Les seules bonnes scènes sont dans la bande-annonce].",
@@ -170,20 +346,38 @@
       "J'ai regardé l'heure toutes les dix minutes.",
       "Je n'ai pas compris l'engouement.",
       "L'affiche est très réussie, c'est déjà ça.",
-      "Un film qui ne sait pas ce qu'il veut raconter.",
+      {"text": "Un film qui ne sait pas ce qu'il veut raconter.", "except": ["documentary"]},
       "Ma voisine de rang dormait, et je l'ai enviée.",
-      "On a connu ce réalisateur plus inspiré."
+      "On a connu ce réalisateur plus inspiré.",
+      "Trop long, trop lent.",
+      "Pas mon truc.",
+      {"text": "Tout le monde dormait à la maison, le chien compris.", "about": ["sleep"]},
+      {"text": "J'ai ri une fois, et c'était devant la bande-annonce.", "about": ["trailer"], "kinds": ["comedy"]},
+      {"text": "Le monstre fait moins peur que ma facture de chauffage.", "kinds": ["horror"]},
+      {"text": "Des voitures, des cris, des voitures.", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Ils s'embrassent à la fin. Pardon pour la surprise, mais il n'y en a pas d'autre.", "about": ["ending"], "kinds": ["romance"]},
+      {"text": "Une leçon d'histoire récitée en costume.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Une heure de musique grave sur des images de drone.", "kinds": ["documentary"]}
     ],
     "1": [
-      "La moitié de la salle est partie avant la fin.",
+      {"text": "La moitié de la salle est partie avant la fin.", "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
       "J'aurais mieux fait de [rester chez moi|faire ma vaisselle|ranger mon garage].",
       "Même gratuitement, c'est cher payé.",
       "Je cherche encore une scène à sauver.",
       "[Une heure et demie|Deux heures] de ma vie que je ne reverrai pas.",
       "Une étoile parce que les sièges étaient confortables.",
       "On a arrêté au bout de vingt minutes.",
-      "Comment un scénario pareil a-t-il pu être financé ?",
-      "Mon chien a quitté la pièce, et je le comprends."
+      {"text": "Comment un scénario pareil a-t-il pu être financé ?", "except": ["documentary"]},
+      "Mon chien a quitté la pièce, et je le comprends.",
+      "Nul.",
+      {"text": "[Arrêté|Éteint] au bout d'un quart d'heure.", "about": ["time"]},
+      {"text": "Ne perdez ni votre temps ni votre argent.", "about": ["time"]},
+      "On a fini la soirée aux cartes, et c'était bien mieux.",
+      {"text": "J'ai loué ce film pour deux jours, il en restait deux de trop.", "about": ["price"]},
+      {"text": "Trois cascades, zéro histoire.", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "J'ai plus d'alchimie avec mon grille-pain.", "about": ["chemistry"], "kinds": ["romance"]},
+      {"text": "Un soldat porte une montre à quartz, et ce n'est pas le pire.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Aucune source, aucune date, beaucoup de violons.", "about": ["facts"], "kinds": ["documentary"]}
     ]
   },
   "openings": {
@@ -191,7 +385,7 @@
       {"text": "J'y allais [sans rien en attendre|à reculons|par curiosité], et quelle [claque|surprise|leçon].", "about": ["slap", "surprise"]},
       "{subject} est [splendide|formidable] du début à la fin.",
       {"text": "Cela faisait [longtemps|des années] qu'un film ne m'avait pas fait [cet effet|autant d'effet].", "about": ["years"]},
-      {"text": "On ressort de la salle un peu sonné, et avec l'envie d'y retourner.", "about": ["venue", "again"]},
+      {"text": "On ressort de la salle un peu sonné, et avec l'envie d'y retourner.", "about": ["venue", "again", "streaming", "price", "sound", "sleep", "kids"]},
       {"text": "J'ai vu {subject} deux fois en une semaine, et je pourrais recommencer demain.", "about": ["again"]},
       "Il y a des films qu'on regarde, et d'autres qu'on n'oublie pas.",
       {"text": "Dès la première scène, on sait qu'on tient [un grand film|quelque chose de rare].", "about": ["masterpiece"]},
@@ -201,40 +395,62 @@
       "Je ne savais [rien|presque rien] du film avant de le voir, et je vous souhaite la même chance.",
       "Tout le monde m'en parlait, et pour une fois, tout le monde avait raison.",
       {"text": "{subject} réussit [un petit miracle|un vrai tour de force] : plaire à toute la famille sans prendre personne de haut.", "kinds": ["animation", "comedy"]},
-      {"text": "Vu en avant-première, dans une salle [comble|pleine] et complètement silencieuse.", "kinds": ["drama", "thriller", "horror", "scifi"], "about": ["venue"]},
+      {"text": "Vu en avant-première, dans une salle [comble|pleine] et complètement silencieuse.", "kinds": ["drama", "thriller", "horror", "scifi"], "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
       {"text": "J'ai attendu quelques jours avant d'écrire cet avis, et l'émotion est toujours là.", "about": ["emotion"]},
       "Voilà du cinéma comme je l'aime.",
       {"text": "Vu un soir de semaine, en pensant m'endormir devant, et je n'ai pas quitté l'écran des yeux.", "about": ["pace"]},
-      {"text": "J'ai rarement entendu une salle [rire et se taire|retenir son souffle] à ce point.", "about": ["venue"]},
+      {"text": "J'ai rarement entendu une salle [rire et se taire|retenir son souffle] à ce point.", "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
       "Il faut parfois peu de choses pour faire un grand film, et {subject} le prouve.",
       "Je pourrais en parler pendant [des heures|toute la soirée].",
-      "On croit savoir où l'on va, et le film nous emmène [ailleurs|bien plus loin].",
+      {"text": "On croit savoir où l'on va, et le film nous emmène [ailleurs|bien plus loin].", "except": ["documentary"]},
       "Je n'avais lu aucune critique, et c'est tant mieux.",
       "{subject} fait partie de ces films qui [grandissent|continuent de vivre] en vous après la séance.",
       "Mon frère me tannait depuis des mois pour que je le voie, il avait raison.",
-      {"text": "Ça commence comme un petit film, et ça finit comme un grand.", "about": ["ending"]}
+      {"text": "Ça commence comme un petit film, et ça finit comme un grand.", "about": ["ending"]},
+      {"text": "On cherchait un film pour [occuper la soirée|faire plaisir à tout le monde], et on a trouvé bien mieux que ça.", "about": ["venue"]},
+      {"text": "Je l'ai lancé en pliant du linge, et le linge est resté dans le panier.", "about": ["pace", "venue"]},
+      {"text": "Je l'ai déjà vu [trois|quatre] fois, et je découvre encore des détails.", "about": ["again"]},
+      "Je ne suis pas du genre à écrire des avis, mais {subject} mérite que je fasse un effort.",
+      {"text": "Mes parents l'adoraient, je comprends enfin pourquoi.", "about": ["memory"], "except": ["documentary"]},
+      {"text": "Si vous aimez que ça bouge, {subject} est fait pour vous.", "about": ["pace"], "kinds": ["action"]},
+      {"text": "Dix secondes de calme au début, profitez-en, il n'y en aura pas d'autres.", "about": ["pace"], "kinds": ["action"]},
+      {"text": "Je me méfie des histoires d'amour, et celle-ci a gagné en dix minutes.", "about": ["surprise"], "kinds": ["romance"]},
+      {"text": "Tout part d'un regard, et je défie quiconque de ne pas y croire.", "about": ["chemistry"], "kinds": ["romance"]},
+      {"text": "Je connaissais la fin, comme tout le monde, et j'ai espéré jusqu'au bout qu'elle change.", "about": ["ending"], "kinds": ["historical"]},
+      {"text": "On oublie très vite que l'on regarde des acteurs en costume.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Je pensais n'avoir aucun intérêt pour le sujet, et j'en parle à tout le monde depuis une semaine.", "about": ["learning"], "kinds": ["documentary"]},
+      {"text": "{subject} regarde les gens avec patience, et ça change tout.", "kinds": ["documentary"]}
     ],
     "4": [
       {"text": "[Une belle surprise|Une très bonne surprise], ce film.", "about": ["surprise"]},
       "J'avais quelques doutes, vite [balayés|oubliés|dissipés].",
-      "{subject} ne révolutionne pas le genre, mais il le sert [très bien|avec talent].",
+      {"text": "{subject} ne révolutionne pas le genre, mais il le sert [très bien|avec talent].", "except": ["documentary"]},
       "On m'avait dit le plus grand bien du film, et c'est [justifié|mérité].",
       {"text": "Vu en famille, et tout le monde y a trouvé son compte.", "kinds": ["comedy", "animation", "scifi"], "about": ["family"]},
       "Il faut accepter de se laisser porter, et alors ça fonctionne [très bien|à merveille].",
       "Je l'ai choisi un peu au hasard, et le hasard fait bien les choses.",
       "{subject} tient [largement|toutes] ses promesses.",
       "Un film [honnête et généreux|simple et sincère|bien plus fin qu'il n'en a l'air].",
-      "Je ne suis pas très client du genre, et pourtant j'ai marché.",
+      {"text": "Je ne suis pas très client du genre, et pourtant j'ai marché.", "except": ["documentary"]},
       {"text": "Les vingt premières minutes sont un peu lentes, puis tout s'emballe.", "about": ["pace"]},
-      {"text": "Vu dans un petit cinéma de quartier, avec dix spectateurs, et c'est bien dommage pour les absents.", "about": ["venue"]},
+      {"text": "Vu dans un petit cinéma de quartier, avec dix spectateurs, et c'est bien dommage pour les absents.", "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
       "On comprend vite pourquoi le bouche-à-oreille est si bon.",
       "Je l'avais raté à sa sortie, l'erreur est réparée.",
-      "{subject} est exactement le genre de film [qu'il me fallait ce soir-là|dont j'avais envie].",
+      {"text": "{subject} est exactement le genre de film [qu'il me fallait ce soir-là|dont j'avais envie].", "except": ["documentary"]},
       "J'ai failli choisir un autre film, [heureusement que non|et j'aurais eu tort].",
       "Il y a du [savoir-faire|cœur] là-dedans.",
-      {"text": "Pour un premier film, c'est [impressionnant|très prometteur].", "about": ["director"]},
-      "Le genre de film qu'on ne fait plus beaucoup.",
-      "Le sujet ne m'attirait pas, [le film m'a donné tort|et pourtant]."
+      {"text": "Pour un premier film, c'est [impressionnant|très prometteur].", "about": ["director"], "except": ["documentary"]},
+      {"text": "Le genre de film qu'on ne fait plus beaucoup.", "except": ["documentary"]},
+      "Le sujet ne m'attirait pas, [le film m'a donné tort|et pourtant].",
+      {"text": "Un bon film du soir, [sans prétention|bien ficelé], et ça fait du bien.", "about": ["moment"]},
+      {"text": "On l'a choisi après une demi-heure de négociations, et personne ne s'est plaint.", "about": ["venue"]},
+      {"text": "Je l'avais vu il y a longtemps, et il a bien vieilli.", "about": ["memory"], "except": ["documentary"]},
+      {"text": "{subject} ne perd pas de temps, on entre tout de suite dans le vif du sujet.", "about": ["pace"]},
+      {"text": "{subject} promet du bruit et de la vitesse, et tient parole.", "kinds": ["action"]},
+      {"text": "Oui, c'est une comédie romantique avec un malentendu et un aéroport, et alors ?", "kinds": ["romance"]},
+      {"text": "Je ne connaissais presque rien à cette période, et {subject} m'a donné envie d'en savoir plus.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Un documentaire calme, précis, qui laisse parler les gens.", "kinds": ["documentary"]},
+      {"text": "J'avais peur d'un exposé, et c'est plutôt une belle promenade.", "about": ["expectation"], "kinds": ["documentary"]}
     ],
     "3": [
       {"text": "J'ai un avis [partagé|mitigé] sur {subject}.", "about": ["split"]},
@@ -248,7 +464,13 @@
       "Ni [une purge|un ratage], ni une révélation.",
       {"text": "Vu entre amis, et nous n'étions pas du tout d'accord en sortant.", "about": ["venue"]},
       "La critique est très élogieuse, je le suis un peu moins.",
-      "Un film qui a le mérite d'essayer."
+      "Un film qui a le mérite d'essayer.",
+      "Un film à regarder d'un œil, l'autre étant libre pour [les mots croisés|le repassage].",
+      {"text": "Ça commence bien, et puis ma main a trouvé mon téléphone.", "about": ["pace"]},
+      {"text": "Si vous venez pour les cascades, vous serez servis, pour le reste, un peu moins.", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Lui est charmant, elle est charmante, et ensemble ils sont polis.", "about": ["chemistry"], "kinds": ["romance"]},
+      {"text": "Tout est beau, tout est bien repassé, et il manque un peu de vie.", "kinds": ["historical"]},
+      {"text": "Le sujet est passionnant, la façon de le raconter un peu moins.", "kinds": ["documentary"]}
     ],
     "2": [
       {"text": "J'attendais [beaucoup|énormément] de ce film, et [la déception est réelle|je tombe de haut].", "about": ["letdown"]},
@@ -260,11 +482,18 @@
       "On sent que le film a été [monté à la va-vite|remanié dix fois].",
       "{subject} accumule les bonnes intentions et les mauvaises décisions.",
       {"text": "C'est long.", "about": ["pace"]},
-      {"text": "J'aimais beaucoup les précédents films du réalisateur, et c'est peut-être le problème.", "about": ["director"]},
-      {"text": "Il y avait un bon film à faire avec cette idée.", "about": ["paper"]}
+      {"text": "J'aimais beaucoup les précédents films du réalisateur, et c'est peut-être le problème.", "about": ["director"], "except": ["documentary"]},
+      {"text": "Il y avait un bon film à faire avec cette idée.", "about": ["paper"]},
+      {"text": "On a tenu [quarante|cinquante] minutes, puis quelqu'un a proposé de faire la vaisselle.", "about": ["venue", "time"]},
+      {"text": "J'ai piqué du nez deux fois, et je n'ai rien manqué.", "about": ["sleep"]},
+      {"text": "Je l'ai choisi pour ses bonnes critiques, et je vais relire qui les a écrites.", "about": ["hype"]},
+      {"text": "Au bout de la quatrième explosion, je pensais à ma liste de courses.", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Pour croire à une histoire d'amour, il faudrait que les deux aient envie d'être dans la même pièce.", "about": ["chemistry"], "kinds": ["romance"]},
+      {"text": "Beaucoup de moustaches, peu d'histoire.", "kinds": ["historical"]},
+      {"text": "{subject} dure une heure et demie et contient de quoi remplir une carte postale.", "kinds": ["documentary"]}
     ],
     "1": [
-      {"text": "J'ai quitté la salle [avant la fin|au bout d'une heure].", "about": ["venue", "ending", "time"]},
+      {"text": "J'ai quitté la salle [avant la fin|au bout d'une heure].", "about": ["venue", "ending", "time", "streaming", "price", "sound", "sleep", "kids"]},
       {"text": "Par où commencer ?", "about": ["why"]},
       "{subject} est [une catastrophe|un naufrage] du début à la fin.",
       "Je suis bon public d'habitude, mais là, non.",
@@ -273,8 +502,15 @@
       "Si vous avez le choix, regardez un mur.",
       {"text": "J'ai tenu jusqu'au bout, uniquement pour pouvoir écrire cet avis.", "about": ["time"]},
       "Rien, absolument rien ne fonctionne.",
-      "C'est le premier film que je note aussi mal.",
-      "Mes amis m'en veulent encore de l'avoir proposé."
+      {"text": "C'est le premier film que je note aussi mal.", "except": ["documentary"]},
+      "Mes amis m'en veulent encore de l'avoir proposé.",
+      {"text": "On a éteint, et personne n'a demandé comment ça finissait.", "about": ["time", "ending"]},
+      {"text": "Je préviens gentiment ceux qui hésitent : n'hésitez plus, regardez autre chose.", "about": ["advice"]},
+      {"text": "Même en accéléré, c'est trop long.", "about": ["time"]},
+      {"text": "Un film d'action pendant lequel j'ai trié mes factures.", "kinds": ["action"]},
+      {"text": "Je n'ai jamais autant souhaité que deux personnes ne se rencontrent pas.", "about": ["chemistry"], "kinds": ["romance"]},
+      {"text": "Mon professeur d'histoire en aurait mangé sa craie.", "about": ["facts"], "kinds": ["historical"]},
+      {"text": "Ce n'est pas un documentaire, c'est une très longue publicité.", "about": ["facts"], "kinds": ["documentary"]}
     ]
   },
   "conclusions": {
@@ -298,7 +534,14 @@
       "On n'en sort pas [indemne|tout à fait pareil].",
       "Je relirai cet avis dans dix ans, et je n'en changerai pas un mot.",
       "[Un bijou|Une perle], je pèse mes mots.",
-      {"text": "Voilà, maintenant vous savez quoi faire ce week-end.", "about": ["advice"]}
+      {"text": "Voilà, maintenant vous savez quoi faire ce week-end.", "about": ["advice"]},
+      {"text": "Préparez [le plaid|le pop-corn], éteignez les téléphones, et profitez.", "about": ["advice"]},
+      {"text": "On le garde pour les soirs de pluie, et il commence à connaître la maison.", "about": ["again"]},
+      {"text": "Je le mets dans la courte liste des films que je peux revoir n'importe quand.", "about": ["again"]},
+      {"text": "Attachez vos ceintures.", "kinds": ["action"]},
+      {"text": "Regardez-le à deux, ou regardez-le en espérant l'être un jour.", "about": ["advice"], "kinds": ["romance"]},
+      {"text": "Un film qui donne envie d'ouvrir un livre d'histoire, et ce n'est pas rien.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "On devrait le montrer à l'école, et aussi aux parents.", "about": ["learning"], "kinds": ["documentary"]}
     ],
     "4": [
       {"text": "Je le conseille [volontiers|sans hésiter|les yeux fermés].", "about": ["advice"]},
@@ -309,24 +552,35 @@
       {"text": "Pas parfait, mais [très attachant|franchement réussi].", "about": ["flawless"]},
       "On en redemande.",
       "Un film qui mérite [son succès|plus de spectateurs].",
-      "De quoi réconcilier avec le genre.",
+      {"text": "De quoi réconcilier avec le genre.", "except": ["documentary"]},
       "Ces petits défauts n'enlèvent rien au plaisir.",
       {"text": "Une [valeur sûre|jolie réussite] pour une soirée entre amis.", "about": ["moment"]},
       {"text": "Je le conseille même à ceux que l'affiche ne tente pas.", "about": ["advice"]},
       "Il a [largement|bien] mérité sa place en salle.",
       "Du bon cinéma [populaire|d'artisan], au meilleur sens du terme.",
-      {"text": "[Rien de grave|Des broutilles], donc : allez-y.", "about": ["advice"]}
+      {"text": "[Rien de grave|Des broutilles], donc : allez-y.", "about": ["advice"]},
+      {"text": "Une bonne soirée sans se ruiner.", "about": ["price"]},
+      {"text": "À garder pour un soir où l'on a envie de [quelque chose de simple|se changer les idées].", "about": ["moment"]},
+      {"text": "S'il y a une suite, je serai dans le canapé.", "about": ["sequel"], "except": ["documentary"]},
+      {"text": "Baissez un peu le son pour les voisins, et tout ira bien.", "about": ["sound"], "kinds": ["action"]},
+      {"text": "Bon pour le moral, et peut-être pour rappeler quelqu'un.", "kinds": ["romance"]},
+      {"text": "À voir, même si l'histoire n'était pas votre matière préférée.", "about": ["advice"], "kinds": ["historical"]},
+      {"text": "On en sort un peu moins bête, et de bonne humeur.", "about": ["learning"], "kinds": ["documentary"]}
     ],
     "3": [
       {"text": "À voir [à la télé|en streaming], sans se presser.", "about": ["venue"]},
       "Un film [moyen|correct], en somme.",
-      "Les amateurs du genre [apprécieront|seront plus indulgents que moi].",
+      {"text": "Les amateurs du genre [apprécieront|seront plus indulgents que moi].", "except": ["documentary"]},
       {"text": "[Dommage|C'est frustrant], il ne manquait pas grand-chose.", "about": ["pity"]},
       "À vous de vous faire votre avis.",
       {"text": "Je ne regrette pas ma soirée, mais je ne le reverrai pas.", "about": ["again", "time"]},
       {"text": "Trois étoiles, et c'est [gentil|généreux].", "about": ["stars"]},
       "Bref, ça passe.",
-      "Le prochain sera peut-être le bon."
+      "Le prochain sera peut-être le bon.",
+      {"text": "À voir s'il est compris dans votre abonnement, sinon rien ne presse.", "about": ["price"]},
+      {"text": "Ça occupe une soirée, et la mienne n'avait rien d'autre de prévu.", "about": ["moment"]},
+      {"text": "Pour les cascades, oui, pour l'histoire, prenez un livre.", "about": ["stunts"], "kinds": ["action"]},
+      {"text": "Un bon début avant de lire quelque chose de plus complet sur le sujet.", "about": ["facts"], "kinds": ["documentary", "historical"]}
     ],
     "2": [
       {"text": "Vous pouvez [passer votre tour|vous en passer].", "about": ["flee"]},
@@ -336,17 +590,24 @@
       "Je ne le conseillerai [à personne|qu'aux inconditionnels].",
       "[Vite vu, vite oublié|À oublier].",
       {"text": "Le sujet méritait [mieux|un autre traitement].", "about": ["paper"]},
-      "Je passerai mon tour pour la suite, s'il y en a une."
+      {"text": "Je passerai mon tour pour la suite, s'il y en a une.", "except": ["documentary"]},
+      {"text": "Il y a sûrement un meilleur film deux lignes plus bas dans le catalogue.", "about": ["advice"]},
+      "À regarder seulement si la télécommande est hors de portée.",
+      {"text": "Gardez-le pour une nuit d'insomnie, il est très efficace.", "about": ["sleep"]},
+      {"text": "Lisez plutôt un bon article sur le sujet.", "about": ["advice"], "kinds": ["documentary", "historical"]}
     ],
     "1": [
       {"text": "[Évitez|Fuyez|Passez votre chemin].", "about": ["flee"]},
-      "Gardez l'argent de la place pour [un bon restaurant|un livre|une glace].",
+      {"text": "Gardez l'argent de la place pour [un bon restaurant|un livre|une glace].", "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
       {"text": "[Ne perdez pas votre temps|Ne faites pas comme moi].", "about": ["time"]},
       {"text": "Une étoile, faute de pouvoir mettre moins.", "about": ["stars"]},
       {"text": "Le seul bon moment, c'est le générique de fin.", "about": ["ending"]},
-      "J'espère qu'il n'y aura pas de suite.",
+      {"text": "J'espère qu'il n'y aura pas de suite.", "except": ["documentary"]},
       "Je préfère en rire.",
-      "À ce niveau-là, c'est presque [un exploit|fascinant]."
+      "À ce niveau-là, c'est presque [un exploit|fascinant].",
+      "Je l'ai retiré de ma liste, et la liste va mieux.",
+      {"text": "Rangez plutôt vos chaussettes, il y aura plus de suspense.", "about": ["advice"]},
+      {"text": "Le bouton « arrêt » est de loin ce que j'ai préféré.", "about": ["time"]}
     ]
   },
   "contrasts": [
@@ -373,8 +634,8 @@
   "aspects": {
     "story": {
       "positive": [
-        "Le scénario est [d'une grande finesse|remarquablement construit|malin sans être prétentieux].",
-        "L'histoire [est simple, mais racontée avec une justesse rare|nous embarque dès les premières minutes].",
+        {"text": "Le scénario est [d'une grande finesse|remarquablement construit|malin sans être prétentieux].", "except": ["documentary"]},
+        {"text": "L'histoire [est simple, mais racontée avec une justesse rare|nous embarque dès les premières minutes].", "except": ["documentary"]},
         "Chaque scène a sa raison d'être.",
         "Le film aborde des sujets [graves|difficiles] sans jamais faire la leçon.",
         {"text": "Les rebondissements s'enchaînent sans jamais [paraître forcés|perdre le spectateur].", "kinds": ["thriller", "scifi", "horror"]},
@@ -383,69 +644,69 @@
         {"text": "L'histoire parle aux enfants sans jamais oublier les parents.", "kinds": ["animation"]},
         {"text": "Les quiproquos s'enchaînent avec une mécanique d'horloger.", "kinds": ["comedy"]},
         "Le film pose [une question simple|un vrai dilemme], et ne nous souffle jamais la réponse.",
-        "L'écriture est [d'une précision rare|pleine de surprises], sans un temps faible.",
+        {"text": "L'écriture est [d'une précision rare|pleine de surprises], sans un temps faible.", "except": ["documentary"]},
         "Il y a une vraie idée [par scène|toutes les cinq minutes]."
       ],
       "negative": [
-        "Le scénario [est cousu de fil blanc|tient sur un ticket de métro|prend l'eau de toutes parts].",
+        {"text": "Le scénario [est cousu de fil blanc|tient sur un ticket de métro|prend l'eau de toutes parts].", "except": ["documentary"]},
         "L'histoire part dans tous les sens et n'arrive nulle part.",
         "On a déjà vu [cette histoire|tout cela] cent fois, en mieux.",
-        "Les facilités de scénario sont [énormes|gênantes].",
+        {"text": "Les facilités de scénario sont [énormes|gênantes].", "except": ["documentary"]},
         {"text": "On devine le coupable [avant même le premier interrogatoire|au bout d'un quart d'heure].", "kinds": ["thriller"]},
         {"text": "Les règles de l'univers changent selon les besoins de la scène.", "kinds": ["scifi"]},
         {"text": "Les personnages prennent toujours la pire décision possible, comme d'habitude.", "kinds": ["horror"]},
         {"text": "L'histoire est si convenue que même ma nièce de six ans devinait la suite.", "kinds": ["animation"]}
       ],
       "reservation": [
-        "Le scénario reste [assez classique|un peu prévisible], mais il est bien mené.",
-        "Une ou deux facilités de scénario m'ont fait tiquer.",
-        "Certaines intrigues secondaires n'apportent pas grand-chose."
+        {"text": "Le scénario reste [assez classique|un peu prévisible], mais il est bien mené.", "except": ["documentary"]},
+        {"text": "Une ou deux facilités de scénario m'ont fait tiquer.", "except": ["documentary"]},
+        {"text": "Certaines intrigues secondaires n'apportent pas grand-chose.", "except": ["documentary"]}
       ],
       "concession": [
-        "L'idée de départ était pourtant [excellente|originale].",
-        "Le premier quart d'heure, au moins, est intrigant."
+        {"text": "L'idée de départ était pourtant [excellente|originale].", "except": ["documentary"]},
+        {"text": "Le premier quart d'heure, au moins, est intrigant.", "except": ["documentary"]}
       ],
       "pros": [
-        "un scénario [malin|solide|bien ficelé]",
-        "une histoire [touchante|originale|prenante]"
+        {"text": "un scénario [malin|solide|bien ficelé]", "except": ["documentary"]},
+        {"text": "une histoire [touchante|originale|prenante]", "except": ["documentary"]}
       ],
       "cons": [
-        "un scénario [prévisible|bancal|paresseux]",
-        "une histoire [déjà vue|sans enjeu|confuse]"
+        {"text": "un scénario [prévisible|bancal|paresseux]", "except": ["documentary"]},
+        {"text": "une histoire [déjà vue|sans enjeu|confuse]", "except": ["documentary"]}
       ]
     },
     "acting": {
       "positive": [
-        {"text": "Les acteurs sont [tous formidables|d'une justesse impressionnante|habités].", "except": ["animation"]},
-        {"text": "L'actrice principale [crève l'écran|porte le film sur ses épaules|est exceptionnelle].", "except": ["animation"]},
-        {"text": "Même les seconds rôles sont [soignés|savoureux|parfaits].", "except": ["animation"]},
-        {"text": "L'alchimie entre les deux acteurs principaux [saute aux yeux|est évidente].", "except": ["animation"]},
+        {"text": "Les acteurs sont [tous formidables|d'une justesse impressionnante|habités].", "except": ["animation", "documentary"]},
+        {"text": "L'actrice principale [crève l'écran|porte le film sur ses épaules|est exceptionnelle].", "except": ["animation", "documentary"]},
+        {"text": "Même les seconds rôles sont [soignés|savoureux|parfaits].", "except": ["animation", "documentary"]},
+        {"text": "L'alchimie entre les deux acteurs principaux [saute aux yeux|est évidente].", "except": ["animation", "documentary"]},
         {"text": "Le méchant est [glaçant|fascinant], et il ne force jamais le trait.", "kinds": ["thriller", "scifi"]},
         {"text": "Le duo principal a un sens du rythme comique [redoutable|incroyable].", "kinds": ["comedy"]},
         {"text": "Les voix sont [parfaitement choisies|excellentes], ce qui change tout.", "kinds": ["animation"]}
       ],
       "negative": [
-        {"text": "Les acteurs [récitent leur texte|semblent s'ennuyer autant que nous].", "except": ["animation"]},
-        {"text": "L'acteur principal n'a que deux expressions, et l'une d'elles est la fatigue.", "except": ["animation"]},
-        {"text": "Tout le monde surjoue, [c'est épuisant|du premier au dernier rôle].", "except": ["animation"]},
-        {"text": "Aucune alchimie entre les acteurs principaux.", "except": ["animation"]},
+        {"text": "Les acteurs [récitent leur texte|semblent s'ennuyer autant que nous].", "except": ["animation", "documentary"]},
+        {"text": "L'acteur principal n'a que deux expressions, et l'une d'elles est la fatigue.", "except": ["animation", "documentary"]},
+        {"text": "Tout le monde surjoue, [c'est épuisant|du premier au dernier rôle].", "except": ["animation", "documentary"]},
+        {"text": "Aucune alchimie entre les acteurs principaux.", "except": ["animation", "documentary"]},
         {"text": "Le doublage est [catastrophique|à côté de la plaque].", "kinds": ["animation", "scifi", "horror"]}
       ],
       "reservation": [
-        {"text": "Un ou deux seconds rôles sont un peu [caricaturaux|sacrifiés].", "except": ["animation"]},
-        {"text": "L'un des acteurs m'a paru un peu en retrait.", "except": ["animation"]}
+        {"text": "Un ou deux seconds rôles sont un peu [caricaturaux|sacrifiés].", "except": ["animation", "documentary"]},
+        {"text": "L'un des acteurs m'a paru un peu en retrait.", "except": ["animation", "documentary"]}
       ],
       "concession": [
-        {"text": "Les acteurs font ce qu'ils peuvent, [et ils ont du mérite|les pauvres].", "except": ["animation"]},
-        {"text": "Seule l'actrice principale s'en sort avec les honneurs.", "except": ["animation"]}
+        {"text": "Les acteurs font ce qu'ils peuvent, [et ils ont du mérite|les pauvres].", "except": ["animation", "documentary"]},
+        {"text": "Seule l'actrice principale s'en sort avec les honneurs.", "except": ["animation", "documentary"]}
       ],
       "pros": [
-        {"text": "des acteurs [impeccables|formidables|très justes]", "except": ["animation"]},
-        {"text": "une actrice principale [magnétique|remarquable]", "except": ["animation"]}
+        {"text": "des acteurs [impeccables|formidables|très justes]", "except": ["animation", "documentary"]},
+        {"text": "une actrice principale [magnétique|remarquable]", "except": ["animation", "documentary"]}
       ],
       "cons": [
-        {"text": "des acteurs [peu crédibles|mal dirigés|absents]", "except": ["animation"]},
-        {"text": "un jeu [forcé|monotone]", "except": ["animation"]}
+        {"text": "des acteurs [peu crédibles|mal dirigés|absents]", "except": ["animation", "documentary"]},
+        {"text": "un jeu [forcé|monotone]", "except": ["animation", "documentary"]}
       ]
     },
     "directing": {
@@ -484,7 +745,7 @@
       "positive": [
         "L'image est [somptueuse|splendide|d'une beauté rare].",
         "La photographie est [superbe|magnifique], chaque plan pourrait être un tableau.",
-        {"text": "Les décors et les costumes sont d'un soin [remarquable|incroyable].", "except": ["animation"]},
+        {"text": "Les décors et les costumes sont d'un soin [remarquable|incroyable].", "except": ["animation", "documentary"]},
         {"text": "Les effets spéciaux sont [bluffants|impressionnants] et toujours au service de l'histoire.", "kinds": ["scifi"]},
         {"text": "L'animation est [d'une fluidité incroyable|un régal pour les yeux].", "kinds": ["animation"]},
         {"text": "Les couleurs changent avec l'humeur du héros, une idée [magnifique|toute simple et géniale].", "kinds": ["animation"]},
@@ -494,7 +755,7 @@
       ],
       "negative": [
         "L'image est [terne|grise|laide] du début à la fin.",
-        {"text": "Les décors sentent le carton-pâte.", "except": ["animation"]},
+        {"text": "Les décors sentent le carton-pâte.", "except": ["animation", "documentary"]},
         {"text": "Les effets spéciaux [piquent les yeux|semblent dater d'il y a vingt ans].", "kinds": ["scifi", "horror"]},
         {"text": "L'animation est [saccadée|bas de gamme], surtout en arrière-plan.", "kinds": ["animation"]},
         {"text": "La moitié du film se passe dans le noir, on ne distingue rien.", "kinds": ["thriller", "horror", "scifi"]}
@@ -504,15 +765,15 @@
         "L'image est parfois un peu trop léchée."
       ],
       "concession": [
-        "Au moins, [c'est joli à regarder|les décors sont beaux]."
+        {"text": "Au moins, [c'est joli à regarder|les décors sont beaux].", "except": ["documentary"]}
       ],
       "pros": [
         "une image [superbe|soignée]",
-        "des décors [magnifiques|très soignés]"
+        {"text": "des décors [magnifiques|très soignés]", "except": ["documentary"]}
       ],
       "cons": [
         "une image [terne|sans âme]",
-        "des décors [pauvres|artificiels]"
+        {"text": "des décors [pauvres|artificiels]", "except": ["documentary"]}
       ]
     },
     "music": {
@@ -575,46 +836,46 @@
     },
     "dialogue": {
       "positive": [
-        "Les dialogues sont [ciselés|savoureux|d'un naturel confondant].",
-        "Certaines répliques [deviendront cultes|sont déjà cultes à la maison].",
+        {"text": "Les dialogues sont [ciselés|savoureux|d'un naturel confondant].", "except": ["documentary"]},
+        {"text": "Certaines répliques [deviendront cultes|sont déjà cultes à la maison].", "except": ["documentary"]},
         {"text": "Les répliques fusent et font [presque toutes|toujours] mouche.", "kinds": ["comedy"]},
-        "Personne ne parle pour ne rien dire, et ça fait [un bien fou|toute la différence].",
+        {"text": "Personne ne parle pour ne rien dire, et ça fait [un bien fou|toute la différence].", "except": ["documentary"]},
         {"text": "On rit, [et la réplique d'après vous serre la gorge|et on note des phrases au passage].", "kinds": ["comedy", "drama"]}
       ],
       "negative": [
-        "Les dialogues sonnent [faux|creux|comme une notice de montage].",
-        "Les personnages expliquent tout à voix haute, au cas où on n'aurait pas compris.",
+        {"text": "Les dialogues sonnent [faux|creux|comme une notice de montage].", "except": ["documentary"]},
+        {"text": "Les personnages expliquent tout à voix haute, au cas où on n'aurait pas compris.", "except": ["documentary"]},
         {"text": "L'humour est [lourd|daté|au ras des pâquerettes].", "kinds": ["comedy"]}
       ],
       "reservation": [
-        "Quelques répliques sonnent un peu [faux|trop écrit]."
+        {"text": "Quelques répliques sonnent un peu [faux|trop écrit].", "except": ["documentary"]}
       ],
       "concession": [
-        "Deux ou trois répliques [font mouche|m'ont fait sourire]."
+        {"text": "Deux ou trois répliques [font mouche|m'ont fait sourire].", "except": ["documentary"]}
       ],
       "pros": [
-        "des dialogues [ciselés|savoureux|très naturels]"
+        {"text": "des dialogues [ciselés|savoureux|très naturels]", "except": ["documentary"]}
       ],
       "cons": [
-        "des dialogues [creux|artificiels|embarrassants]"
+        {"text": "des dialogues [creux|artificiels|embarrassants]", "except": ["documentary"]}
       ]
     },
     "emotion": {
       "positive": [
         {"text": "J'ai [pleuré|ri et pleuré] sans pouvoir m'arrêter.", "kinds": ["drama", "animation"]},
         {"text": "L'émotion arrive [sans prévenir|par petites touches] et ne repart plus.", "kinds": ["drama", "animation"]},
-        {"text": "Toute la salle riait, [du premier au dernier rang|et personne ne se retenait].", "kinds": ["comedy"]},
+        {"text": "Toute la salle riait, [du premier au dernier rang|et personne ne se retenait].", "kinds": ["comedy"], "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
         {"text": "J'ai ri [aux larmes|du début à la fin], et ça fait un bien fou.", "kinds": ["comedy"]},
         {"text": "J'ai dormi la lumière allumée, [et je n'ai pas honte|c'est le meilleur compliment].", "kinds": ["horror"]},
-        {"text": "J'ai serré l'accoudoir pendant [une heure|tout le film].", "kinds": ["thriller", "horror"]},
+        {"text": "J'ai serré l'accoudoir pendant [une heure|tout le film].", "kinds": ["thriller", "horror"], "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
         {"text": "On passe [du rire aux larmes|par toutes les émotions].", "kinds": ["drama", "comedy", "animation"]},
         "Le film vous [serre le cœur|prend aux tripes] sans jamais tricher.",
-        "On sent la salle [respirer|retenir son souffle] avec les personnages."
+        {"text": "On sent la salle [respirer|retenir son souffle] avec les personnages.", "except": ["documentary"], "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]}
       ],
       "negative": [
         "Le film force [l'émotion|les larmes] à chaque scène, et on finit par ne plus rien ressentir.",
         "Je n'ai [rien ressenti|pas ressenti la moindre émotion].",
-        {"text": "Je n'ai pas ri [une seule fois|une seconde], et la salle non plus.", "kinds": ["comedy"]},
+        {"text": "Je n'ai pas ri [une seule fois|une seconde], et la salle non plus.", "kinds": ["comedy"], "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
         {"text": "Pour un film d'horreur, on a surtout [envie de rire|sommeil].", "kinds": ["horror"]},
         {"text": "La tension retombe [toutes les cinq minutes|dès que ça devient intéressant].", "kinds": ["thriller"]}
       ],
@@ -638,28 +899,28 @@
     },
     "characters": {
       "positive": [
-        "On s'attache [aux personnages|à tous les personnages] en quelques minutes.",
-        "Les personnages sont [complexes|nuancés], et personne n'est tout noir ou tout blanc.",
-        "Le héros est [maladroit, drôle et terriblement humain|loin des clichés habituels].",
-        "Chaque personnage, même le plus petit, a droit à [sa scène|un vrai moment].",
-        "On quitte les personnages [à regret|comme de vieux amis]."
+        {"text": "On s'attache [aux personnages|à tous les personnages] en quelques minutes.", "except": ["documentary"]},
+        {"text": "Les personnages sont [complexes|nuancés], et personne n'est tout noir ou tout blanc.", "except": ["documentary"]},
+        {"text": "Le héros est [maladroit, drôle et terriblement humain|loin des clichés habituels].", "except": ["documentary"]},
+        {"text": "Chaque personnage, même le plus petit, a droit à [sa scène|un vrai moment].", "except": ["documentary"]},
+        {"text": "On quitte les personnages [à regret|comme de vieux amis].", "except": ["documentary"]}
       ],
       "negative": [
-        "Les personnages sont [des caricatures|taillés à la serpe|transparents].",
-        "Impossible de s'attacher à qui que ce soit.",
-        "Le héros est si [antipathique|fade] qu'on espère le voir perdre."
+        {"text": "Les personnages sont [des caricatures|taillés à la serpe|transparents].", "except": ["documentary"]},
+        {"text": "Impossible de s'attacher à qui que ce soit.", "except": ["documentary"]},
+        {"text": "Le héros est si [antipathique|fade] qu'on espère le voir perdre.", "except": ["documentary"]}
       ],
       "reservation": [
-        "Certains personnages auraient mérité [plus de place|quelques scènes de plus]."
+        {"text": "Certains personnages auraient mérité [plus de place|quelques scènes de plus].", "except": ["documentary"]}
       ],
       "concession": [
-        "Un des personnages secondaires est [assez drôle|attachant], hélas on le voit cinq minutes."
+        {"text": "Un des personnages secondaires est [assez drôle|attachant], hélas on le voit cinq minutes.", "except": ["documentary"]}
       ],
       "pros": [
-        "des personnages [attachants|nuancés|bien écrits]"
+        {"text": "des personnages [attachants|nuancés|bien écrits]", "except": ["documentary"]}
       ],
       "cons": [
-        "des personnages [caricaturaux|sans épaisseur|interchangeables]"
+        {"text": "des personnages [caricaturaux|sans épaisseur|interchangeables]", "except": ["documentary"]}
       ]
     },
     "ending": {
@@ -668,16 +929,16 @@
         "Le dernier plan [me hante encore|vaut à lui seul le déplacement].",
         {"text": "Le dénouement est [renversant|impossible à deviner].", "kinds": ["thriller", "scifi", "horror"]},
         "Les dix dernières minutes sont [extraordinaires|à couper le souffle].",
-        "La dernière réplique est [parfaite|d'une simplicité désarmante]."
+        {"text": "La dernière réplique est [parfaite|d'une simplicité désarmante].", "except": ["documentary"]}
       ],
       "negative": [
-        "La fin est [bâclée|ridicule|expédiée en deux minutes].",
-        "Le film a au moins quatre fins, et aucune n'est bonne.",
-        "Tout ça pour une fin ouverte qui sert surtout à [vendre une suite|cacher le manque d'idées]."
+        {"text": "La fin est [bâclée|ridicule|expédiée en deux minutes].", "except": ["documentary"]},
+        {"text": "Le film a au moins quatre fins, et aucune n'est bonne.", "except": ["documentary"]},
+        {"text": "Tout ça pour une fin ouverte qui sert surtout à [vendre une suite|cacher le manque d'idées].", "except": ["documentary"]}
       ],
       "reservation": [
-        "La fin est [un peu expédiée|un peu trop sage].",
-        "J'aurais préféré une fin [plus audacieuse|moins appuyée]."
+        {"text": "La fin est [un peu expédiée|un peu trop sage].", "except": ["documentary"]},
+        {"text": "J'aurais préféré une fin [plus audacieuse|moins appuyée].", "except": ["documentary"]}
       ],
       "concession": [
         "La dernière scène rattrape un peu [le reste|l'ensemble]."
@@ -688,6 +949,571 @@
       "cons": [
         "une fin [bâclée|décevante|ridicule]"
       ]
+    },
+    "streaming": {
+      "positive": [
+        "L'image est nette, le son est clair, et la lecture n'a pas sauté une seule fois.",
+        "Je l'ai commencé sur la télé et fini sur ma tablette, au même endroit, sans rien chercher."
+      ],
+      "negative": [
+        "La lecture s'est arrêtée [six|huit] fois pour charger, toujours au milieu d'une phrase importante.",
+        "L'image devient floue dès que quelqu'un bouge, et ce n'est pas ma connexion, j'ai vérifié deux fois."
+      ],
+      "reservation": [
+        "La vidéo a calé une fois vers le milieu, puis tout est rentré dans l'ordre."
+      ],
+      "concession": [
+        "Au moins, la lecture était parfaite, donc je n'ai rien raté, hélas."
+      ],
+      "pros": ["une image très nette"],
+      "cons": ["une lecture qui saute"]
+    },
+    "price": {
+      "positive": [
+        "Pour le prix d'un café, on a occupé quatre personnes toute une soirée.",
+        "Je l'ai loué, puis je l'ai acheté le lendemain, ce qui est idiot pour mon budget et logique pour le reste."
+      ],
+      "negative": [
+        "J'ai payé la location, et j'aurais dû payer pour qu'on m'en empêche.",
+        "Au prix demandé, j'espérais au moins un film terminé."
+      ],
+      "reservation": [
+        "La location est un peu chère pour un film de cet âge, attendez une promotion."
+      ],
+      "concession": [
+        "Il était compris dans mon abonnement, donc il ne m'a coûté qu'une soirée."
+      ],
+      "pros": [
+        "une location à petit prix"
+      ],
+      "cons": ["une location trop chère"]
+    },
+    "kids": {
+      "kinds": ["animation", "comedy", "action", "documentary"],
+      "positive": [
+        {"text": "Mes enfants ont [six et neuf|cinq et onze] ans, ils ne sont jamais d'accord sur rien, et ils ont réclamé celui-ci deux soirs de suite.", "about": ["family"]},
+        {"text": "On l'a regardé avec les grands-parents et les petits, et personne n'a eu besoin de se cacher derrière un coussin.", "about": ["family"]}
+      ],
+      "negative": [
+        {"text": "Mon fils a demandé au bout de vingt minutes si l'on pouvait plutôt ranger sa chambre.", "about": ["family"]},
+        {"text": "Les enfants sont partis jouer dans le couloir, et je les ai enviés.", "about": ["family"]}
+      ],
+      "reservation": [
+        {"text": "Un ou deux passages sont un peu durs pour les plus petits, gardez la télécommande à portée de main.", "about": ["family"]}
+      ],
+      "concession": [
+        {"text": "Ma plus jeune a bien aimé [le chien|le camion rouge], elle en a parlé jusqu'au coucher.", "about": ["family"]}
+      ],
+      "pros": [
+        {"text": "un film qui plaît à tous les âges", "about": ["family"]}
+      ],
+      "cons": [
+        {"text": "des enfants qui décrochent vite", "about": ["family"]}
+      ]
+    },
+    "sound": {
+      "positive": [
+        {"text": "On comprend chaque mot sans monter le volume, et mes voisins vous remercient.", "except": ["animation"]},
+        {"text": "Les sous-titres sont soignés, ni en retard ni en avance, et ça repose.", "except": ["animation"]}
+      ],
+      "negative": [
+        {"text": "On monte le son pour les dialogues, on le baisse pour la musique, et on passe la soirée la télécommande à la main.", "except": ["animation"]},
+        {"text": "Les sous-titres ont deux secondes de retard, donc on rit après tout le monde.", "except": ["animation"]}
+      ],
+      "reservation": [
+        {"text": "Quelques dialogues sont un peu étouffés, j'ai mis les sous-titres et je n'y ai plus pensé.", "except": ["animation"]}
+      ],
+      "concession": [
+        {"text": "Le son est bon, et j'ai donc très bien entendu tout ce qui n'allait pas.", "except": ["animation"]}
+      ],
+      "pros": [
+        {"text": "un son très clair", "except": ["animation"]}
+      ],
+      "cons": [
+        {"text": "des dialogues inaudibles", "except": ["animation"]}
+      ]
+    },
+    "sequel": {
+      "positive": [
+        {"text": "Je n'avais pas vu le premier, et j'ai tout suivi sans peine.", "about": ["source"], "except": ["documentary"]},
+        {"text": "Pour une fois, la suite ne se contente pas de refaire le premier avec plus de bruit.", "about": ["source"], "except": ["documentary"]}
+      ],
+      "negative": [
+        {"text": "C'est le premier film, avec [un chien|une moustache|une piscine] en plus et les bonnes idées en moins.", "about": ["source"], "except": ["documentary"]},
+        {"text": "Ils ont refait un film que personne n'avait demandé de refaire, et surtout pas comme ça.", "about": ["source"], "except": ["documentary"]}
+      ],
+      "reservation": [
+        {"text": "Regardez le premier avant, sinon deux ou trois clins d'œil vous passeront au-dessus de la tête.", "about": ["source"], "except": ["documentary"]}
+      ],
+      "concession": [
+        {"text": "Il donne au moins envie de revoir l'original, et c'est ce que j'ai fait le lendemain.", "about": ["source"], "except": ["documentary"]}
+      ],
+      "pros": [
+        {"text": "une suite à la hauteur", "about": ["source"], "except": ["documentary"]}
+      ],
+      "cons": [
+        {"text": "une suite de trop", "about": ["source"], "except": ["documentary"]}
+      ]
+    },
+    "rewatch": {
+      "positive": [
+        {"text": "La deuxième fois, on remarque [une photo sur le mur|un détail dans le reflet d'une vitre], et tout prend un autre sens.", "about": ["again"]},
+        {"text": "On l'a revu avec des amis, et j'ai passé la soirée à regarder leurs têtes plutôt que l'écran.", "about": ["again"]}
+      ],
+      "negative": [
+        {"text": "Je l'ai revu pour lui donner une seconde chance, et il l'a gâchée aussi.", "about": ["again"]}
+      ],
+      "reservation": [
+        {"text": "Une fois suffit sans doute, mais cette fois-là est bonne.", "about": ["again"]}
+      ],
+      "concession": [
+        {"text": "Je pourrais revoir une scène, peut-être deux, avec le doigt sur l'avance rapide.", "about": ["again"]}
+      ],
+      "pros": [
+        {"text": "un film qu'on revoit avec plaisir", "about": ["again"]}
+      ],
+      "cons": [
+        {"text": "aucune envie de le revoir", "about": ["again"]}
+      ]
+    },
+    "content": {
+      "positive": [
+        {"text": "On peut le regarder avec ses parents sans fixer le tapis pendant les scènes gênantes, et c'est plus rare qu'on ne croit.", "except": ["animation", "documentary"]}
+      ],
+      "negative": [
+        {"text": "Il y a un juron tous les trois mots, comme si le scénario était payé au juron.", "except": ["animation", "documentary"]},
+        {"text": "La violence n'apporte rien, elle est là pour réveiller le public, et je la comprends.", "except": ["animation", "documentary"]}
+      ],
+      "reservation": [
+        {"text": "Quelques scènes sont assez crues, il vaut mieux le savoir avant d'inviter sa belle-mère.", "except": ["animation", "documentary"]}
+      ],
+      "concession": [
+        {"text": "Il a la politesse de ne pas en rajouter dans le sang ou les gros mots.", "except": ["animation", "documentary"]}
+      ],
+      "pros": [
+        {"text": "rien de vulgaire", "except": ["animation", "documentary"]}
+      ],
+      "cons": [
+        {"text": "une violence gratuite", "except": ["animation", "documentary"]}
+      ]
+    },
+    "sleep": {
+      "positive": [
+        {"text": "Je m'endors devant tout à partir de vingt-deux heures, et là, j'ai vu le générique en entier.", "about": ["pace"]}
+      ],
+      "negative": [
+        {"text": "J'ai dormi vingt minutes, et au réveil les mêmes gens parlaient dans la même cuisine.", "about": ["pace"], "except": ["documentary"]},
+        {"text": "Trois personnes dans le canapé, trois personnes endormies, et la télé qui parlait toute seule.", "about": ["pace"]}
+      ],
+      "reservation": [
+        {"text": "Ne le lancez pas trop tard, le début est si calme qu'on pourrait s'y endormir.", "about": ["pace"]}
+      ],
+      "concession": [
+        {"text": "J'ai très bien dormi, et ça, je dois le reconnaître.", "about": ["pace"]}
+      ],
+      "pros": [
+        {"text": "impossible de s'endormir devant", "about": ["pace"]}
+      ],
+      "cons": [
+        {"text": "une sieste assurée", "about": ["pace"]}
+      ]
+    },
+    "adaptation": {
+      "positive": [
+        {"text": "J'avais lu le livre, je venais pour râler, et je n'ai rien trouvé à redire.", "about": ["source"], "except": ["animation", "documentary"]},
+        {"text": "Le film coupe la moitié du livre, et bizarrement, c'est la bonne moitié qui reste.", "about": ["source"], "except": ["animation", "documentary"]}
+      ],
+      "negative": [
+        {"text": "Ceux qui ont lu le livre seront furieux, et les autres se demanderont pourquoi il existe un livre.", "about": ["source"], "except": ["animation", "documentary"]},
+        {"text": "Du roman, ils ont gardé le titre et le prénom du chien.", "about": ["source"], "except": ["animation", "documentary"]}
+      ],
+      "reservation": [
+        {"text": "Le livre va plus loin, forcément, mais le film a son propre charme.", "about": ["source"], "except": ["animation", "documentary"]}
+      ],
+      "concession": [
+        {"text": "Il m'a donné envie de lire le livre, ne serait-ce que pour comprendre ce qui s'est passé.", "about": ["source"], "except": ["animation", "documentary"]}
+      ],
+      "pros": [
+        {"text": "une adaptation fidèle", "about": ["source"], "except": ["animation", "documentary"]}
+      ],
+      "cons": [
+        {"text": "le livre trahi", "about": ["source"], "except": ["animation", "documentary"]}
+      ]
+    },
+    "stunts": {
+      "kinds": ["action"],
+      "positive": [
+        "La poursuite [dans le marché aux poissons|entre deux trains|dans le parking] dure dix minutes, et j'ai dû respirer deux fois.",
+        "On voit bien qui frappe qui, et où, ce qui devrait être normal et ne l'est plus du tout.",
+        "Les cascades ont l'air vraies, avec du poids, de la poussière et des gens qui ont mal au dos."
+      ],
+      "negative": [
+        "Les bagarres sont découpées si menu qu'on ne sait jamais à qui appartient le bras.",
+        "Le héros reçoit [trois balles|un camion|un piano], et à la scène suivante il n'est même pas décoiffé."
+      ],
+      "reservation": [
+        "La dernière bagarre dure un peu, et on finirait presque par compter les vitres."
+      ],
+      "concession": [
+        "Une poursuite est vraiment réussie, celle [des scooters|du bateau], vers le début."
+      ],
+      "pros": [
+        "des cascades impressionnantes"
+      ],
+      "cons": ["des combats illisibles"]
+    },
+    "hero": {
+      "kinds": ["action"],
+      "positive": [
+        "La tueuse à gages a peur des pigeons, et c'est le genre de détail qui fait un bon film d'action.",
+        "Le méchant a presque raison, et c'est bien plus inquiétant qu'un rire dans le noir."
+      ],
+      "negative": [
+        "Le méchant explique tout son plan pendant cinq minutes, assis, devant un aquarium.",
+        "Trente gardes armés, pas un seul qui sache viser."
+      ],
+      "reservation": [
+        "Les blagues entre deux coups de feu ne tombent pas toutes juste, mais il y en a beaucoup."
+      ],
+      "concession": [
+        "Le chauffeur est drôle, et c'est lui qu'il fallait suivre."
+      ],
+      "pros": ["un méchant réussi"],
+      "cons": ["un méchant ridicule"]
+    },
+    "chemistry": {
+      "kinds": ["romance"],
+      "positive": [
+        "Il suffit qu'ils épluchent des carottes dans la même cuisine pour qu'on ait envie de les laisser seuls.",
+        "Ils se disputent comme des gens qui s'aiment déjà, et tout le monde le sait avant eux.",
+        "Leur premier rendez-vous est raté de bout en bout, et c'est la plus belle scène du film."
+      ],
+      "negative": [
+        "Ils se regardent comme deux inconnus qui attendent le même bus.",
+        "On nous répète qu'ils s'aiment, et j'ai demandé des preuves pendant une heure et demie."
+      ],
+      "reservation": [
+        "Il faut une bonne demi-heure pour croire au couple, et ensuite on n'en doute plus."
+      ],
+      "concession": [
+        "La meilleure amie est drôle, et j'aurais préféré qu'on lui trouve quelqu'un."
+      ],
+      "pros": [
+        "un couple auquel on croit"
+      ],
+      "cons": [
+        "un couple sans étincelle"
+      ]
+    },
+    "misunderstanding": {
+      "kinds": ["romance"],
+      "positive": [
+        "L'obstacle entre eux est un vrai obstacle, pas un coup de fil qu'on oublie de passer.",
+        "Pas de course folle à l'aéroport, juste quelqu'un qui revient avec [du pain|un parapluie], et j'ai craqué."
+      ],
+      "negative": [
+        "Tout le malentendu se réglerait avec une phrase, et il dure cinquante minutes.",
+        "Bien sûr qu'il pleut, bien sûr qu'il court, bien sûr que le taxi vient de partir."
+      ],
+      "reservation": [
+        "On voit venir la dispute de loin, mais la réconciliation est jolie."
+      ],
+      "concession": [
+        "La scène [du ferry|du mariage raté] est touchante, quand on oublie comment on y arrive."
+      ],
+      "pros": [
+        "une romance sans mièvrerie"
+      ],
+      "cons": ["des clichés à la chaîne"]
+    },
+    "period": {
+      "kinds": ["historical"],
+      "positive": [
+        "Les vêtements sont usés aux coudes, les mains sont sales, et on sent presque la fumée.",
+        "La bataille est filmée à hauteur d'homme, dans la boue, et on n'a aucune envie d'y être.",
+        "On suit [une lingère|un cuisinier|un messager] plutôt que le roi, et on comprend bien mieux l'époque."
+      ],
+      "negative": [
+        "Tout le monde a les dents blanches et les cheveux propres, au bout de [trois|six] mois de siège.",
+        "Les personnages expliquent la situation politique en se passant le sel."
+      ],
+      "reservation": [
+        "Il y a beaucoup de ducs, et j'ai fini par les reconnaître à leur barbe."
+      ],
+      "concession": [
+        "Les costumes, eux, connaissaient bien leur texte."
+      ],
+      "pros": [
+        "une reconstitution soignée"
+      ],
+      "cons": ["une époque en carton"]
+    },
+    "facts": {
+      "kinds": ["historical", "documentary"],
+      "positive": [
+        "J'ai vérifié deux ou trois détails après coup, et tout était juste, même les plus incroyables.",
+        "On sent des années de recherches, et personne ne nous les jette à la figure."
+      ],
+      "negative": [
+        "J'ai relevé [trois|cinq] erreurs de date, et je ne suis pas spécialiste, j'ai juste un calendrier.",
+        "Le film choisit ce qui l'arrange, et passe le reste sous silence."
+      ],
+      "reservation": [
+        "Quelques raccourcis avec la vérité, rien de grave si l'on lit un peu ensuite."
+      ],
+      "concession": [
+        "J'ai cherché ensuite ce qui s'était vraiment passé, et c'était plus intéressant."
+      ],
+      "pros": [
+        "un vrai travail de recherche"
+      ],
+      "cons": ["de grosses erreurs"]
+    },
+    "narration": {
+      "kinds": ["documentary"],
+      "positive": [
+        "La voix est calme, elle se tait quand l'image suffit, et on voudrait qu'elle raconte aussi nos vacances.",
+        "Pas de grandes phrases, pas de musique qui fait peur, juste quelqu'un qui connaît son sujet."
+      ],
+      "negative": [
+        "La voix annonce une révélation avant chaque coupure, et la révélation est toujours en retard.",
+        "On nous répète la même chose toutes les dix minutes, au cas où l'on serait allé aux toilettes."
+      ],
+      "reservation": [
+        "Le commentaire est parfois un peu bavard, on aimerait entendre seulement le vent."
+      ],
+      "concession": [
+        "La voix est agréable, même quand elle n'a rien à dire."
+      ],
+      "pros": ["une narration sobre"],
+      "cons": ["une narration pompeuse"]
+    },
+    "learning": {
+      "kinds": ["documentary"],
+      "positive": [
+        "J'ai appris [une bonne dizaine de mots nouveaux|assez de choses pour tenir tout un repas de famille], et mes collègues commencent à m'éviter.",
+        "Des choses compliquées, dites avec des mots simples, sans jamais nous prendre pour des enfants."
+      ],
+      "negative": [
+        "Je n'ai rien appris que je n'avais déjà lu sur un paquet de céréales.",
+        "Une heure et demie plus tard, je ne sais toujours pas quelle était la question."
+      ],
+      "reservation": [
+        "On aimerait plus de détails, surtout dans la dernière partie, qui va très vite."
+      ],
+      "concession": [
+        "J'ai retenu un chiffre, un seul, mais il est étonnant."
+      ],
+      "pros": [
+        "plein de choses à apprendre"
+      ],
+      "cons": ["rien de nouveau"]
+    },
+    "people": {
+      "kinds": ["documentary"],
+      "positive": [
+        "Les gens interrogés sont drôles, têtus et vrais, et j'aurais passé une heure de plus avec [la vieille dame au tracteur|le gardien de nuit].",
+        "La caméra reste assez longtemps pour que les gens l'oublient, et c'est là que tout commence."
+      ],
+      "negative": [
+        "Six experts dans six bureaux, devant six bibliothèques, qui disent tous la même chose.",
+        "On n'entend qu'un seul côté de l'histoire, et l'autre côté doit avoir le téléphone."
+      ],
+      "reservation": [
+        "J'aurais aimé entendre davantage les habitants, et un peu moins les spécialistes."
+      ],
+      "concession": [
+        "Le vieux monsieur du début est formidable, il fallait faire le film sur lui."
+      ],
+      "pros": ["des témoins attachants"],
+      "cons": [
+        "des interviews répétitives"
+      ]
+    },
+    "nature": {
+      "kinds": ["documentary"],
+      "positive": [
+        "Certaines images ont dû demander des mois de patience, et on a presque honte de les regarder en mangeant des chips."
+      ],
+      "negative": [
+        "Des ralentis sur de la brume, et encore de la brume, et ma patience au milieu."
+      ],
+      "reservation": [
+        "C'est très beau, au point qu'on oublie parfois d'écouter."
+      ],
+      "concession": [
+        "Deux ou trois plans feraient de belles cartes postales."
+      ],
+      "pros": ["des images rares"],
+      "cons": [
+        "des images déjà vues partout"
+      ]
+    },
+    "comparison": {
+      "positive": [
+        {"text": "On le compare à de vieux films du genre, et il n'a pas à rougir.", "except": ["documentary"]},
+        {"text": "Je le range à côté des films que je ressors chaque hiver, et cette étagère était pleine.", "except": ["documentary"]}
+      ],
+      "negative": [
+        {"text": "Il emprunte un peu à tous les succès des dix dernières années, et ne rend rien.", "except": ["documentary"]},
+        {"text": "Il en sort [dix|douze] comme celui-là par an, et celui-ci n'est même pas le meilleur du mois.", "except": ["documentary"]}
+      ],
+      "reservation": [
+        {"text": "On devine quels films le réalisateur a aimés, parfois un peu trop facilement.", "except": ["documentary"]}
+      ],
+      "concession": [
+        {"text": "C'est quand même mieux que le film d'à côté, que j'ai vu aussi, par malheur.", "except": ["documentary"]}
+      ],
+      "pros": [
+        {"text": "un ton bien à lui", "except": ["documentary"]}
+      ],
+      "cons": [
+        {"text": "une pâle copie", "except": ["documentary"]}
+      ]
+    },
+    "memory": {
+      "positive": [
+        {"text": "J'ai retrouvé les films que [ma grand-mère|mon grand frère] mettait pendant les vacances, volets fermés.", "except": ["documentary"]},
+        {"text": "Il a le charme des vieilles cassettes qu'on usait à force, et je ne pensais plus retrouver ça.", "except": ["documentary"]}
+      ],
+      "negative": [
+        {"text": "Il joue sur la nostalgie de gens qui ont encore toute leur mémoire, et c'est là son erreur.", "except": ["documentary"]}
+      ],
+      "reservation": [
+        {"text": "La nostalgie est servie à la louche, même si j'en reprends toujours.", "except": ["documentary"]}
+      ],
+      "concession": [
+        {"text": "Il m'a rappelé les dimanches après-midi chez ma tante, et ça compte un peu.", "except": ["documentary"]}
+      ],
+      "pros": [],
+      "cons": []
+    },
+    "budget": {
+      "positive": [
+        {"text": "On voit bien qu'il n'y avait pas beaucoup d'argent, et pourtant rien ne fait pauvre.", "except": ["documentary"]},
+        {"text": "Ce qu'ils font avec [trois pièces et un couloir|quatre acteurs et un escalier] vaut bien des armées numériques.", "except": ["documentary"]}
+      ],
+      "negative": [
+        {"text": "Où est passé l'argent ? Pas dans [les perruques|le scénario|l'éclairage], en tout cas.", "except": ["documentary"]},
+        {"text": "Ça a dû coûter une fortune, et on dirait une publicité pour des matelas.", "except": ["documentary"]}
+      ],
+      "reservation": [
+        {"text": "Le budget craque un peu dans une ou deux scènes, on le pardonne vite.", "except": ["documentary"]}
+      ],
+      "concession": [
+        {"text": "Pour un film fait visiblement avec trois sous, il se tient mieux qu'on ne pourrait le craindre.", "except": ["documentary"]}
+      ],
+      "pros": [
+        {"text": "un petit budget bien employé", "except": ["documentary"]}
+      ],
+      "cons": [
+        {"text": "un gros budget gâché", "except": ["documentary"]}
+      ]
+    },
+    "believability": {
+      "positive": [
+        {"text": "J'ai cru à tout, même à ce qui a l'air idiot quand je le raconte.", "except": ["documentary"]},
+        {"text": "Ma sœur connaît bien ce milieu, et pour une fois elle n'a pas soupiré à côté de moi.", "except": ["documentary", "historical", "animation"]}
+      ],
+      "negative": [
+        {"text": "Personne ne mange, personne ne dort, personne ne travaille : quand est-ce que ces gens font leurs courses ?", "except": ["documentary"]},
+        {"text": "Pourquoi personne n'allume jamais la lumière dans cette histoire ?", "except": ["documentary", "historical"]}
+      ],
+      "reservation": [
+        {"text": "Il faut accepter une grosse coïncidence au début, et après tout se tient.", "except": ["documentary"]}
+      ],
+      "concession": [
+        {"text": "Les petits détails du quotidien sonnent juste, même quand le reste sonne creux.", "except": ["documentary"]}
+      ],
+      "pros": [
+        {"text": "une histoire à laquelle on croit", "except": ["documentary"]}
+      ],
+      "cons": [
+        {"text": "des situations impossibles", "except": ["documentary"]}
+      ]
+    },
+    "expectation": {
+      "positive": [
+        "Je cherchais de quoi m'occuper en repassant, et la dernière chemise attend toujours sous le fer froid.",
+        {"text": "On m'en avait trop parlé, je me méfiais, et j'ai eu tort de me méfier.", "about": ["hype"]}
+      ],
+      "negative": [
+        "J'ai baissé mes attentes au fur et à mesure, et le film a trouvé la cave.",
+        "Avec une affiche pareille, était-ce trop demander qu'il se passe quelque chose ?"
+      ],
+      "reservation": [
+        "On m'avait promis une révolution, j'ai eu un très bon film, et ça me va."
+      ],
+      "concession": [
+        {"text": "Je m'attendais à une catastrophe, et ce n'est qu'une déception, donc on progresse.", "about": ["letdown"]}
+      ],
+      "pros": ["une vraie surprise"],
+      "cons": ["une promesse non tenue"]
+    },
+    "reenactment": {
+      "kinds": ["documentary"],
+      "positive": [
+        "Les scènes reconstituées sont rares et courtes, et on ne les confond jamais avec les images d'époque."
+      ],
+      "negative": [
+        "Des acteurs en fausse barbe rejouent chaque épisode, y compris celui où un monsieur lit une lettre, et il lit lentement.",
+        "Pour montrer qu'une personne réfléchit, on la filme de dos devant une fenêtre, et on doit en être à la neuvième fenêtre."
+      ],
+      "reservation": [
+        "Une ou deux scènes jouées par des comédiens n'étaient pas indispensables."
+      ],
+      "concession": [
+        "Les vieilles photos sont superbes, il suffisait de nous les laisser regarder."
+      ],
+      "pros": [
+        "de belles images d'archives"
+      ],
+      "cons": [
+        "des reconstitutions maladroites"
+      ]
     }
-  }
+  },
+  "contexts": [
+    {"text": "Je l'ai regardé [un mardi soir|un dimanche de pluie|un vendredi], [sous un plaid, sans grande ambition|une fois les enfants enfin couchés|avec des restes et aucun programme].", "about": ["venue"]},
+    {"text": "Nous étions [quatre|cinq|six] dans le salon, et [il a fallu une demi-heure pour choisir un titre|tout le monde avait voté pour autre chose].", "about": ["venue"]},
+    {"text": "Je l'ai vu [dans un avion|dans un train de nuit], et ce n'est jamais la meilleure façon de juger un film.", "about": ["venue", "streaming", "sound", "price"]},
+    {"text": "[Ma sœur|Mon voisin|Ma collègue|Mon cousin] m'en parlait [depuis des semaines|à chaque repas], alors j'ai fini par céder.", "about": ["venue", "hype"]},
+    {"text": "La salle était [presque vide|à moitié pleine], avec [un monsieur qui riait à tout|deux personnes qui chuchotaient derrière moi|un téléphone qui s'allumait toutes les dix minutes].", "about": ["venue", "streaming", "price", "sound", "sleep", "kids"]},
+    {"text": "Il attendait dans ma liste depuis [deux ans|une éternité], entre une série sur les ponts et un film que je ne regarderai jamais.", "about": ["venue"]},
+    {"text": "C'était [notre anniversaire de mariage|mon anniversaire|le premier soir de froid], et le choix du film ne me revenait pas.", "about": ["venue"]},
+    {"text": "Autant le dire tout de suite : je l'ai vu [avec un gros rhume|après une journée de douze heures|sans avoir dîné], tenez-en compte.", "about": ["venue"]},
+    {"text": "Je l'ai loué [pour une soirée entre amis|un soir où il n'y avait rien à la télé], sur la foi de l'affiche et de trois lignes de résumé.", "about": ["venue", "price"]},
+    {"text": "Je l'ai maintenant vu deux fois, une fois [sur un petit écran|d'une oreille, en cuisinant], une fois dans de bonnes conditions.", "about": ["venue", "again"]}
+  ],
+  "premises": [
+    {"text": "Je ne dirai presque rien de l'histoire, parce que [la moitié du plaisir est de la découvrir|le film marche mieux quand on ne sait rien].", "except": ["documentary"]},
+    {"text": "La situation s'explique en cinq minutes, et [tout le reste en découle|le film entier vit là-dessus].", "except": ["documentary"]},
+    {"text": "Sans rien dévoiler : tout commence par [un coup de fil|une lettre|un train manqué|une vitre cassée], et on finit très loin de là.", "except": ["documentary"]},
+    {"text": "On suit [une avocate épuisée|un inspecteur à la retraite|un infirmier de nuit] qui [rouvre une affaire que tout le monde préfère fermée|trouve un nom qui ne devrait pas être sur une liste|comprend qu'un témoin ment depuis des années].", "kinds": ["thriller"]},
+    {"text": "Un homme disparaît entre [deux gares|le parking et sa porte d'entrée], et la seule personne qui [s'en inquiète|le remarque] est [son comptable|une adolescente avec un appareil photo|la femme à qui il devait de l'argent].", "kinds": ["thriller"]},
+    {"text": "Deux familles qui se détestent doivent partager [une maison|un minibus|un tout petit camping] pendant [un week-end|dix jours], et [personne n'a apporté de patience|quelqu'un a apporté une chèvre].", "kinds": ["comedy"]},
+    {"text": "C'est l'histoire [d'un père|d'une tante|d'un futur marié] qui raconte un tout petit mensonge le [lundi|vendredi], et qui passe le reste du film à [lui courir après|le nourrir].", "kinds": ["comedy"]},
+    {"text": "Trois [frères et sœurs|vieux amis] reviennent dans [la maison de leur enfance|un village au bord de la mer|l'atelier de leur père] pour [la vider|la vendre|y régler une dette], et tout ce qu'on n'avait jamais dit remonte.", "kinds": ["drama"]},
+    {"text": "On suit [une veuve|un boulanger|une professeure de piano] pendant [un été|un seul hiver], alors [qu'une lettre arrive avec quarante ans de retard|que la ville se vide peu à peu|qu'un inconnu s'installe à côté].", "kinds": ["drama"]},
+    {"text": "L'équipage [d'un vaisseau minier|d'une station de réparation|d'un vieux cargo] capte [un signal dans sa propre langue|un message envoyé par lui-même|un second battement de cœur], et il a [neuf heures|trois jours] pour décider quoi en faire.", "kinds": ["scifi"]},
+    {"text": "Dans une ville où [les souvenirs sont taxés|personne n'a le droit de dormir|la pluie appartient à quelqu'un], [une employée|un mécanicien|une coursière] découvre [une faille|une porte qui n'est sur aucun plan].", "kinds": ["scifi"]},
+    {"text": "Une famille s'installe dans [une maison qui a une pièce de trop|un ancien pensionnat|une ferme dont personne ne voulait], et [la plus petite se met à parler au mur|le chien refuse de monter à l'étage|toutes les horloges s'arrêtent à la même heure].", "kinds": ["horror"]},
+    {"text": "[Quatre étudiants|Deux sœurs|Un jeune couple] s'arrêtent pour la nuit dans [le mauvais village|une auberge sans autre client], et on devine que le petit déjeuner ne sera pas servi.", "kinds": ["horror"]},
+    {"text": "C'est l'histoire [d'un tout petit ours|d'un hérisson inquiet|d'une souris à la grosse voix] qui part [chercher le bout de la rivière|rendre une étoile perdue|ramener le printemps], avec [un corbeau grognon|un escargot pas pressé] pour compagnie.", "kinds": ["animation"]},
+    {"text": "[Une petite fille|Un petit garçon] découvre que [le phare|le vieux chêne|la boîte à musique] au bout du chemin [répond quand on lui chante quelque chose|se souvient de tous ceux qui sont passés par là].", "kinds": ["animation"]},
+    {"text": "[Une ancienne démineuse|Un chauffeur de poids lourd|Un cascadeur à la retraite] a [une nuit|quatre heures] pour traverser [la ville|la frontière|un désert] avec [un colis qu'il ne faut pas ouvrir|un témoin qui parle trop|une valise qui ne lui appartient pas].", "kinds": ["action"]},
+    {"text": "Une équipe qui ne s'entend sur rien doit vider le coffre [d'un casino|d'un paquebot|d'un musée] pendant [un feu d'artifice|une panne de courant|la visite d'un ministre], et bien sûr, le plan tient [six minutes|jusqu'à l'ascenseur].", "kinds": ["action"]},
+    {"text": "Elle [répare des violons|tient une librairie en faillite|conduit le dernier bus], il [revient vendre la maison de son oncle|s'est trompé d'adresse|doit fermer la gare], et la neige bloque la route au bon moment.", "kinds": ["romance"]},
+    {"text": "Ils se sont croisés [à un enterrement|dans une laverie|sur un quai], ils se sont perdus de vue pendant [dix|vingt] ans, et les voilà assis [à la même table de mariage|dans le même compartiment].", "kinds": ["romance"]},
+    {"text": "Pendant [un long siège|le dernier hiver de la guerre], [une couturière|un cuisinier|un jeune messager] reçoit [une lettre qu'il faudrait brûler|la garde d'un prisonnier trop bavard|une carte où il manque un pont].", "kinds": ["historical"]},
+    {"text": "On suit la cour d'un petit royaume, où [la reine est malade|le roi a neuf ans|le trésor est vide], et où tout le monde sourit [beaucoup trop|en comptant les sorties].", "kinds": ["historical"]},
+    {"text": "La caméra passe [un an|quatre saisons|six mois] avec [les mêmes gens|une poignée de passionnés], au même endroit, et regarde ce qui change.", "kinds": ["documentary"]},
+    {"text": "Le film part d'une question toute simple, [de celles que posent les enfants|et à laquelle personne n'a l'air de savoir répondre], et nous emmène [très loin|dans des endroits où personne ne va].", "kinds": ["documentary"]}
+  ],
+  "upturns": [
+    "Cela dit,",
+    "Tout de même,",
+    "En revanche,",
+    "Heureusement,"
+  ]
 }

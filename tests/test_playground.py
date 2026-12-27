@@ -50,6 +50,7 @@ SAMPLES = {
     ("fr_FR", "movie"): "avis_films_fr.md",
     ("fr_FR", "book"): "avis_livres_fr.md",
     ("en_US", "game"): "game_reviews_en.md",
+    ("fr_FR", "movie", "detailed"): "avis_films_detailles_fr.md",
     ("en_US", "movie"): "movie_reviews_en.md",
     ("en_US", "book"): "book_reviews_en.md",
     ("en_US", "movie", "detailed"): "movie_reviews_detailed_en.md",

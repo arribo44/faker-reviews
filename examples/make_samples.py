@@ -15,6 +15,7 @@ FILES = {
     ("fr_FR", "movie", None): ("avis_films_fr.md", "50 avis de films"),
     ("fr_FR", "book", None): ("avis_livres_fr.md", "50 avis de livres"),
     ("en_US", "game", None): ("game_reviews_en.md", "50 game reviews"),
+    ("fr_FR", "movie", "detailed"): ("avis_films_detailles_fr.md", "50 avis de films détaillés"),
     ("en_US", "movie", None): ("movie_reviews_en.md", "50 movie reviews"),
     ("en_US", "book", None): ("book_reviews_en.md", "50 book reviews"),
     ("en_US", "movie", "detailed"): ("movie_reviews_detailed_en.md", "50 detailed movie reviews"),

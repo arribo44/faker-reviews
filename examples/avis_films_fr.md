@@ -1,421 +1,413 @@
 # 50 avis de films (fr_FR)
 
-## 1. Le Poids d'Élise ★★★★★
+## 1. La Chanson des Mille Couleurs ★★★★★
 
 **Quelle claque**
 
-On devrait le montrer dans toutes les écoles de cinéma.
+J'ai acheté la bande originale en rentrant.
 
 *Jacqueline B., 2026-07-05, votes utiles : 5*
 
 ## 2. Le Silence du Lac Gelé ★★★★★
 
-**Magistral**
+**Bouleversant de bout en bout**
 
 J'ai fait un détour à pied en rentrant, juste pour prolonger le film.
 
 *Denise D., 2026-11-02, votes utiles : 0*
 
-## 3. Les Cousins de Gigi ★★★★★
+## 3. La Lumière d'Élise ★★★★★
 
 **Le meilleur film que j'ai vu depuis longtemps**
 
-Personne n'a bougé pendant le générique.
+Le genre de film qu'on conseille à tout le monde en sortant de la salle.
 
-*bferreira, 2025-12-23, votes utiles : 0*
+*Françoise D., 2025-04-03, votes utiles : 0*
 
-## 4. Le Signal du Secteur 7 ★★★★★
+## 4. Évasion avant l'aube ★★★★★
 
-**À voir et à revoir**
+**Wahou**
 
-Dès la première scène, on sait qu'on tient quelque chose de rare. La dernière réplique est parfaite. Le film aborde des sujets graves sans jamais faire la leçon.
+J'ai vu Évasion avant l'aube deux fois en une semaine, et je pourrais recommencer demain. Tout est filmé à hauteur d'homme. J'ai cru à tout, même à ce qui a l'air idiot quand je le raconte.
 
-Certaines répliques sont déjà cultes à la maison. Un film rare, tout simplement.
+Le film coupe la moitié du livre, et bizarrement, c'est la bonne moitié qui reste. Un film rare, tout simplement.
 
 *Cécile P., 2026-01-19, votes utiles : 0*
 
-## 5. La Malédiction de Bois-Noir ★★★★★
-
-**Bouleversant de bout en bout**
-
-Je ne savais presque rien du film avant de le voir, et je vous souhaite la même chance. Chaque scène a sa raison d'être. On n'en sort pas tout à fait pareil.
-
-*raymondjacquot, 2026-01-07, votes utiles : 0*
-
-## 6. La Maison des Marais ★★★★☆
-
-**Une belle surprise**
-
-Le genre de film qu'on ne fait plus beaucoup. Pas une scène à couper, c'est assez rare pour être dit. Le travail sur le son est exceptionnel.
-
-J'ai serré l'accoudoir pendant tout le film. Une ou deux facilités de scénario m'ont fait tiquer. Au final, une très bonne soirée.
-
-*Antoinette R., 2026-02-02, votes utiles : 1*
-
-## 7. Les Pleurs de Morneval ★★★★★
-
-**Du très grand cinéma**
-
-Vu en avant-première, dans une salle pleine et complètement silencieuse. Le film vous serre le cœur sans jamais tricher.
-
-*josephinejacquot, 2025-12-24, votes utiles : 0*
-
-## 8. Le Pensionnat du Grenier ★★★★★
-
-**À voir absolument**
-
-On ressort de la salle un peu sonné, et avec l'envie d'y retourner. Le film pose un vrai dilemme, et ne nous souffle jamais la réponse.
-
-*Pénélope M., 2026-12-09, votes utiles : 0*
-
-## 9. Les Lettres de Juillet ★★★★★
-
-**Chef-d'œuvre**
-
-La bande originale accompagne le film sans jamais l'écraser. Les dix dernières minutes sont extraordinaires.
-
-Les acteurs sont habités. Je l'ai déjà recommandé à tout le bureau.
-
-*benjaminjourdan, 2025-11-25, votes utiles : 3*
-
-## 10. Les Colons d'Oméga ★★★★★
+## 5. La Bataille des Hautes Terres ★★★★★
 
 **Mon film de l'année**
 
-Toute la salle a applaudi, et c'était mérité.
+J'y allais sans rien en attendre, et quelle claque. Points forts : une reconstitution soignée, un film qu'on revoit avec plaisir, une fin magnifique.
 
-*ychevalier, 2026-05-19, votes utiles : 1*
+*gturpin, 2025-06-16, votes utiles : 2*
 
-## 11. Le Retour de la Falaise ★★★★☆
+## 6. La Maison du Grenier ★★★★★
 
-**Meilleur que prévu**
+**Un classique de la maison**
 
-Mieux que ce que laissait penser l'affiche.
+Je l'ai loué, puis je l'ai acheté le lendemain, ce qui est idiot pour mon budget et logique pour le reste. Merci à toute l'équipe pour ce cadeau.
 
-*de-sousamadeleine, 2026-04-30, votes utiles : 0*
+*Alexandrie P., 2026-08-07, votes utiles : 14*
 
-## 12. Le Secret de la Rue Morel ★★★★★
+## 7. La Nuit de Port-Navire ★☆☆☆☆
+
+**Insupportable**
+
+La violence n'apporte rien, elle est là pour réveiller le public, et je la comprends. La mise en scène est plate. J'espère qu'il n'y aura pas de suite.
+
+*Grégoire M., 2026-07-18, votes utiles : 0*
+
+## 8. Le Mariage des Pinchon ★★★★★
 
 **Une merveille**
 
-Tout le monde m'en parlait, et pour une fois, tout le monde avait raison. On quitte les personnages comme de vieux amis. L'alchimie entre les deux acteurs principaux saute aux yeux.
+La photographie est superbe, chaque plan pourrait être un tableau. Mes enfants ont six et neuf ans, ils ne sont jamais d'accord sur rien, et ils ont réclamé celui-ci deux soirs de suite.
 
-*Étienne N., 2026-08-24, votes utiles : 0*
+La mise en scène est inventive. Un futur classique.
 
-## 13. La Chanson des Lucioles ★★★★☆
+*Madeleine B., 2025-02-13, votes utiles : 1*
 
-**Solide et bien ficelé**
+## 9. Rendez-vous au phare ★★★★★
 
-Un film honnête et généreux. Le scénario est remarquablement construit.
+**Du très grand cinéma**
 
-Ce que j'ai aimé : de vrais moments d'émotion, une mise en scène inspirée, des décors magnifiques. Ce qui coince : une musique envahissante. Je le conseille même à ceux que l'affiche ne tente pas.
+Ils se disputent comme des gens qui s'aiment déjà, et tout le monde le sait avant eux. Un bijou, je pèse mes mots.
 
-*oseguin, 2025-09-06, votes utiles : 0*
+*Daniel L., 2026-03-11, votes utiles : 0*
 
-## 14. Elle Est Là ★★★★☆
+## 10. Le Siège des Hautes Terres ★★★★★
 
-**Je recommande**
+**Passionnant**
 
-Les vingt premières minutes sont un peu lentes, puis tout s'emballe. Ce que j'ai aimé : une musique envoûtante, une tension constante, une image soignée. Ce qui coince : une histoire sans enjeu.
+On croit savoir où l'on va, et le film nous emmène ailleurs. La musique est bouleversante, je l'écoute en boucle depuis.
 
-*Timothée M., 2025-03-08, votes utiles : 1*
+*Amélie M., 2026-02-20, votes utiles : 0*
 
-## 15. Les Vacances de Bernard ★★☆☆☆
-
-**Sans intérêt, ou presque**
-
-J'aimais beaucoup les précédents films du réalisateur, et c'est peut-être le problème. L'image est grise du début à la fin. Je garderai une ou deux chansons du générique, c'est déjà ça.
-
-*odupre, 2025-06-10, votes utiles : 3*
-
-## 16. La Promesse de Marthe ★☆☆☆☆
-
-**Rendez-moi ma soirée**
-
-Points faibles : des personnages interchangeables, des acteurs peu crédibles, une fin bâclée. À ce niveau-là, c'est presque fascinant.
-
-*bertrand03, 2026-01-18, votes utiles : 0*
-
-## 17. Le Royaume des Mille Couleurs ★★★★★
-
-**Coup de cœur**
-
-L'image est splendide. Tout est filmé avec une tendresse infinie.
-
-Le héros est loin des clichés habituels. Voilà, maintenant vous savez quoi faire ce week-end.
-
-*fbrunet, 2025-03-15, votes utiles : 0*
-
-## 18. L'Affaire de la Rue Morel ★★★★☆
-
-**Presque un sans-faute**
-
-Les plus : une actrice principale remarquable, des personnages attachants, des dialogues savoureux. Points faibles : une mise en scène paresseuse. Je suivrai avec attention le prochain film du réalisateur.
-
-*thierry09, 2025-08-31, votes utiles : 0*
-
-## 19. La Cave ★★★★★
-
-**Un très grand film**
-
-J'y repense tous les jours depuis que je l'ai vu.
-
-*Antoine C., 2026-05-12, votes utiles : 0*
-
-## 20. Avant l'Hiver ★★★☆☆
-
-**Moyen**
-
-On sent les bonnes intentions, moins le résultat.
-
-*weberremy, 2025-10-03, votes utiles : 13*
-
-## 21. La Malédiction de la Veuve ★★★★★
-
-**Courez-y !**
-
-Cela faisait des années qu'un film ne m'avait pas fait autant d'effet. Le silence est utilisé comme rarement au cinéma.
-
-Points forts : une histoire originale, un rythme soutenu, une fin inattendue. Je relirai cet avis dans dix ans, et je n'en changerai pas un mot.
-
-*louisbarthelemy, 2026-07-20, votes utiles : 4*
-
-## 22. Les Pleurs du Grenier ★★★★★
-
-**Encore sous le choc**
-
-Il y a des films qu'on regarde, et d'autres qu'on n'oublie pas. Les personnages sont nuancés, et personne n'est tout noir ou tout blanc. L'actrice principale est exceptionnelle. Si les prix ont un sens, il les aura tous.
-
-*gabrielleleleu, 2026-09-29, votes utiles : 0*
-
-## 23. L'Ombre du Grenier ★★★★☆
-
-**On passe une bonne soirée**
-
-Je l'avais raté à sa sortie, l'erreur est réparée. Le dernier plan vaut à lui seul le déplacement. Quelques répliques sonnent un peu faux. Je le conseille sans hésiter.
-
-*Philippe D., 2026-04-28, votes utiles : 4*
-
-## 24. Les Colons d'Oméga ★★★★★
+## 11. Nos Silences ★★★★★
 
 **Inoubliable**
 
-J'ai attendu quelques jours avant d'écrire cet avis, et l'émotion est toujours là. Le thème principal ne vous quitte plus pendant des jours. L'univers est cohérent et foisonne d'idées.
+Je pourrais en parler pendant toute la soirée. On peut le regarder avec ses parents sans fixer le tapis pendant les scènes gênantes, et c'est plus rare qu'on ne croit.
 
-*Alain G., 2026-09-05, votes utiles : 0*
+Ce que j'ai aimé : une actrice principale magnétique, des dialogues ciselés, une mise en scène élégante. Je l'ai déjà recommandé à toute la famille.
 
-## 25. L'Ombre des Marais ★☆☆☆☆
+*Victoire L., 2026-08-16, votes utiles : 0*
 
-**Un calvaire**
+## 12. Le Serment de Hautecombe ★★★★★
 
-On se demande comment ce film a pu sortir. La caméra bouge tellement qu'on finit par avoir mal au cœur.
+**Vu trois fois, déjà**
 
-*Charlotte D., 2025-08-30, votes utiles : 1*
+Je l'ai commencé sur la télé et fini sur ma tablette, au même endroit, sans rien chercher. Il y a une vraie idée toutes les cinq minutes. À voir sur le plus grand écran possible.
 
-## 26. Les Enfants d'Élise ★★★★☆
+*thierryagathe, 2025-07-18, votes utiles : 0*
 
-**De belles qualités**
-
-On passe par toutes les émotions.
-
-*denise64, 2026-07-21, votes utiles : 0*
-
-## 27. Les Gardiens des Étoiles Mortes ★★★★★
-
-**Rien à jeter**
-
-C'est une amie qui a insisté pour qu'on y aille, et je lui dois un restaurant. Une heure et demie, pas une minute de trop : quel bonheur. Personne ne parle pour ne rien dire, et ça fait un bien fou.
-
-*marcgilbert, 2025-12-22, votes utiles : 4*
-
-## 28. La Chanson des Mille Couleurs ★★★★★
-
-**Une merveille**
-
-Quel film ! Chaque personnage, même le plus petit, a droit à sa scène.
-
-*Arthur G., 2025-05-30, votes utiles : 0*
-
-## 29. Le Mariage de Gigi ★☆☆☆☆
-
-**Affligeant**
-
-Comment un scénario pareil a-t-il pu être financé ?
-
-*elodie17, 2025-08-18, votes utiles : 0*
-
-## 30. Le Royaume de Lila ★☆☆☆☆
-
-**Le pire film de l'année**
-
-Le doublage est catastrophique. Tout va trop vite, on n'a le temps de s'attacher à rien.
-
-*olivierjean, 2025-09-01, votes utiles : 1*
-
-## 31. Les Aventures des Mille Couleurs ★★★☆☆
-
-**Il manque quelque chose**
-
-Je voulais l'aimer davantage. Il y a une vraie idée par scène. En revanche, je n'ai rien ressenti.
-
-*broche, 2026-12-05, votes utiles : 0*
-
-## 32. Les Lettres de Marthe ★★★★☆
-
-**Ça vaut le coup**
-
-Le réalisateur sait exactement où poser sa caméra. Un ou deux seconds rôles sont un peu caricaturaux. De quoi réconcilier avec le genre.
-
-*rochermarguerite, 2025-11-14, votes utiles : 0*
-
-## 33. Les Gardiens des Étoiles Mortes ★★★★★
-
-**Courez-y !**
-
-L'écriture est d'une précision rare, sans un temps faible. La mise en scène est précise et sans esbroufe.
-
-La fin est d'une intelligence rare. Merci à toute l'équipe pour ce cadeau.
-
-*Susanne B., 2025-01-26, votes utiles : 0*
-
-## 34. Mariage et Conséquences ★★☆☆☆
-
-**Pas convaincant**
-
-Les plus : des fous rires garantis. Ce qui coince : un rythme mou, une image sans âme, un scénario bancal. Je passerai mon tour pour la suite, s'il y en a une.
-
-*astrid07, 2026-06-29, votes utiles : 0*
-
-## 35. La Poupée de Morneval ★★★★☆
-
-**Vraiment très bon**
-
-Je le reverrai avec plaisir.
-
-*Thomas D., 2025-06-16, votes utiles : 0*
-
-## 36. Minuit Moins Une ★★★★★
-
-**Encore sous le choc**
-
-Certains plans-séquences sont bluffants. Il fera date, c'est une certitude.
-
-*charlesodette, 2025-05-22, votes utiles : 0*
-
-## 37. Ce Qu'il Reste ★★★☆☆
-
-**Entre deux**
-
-Avec un tel sujet, on pouvait espérer mieux. On sent la salle respirer avec les personnages. Les deux heures passent comme vingt minutes.
-
-Par contre, impossible de s'attacher à qui que ce soit. La fin est bâclée. Les amateurs du genre apprécieront.
-
-*renaultlaure, 2025-09-12, votes utiles : 10*
-
-## 38. La Poupée de Bois-Noir ★★★☆☆
-
-**Je reste sur ma faim**
-
-Ni un ratage, ni une révélation. Même les seconds rôles sont soignés.
-
-Les plus : un scénario solide, une tension insoutenable. Ce qui gêne : des dialogues embarrassants, des décors pauvres. À vous de vous faire votre avis.
-
-*Corinne B., 2026-04-25, votes utiles : 0*
-
-## 39. Dernière Colonie ★☆☆☆☆
-
-**Quel ratage**
-
-Dernière Colonie est un naufrage du début à la fin. Points faibles : des longueurs interminables, un jeu forcé, aucune émotion.
-
-*Colette L., 2026-02-25, votes utiles : 0*
-
-## 40. Pépin le Hérisson ★★★★☆
-
-**Une vraie réussite**
-
-On s'attache aux personnages en quelques minutes.
-
-*Zacharie G., 2026-08-21, votes utiles : 2*
-
-## 41. L'Ombre du Grenier ★★☆☆☆
-
-**On s'ennuie**
-
-Aucune alchimie entre les acteurs principaux.
-
-*henri60, 2026-02-06, votes utiles : 0*
-
-## 42. L'Exode du Secteur 7 ★★★★★
+## 13. La Maison des Marais ★★★★★
 
 **Magistral**
 
-L'Exode du Secteur 7 est splendide du début à la fin. Les décors et les costumes sont d'un soin incroyable. Le réalisateur fait confiance au spectateur, et ça change tout.
+Personne ne parle pour ne rien dire, et ça fait toute la différence.
 
-Le dénouement est renversant. Je n'ai qu'une envie : le revoir.
+*Bertrand P., 2026-07-09, votes utiles : 1*
 
-*Théodore M., 2025-01-12, votes utiles : 2*
+## 14. La Chanson des Mille Couleurs ★★★★★
 
-## 43. Le Mariage du Dimanche ★★☆☆☆
+**Rien à jeter**
 
-**Surestimé**
+Les dialogues sont d'un naturel confondant. On m'en avait trop parlé, je me méfiais, et j'ai eu tort de me méfier. On n'en sort pas tout à fait pareil.
 
-C'est long. Les personnages sont transparents. La bande originale, elle, est très belle.
+*bertrand60, 2026-06-05, votes utiles : 0*
 
-*lberger, 2025-12-21, votes utiles : 0*
+## 15. La Malédiction de Bois-Noir ★★★★★
 
-## 44. Nos Silences ★★★★★
+**À voir et à revoir**
 
-**Quelle claque**
+L'alchimie entre les deux acteurs principaux saute aux yeux. Je l'achèterai dès sa sortie en vidéo.
 
-Nos Silences entre directement dans mon top 10.
+*jeannine40, 2026-02-20, votes utiles : 0*
 
-*Susanne G., 2025-12-17, votes utiles : 0*
+## 16. La Station des Étoiles Mortes ★☆☆☆☆
 
-## 45. La Chanson de la Souris Verte ★★★★☆
+**2/10, pour le générique**
 
-**À découvrir**
+Je préviens gentiment ceux qui hésitent : n'hésitez plus, regardez autre chose. Points faibles : un scénario prévisible, des dialogues embarrassants, aucune envie de le revoir.
 
-La Chanson de la Souris Verte est exactement le genre de film dont j'avais envie. Points forts : un scénario bien ficelé, une fin très forte, de vrais moments d'émotion. Points faibles : des dialogues artificiels.
+*guillaume91, 2025-04-24, votes utiles : 0*
 
-*Antoine G., 2026-07-08, votes utiles : 0*
+## 17. L'Étoile des Lucioles ★☆☆☆☆
 
-## 46. Le Mariage de Tante Odile ★☆☆☆☆
+**Rien à sauver**
 
-**À fuir**
+Je suis bon public d'habitude, mais là, non. Tout ça pour une fin ouverte qui sert surtout à cacher le manque d'idées.
 
-Les facilités de scénario sont gênantes.
+Points faibles : une promesse non tenue, une location trop chère, une suite de trop. Le bouton « arrêt » est de loin ce que j'ai préféré.
 
-*Luce B., 2025-01-01, votes utiles : 0*
+*Christelle M., 2025-10-30, votes utiles : 0*
 
-## 47. La Dernière Enquête de la Rue Morel ★★★★★
-
-**Sublime de bout en bout**
-
-Les dialogues sont d'un naturel confondant. Du cinéma comme on l'aime.
-
-*Gérard F., 2026-04-19, votes utiles : 7*
-
-## 48. Le Pensionnat de Sœur Agathe ★★☆☆☆
-
-**Dommage**
-
-J'attendais énormément de ce film, et je tombe de haut. Avec quarante minutes de moins, il y aurait eu un film. Le premier quart d'heure, au moins, est intrigant. Deux étoiles pour l'effort.
-
-*adammichele, 2025-11-25, votes utiles : 27*
-
-## 49. La Famille de Tante Odile ★★★★★
+## 18. Une danse à l'heure bleue ★★★★★
 
 **Coup de cœur**
 
-Mon frère me tannait depuis des mois pour que je le voie, il avait raison. Les répliques fusent et font presque toutes mouche. Le rythme est impeccable, on ne regarde jamais l'heure. Cinq étoiles, et j'en mettrais six si je pouvais.
+Mes parents l'adoraient, je comprends enfin pourquoi. Je m'endors devant tout à partir de vingt-deux heures, et là, j'ai vu le générique en entier. Regardez-le à deux, ou regardez-le en espérant l'être un jour.
 
-*nicolas98, 2026-08-17, votes utiles : 1*
+*Claude G., 2025-10-28, votes utiles : 0*
 
-## 50. Le Retour des Absents ★★★★★
+## 19. Les Soldats de Hautecombe ★☆☆☆☆
 
-**Le meilleur film que j'ai vu depuis longtemps**
+**Archi nul**
 
-On croit savoir où l'on va, et le film nous emmène bien plus loin. On voudrait mettre le film en pause pour tout regarder. L'émotion arrive sans prévenir et ne repart plus. Allez-y sans hésiter.
+Même en accéléré, c'est trop long. Les personnages expliquent tout à voix haute, au cas où on n'aurait pas compris. Je préfère en rire.
 
-*Yves G., 2026-05-09, votes utiles : 0*
+*vroche, 2025-09-24, votes utiles : 0*
+
+## 20. La Chanson du Petit Ours ★★★★★
+
+**Super film**
+
+L'écriture est d'une précision rare, sans un temps faible.
+
+*Christophe T., 2026-05-21, votes utiles : 0*
+
+## 21. L'Étoile de Lila ★★★★☆
+
+**8/10**
+
+J'ai failli choisir un autre film, heureusement que non. Chaque personnage, même le plus petit, a droit à sa scène. La fin est un peu trop sage. Il a largement mérité sa place en salle.
+
+*costarenee, 2026-05-14, votes utiles : 0*
+
+## 22. L'Étoile des Mille Couleurs ★★★★★
+
+**À voir absolument**
+
+C'est une amie qui a insisté pour qu'on y aille, et je lui dois un restaurant. Ce que j'ai aimé : un ton bien à lui, de vrais moments d'émotion, une image très nette.
+
+*victoire15, 2026-06-16, votes utiles : 1*
+
+## 23. La Station des Étoiles Mortes ★★★★★
+
+**J'ai adoré**
+
+L'histoire nous embarque dès les premières minutes. Je le range à côté des films que je ressors chaque hiver, et cette étagère était pleine. Il me faudra du temps pour voir autre chose.
+
+*Clémence P., 2025-04-18, votes utiles : 0*
+
+## 24. Dernier Round à Port-Navire ★★★★★
+
+**Un très grand film**
+
+Certains plans-séquences sont bluffants. La deuxième fois, on remarque un détail dans le reflet d'une vitre, et tout prend un autre sens. Je relirai cet avis dans dix ans, et je n'en changerai pas un mot.
+
+*boulaymatthieu, 2025-09-19, votes utiles : 0*
+
+## 25. La Dernière Enquête du Lac Gelé ★★★★☆
+
+**De belles qualités**
+
+La scène de l'escalier est une petite leçon de mise en scène. Il faut accepter une grosse coïncidence au début, et après tout se tient. Je suivrai de près le prochain film du réalisateur.
+
+*celinaleclerc, 2025-10-11, votes utiles : 1*
+
+## 26. Mariage et Conséquences ★☆☆☆☆
+
+**Mais pourquoi ?**
+
+Ce qui gêne : des situations impossibles, des gags lourds, une fin ridicule. Une étoile, faute de pouvoir mettre moins.
+
+*virginie40, 2025-09-14, votes utiles : 0*
+
+## 27. Les Gardiens d'Héliora ★★★★☆
+
+**Une belle surprise**
+
+Simple, bien fait, agréable.
+
+*Laetitia R., 2025-04-14, votes utiles : 1*
+
+## 28. Plume ★★★★★
+
+**Courez-y !**
+
+J'ai adoré, du début à la fin.
+
+*marcgilbert, 2025-12-22, votes utiles : 4*
+
+## 29. La Lettre au mauvais étage ★★★★★
+
+**J'ai fondu**
+
+L'image est d'une beauté rare. Voilà, maintenant vous savez quoi faire ce week-end.
+
+*Gilles D., 2025-11-04, votes utiles : 0*
+
+## 30. Les Pleurs de Sœur Agathe ★★★☆☆
+
+**Je reste sur ma faim**
+
+Le réalisateur fait confiance aux silences, et ça change tout. Par contre, personne ne mange, personne ne dort, personne ne travaille : quand est-ce que ces gens font leurs courses ? Trois étoiles, et c'est généreux.
+
+*Antoine R., 2026-07-19, votes utiles : 1*
+
+## 31. La Promesse d'Élise ★★★★☆
+
+**Je recommande**
+
+Je ne suis pas très client du genre, et pourtant j'ai marché. Ce qu'ils font avec trois pièces et un couloir vaut bien des armées numériques. La mise en scène est un peu sage. À voir, de préférence entre amis.
+
+*Luc P., 2026-07-04, votes utiles : 0*
+
+## 32. Dernier Round à Karsovie ★★★★★
+
+**Toute la famille a adoré**
+
+Quel film ! Je cherchais de quoi m'occuper en repassant, et la dernière chemise attend toujours sous le fer froid.
+
+*gabrielgiraud, 2026-08-01, votes utiles : 0*
+
+## 33. Le Secret du Vol 612 ★★★★★
+
+**Excellent**
+
+J'ai serré l'accoudoir pendant une heure. La dernière réplique est d'une simplicité désarmante. Le silence est utilisé comme rarement au cinéma.
+
+*franckmeunier, 2025-11-14, votes utiles : 1*
+
+## 34. La Bataille de Hautecombe ★★★★☆
+
+**Solide et bien ficelé**
+
+La Bataille de Hautecombe ne révolutionne pas le genre, mais il le sert très bien. Les acteurs sont habités. Quelques dialogues sont un peu étouffés, j'ai mis les sous-titres et je n'y ai plus pensé. Une bonne soirée sans se ruiner.
+
+*Élodie S., 2026-09-07, votes utiles : 0*
+
+## 35. Le Siège d'Arvelles ★★★★★
+
+**Un chef-d'œuvre, tout simplement**
+
+Le Siège d'Arvelles entre directement dans mon top 10.
+
+*pblot, 2026-03-10, votes utiles : 0*
+
+## 36. La Nuit du Quai Nord ★★★★☆
+
+**Bon film**
+
+Le dernier plan me hante encore. Regardez le premier avant, sinon deux ou trois clins d'œil vous passeront au-dessus de la tête. De quoi réconcilier avec le genre.
+
+*Sabine J., 2026-05-26, votes utiles : 4*
+
+## 37. La Chanson du Petit Ours ★★★★★
+
+**10/10**
+
+Super film.
+
+*gautiersusan, 2025-01-04, votes utiles : 0*
+
+## 38. Le Retour de Marthe ★★★☆☆
+
+**Pas mal, sans plus**
+
+Ça commence bien, et puis ma main a trouvé mon téléphone. On le compare à de vieux films du genre, et il n'a pas à rougir. Le héros est maladroit, drôle et terriblement humain.
+
+Hélas, le film a au moins quatre fins, et aucune n'est bonne. Avec une affiche pareille, était-ce trop demander qu'il se passe quelque chose ? Le prochain sera peut-être le bon.
+
+*manonfrancois, 2026-06-07, votes utiles : 0*
+
+## 39. Rendez-vous au bord du canal ★★★★☆
+
+**On passe une bonne soirée**
+
+Le film pose un vrai dilemme, et ne nous souffle jamais la réponse. Quelques répliques sonnent un peu trop écrit. Du bon cinéma populaire, au meilleur sens du terme.
+
+*pasquieralice, 2025-11-17, votes utiles : 0*
+
+## 40. Néon Pluie ★★★★☆
+
+**Efficace**
+
+Chaque scène a sa raison d'être. Quelques effets de style sont de trop. Rien de grave, donc : allez-y.
+
+*Christelle L., 2026-09-10, votes utiles : 1*
+
+## 41. L'Affaire du Vol 612 ★★★★☆
+
+**Ça m'a plu**
+
+On sent la salle respirer avec les personnages. Le scénario reste un peu prévisible, mais il est bien mené. Pas parfait, mais très attachant.
+
+*thibautvalentin, 2025-08-21, votes utiles : 0*
+
+## 42. Le Silence du Quai Nord ★★★★★
+
+**Encore sous le choc**
+
+La lumière de certaines scènes est à tomber. L'actrice principale crève l'écran.
+
+*william64, 2026-12-13, votes utiles : 0*
+
+## 43. L'Affaire de Valserine ★★★☆☆
+
+**Ça passe le temps**
+
+L'Affaire de Valserine a de vraies qualités, et presque autant de défauts. On retient : une location à petit prix, un petit budget bien employé. Ce qui gêne : aucune émotion, des décors pauvres.
+
+*Antoine M., 2026-07-25, votes utiles : 0*
+
+## 44. La Chute de Titanis ★★★☆☆
+
+**Il manque quelque chose**
+
+C'était bien, sans plus.
+
+*elodie86, 2025-08-08, votes utiles : 0*
+
+## 45. Les Enfants d'Élise ★★★★★
+
+**Prévoyez des mouchoirs**
+
+Allez-y, et n'en lisez pas trop avant.
+
+*Luce M., 2025-08-17, votes utiles : 0*
+
+## 46. Pain noir ★★★☆☆
+
+**Entre deux**
+
+La critique est très élogieuse, je le suis un peu moins. Ce que j'ai aimé : une adaptation fidèle, un scénario solide. Ce qui gêne : une époque en carton, une pâle copie.
+
+*Alexandria H., 2025-04-06, votes utiles : 0*
+
+## 47. Retrouvailles au bord du canal ★★★★☆
+
+**Très bon film**
+
+On ne s'ennuie pas une minute, et c'est déjà beaucoup.
+
+*wbrunel, 2025-09-19, votes utiles : 0*
+
+## 48. Les Colons de Kepra ★★★★★
+
+**Un classique de la maison**
+
+Le réalisateur sait exactement où poser sa caméra. Le travail sur le son est d'une précision folle. Du cinéma comme on en voit trop peu.
+
+*noel27, 2026-01-21, votes utiles : 1017*
+
+## 49. Un Été de Trop ★★★★☆
+
+**Presque un sans-faute**
+
+Je n'avais pas vu le premier, et j'ai tout suivi sans peine. La fin est d'une intelligence rare.
+
+Les décors et les costumes sont d'un soin remarquable. Ne le lancez pas trop tard, le début est si calme qu'on pourrait s'y endormir. Une valeur sûre pour une soirée entre amis.
+
+*audreynicolas, 2026-04-16, votes utiles : 0*
+
+## 50. Le Pensionnat de Morneval ★★★★★
+
+**Des frissons du début à la fin**
+
+On ressort de la salle un peu sonné, et avec l'envie d'y retourner. Ce que j'ai aimé : une tension insoutenable, des décors magnifiques, une vraie surprise.
+
+*edith74, 2026-03-01, votes utiles : 2*
