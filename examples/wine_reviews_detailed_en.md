@@ -12,7 +12,7 @@ One bottle was broken in the mail, and they replaced it without asking a single 
 
 It's rare, and it deserves a good evening.
 
-*Christopher M., 2025-07-24, helpful votes: 0*
+*Christopher M., 2026-06-01, helpful votes: 0*
 
 ## 2. Clos des Trois Merles Old Vines Zinfandel 2019 ★★★★☆
 
@@ -28,7 +28,7 @@ Sadly, the label doesn't do it justice, so don't judge it too quickly. The deliv
 
 Two bottles left, and they won't see the end of the month.
 
-*Elizabeth P., 2026-08-02, helpful votes: 9*
+*Elizabeth P., 2025-05-23, helpful votes: 9*
 
 ## 3. The Lazy Sailor White ★☆☆☆☆
 
@@ -42,7 +42,7 @@ It's far sweeter than the label lets on, and I'd planned dinner around a dry one
 
 Give it to someone you're about to break up with.
 
-*juliejenkins, 2025-11-19, helpful votes: 1*
+*juliejenkins, 2026-02-02, helpful votes: 1*
 
 ## 4. Tenuta Sette Limoni Ice Wine 2017 ★★★★★
 
@@ -56,7 +56,7 @@ It has aged beautifully, and I hope that people will say the same of me. It has 
 
 Thank you to whoever looks after those vines.
 
-*pricecharles, 2026-08-27, helpful votes: 0*
+*pricecharles, 2025-04-28, helpful votes: 0*
 
 ## 5. Clos des Trois Merles Grenache 2022 ★★★★☆
 
@@ -70,7 +70,7 @@ However, the cork put up a bit of a fight, so bring a good corkscrew. It's still
 
 I recommend it.
 
-*kristenblack, 2026-11-25, helpful votes: 0*
+*kristenblack, 2025-01-28, helpful votes: 0*
 
 ## 6. Fox & Lantern Cellars Rosé 2022 ★★★★☆
 
@@ -86,7 +86,7 @@ Sadly, it's rather rich, and one glass was enough for me. The acidity surprises 
 
 Good wine doesn't have to be complicated.
 
-*danielbaldwin, 2026-02-05, helpful votes: 0*
+*danielbaldwin, 2025-11-17, helpful votes: 0*
 
 ## 7. Cuvée du Grand-Oncle ★★☆☆☆
 
@@ -100,7 +100,7 @@ On the other hand, it isn't unbalanced, it's just that there isn't much to balan
 
 A shame, because you can tell that somebody tried.
 
-*leslie79, 2026-03-28, helpful votes: 0*
+*leslie79, 2025-09-27, helpful votes: 0*
 
 ## 8. Château Tournebise Passito 2018 ★★★★★
 
@@ -114,7 +114,7 @@ There's a lot going on in there, and I found something new in every glass. My fa
 
 I'll be watching this estate very closely.
 
-*Elaine H., 2025-05-09, helpful votes: 0*
+*Elaine H., 2026-08-16, helpful votes: 0*
 
 ## 9. Tenuta Sette Limoni Rosé 2023 ★☆☆☆☆
 
@@ -128,7 +128,7 @@ They sent me a different vintage without a word, and I only noticed once it was 
 
 Stay away.
 
-*edunn, 2026-10-12, helpful votes: 0*
+*edunn, 2025-03-13, helpful votes: 0*
 
 ## 10. Domaine de Valombrelle Chenin Blanc 2020 ★★★★★
 
@@ -142,7 +142,7 @@ Everybody around the table asked for the name of it, even the one who "doesn't l
 
 If you see it, grab it.
 
-*Michael K., 2025-05-12, helpful votes: 1*
+*Michael K., 2026-08-12, helpful votes: 1*
 
 ## 11. Wandering Goat Estate Brut Rosé ★★★★★
 
@@ -156,7 +156,7 @@ The color alone is worth a minute of your time, especially with a candle behind 
 
 I've ordered another case, and I'm not sharing.
 
-*Stephen R., 2025-02-24, helpful votes: 1*
+*Stephen R., 2026-10-28, helpful votes: 1*
 
 ## 12. Tenuta Sette Limoni Pale Rosé 2023 ★★★★☆
 
@@ -172,7 +172,7 @@ On the other hand, I wouldn't keep it for too long, it's at its best right now. 
 
 7/10, and I'd be curious to try the next vintage.
 
-*zschultz, 2025-01-10, helpful votes: 0*
+*zschultz, 2026-12-12, helpful votes: 0*
 
 ## 13. Quinta do Moinho Azul Grenache 2022 ★★★★★
 
@@ -186,7 +186,7 @@ It smells of tobacco and dry leaves, like a good walk in October. It tastes like
 
 Buy two: one for tonight, and one to prove to yourself that you weren't dreaming.
 
-*Eric C., 2026-11-15, helpful votes: 0*
+*Eric C., 2025-02-07, helpful votes: 0*
 
 ## 14. Dusty Hat Winery Tempranillo 2019 ★★★★★
 
@@ -200,7 +200,7 @@ The cork came out with a perfect little sigh, and it was all smiles from there. 
 
 What else is there to say? Get the glasses out.
 
-*Michelle S., 2026-04-11, helpful votes: 7*
+*Michelle S., 2025-09-12, helpful votes: 7*
 
 ## 15. Sole di Novembre ★★★★★
 
@@ -214,7 +214,7 @@ It's sweet without being sticky, because there's enough freshness to carry it. I
 
 I kept the empty bottle on the shelf, and I don't usually do that.
 
-*phammichelle, 2025-07-18, helpful votes: 0*
+*phammichelle, 2026-06-06, helpful votes: 0*
 
 ## 16. Clos des Trois Merles Pale Rosé 2023 ★★★★☆
 
@@ -230,7 +230,7 @@ On the other hand, the fruit is a touch discreet for my taste. It really needs f
 
 A little more depth, and it would be perfect.
 
-*klewis, 2026-01-21, helpful votes: 0*
+*klewis, 2025-12-01, helpful votes: 0*
 
 ## 17. Mas des Cigales Têtues Dry Rosé 2022 ★★★★★
 
@@ -242,7 +242,7 @@ It fills your mouth without weighing it down, like a good blanket. We had it wit
 
 Ten out of ten, and I've poured myself another glass to celebrate.
 
-*Daniel T., 2025-06-06, helpful votes: 2*
+*Daniel T., 2026-07-18, helpful votes: 2*
 
 ## 18. Clos des Trois Merles Ice Wine 2017 ★★★★☆
 
@@ -256,7 +256,7 @@ On the other hand, take it out of the fridge a little ahead, because it's rather
 
 Would I serve it to my father? I did, and he asked for more.
 
-*Abigail O., 2026-09-13, helpful votes: 33*
+*Abigail O., 2025-04-11, helpful votes: 33*
 
 ## 19. Quinta do Moinho Azul Grenache Rosé 2022 ★★★★☆
 
@@ -270,7 +270,7 @@ Unfortunately, the mineral side takes over a little, so it may surprise you if y
 
 I'll buy it again without hesitation.
 
-*Brenda S., 2025-11-25, helpful votes: 0*
+*Brenda S., 2026-01-28, helpful votes: 0*
 
 ## 20. Tenuta Sette Limoni Brut Nature ★☆☆☆☆
 
@@ -284,7 +284,7 @@ It was flat before the end of the toast, and it was a short toast. It's all over
 
 Life is too short, and so is this review.
 
-*Gary R., 2026-02-25, helpful votes: 0*
+*Gary R., 2025-10-27, helpful votes: 0*
 
 ## 21. Quinta do Moinho Azul Sauvignon Blanc 2023 ★★★☆☆
 
@@ -300,7 +300,7 @@ However, it vanishes the moment you swallow, as though it had somewhere better t
 
 5/10, no hard feelings.
 
-*santosjohn, 2025-09-27, helpful votes: 2*
+*santosjohn, 2026-03-27, helpful votes: 2*
 
 ## 22. Domaine de Valombrelle Rosé 2023 ★★★★☆
 
@@ -314,7 +314,7 @@ On the other hand, it's rather shy on the nose, although it makes up for it afte
 
 All in all, a very good buy.
 
-*Scott J., 2025-10-03, helpful votes: 0*
+*Scott J., 2026-03-21, helpful votes: 0*
 
 ## 23. Wandering Goat Estate Cuvée Rosé 2023 ★★★★☆
 
@@ -328,7 +328,7 @@ On the other hand, it's more charming than deep, and most evenings that's just w
 
 A bottle to have on hand for unexpected guests.
 
-*Mallory E., 2026-09-06, helpful votes: 120*
+*Mallory E., 2025-04-18, helpful votes: 120*
 
 ## 24. Dusty Hat Winery Pinot Noir 2021 ★★★★★
 
@@ -342,7 +342,7 @@ The fruit is juicy and precise. There's a touch of toast that comes and goes, ju
 
 Keep it for people you really like.
 
-*holdendaryl, 2025-10-12, helpful votes: 1*
+*holdendaryl, 2026-03-12, helpful votes: 1*
 
 ## 25. The Giggling Widow ★★★★★
 
@@ -356,7 +356,7 @@ I counted the seconds after swallowing, and I got bored of counting before the w
 
 I kept the empty bottle on the shelf, and I don't usually do that.
 
-*Bryan J., 2025-11-19, helpful votes: 0*
+*Bryan J., 2026-02-03, helpful votes: 0*
 
 ## 26. Clos des Trois Merles Vintage Brut 2016 ★★★★☆
 
@@ -372,7 +372,7 @@ That said, it's a little expensive for every day. It's better before the meal th
 
 I'll buy it again without hesitation.
 
-*stephanie41, 2026-09-24, helpful votes: 0*
+*stephanie41, 2025-03-31, helpful votes: 0*
 
 ## 27. Château Tournebise Coastal Rosé 2023 ★★★★☆
 
@@ -386,7 +386,7 @@ Sadly, I probably like it a bit more because we drank it the night we moved in, 
 
 A little more depth, and it would be perfect.
 
-*Michelle C., 2026-12-09, helpful votes: 0*
+*Michelle C., 2025-01-14, helpful votes: 0*
 
 ## 28. Clos des Trois Merles Brut ★★★☆☆
 
@@ -400,7 +400,7 @@ Sadly, the alcohol burns, and it's all you can taste. Although the label promise
 
 It does the job, as they say.
 
-*danielle82, 2026-03-14, helpful votes: 41*
+*danielle82, 2025-10-11, helpful votes: 41*
 
 ## 29. Cava Luna Torcida Brut ★★★★☆
 
@@ -414,7 +414,7 @@ Unfortunately, the nose takes a while to open up, so be patient with it. The fin
 
 8/10, and I'd be curious to try the next vintage.
 
-*Charles P., 2026-02-07, helpful votes: 0*
+*Charles P., 2025-11-15, helpful votes: 0*
 
 ## 30. The Lazy Sailor White ★★★★★
 
@@ -428,7 +428,7 @@ It smells of ripe fruit and a walk after the rain. It has aged beautifully, and 
 
 If you see it, grab it.
 
-*howekelly, 2025-11-08, helpful votes: 0*
+*howekelly, 2026-02-13, helpful votes: 0*
 
 ## 31. Tenuta Sette Limoni Pinot Noir 2021 ★★★★★
 
@@ -442,7 +442,7 @@ A bit of licorice, a bit of black pepper, and suddenly it's the holidays. There'
 
 I'll be watching this estate very closely.
 
-*joshualewis, 2026-11-24, helpful votes: 49*
+*joshualewis, 2025-01-29, helpful votes: 49*
 
 ## 32. Apricot Sky ★★☆☆☆
 
@@ -458,7 +458,7 @@ On the other hand, very, very cold, it's not so bad. It has a lovely color, so i
 
 I hope that the next vintage puts things right.
 
-*Crystal H., 2026-10-07, helpful votes: 0*
+*Crystal H., 2025-03-18, helpful votes: 0*
 
 ## 33. Wandering Goat Estate Reserve Brut ★★★★★
 
@@ -472,7 +472,7 @@ It holds its own against bottles with much bigger names, and I've put them side 
 
 10/10, and I've poured myself another glass to celebrate.
 
-*hammondbrittney, 2025-03-15, helpful votes: 5*
+*hammondbrittney, 2026-10-09, helpful votes: 5*
 
 ## 34. Stardust Brut ★☆☆☆☆
 
@@ -486,7 +486,7 @@ The fruit tastes like it came from a bag of candy. I had to look twice to make s
 
 Never again.
 
-*gregory93, 2026-10-25, helpful votes: 0*
+*gregory93, 2025-02-28, helpful votes: 0*
 
 ## 35. Tiny Fireworks ★★☆☆☆
 
@@ -502,7 +502,7 @@ Still, at least the finish is clean. It's drinkable, and I've said that about wo
 
 If you have some at home, I wouldn't wait for a special occasion.
 
-*hperry, 2025-04-12, helpful votes: 0*
+*hperry, 2026-09-12, helpful votes: 0*
 
 ## 36. Bodega Luna Torcida Noble Rot 2016 ★★☆☆☆
 
@@ -516,7 +516,7 @@ Still, I did love the drawing on the label, and I've cut it out. A few flowers h
 
 There's much better to be had for the same money.
 
-*wileydeborah, 2026-01-26, helpful votes: 0*
+*wileydeborah, 2025-11-27, helpful votes: 0*
 
 ## 37. The Quiet Blacksmith ★★☆☆☆
 
@@ -530,7 +530,7 @@ Still, it's very pretty in the glass, and I looked at it for a long time instead
 
 Try a glass before buying a case, and maybe not even that.
 
-*kwilliams, 2025-03-29, helpful votes: 0*
+*kwilliams, 2026-09-25, helpful votes: 0*
 
 ## 38. Tenuta Sette Limoni Noble Rot 2016 ★★★☆☆
 
@@ -544,7 +544,7 @@ That said, think of ripe quince, and then add a bit of light. The sugar melts in
 
 I'll finish the case, but I won't order another.
 
-*Mark R., 2025-10-04, helpful votes: 0*
+*Mark R., 2026-03-20, helpful votes: 0*
 
 ## 39. The Barefoot Heron ★★★☆☆
 
@@ -560,7 +560,7 @@ Still, the finish is endless, and it changes along the way. The acidity is just 
 
 Neither regret nor longing, just an empty glass.
 
-*April N., 2026-05-06, helpful votes: 0*
+*April N., 2025-08-19, helpful votes: 0*
 
 ## 40. Château Tournebise Pale Rosé 2023 ★★★★★
 
@@ -572,7 +572,7 @@ My father, who hasn't praised a wine since my wedding, held out his glass for mo
 
 Buy two: one for tonight, and one to prove to yourself that you weren't dreaming.
 
-*Sara B., 2026-03-10, helpful votes: 0*
+*Sara B., 2025-10-14, helpful votes: 0*
 
 ## 41. The Last Cartwheel ★★★★☆
 
@@ -588,7 +588,7 @@ Sadly, the oak is a little present for now, and it should settle down with time.
 
 I'm happy to recommend it.
 
-*Amanda A., 2026-02-18, helpful votes: 0*
+*Amanda A., 2025-11-04, helpful votes: 0*
 
 ## 42. The Stubborn Mule Red ★★★★★
 
@@ -602,7 +602,7 @@ You can drink it now, but I've put three bottles away, just to see what it becom
 
 Thank you to whoever looks after those vines.
 
-*christopherdavis, 2025-09-24, helpful votes: 0*
+*christopherdavis, 2026-03-31, helpful votes: 0*
 
 ## 43. Wandering Goat Estate Cuvée Rosé 2023 ★★★★☆
 
@@ -616,7 +616,7 @@ On the other hand, it isn't quite at the level of the estate's top wine, but it 
 
 Two bottles left, and they won't see the end of the month.
 
-*Brian P., 2025-08-28, helpful votes: 1*
+*Brian P., 2026-04-26, helpful votes: 1*
 
 ## 44. Fox & Lantern Cellars Syrah 2020 ★★★★☆
 
@@ -632,7 +632,7 @@ Unfortunately, it's a little on the sharp side, so serve it with something rich.
 
 A bottle to have on hand for unexpected guests.
 
-*Nathan W., 2026-07-08, helpful votes: 0*
+*Nathan W., 2025-06-17, helpful votes: 0*
 
 ## 45. Domaine de Valombrelle Grande Cuvée ★★★★☆
 
@@ -648,7 +648,7 @@ However, the price has gone up since last year, although it's still fair. The bu
 
 Would I serve it to my father? I did, and he asked for more.
 
-*john14, 2025-05-05, helpful votes: 2*
+*john14, 2026-08-19, helpful votes: 2*
 
 ## 46. Château Tournebise Late Harvest Semillon 2017 ★★★★☆
 
@@ -664,7 +664,7 @@ Sadly, give it some air, because the first glass doesn't do it justice. It's qui
 
 All in all, a very good buy.
 
-*Justin P., 2025-10-04, helpful votes: 0*
+*Justin P., 2026-03-21, helpful votes: 0*
 
 ## 47. The Tall Grass ★★★★★
 
@@ -678,7 +678,7 @@ I opened it an hour ahead, and it repaid me tenfold. It goes with everything, an
 
 I've ordered another case, and I'm not sharing.
 
-*Jacob A., 2026-09-12, helpful votes: 0*
+*Jacob A., 2025-04-12, helpful votes: 0*
 
 ## 48. Apricot Lantern ★★★★★
 
@@ -690,7 +690,7 @@ The sugar melts into the rest, and you finish the glass without even noticing. O
 
 What else is there to say? Get the glasses out.
 
-*Mariah G., 2026-01-05, helpful votes: 1*
+*Mariah G., 2025-12-18, helpful votes: 1*
 
 ## 49. Quinta do Moinho Azul Tempranillo 2019 ★★★★★
 
@@ -704,7 +704,7 @@ The oak is there, but it stays in the background and lets the wine speak. The ta
 
 It's rare, and it deserves a good evening.
 
-*christinaharris, 2025-08-21, helpful votes: 0*
+*christinaharris, 2026-05-03, helpful votes: 0*
 
 ## 50. Fox & Lantern Cellars Blanc de Blancs ★★★★☆
 
@@ -718,4 +718,4 @@ However, it's still a bit young, and I probably opened it too soon. It's a littl
 
 Good wine doesn't have to be complicated.
 
-*ybarton, 2026-05-19, helpful votes: 52*
+*ybarton, 2025-08-06, helpful votes: 52*

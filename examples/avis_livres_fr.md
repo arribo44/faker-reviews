@@ -6,7 +6,7 @@
 
 Mon mari m'a demandé trois fois d'éteindre la lumière.
 
-*Jacqueline B., 2025-06-19, votes utiles : 5*
+*Jacqueline B., 2026-07-05, votes utiles : 5*
 
 ## 2. Le Silence de la Villa Rose ★★★★★
 
@@ -14,7 +14,7 @@ Mon mari m'a demandé trois fois d'éteindre la lumière.
 
 J'envie ceux qui ne l'ont pas encore lu.
 
-*Denise D., 2025-02-19, votes utiles : 0*
+*Denise D., 2026-11-02, votes utiles : 0*
 
 ## 3. Le Rendez-vous du Phare Blanc ★★★★★
 
@@ -22,7 +22,7 @@ J'envie ceux qui ne l'ont pas encore lu.
 
 Le livre que j'aurais aimé écrire.
 
-*bferreira, 2025-12-31, votes utiles : 0*
+*bferreira, 2025-12-23, votes utiles : 0*
 
 ## 4. Le Code de l'An 3000 ★★★★★
 
@@ -32,7 +32,7 @@ Quel roman ! L'intrigue est parfaitement construite. C'est un livre intelligent,
 
 L'émotion est là, sans un gramme de pathos. Un roman qui rend meilleur.
 
-*Cécile P., 2025-12-04, votes utiles : 0*
+*Cécile P., 2026-01-19, votes utiles : 0*
 
 ## 5. Les Bâtisseurs de l'Abbaye ★★★★★
 
@@ -40,7 +40,7 @@ L'émotion est là, sans un gramme de pathos. Un roman qui rend meilleur.
 
 Rares sont les romans qui donnent autant. Les intrigues de cour sont savoureuses. Je l'ai déjà mis dans les mains de mon père.
 
-*Agnès B., 2025-07-04, votes utiles : 5*
+*Agnès B., 2026-06-21, votes utiles : 5*
 
 ## 6. La Dame de Fontbrune ★★★★☆
 
@@ -50,7 +50,7 @@ J'en avais entendu parler à la radio, et le chroniqueur avait raison. Certaines
 
 Le roman pose de vraies questions sans jamais donner de leçon. Il y a quelques répétitions, mais on les pardonne vite. Je lirai le prochain avec plaisir.
 
-*Antoinette R., 2025-11-19, votes utiles : 1*
+*Antoinette R., 2026-02-02, votes utiles : 1*
 
 ## 7. Le Maître de Montrevel ★★★★★
 
@@ -58,7 +58,7 @@ Le roman pose de vraies questions sans jamais donner de leçon. Il y a quelques 
 
 L'atmosphère est envoûtante, on s'y croirait. Quatre cents pages, et pas une de trop.
 
-*Grégoire M., 2025-06-06, votes utiles : 0*
+*Grégoire M., 2026-07-18, votes utiles : 0*
 
 ## 8. L'Énigme de Rochebrune ★★★★★
 
@@ -68,7 +68,7 @@ L'enquête est passionnante, et je n'ai rien vu venir. On entend la voix de chaq
 
 J'ai recopié des phrases entières dans un carnet. Un livre à garder toute sa vie.
 
-*Madeleine B., 2026-11-09, votes utiles : 1*
+*Madeleine B., 2025-02-13, votes utiles : 1*
 
 ## 9. Les Naufragés de l'An 3000 ★★★★★
 
@@ -76,7 +76,7 @@ J'ai recopié des phrases entières dans un carnet. Un livre à garder toute sa 
 
 C'est doux sans être mièvre, un équilibre difficile à tenir. Un trésor, tout simplement.
 
-*levyandree, 2025-01-19, votes utiles : 2*
+*levyandree, 2026-12-03, votes utiles : 2*
 
 ## 10. Le Rêve d'Althéa ★★★★☆
 
@@ -84,7 +84,7 @@ C'est doux sans être mièvre, un équilibre difficile à tenir. Un trésor, tou
 
 L'héroïne est drôle, têtue et touchante. Une ou deux coïncidences sont un peu grosses. Un bon livre, et ce n'est pas si fréquent.
 
-*arossi, 2026-09-21, votes utiles : 0*
+*arossi, 2025-04-03, votes utiles : 0*
 
 ## 11. L'Arche du Vide ★★★★☆
 
@@ -92,7 +92,7 @@ L'héroïne est drôle, têtue et touchante. Une ou deux coïncidences sont un p
 
 Un premier roman, paraît-il, et on ne le devinerait pas. Pas un mot de trop, et c'est un vrai bonheur. Le milieu du livre traîne un peu.
 
-*Cécile I., 2025-08-24, votes utiles : 0*
+*Cécile I., 2026-04-30, votes utiles : 0*
 
 ## 12. L'Énigme du Canal ★★★★★
 
@@ -100,7 +100,7 @@ Un premier roman, paraît-il, et on ne le devinerait pas. Pas un mot de trop, et
 
 J'avais peur que le livre ne soit pas à la hauteur de sa réputation, il la dépasse. Les chapitres sont courts et on se dit toujours « encore un ». On croit deviner la suite, et l'auteur nous surprend à chaque chapitre.
 
-*gpicard, 2026-05-10, votes utiles : 0*
+*gpicard, 2025-08-15, votes utiles : 0*
 
 ## 13. Petit Traité du Chagrin ★★★★☆
 
@@ -110,7 +110,7 @@ Le résumé ne lui rend pas justice. L'écriture est limpide.
 
 Ce que j'ai aimé : beaucoup d'émotion, des personnages attachants, des chapitres courts. Ce que j'ai moins aimé : une ambiance inexistante. Glissez-le dans votre valise.
 
-*oseguin, 2026-04-18, votes utiles : 0*
+*oseguin, 2025-09-06, votes utiles : 0*
 
 ## 14. Le Temps des Moissons ★★★★☆
 
@@ -118,7 +118,7 @@ Ce que j'ai aimé : beaucoup d'émotion, des personnages attachants, des chapitr
 
 Un livre qu'on retrouve avec plaisir chaque soir. Ce que j'ai aimé : un vrai travail de documentation, une très belle couverture, une intrigue surprenante. Ce que j'ai moins aimé : des personnages antipathiques.
 
-*Susanne R., 2025-07-31, votes utiles : 0*
+*Susanne R., 2026-05-25, votes utiles : 0*
 
 ## 15. Le Rendez-vous de Capoliva ★★★☆☆
 
@@ -126,7 +126,7 @@ Un livre qu'on retrouve avec plaisir chaque soir. Ce que j'ai aimé : un vrai tr
 
 Un livre sage, peut-être un peu trop.
 
-*agathelegros, 2025-10-02, votes utiles : 0*
+*agathelegros, 2026-03-22, votes utiles : 0*
 
 ## 16. Le Rendez-vous du Phare Blanc ★★★★★
 
@@ -134,7 +134,7 @@ Un livre sage, peut-être un peu trop.
 
 Le narrateur est irrésistible. Le rythme ne faiblit pas une seconde.
 
-*guillaume91, 2026-08-31, votes utiles : 0*
+*guillaume91, 2025-04-24, votes utiles : 0*
 
 ## 17. La Guerre des Terres Grises ★☆☆☆☆
 
@@ -144,7 +144,7 @@ Je ne mets jamais une seule étoile, mais là, je ne vois pas comment faire autr
 
 Ce que j'ai moins aimé : un univers mal expliqué, une intrigue prévisible, des dialogues creux. Je préfère encore relire une notice de lave-linge.
 
-*Christelle M., 2026-02-23, votes utiles : 0*
+*Christelle M., 2025-10-30, votes utiles : 0*
 
 ## 18. Le Code d'Ixion ★★★★★
 
@@ -152,7 +152,7 @@ Ce que j'ai moins aimé : un univers mal expliqué, une intrigue prévisible, de
 
 Ma fille me l'a prêté en disant « tu vas pleurer », elle avait raison. L'objet est superbe, avec une couverture qui donne envie. Je voudrais l'oublier pour pouvoir le relire.
 
-*Claude G., 2026-02-24, votes utiles : 0*
+*Claude G., 2025-10-28, votes utiles : 0*
 
 ## 19. L'Orfèvre des Remparts ★★★★★
 
@@ -162,7 +162,7 @@ Attention, une fois commencé, on ne répond plus au téléphone. J'ai eu la gor
 
 Ce que j'ai aimé : une plume très fluide, une fin inattendue, une atmosphère envoûtante. Il a trouvé sa place sur l'étagère des préférés.
 
-*Agathe L., 2026-12-07, votes utiles : 0*
+*Agathe L., 2025-01-16, votes utiles : 0*
 
 ## 20. La Servante de Fontbrune ★★★★★
 
@@ -172,7 +172,7 @@ Ma libraire me l'a mis dans les mains en me disant « faites-moi confiance ». L
 
 Les personnages secondaires sont aussi réussis que les autres. Je vais lire tout ce que cet auteur a écrit.
 
-*elisabethbrunet, 2026-03-09, votes utiles : 0*
+*elisabethbrunet, 2025-10-16, votes utiles : 0*
 
 ## 21. Une Vie de Côté ★★★★★
 
@@ -180,7 +180,7 @@ Les personnages secondaires sont aussi réussis que les autres. Je vais lire tou
 
 Les plus : une héroïne forte et drôle, des thèmes bien traités, des dialogues vifs. Je vais l'offrir à tout le monde.
 
-*Renée L., 2025-07-07, votes utiles : 0*
+*Renée L., 2026-06-17, votes utiles : 0*
 
 ## 22. La Guerre des Trois Lunes ★★★★★
 
@@ -188,7 +188,7 @@ Les plus : une héroïne forte et drôle, des thèmes bien traités, des dialogu
 
 J'ai souligné une phrase par page. Ce que j'ai aimé : un rythme parfait, une écriture sensible, un univers foisonnant.
 
-*victoire15, 2025-07-08, votes utiles : 1*
+*victoire15, 2026-06-16, votes utiles : 1*
 
 ## 23. La Promesse de Clémence ★★★★★
 
@@ -196,7 +196,7 @@ J'ai souligné une phrase par page. Ce que j'ai aimé : un rythme parfait, une �
 
 On connaît la musique, et pourtant on tremble pour les deux amoureux. On en discute pendant des heures, signe que le livre a touché juste. J'attends le prochain avec une impatience folle.
 
-*Camille C., 2026-11-22, votes utiles : 0*
+*Camille C., 2025-01-31, votes utiles : 0*
 
 ## 24. La Couleur de ma Mère ★★★☆☆
 
@@ -204,7 +204,7 @@ On connaît la musique, et pourtant on tremble pour les deux amoureux. On en dis
 
 Je comprends son succès, sans le partager tout à fait. Les dialogues sont vifs et naturels. En revanche, il y a tellement de personnages que j'ai dû prendre des notes. D'autres lecteurs y seront sans doute plus sensibles.
 
-*René M., 2025-01-08, votes utiles : 0*
+*René M., 2026-12-15, votes utiles : 0*
 
 ## 25. L'Énigme de Kermoal ★★★★★
 
@@ -214,7 +214,7 @@ Je ne pensais pas qu'un livre pouvait encore me surprendre autant. L'auteur plan
 
 Le commissaire est bourru à souhait. Merci à l'auteur pour ce voyage.
 
-*lbertrand, 2026-02-01, votes utiles : 23*
+*lbertrand, 2025-11-21, votes utiles : 23*
 
 ## 26. Les Jours du Chagrin ★★★★☆
 
@@ -222,7 +222,7 @@ Le commissaire est bourru à souhait. Merci à l'auteur pour ce voyage.
 
 J'ai mis quelques chapitres à entrer dedans, puis impossible d'en sortir. Points forts : une plume élégante, beaucoup d'émotion, une fin bouleversante. Ce que j'ai moins aimé : des coquilles un peu partout.
 
-*bouchetchristophe, 2026-06-09, votes utiles : 1*
+*bouchetchristophe, 2025-07-16, votes utiles : 1*
 
 ## 27. Les Machines d'Ixion ★★★★★
 
@@ -230,7 +230,7 @@ J'ai mis quelques chapitres à entrer dedans, puis impossible d'en sortir. Point
 
 Cela faisait des années que je n'avais pas lu quelque chose d'aussi beau. Les personnages sont si justes qu'on croit les connaître. Cinq étoiles, évidemment.
 
-*marcgilbert, 2026-01-01, votes utiles : 4*
+*marcgilbert, 2025-12-22, votes utiles : 4*
 
 ## 28. Petit Traité de ma Mère ★★★★★
 
@@ -238,7 +238,7 @@ Cela faisait des années que je n'avais pas lu quelque chose d'aussi beau. Les p
 
 Tout s'emboîte à la perfection. Je pense encore aux personnages en m'endormant.
 
-*Susanne D., 2026-02-17, votes utiles : 0*
+*Susanne D., 2025-11-04, votes utiles : 0*
 
 ## 29. Le Dragon de Valgor ★★★☆☆
 
@@ -246,7 +246,7 @@ Tout s'emboîte à la perfection. Je pense encore aux personnages en m'endormant
 
 On s'attache à chaque personnage, même aux plus détestables. Par contre, tout ça pour ne pas avoir de fin et devoir acheter la suite. À vous de voir, donc.
 
-*Antoine R., 2025-06-05, votes utiles : 1*
+*Antoine R., 2026-07-19, votes utiles : 1*
 
 ## 30. La Promesse du Phare Blanc ★★★★☆
 
@@ -254,7 +254,7 @@ On s'attache à chaque personnage, même aux plus détestables. Par contre, tout
 
 Quel plaisir de lire une histoire qui sait où elle va. J'ai souri bêtement pendant des chapitres entiers. On se perd un peu entre les noms au début. Un roman idéal pour l'été.
 
-*Luc P., 2025-06-20, votes utiles : 0*
+*Luc P., 2026-07-04, votes utiles : 0*
 
 ## 31. Les Jours de ma Mère ★★★☆☆
 
@@ -262,7 +262,7 @@ Quel plaisir de lire une histoire qui sait où elle va. J'ai souri bêtement pen
 
 On m'en avait trop parlé que j'en attendais sans doute trop. Les différentes époques se répondent avec brio. En revanche, l'ambiance est inexistante, l'histoire pourrait se passer n'importe où.
 
-*broche, 2025-01-17, votes utiles : 0*
+*broche, 2026-12-05, votes utiles : 0*
 
 ## 32. Les Mages d'Astrelune ★★★★☆
 
@@ -270,7 +270,7 @@ On m'en avait trop parlé que j'en attendais sans doute trop. Les différentes �
 
 On tourne les pages de plus en plus vite, pour enfin savoir. Quelques descriptions auraient pu être coupées. On le referme avec le sourire.
 
-*rochermarguerite, 2026-02-08, votes utiles : 0*
+*rochermarguerite, 2025-11-14, votes utiles : 0*
 
 ## 33. Les Machines d'Ixion ★★★★★
 
@@ -280,7 +280,7 @@ Certains livres se lisent, celui-ci se savoure. Le style est nerveux, parfaiteme
 
 Les plus : des thèmes forts, un univers très riche, une superbe couverture. Faites-vous ce cadeau.
 
-*michauderic, 2025-04-27, votes utiles : 0*
+*michauderic, 2026-08-27, votes utiles : 0*
 
 ## 34. Les Exilés de Fontbrune ★★★★★
 
@@ -288,7 +288,7 @@ Les plus : des thèmes forts, un univers très riche, une superbe couverture. Fa
 
 Je lis une cinquantaine de livres par an, et celui-ci est au-dessus du lot. La reconstitution historique est minutieuse sans être pesante. Le récit avance comme un train. On en sort avec l'envie de vivre.
 
-*Brigitte R., 2026-07-10, votes utiles : 1*
+*Brigitte R., 2025-06-14, votes utiles : 1*
 
 ## 35. L'Arche de la Colonie Bleue ★☆☆☆☆
 
@@ -296,7 +296,7 @@ Je lis une cinquantaine de livres par an, et celui-ci est au-dessus du lot. La r
 
 On me l'avait chaudement recommandé, je vais revoir mes amitiés. La fin est expédiée en trois pages. La traduction est bâclée, on devine l'anglais derrière chaque phrase.
 
-*eleonoreriviere, 2026-02-10, votes utiles : 1*
+*eleonoreriviere, 2025-11-12, votes utiles : 1*
 
 ## 36. Les Naufragés de l'An 3000 ★★★★☆
 
@@ -304,7 +304,7 @@ On me l'avait chaudement recommandé, je vais revoir mes amitiés. La fin est ex
 
 Les personnages m'ont manqué dès la dernière page tournée.
 
-*Émile A., 2025-04-27, votes utiles : 6*
+*Émile A., 2026-08-27, votes utiles : 6*
 
 ## 37. Les Naufragés du Vide ★★★★★
 
@@ -314,7 +314,7 @@ Il y a des livres qui vous accompagnent longtemps, et celui-ci en fait partie. L
 
 Chaque phrase semble à sa place, et pourtant tout coule. Lisez-le vite, vraiment.
 
-*laure07, 2026-11-02, votes utiles : 0*
+*laure07, 2025-02-20, votes utiles : 0*
 
 ## 38. L'Orfèvre de l'Abbaye ★★★☆☆
 
@@ -324,7 +324,7 @@ Il y a de très belles choses dans L'Orfèvre de l'Abbaye, et des pages entière
 
 Les plus : une intrigue bien ficelée, des chapitres courts. Ce qui freine : une fin décevante, aucune émotion. Trois étoiles, pour les belles pages.
 
-*Corinne B., 2025-08-29, votes utiles : 0*
+*Corinne B., 2026-04-25, votes utiles : 0*
 
 ## 39. L'Archive ★☆☆☆☆
 
@@ -332,7 +332,7 @@ Les plus : une intrigue bien ficelée, des chapitres courts. Ce qui freine : une
 
 Quelle corvée. Ce que j'ai moins aimé : une écriture maniérée, un propos simpliste, des longueurs.
 
-*Emmanuel R., 2025-12-25, votes utiles : 1*
+*Emmanuel R., 2025-12-29, votes utiles : 1*
 
 ## 40. La Disparue de l'Estuaire ★★★★★
 
@@ -340,7 +340,7 @@ Quelle corvée. Ce que j'ai moins aimé : une écriture maniérée, un propos si
 
 Il y a un avant et un après ce livre.
 
-*leroyzacharie, 2026-10-29, votes utiles : 0*
+*leroyzacharie, 2025-02-24, votes utiles : 0*
 
 ## 41. Les Lettres du Phare Blanc ★★★★☆
 
@@ -348,7 +348,7 @@ Il y a un avant et un après ce livre.
 
 Derrière sa simplicité, le livre dit des choses profondes sur la famille.
 
-*henri60, 2025-11-15, votes utiles : 0*
+*henri60, 2026-02-06, votes utiles : 0*
 
 ## 42. L'Arche de l'An 3000 ★★★★★
 
@@ -358,7 +358,7 @@ Dès la première phrase, j'ai su que j'allais l'aimer. On apprend une foule de 
 
 Le dernier chapitre est une merveille. Si vous ne devez en lire qu'un cette année, c'est celui-là.
 
-*Théodore M., 2026-12-11, votes utiles : 2*
+*Théodore M., 2025-01-12, votes utiles : 2*
 
 ## 43. La Promesse de la Rue des Tilleuls ★★☆☆☆
 
@@ -366,7 +366,7 @@ Le dernier chapitre est une merveille. Si vous ne devez en lire qu'un cette ann�
 
 Je ne sais pas trop ce que l'auteur a voulu raconter. C'est creux, malgré de grands airs. Les chapitres sont courts, c'est déjà ça.
 
-*Catherine B., 2025-05-03, votes utiles : 0*
+*Catherine B., 2026-08-21, votes utiles : 0*
 
 ## 44. La Tisseuse de Brume ★★★★★
 
@@ -374,7 +374,7 @@ Je ne sais pas trop ce que l'auteur a voulu raconter. C'est creux, malgré de gr
 
 Lisez-le, puis offrez-le.
 
-*gabrielle46, 2025-06-09, votes utiles : 0*
+*gabrielle46, 2026-07-16, votes utiles : 0*
 
 ## 45. Petit Traité des Choses Perdues ★★★★☆
 
@@ -384,7 +384,7 @@ On m'avait dit que c'était addictif, je confirme. J'ai cherché les lieux sur u
 
 Points forts : des dialogues très justes, une héroïne formidable, une écriture précise. Points faibles : aucune émotion. Un très joli moment, que je vous souhaite.
 
-*Hugues G., 2026-01-05, votes utiles : 84*
+*Hugues G., 2025-12-18, votes utiles : 84*
 
 ## 46. Le Bal de Clémence ★★★★☆
 
@@ -392,7 +392,7 @@ Points forts : des dialogues très justes, une héroïne formidable, une écritu
 
 Je ne lis pas beaucoup ce genre, et pourtant j'ai adoré. On a envie de lire certains passages à voix haute, et je l'ai fait. Certains thèmes sont à peine effleurés, et c'est dommage.
 
-*pperrin, 2025-03-13, votes utiles : 0*
+*pperrin, 2026-10-12, votes utiles : 0*
 
 ## 47. La Prophétie d'Astrelune ★★★★☆
 
@@ -400,7 +400,7 @@ Je ne lis pas beaucoup ce genre, et pourtant j'ai adoré. On a envie de lire cer
 
 Ça faisait longtemps que je n'avais pas eu hâte de rentrer lire.
 
-*Gilles R., 2025-01-10, votes utiles : 0*
+*Gilles R., 2026-12-12, votes utiles : 0*
 
 ## 48. L'Arche de l'An 3000 ★★★★☆
 
@@ -408,7 +408,7 @@ Je ne lis pas beaucoup ce genre, et pourtant j'ai adoré. On a envie de lire cer
 
 La traduction est excellente, on l'oublie complètement.
 
-*audreynicolas, 2025-09-07, votes utiles : 0*
+*audreynicolas, 2026-04-16, votes utiles : 0*
 
 ## 49. Les Mages d'Astrelune ★★★★★
 
@@ -416,7 +416,7 @@ La traduction est excellente, on l'oublie complètement.
 
 Je l'ai terminé hier et je n'arrive pas à en commencer un autre. Ce que j'ai aimé : un rythme soutenu, des personnages inoubliables, une atmosphère unique.
 
-*edith74, 2025-10-24, votes utiles : 2*
+*edith74, 2026-03-01, votes utiles : 2*
 
 ## 50. Les Lettres de Belle-Rive ★★★★★
 
@@ -424,4 +424,4 @@ Je l'ai terminé hier et je n'arrive pas à en commencer un autre. Ce que j'ai a
 
 Ce que j'ai aimé : une superbe couverture, une fin parfaite, des thèmes bien traités. Prévoyez du temps devant vous, et bonne lecture.
 
-*Julie M., 2026-05-03, votes utiles : 0*
+*Julie M., 2025-08-21, votes utiles : 0*

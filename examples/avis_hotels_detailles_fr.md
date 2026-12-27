@@ -12,7 +12,7 @@ Pas un bruit dans le couloir, pas un bruit dans la rue : j'avais oublié que c'�
 
 J'y habiterais volontiers, s'ils ont un tarif au mois.
 
-*madeleinefischer, 2026-06-02, votes utiles : 0*
+*madeleinefischer, 2025-07-23, votes utiles : 0*
 
 ## 2. Hôtel du Perce-Neige ★★★★★
 
@@ -26,7 +26,7 @@ Ils nous ont réservé une table, dessiné un plan et prêté un parapluie, tout
 
 On est repartis avec un pot de confiture, deux adresses et un grand sourire.
 
-*Marguerite L., 2026-01-30, votes utiles : 0*
+*Marguerite L., 2025-11-22, votes utiles : 0*
 
 ## 3. Derrière l'Église ★☆☆☆☆
 
@@ -40,7 +40,7 @@ Quand j'ai demandé un deuxième oreiller, on a soupiré comme si je demandais u
 
 La vie est trop courte pour ce matelas.
 
-*crodrigues, 2026-10-26, votes utiles : 1*
+*crodrigues, 2025-02-26, votes utiles : 1*
 
 ## 4. Auberge de la Gare ★★★★★
 
@@ -52,7 +52,7 @@ Les œufs étaient préparés à la demande, et le café resservi avant même qu
 
 Depuis, notre propre lit nous déçoit beaucoup.
 
-*Louis M., 2025-01-05, votes utiles : 0*
+*Louis M., 2026-12-17, votes utiles : 0*
 
 ## 5. Le Chalet de la Marmotte ★★★★☆
 
@@ -68,7 +68,7 @@ Hélas, toutes les chambres n'ont pas la vue, demandez en réservant. Le côté 
 
 Un petit coup de neuf par endroits, et ce serait parfait.
 
-*simoneblondel, 2026-10-10, votes utiles : 0*
+*simoneblondel, 2025-03-14, votes utiles : 0*
 
 ## 6. Édredons et Théières ★★★★☆
 
@@ -82,7 +82,7 @@ En revanche, le petit-déjeuner n'est pas compris, vérifiez avant de descendre 
 
 Une bonne adresse à garder pour la prochaine fois.
 
-*fredericlegendre, 2026-06-02, votes utiles : 0*
+*fredericlegendre, 2025-07-23, votes utiles : 0*
 
 ## 7. Sortie 42 ★★☆☆☆
 
@@ -98,7 +98,7 @@ En revanche, les photos du jardin sont fidèles, il faut leur laisser ça. Il y 
 
 J'espère qu'un jour, ils mettront un peu d'argent dans les chambres.
 
-*thomas79, 2026-03-28, votes utiles : 0*
+*thomas79, 2025-09-27, votes utiles : 0*
 
 ## 8. Hôtel Marchand de Sable ★★★★☆
 
@@ -112,7 +112,7 @@ Malheureusement, je manque peut-être d'objectivité, parce que c'est ici qu'on 
 
 On a bien dormi, et c'est le plus important.
 
-*jeannine40, 2025-11-01, votes utiles : 0*
+*jeannine40, 2026-02-20, votes utiles : 0*
 
 ## 9. Palazzo Bellafame ★★★☆☆
 
@@ -126,7 +126,7 @@ En revanche, la chambre était faite chaque jour, et mon pyjama plié mieux que 
 
 Aucun regret, et aucune intention d'y retourner.
 
-*Nicolas G., 2026-08-24, votes utiles : 0*
+*Nicolas G., 2025-05-01, votes utiles : 0*
 
 ## 10. Dodo du Voyageur ★★★☆☆
 
@@ -140,7 +140,7 @@ En revanche, le vieil ascenseur est un délice, avec sa petite banquette et son 
 
 C'est un toit et un lit, et parfois ça suffit.
 
-*Margaud A., 2025-04-23, votes utiles : 0*
+*Margaud A., 2026-08-31, votes utiles : 0*
 
 ## 11. Hôtel de l'Étoile de Mer ★★★★★
 
@@ -154,7 +154,7 @@ La vue est une raison de venir à elle seule, et on a pris le café à la fenêt
 
 10/10, et l'oreiller mérite sa propre note.
 
-*Paul P., 2026-05-09, votes utiles : 0*
+*Paul P., 2025-08-16, votes utiles : 0*
 
 ## 12. La Grange de Marguerite ★★★☆☆
 
@@ -168,7 +168,7 @@ Hélas, le parking coûte presque aussi cher que une deuxième voiture. Il y ava
 
 Regardez la chambre avant de défaire vos valises.
 
-*Andrée S., 2026-01-31, votes utiles : 0*
+*Andrée S., 2025-11-21, votes utiles : 0*
 
 ## 13. Le Majestueux Altamira ★★★☆☆
 
@@ -182,7 +182,7 @@ En revanche, j'ai mieux dormi par terre chez un ami, et il y avait un petit-déj
 
 J'y retournerai peut-être, si le prix baisse un peu.
 
-*Honoré B., 2026-12-06, votes utiles : 2*
+*Honoré B., 2025-01-17, votes utiles : 2*
 
 ## 14. Le Royal Pampelune ★★★★★
 
@@ -196,7 +196,7 @@ J'avais oublié mon chargeur, et quelqu'un a couru derrière notre voiture pour 
 
 J'ai gardé la carte de la chambre dans mon portefeuille, et je n'en ai même pas honte.
 
-*bouchetchristophe, 2026-06-09, votes utiles : 1*
+*bouchetchristophe, 2025-07-16, votes utiles : 1*
 
 ## 15. L'Ancienne École du Chardon ★★★★★
 
@@ -210,7 +210,7 @@ On a déjà payé deux fois plus cher pour deux fois moins de sourires. Ça sent
 
 Que demander de plus à un hôtel ?
 
-*nathaliemeunier, 2025-03-31, votes utiles : 0*
+*nathaliemeunier, 2026-09-23, votes utiles : 0*
 
 ## 16. Le Régent Montefiore d'Oro ★★★★★
 
@@ -224,7 +224,7 @@ Le petit-déjeuner est généreux et varié, avec du vrai pain et des confitures
 
 Merci à toute l'équipe, qui fait toute la différence.
 
-*goncalvesconstance, 2025-05-14, votes utiles : 0*
+*goncalvesconstance, 2026-08-10, votes utiles : 0*
 
 ## 17. Villa Bonaccia ★★★☆☆
 
@@ -238,7 +238,7 @@ En revanche, les rideaux s'arrêtent cinq centimètres trop tôt, juste à haute
 
 Avec quelques travaux, ce serait vraiment un bel endroit.
 
-*anastasie07, 2026-01-10, votes utiles : 0*
+*anastasie07, 2025-12-12, votes utiles : 0*
 
 ## 18. Marée Basse ★★★★★
 
@@ -252,7 +252,7 @@ Les rideaux ferment pour de vrai, et on a dormi jusqu'à neuf heures sans remord
 
 On reviendra, c'est certain.
 
-*alfred01, 2026-06-29, votes utiles : 0*
+*alfred01, 2025-06-26, votes utiles : 0*
 
 ## 19. Le Cygne Doré ★★★☆☆
 
@@ -266,7 +266,7 @@ Hélas, la piscine a la taille de deux places de parking, et on était quatorze 
 
 Tout dépend de ce qu'on cherche, et surtout de la chambre qu'on reçoit.
 
-*eleonoreriviere, 2026-02-10, votes utiles : 1*
+*eleonoreriviere, 2025-11-12, votes utiles : 1*
 
 ## 20. La Ferme de Lavandine ★★★★☆
 
@@ -282,7 +282,7 @@ Malheureusement, les photos agrandissent un peu les chambres, mais rien de drama
 
 Au final, un séjour très agréable.
 
-*Nathalie M., 2025-04-27, votes utiles : 0*
+*Nathalie M., 2026-08-27, votes utiles : 0*
 
 ## 21. Étape de la Sortie Sud ★★★★☆
 
@@ -296,7 +296,7 @@ Par contre, il n'y a que deux chaises hautes, donc le petit-déjeuner avec un b�
 
 Est-ce que j'y enverrais des amis ? C'est déjà fait.
 
-*jolyadrien, 2026-08-13, votes utiles : 0*
+*jolyadrien, 2025-05-12, votes utiles : 0*
 
 ## 22. Le Majestueux Castellane-Bleue ★☆☆☆☆
 
@@ -310,7 +310,7 @@ La piscine était fermée pour travaux, et on nous l'a dit une fois en maillot. 
 
 Dormez dans votre voiture, c'est moins cher et les sièges sont plus moelleux.
 
-*henri60, 2025-11-15, votes utiles : 0*
+*henri60, 2026-02-06, votes utiles : 0*
 
 ## 23. Le Presbytère de l'Étang ★★★★★
 
@@ -324,7 +324,7 @@ Pas un bruit dans le couloir, pas un bruit dans la rue : j'avais oublié que c'�
 
 Si vous hésitez, arrêtez d'hésiter.
 
-*auguste93, 2025-08-02, votes utiles : 0*
+*auguste93, 2026-05-22, votes utiles : 0*
 
 ## 24. Le Presbytère de Marguerite ★☆☆☆☆
 
@@ -338,7 +338,7 @@ L'eau était à peine tiède. La climatisation fait le bruit d'un avion au déco
 
 Notre chien a un meilleur lit, et une meilleure vue.
 
-*rousselgabriel, 2025-06-02, votes utiles : 0*
+*rousselgabriel, 2026-07-22, votes utiles : 0*
 
 ## 25. Derrière l'Église ★★★★★
 
@@ -352,7 +352,7 @@ Il y a même une vraie place pour poser sa trousse de toilette, et je n'y croyai
 
 Je ne cherche plus rien d'autre dans le coin.
 
-*Christophe P., 2025-12-24, votes utiles : 0*
+*Christophe P., 2025-12-29, votes utiles : 0*
 
 ## 26. L'Horloge du Grand-Père ★☆☆☆☆
 
@@ -366,7 +366,7 @@ Je sais maintenant tout de nos voisins, y compris leurs projets de vacances. Il 
 
 J'ai demandé un remboursement, et j'attends toujours la réponse.
 
-*remy41, 2026-09-24, votes utiles : 0*
+*remy41, 2025-03-31, votes utiles : 0*
 
 ## 27. Palazzo Beauregard-les-Cygnes ★★★★☆
 
@@ -382,7 +382,7 @@ Hélas, l'ascenseur est lent, mais l'escalier entretient la forme. Ce n'est pas 
 
 Je recommande.
 
-*benoitneveu, 2025-09-20, votes utiles : 0*
+*benoitneveu, 2026-04-04, votes utiles : 0*
 
 ## 28. Le Royal Bellavance ★★★★★
 
@@ -396,7 +396,7 @@ On vous prête des vélos, gratuitement, et on vous encourage vraiment à les pr
 
 La prochaine fois, on emmène toute la famille.
 
-*Daniel D., 2026-12-01, votes utiles : 2*
+*Daniel D., 2025-01-22, votes utiles : 2*
 
 ## 29. Encore une Chambre ★★★★★
 
@@ -410,7 +410,7 @@ La piscine est superbe, surtout tôt le matin, et on l'avait souvent pour nous. 
 
 Allez-y, et restez une nuit de plus que prévu.
 
-*simone22, 2025-04-14, votes utiles : 0*
+*simone22, 2026-09-09, votes utiles : 0*
 
 ## 30. La Résidence des Clarines ★★★☆☆
 
@@ -424,7 +424,7 @@ En revanche, on nous a parlé d'un sentier qui n'est sur aucune carte, et c'éta
 
 Bien pour une nuit, mais pour une semaine, je chercherais ailleurs.
 
-*theophile20, 2026-11-02, votes utiles : 9*
+*theophile20, 2025-02-20, votes utiles : 9*
 
 ## 31. Le Premier Train ★★★☆☆
 
@@ -440,7 +440,7 @@ En revanche, le dernier soir, personne à table ne voulait se lever en premier. 
 
 6/10, sans rancune.
 
-*Rémy L., 2025-06-21, votes utiles : 115*
+*Rémy L., 2026-07-03, votes utiles : 115*
 
 ## 32. L'Escalier de Velours ★★★★★
 
@@ -454,7 +454,7 @@ La chambre était faite chaque jour, et mon pyjama plié mieux que je n'ai jamai
 
 Allez-y, et restez une nuit de plus que prévu.
 
-*oschmitt, 2026-06-06, votes utiles : 0*
+*oschmitt, 2025-07-19, votes utiles : 0*
 
 ## 33. Résidence Mirliton ★★☆☆☆
 
@@ -470,7 +470,7 @@ Heureusement, le wifi était rapide, ce qui aide à chercher un autre hôtel. Il
 
 Il y a mieux au même prix, à quelques rues de là.
 
-*Odette W., 2026-12-23, votes utiles : 0*
+*Odette W., 2024-12-31, votes utiles : 0*
 
 ## 34. Les Pantoufles Prêtées ★★★★★
 
@@ -482,7 +482,7 @@ On a déjà payé deux fois plus cher pour deux fois moins de sourires. Les prop
 
 On reviendra, c'est certain.
 
-*bourgeoisauguste, 2025-08-10, votes utiles : 2*
+*bourgeoisauguste, 2026-05-14, votes utiles : 2*
 
 ## 35. La Bergerie des Tilleuls ★★★★★
 
@@ -496,7 +496,7 @@ Notre chambre était prête en avance, et on nous l'a donnée sans discuter. Le 
 
 Si vous hésitez, arrêtez d'hésiter.
 
-*Édouard D., 2025-10-28, votes utiles : 0*
+*Édouard D., 2026-02-25, votes utiles : 0*
 
 ## 36. Relais Grasse Mat' ★☆☆☆☆
 
@@ -508,7 +508,7 @@ Les murs sont si fins que quand le voisin a éternué, j'ai dit « à vos souhai
 
 On a trouvé un autre hôtel à onze heures du soir, et on n'a jamais payé deux fois avec autant de joie.
 
-*bertrand66, 2026-12-03, votes utiles : 0*
+*bertrand66, 2025-01-20, votes utiles : 0*
 
 ## 37. Le Premier Train ★★★★★
 
@@ -522,7 +522,7 @@ Ils ont gardé nos bagages toute la journée après le départ, et nous ont mêm
 
 On est repartis avec un pot de confiture, deux adresses et un grand sourire.
 
-*André N., 2026-07-31, votes utiles : 0*
+*André N., 2025-05-24, votes utiles : 0*
 
 ## 38. Dodo Marchand de Sable ★★★★★
 
@@ -536,7 +536,7 @@ Il y a des livres partout, et j'avais envie de demander d'où venait chaque lamp
 
 J'ai gardé la carte de la chambre dans mon portefeuille, et je n'en ai même pas honte.
 
-*Jérôme G., 2025-05-14, votes utiles : 0*
+*Jérôme G., 2026-08-11, votes utiles : 0*
 
 ## 39. La Sieste du Pélican ★★★★☆
 
@@ -550,7 +550,7 @@ Par contre, l'arrivée a été un peu longue, mais ils s'en sont excusés. Il ma
 
 8/10, et avec deux ou trois réparations, c'est un neuf.
 
-*roypaulette, 2026-10-20, votes utiles : 0*
+*roypaulette, 2025-03-05, votes utiles : 0*
 
 ## 40. Le Chalet des Myrtilles ★★★★★
 
@@ -562,7 +562,7 @@ On nous a parlé d'un sentier qui n'est sur aucune carte, et c'était la plus be
 
 J'y habiterais volontiers, s'ils ont un tarif au mois.
 
-*Susan G., 2026-12-16, votes utiles : 7*
+*Susan G., 2025-01-07, votes utiles : 7*
 
 ## 41. Le Domaine des Tamaris ★★★★★
 
@@ -576,7 +576,7 @@ Le prix est une très bonne surprise pour ce qu'on a. Notre chambre était prêt
 
 Depuis, notre propre lit nous déçoit beaucoup.
 
-*David B., 2026-05-25, votes utiles : 0*
+*David B., 2025-07-31, votes utiles : 0*
 
 ## 42. Presque au Sommet ★★★★☆
 
@@ -590,7 +590,7 @@ En revanche, c'est un peu à l'écart, mais le bus s'arrête juste devant. La ch
 
 Un prix honnête et une bonne nuit, je n'en demande pas plus.
 
-*Christine B., 2025-03-15, votes utiles : 0*
+*Christine B., 2026-10-09, votes utiles : 0*
 
 ## 43. Aiguilles de Pin ★★★★★
 
@@ -604,7 +604,7 @@ Il y a un petit marché au coin de la rue, et en trois jours, on nous connaissai
 
 Que demander de plus à un hôtel ?
 
-*Paul P., 2026-10-23, votes utiles : 0*
+*Paul P., 2025-03-02, votes utiles : 0*
 
 ## 44. Relais de la Sortie Sud ★★★★★
 
@@ -618,7 +618,7 @@ J'ai dormi huit heures sans bouger, alors que d'habitude, une feuille qui tombe 
 
 Un grand merci à toute l'équipe, qui fait toute la différence.
 
-*fredericlesage, 2026-05-20, votes utiles : 0*
+*fredericlesage, 2025-08-04, votes utiles : 0*
 
 ## 45. Hôtel Cour Violette ★★★★★
 
@@ -630,7 +630,7 @@ La vue est une raison de venir à elle seule, et on a pris le café à la fenêt
 
 20/20, et l'oreiller mérite sa propre note.
 
-*Matthieu L., 2025-05-12, votes utiles : 1*
+*Matthieu L., 2026-08-12, votes utiles : 1*
 
 ## 46. Hôtel Pampelune ★★☆☆☆
 
@@ -644,7 +644,7 @@ Heureusement, l'emplacement est excellent, et je crois qu'ils comptent dessus. L
 
 Deux étoiles, dont une pour la dame du petit-déjeuner, qui est adorable.
 
-*antoinette09, 2025-11-05, votes utiles : 0*
+*antoinette09, 2026-02-16, votes utiles : 0*
 
 ## 47. Le Chalet de la Marmotte ★★★★☆
 
@@ -660,7 +660,7 @@ En revanche, c'est un peu cher en haute saison. La chambre est un peu petite, ma
 
 On y retournera avec plaisir.
 
-*Adèle B., 2026-04-29, votes utiles : 0*
+*Adèle B., 2025-08-26, votes utiles : 0*
 
 ## 48. Le Central Zéphyrine ★★★★★
 
@@ -674,7 +674,7 @@ La piscine est chauffée et impeccable, et on l'avait souvent pour nous. J'ai ch
 
 Je ne cherche plus rien d'autre dans le coin.
 
-*Alexandrie P., 2026-01-11, votes utiles : 5*
+*Alexandrie P., 2025-12-11, votes utiles : 5*
 
 ## 49. La Dernière Benne ★★★★☆
 
@@ -688,7 +688,7 @@ Par contre, le matelas est un peu ferme pour moi, mais mon dos ne s'est pas plai
 
 Demandez une chambre à l'arrière, et vous serez très bien.
 
-*yhebert, 2025-05-17, votes utiles : 2*
+*yhebert, 2026-08-08, votes utiles : 2*
 
 ## 50. Le Lit Superposé Joyeux ★★★★★
 
@@ -702,4 +702,4 @@ C'est si calme que j'entendais ma montre. On a déjà payé deux fois plus cher 
 
 La prochaine fois, on emmène toute la famille.
 
-*marthe66, 2025-07-30, votes utiles : 77*
+*marthe66, 2026-05-25, votes utiles : 77*

@@ -6,7 +6,7 @@
 
 They don't write many books like this one.
 
-*Brenda A., 2026-03-19, helpful votes: 0*
+*Brenda A., 2025-10-05, helpful votes: 0*
 
 ## 2. The Silence of the Pink Villa ★★★★★
 
@@ -14,7 +14,7 @@ They don't write many books like this one.
 
 I envy anyone who hasn't read it yet.
 
-*William J., 2025-08-31, helpful votes: 0*
+*William J., 2026-04-23, helpful votes: 0*
 
 ## 3. The Drowned of Canal Street ★★★★☆
 
@@ -22,7 +22,7 @@ I envy anyone who hasn't read it yet.
 
 It brightened my commute all week.
 
-*megan97, 2026-01-04, helpful votes: 4*
+*megan97, 2025-12-18, helpful votes: 4*
 
 ## 4. The Inventory of Absence ★★★★★
 
@@ -30,7 +30,7 @@ It brightened my commute all week.
 
 I have a rule: fifty pages, and if I'm not hooked, I stop. I looked up at page two hundred. What I enjoyed: a perfect ending, a story that rings true, well-handled themes.
 
-*Kyle M., 2025-12-27, helpful votes: 0*
+*Kyle M., 2025-12-26, helpful votes: 0*
 
 ## 5. Maybe It's Him ★☆☆☆☆
 
@@ -38,7 +38,7 @@ I have a rule: fifty pages, and if I'm not hooked, I stop. I looked up at page t
 
 How did this get published?
 
-*Jordan W., 2026-01-03, helpful votes: 0*
+*Jordan W., 2025-12-19, helpful votes: 0*
 
 ## 6. The Prophecy of High Rune ★★★★★
 
@@ -46,7 +46,7 @@ How did this get published?
 
 The good: short chapters, precise writing, a superb cover. Thank you to the author for this journey.
 
-*Robert C., 2025-01-05, helpful votes: 18*
+*Robert C., 2026-12-17, helpful votes: 18*
 
 ## 7. The Master of Montrevel ★★★★★
 
@@ -54,7 +54,7 @@ The good: short chapters, precise writing, a superb cover. Thank you to the auth
 
 Someone gave me The Master of Montrevel for Christmas, and it was the best present of the year. The historical detail is meticulous without being heavy.
 
-*Susan L., 2025-12-29, helpful votes: 0*
+*Susan L., 2025-12-24, helpful votes: 0*
 
 ## 8. The Servant of the Old Bridge ★★★★★
 
@@ -62,7 +62,7 @@ Someone gave me The Master of Montrevel for Christmas, and it was the best prese
 
 My bookseller put it in my hands and said "trust me". Not a word out of place, and it's a real joy.
 
-*Sarah L., 2025-01-13, helpful votes: 0*
+*Sarah L., 2026-12-09, helpful votes: 0*
 
 ## 9. The Mages of High Rune ★★★★★
 
@@ -72,7 +72,7 @@ Some pages made me laugh out loud on the bus. You can hear the voice of every ch
 
 My copy has thick paper, a proper ribbon and a cover that three strangers have asked me about. 10/10, and I'd like the author to know that I was late for work because of them.
 
-*brandongardner, 2026-08-31, helpful votes: 0*
+*brandongardner, 2025-04-24, helpful votes: 0*
 
 ## 10. The Castaways of Althea ★★★★★
 
@@ -80,7 +80,7 @@ My copy has thick paper, a proper ribbon and a cover that three strangers have a
 
 I got so attached to the housekeeper that I caught myself worrying about him while doing the dishes.
 
-*yparrish, 2025-08-05, helpful votes: 1*
+*yparrish, 2026-05-19, helpful votes: 1*
 
 ## 11. The Heiress of Eldrim ★★★★☆
 
@@ -88,7 +88,7 @@ I got so attached to the housekeeper that I caught myself worrying about him whi
 
 An author I'll be following closely.
 
-*johnsdebbie, 2025-10-20, helpful votes: 0*
+*johnsdebbie, 2026-03-05, helpful votes: 0*
 
 ## 12. The Riddle of Canal Street ★★★★★
 
@@ -96,7 +96,7 @@ An author I'll be following closely.
 
 Can a book ruin all other books for you? I'm asking because I've tried to start three since, and nothing works. It's set somewhere I've never been, and I now have strong opinions about the mayor.
 
-*craigbaker, 2026-11-24, helpful votes: 0*
+*craigbaker, 2025-01-29, helpful votes: 0*
 
 ## 13. The Inventory of My Mother ★★☆☆☆
 
@@ -104,7 +104,7 @@ Can a book ruin all other books for you? I'm asking because I've tried to start 
 
 The book fell out of my hands twice, literally. The hero is handsome, brave, tormented and incapable of finishing a sentence, and I wanted to shake him. Now and then a sentence comes along that's so good it makes you wonder what happened to the others. My reading pile is too tall to insist.
 
-*brownjoe, 2025-08-09, helpful votes: 136*
+*brownjoe, 2026-05-15, helpful votes: 136*
 
 ## 14. The Grimoire of the Three Moons ★★★★★
 
@@ -112,7 +112,7 @@ The book fell out of my hands twice, literally. The hero is handsome, brave, tor
 
 I told myself "just one chapter" at nine, and the next time I looked at the clock it was well past one. Even the afterword is fascinating. I'd love to forget it, just to read it again.
 
-*brian60, 2025-07-19, helpful votes: 0*
+*brian60, 2026-06-05, helpful votes: 0*
 
 ## 15. The Heiress of Eldrim ★★★★★
 
@@ -120,7 +120,7 @@ I told myself "just one chapter" at nine, and the next time I looked at the cloc
 
 You think you can guess what's next, and the author proves you wrong in every chapter. I'm waiting for the next one impatiently.
 
-*candice40, 2025-11-01, helpful votes: 0*
+*candice40, 2026-02-20, helpful votes: 0*
 
 ## 16. The Empty Chairs ★★★☆☆
 
@@ -128,7 +128,7 @@ You think you can guess what's next, and the author proves you wrong in every ch
 
 A promising start, and then it becomes hard work.
 
-*amber64, 2026-11-26, helpful votes: 0*
+*amber64, 2025-01-27, helpful votes: 0*
 
 ## 17. The Rendezvous of Clementine ★★★★★
 
@@ -136,7 +136,7 @@ A promising start, and then it becomes hard work.
 
 The writing is very delicate. It's funny and sad at once, a hard balance to strike.
 
-*Erin A., 2026-11-03, helpful votes: 62*
+*Erin A., 2025-02-19, helpful votes: 62*
 
 ## 18. The Builders of the Square Tower ★★★★☆
 
@@ -144,7 +144,7 @@ The writing is very delicate. It's funny and sad at once, a hard balance to stri
 
 While The Builders of the Square Tower takes its sweet time to get going, I'm very glad I trusted it. The good: very human characters, a fresh take on a familiar story, real historical research. What I didn't like: situations that make no sense.
 
-*Danielle M., 2025-09-24, helpful votes: 3*
+*Danielle M., 2026-03-30, helpful votes: 3*
 
 ## 19. 1788, Before the Storm ★★★★☆
 
@@ -152,7 +152,7 @@ While The Builders of the Square Tower takes its sweet time to get going, I'm ve
 
 It gave me back my taste for reading, and that's no small thing.
 
-*qcook, 2025-08-09, helpful votes: 0*
+*qcook, 2026-05-15, helpful votes: 0*
 
 ## 20. The Summer of Clementine ★★★★☆
 
@@ -160,7 +160,7 @@ It gave me back my taste for reading, and that's no small thing.
 
 My teenager read it without being asked, which says it all.
 
-*Deborah C., 2025-09-11, helpful votes: 0*
+*Deborah C., 2026-04-12, helpful votes: 0*
 
 ## 21. The Sound of Sorrow ★★★★☆
 
@@ -168,7 +168,7 @@ My teenager read it without being asked, which says it all.
 
 Read in three evenings, with great pleasure.
 
-*carolwright, 2025-03-13, helpful votes: 6*
+*carolwright, 2026-10-11, helpful votes: 6*
 
 ## 22. The Archive ★★★★★
 
@@ -176,7 +176,7 @@ Read in three evenings, with great pleasure.
 
 It gave me back the feeling of reading under the blankets with a flashlight, and I didn't know how much I'd missed it. A treasure, quite simply.
 
-*maxwellchristopher, 2025-12-22, helpful votes: 0*
+*maxwellchristopher, 2025-12-31, helpful votes: 0*
 
 ## 23. The Letters of Clementine ★★★★☆
 
@@ -186,7 +186,7 @@ What looked like a throwaway detail in chapter two came back near the end and kn
 
 The emotion is there, without an ounce of pathos. It owes a lot to the classics of the genre, although it's the first to wink about it. A book to lend.
 
-*ryanmurphy, 2025-03-22, helpful votes: 0*
+*ryanmurphy, 2026-10-02, helpful votes: 0*
 
 ## 24. The Summer of Hydrangea House ★★★★☆
 
@@ -194,7 +194,7 @@ The emotion is there, without an ounce of pathos. It owes a lot to the classics 
 
 I searched for the places on a map after reading it.
 
-*emily51, 2026-05-06, helpful votes: 0*
+*emily51, 2025-08-19, helpful votes: 0*
 
 ## 25. The Code of New Lyon ★★★★★
 
@@ -202,7 +202,7 @@ I searched for the places on a map after reading it.
 
 The plot is captivating. The book itself is a beautiful object, with a cover that draws you in. If you've been in a reading slump, this is the one that will pull you out of it!
 
-*todddaisy, 2026-04-22, helpful votes: 4*
+*todddaisy, 2025-09-01, helpful votes: 4*
 
 ## 26. The Weaver's Daughter ★☆☆☆☆
 
@@ -210,7 +210,7 @@ The plot is captivating. The book itself is a beautiful object, with a cover tha
 
 The less good: plodding pacing, a simplistic message, a story told better elsewhere. Would I recommend it? To an enemy, maybe, and not even my worst one.
 
-*rjoseph, 2026-03-01, helpful votes: 21*
+*rjoseph, 2025-10-23, helpful votes: 21*
 
 ## 27. The Letters of Hydrangea House ★★★★★
 
@@ -220,7 +220,7 @@ We're still discussing it days later, a sign that the book hit home. I missed th
 
 I could have drawn you a map of that harbor by the end, including the place where the floor creaks. I'm going to buy three for Christmas.
 
-*qlamb, 2026-08-29, helpful votes: 1*
+*qlamb, 2025-04-26, helpful votes: 1*
 
 ## 28. Flameblade ★★★★★
 
@@ -230,7 +230,7 @@ I didn't know this author, and what a discovery. It broke my heart in the most p
 
 The story moves along without ever running out of breath. Have some tissues ready, and enjoy.
 
-*Tamara H., 2026-01-15, helpful votes: 0*
+*Tamara H., 2025-12-07, helpful votes: 0*
 
 ## 29. The Riddle of the Pink Villa ★★★★☆
 
@@ -238,7 +238,7 @@ The story moves along without ever running out of breath. Have some tissues read
 
 Nobody is perfect in this book, and that's what makes everyone so real. It all fits together without ever feeling forced. It kept me at arm's length for a while, although I did end up swallowing hard.
 
-*Jessica L., 2026-03-14, helpful votes: 0*
+*Jessica L., 2025-10-11, helpful votes: 0*
 
 ## 30. The Days of Sorrow ★★★★★
 
@@ -246,7 +246,7 @@ Nobody is perfect in this book, and that's what makes everyone so real. It all f
 
 I missed my stop three days in a row because of this book.
 
-*pottererin, 2025-10-24, helpful votes: 0*
+*pottererin, 2026-02-28, helpful votes: 0*
 
 ## 31. Shadowlands End ★★★★★
 
@@ -254,7 +254,7 @@ I missed my stop three days in a row because of this book.
 
 One of those books you close in silence.
 
-*davisbrenda, 2026-05-25, helpful votes: 3*
+*davisbrenda, 2025-07-31, helpful votes: 3*
 
 ## 32. The King's Apothecary ★★★★☆
 
@@ -262,7 +262,7 @@ One of those books you close in silence.
 
 There's a lot of tenderness in this book. The dialogue is witty. I spotted two or three typos.
 
-*Stephen C., 2025-05-27, helpful votes: 0*
+*Stephen C., 2026-07-28, helpful votes: 0*
 
 ## 33. The Riddle of Old Square ★★★☆☆
 
@@ -270,7 +270,7 @@ There's a lot of tenderness in this book. The dialogue is witty. I spotted two o
 
 This isn't the author's best book. The characters are so true you feel you know them. Unfortunately, the sentences are so long that you forget the beginning before you reach the end.
 
-*raymond78, 2025-11-27, helpful votes: 103*
+*raymond78, 2026-01-26, helpful votes: 103*
 
 ## 34. The Summer of Linden Street ★★★★☆
 
@@ -278,7 +278,7 @@ This isn't the author's best book. The characters are so true you feel you know 
 
 The style is punchy, and perfectly suited to the story. It gets compared to a lot of famous names on the back cover, and for once the famous names should be flattered. The font is on the small side, so keep a good lamp within reach.
 
-*Kenneth M., 2025-01-25, helpful votes: 0*
+*Kenneth M., 2026-11-27, helpful votes: 0*
 
 ## 35. The Lady of the Square Tower ★★★★★
 
@@ -286,7 +286,7 @@ The style is punchy, and perfectly suited to the story. It gets compared to a lo
 
 Nothing in it is spectacular, and I believed all of it, down to the leaky tap.
 
-*currycharles, 2026-03-11, helpful votes: 0*
+*currycharles, 2025-10-14, helpful votes: 0*
 
 ## 36. The Taste of Salt ★★★☆☆
 
@@ -294,7 +294,7 @@ Nothing in it is spectacular, and I believed all of it, down to the leaky tap.
 
 I took two breaks while reading it, which tells you something. You want to read some passages out loud, which is a good sign. Sadly, I felt nothing, and that's the whole problem. Other readers will probably get more out of it.
 
-*Brittany W., 2025-01-06, helpful votes: 0*
+*Brittany W., 2026-12-16, helpful votes: 0*
 
 ## 37. September, Perhaps ★★★★☆
 
@@ -302,7 +302,7 @@ I took two breaks while reading it, which tells you something. You want to read 
 
 I was expecting a pleasant little story for the train, and I got something I'll be carrying around for years. The cover doesn't do it any favors. A generous book, and that's not so common.
 
-*Brenda S., 2025-11-25, helpful votes: 0*
+*Brenda S., 2026-01-28, helpful votes: 0*
 
 ## 38. The Last City of Althea ★☆☆☆☆
 
@@ -310,7 +310,7 @@ I was expecting a pleasant little story for the train, and I got something I'll 
 
 Cons: too many slow passages, a heavy style, a blurb that oversells it. I'd rather reread the phone book.
 
-*grandall, 2026-03-31, helpful votes: 0*
+*grandall, 2025-09-23, helpful votes: 0*
 
 ## 39. The Color of Absence ★★★★☆
 
@@ -318,7 +318,7 @@ Cons: too many slow passages, a heavy style, a blurb that oversells it. I'd rath
 
 You can almost smell the rain on every page.
 
-*charles82, 2026-01-30, helpful votes: 1*
+*charles82, 2025-11-23, helpful votes: 1*
 
 ## 40. The Goldsmith of the Old Bridge ★★★★☆
 
@@ -326,7 +326,7 @@ You can almost smell the rain on every page.
 
 Not unforgettable, but really well done.
 
-*Gregory Y., 2026-02-07, helpful votes: 0*
+*Gregory Y., 2025-11-14, helpful votes: 0*
 
 ## 41. The Archive ★☆☆☆☆
 
@@ -334,7 +334,7 @@ Not unforgettable, but really well done.
 
 I'm told it gets better after page three hundred, but I don't have that kind of faith. What I didn't like: stereotyped characters, artificial dialogue, a predictable plot.
 
-*Christopher W., 2026-03-30, helpful votes: 22*
+*Christopher W., 2025-09-24, helpful votes: 22*
 
 ## 42. The Art of My Mother ★★★☆☆
 
@@ -342,7 +342,7 @@ I'm told it gets better after page three hundred, but I don't have that kind of 
 
 My aunt will probably love it.
 
-*comptonmatthew, 2026-06-17, helpful votes: 0*
+*comptonmatthew, 2025-07-08, helpful votes: 0*
 
 ## 43. The Letters of White Lighthouse ★★★★☆
 
@@ -350,7 +350,7 @@ My aunt will probably love it.
 
 Four hundred pages, and I'd have taken twice that.
 
-*stacy60, 2025-11-15, helpful votes: 0*
+*stacy60, 2026-02-06, helpful votes: 0*
 
 ## 44. The Ark of Year 3000 ★★★★★
 
@@ -360,7 +360,7 @@ What a book! I'll reread it, if only for everything I missed. The world is incre
 
 It smells of my grandparents' house, and I don't say that about many books. I'm going to read everything this author has written.
 
-*Kelly I., 2026-12-23, helpful votes: 0*
+*Kelly I., 2024-12-31, helpful votes: 0*
 
 ## 45. The Promise of Linden Street ★★☆☆☆
 
@@ -368,7 +368,7 @@ It smells of my grandparents' house, and I don't say that about many books. I'm 
 
 I've seen this author far more inspired. The cover promises "unforgettable", and I had to check the hero's name twice while writing this. Some of the exchanges are well observed.
 
-*benjamin93, 2025-08-02, helpful votes: 0*
+*benjamin93, 2026-05-22, helpful votes: 0*
 
 ## 46. The Dream of Year 3000 ★★★★★
 
@@ -376,7 +376,7 @@ I've seen this author far more inspired. The cover promises "unforgettable", and
 
 The atmosphere is incredible, you feel like you're there. I read the last page twice, closed the book, and sat there in the dark like someone who had just missed a train. Treat yourself.
 
-*Alexander F., 2025-10-05, helpful votes: 24*
+*Alexander F., 2026-03-20, helpful votes: 24*
 
 ## 47. The Builders of the Ramparts ★★★★★
 
@@ -384,7 +384,7 @@ The atmosphere is incredible, you feel like you're there. I read the last page t
 
 It says more about money in one scene than some books do in five hundred pages, and it never raises its voice.
 
-*ryanlopez, 2025-01-17, helpful votes: 0*
+*ryanlopez, 2026-12-05, helpful votes: 0*
 
 ## 48. The Dream of Ixion ★★★★★
 
@@ -392,7 +392,7 @@ It says more about money in one scene than some books do in five hundred pages, 
 
 I opened The Dream of Ixion one Sunday morning, and couldn't put it down. The final sentence is a small masterpiece on its own. What else can I say? Clear your evening and turn off your phone.
 
-*ggarcia, 2026-08-22, helpful votes: 0*
+*ggarcia, 2025-05-03, helpful votes: 0*
 
 ## 49. The Prophecy of Astrelune ★★★★☆
 
@@ -400,7 +400,7 @@ I opened The Dream of Ixion one Sunday morning, and couldn't put it down. The fi
 
 A good story, a good armchair, a cat: evening sorted.
 
-*David S., 2025-11-30, helpful votes: 1*
+*David S., 2026-01-23, helpful votes: 1*
 
 ## 50. The Castaways of New Lyon ★★★★☆
 
@@ -408,4 +408,4 @@ A good story, a good armchair, a cat: evening sorted.
 
 The author sets a scene in three sentences, and you're there. Even the worst person in the book gets one page where you understand them, and I resented that a little. I missed a little emotion.
 
-*carriemoody, 2025-07-02, helpful votes: 0*
+*carriemoody, 2026-06-22, helpful votes: 0*

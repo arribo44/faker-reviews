@@ -10,7 +10,7 @@ Le fruit arrive en premier, reste au milieu, et vous raccompagne encore à la so
 
 C'est rare, et ça mérite une belle soirée.
 
-*Denise D., 2025-02-19, votes utiles : 0*
+*Denise D., 2026-11-02, votes utiles : 0*
 
 ## 2. Clos Sidonie Melon 2022 ★★★★★
 
@@ -24,7 +24,7 @@ La couleur mérite une minute à elle seule, surtout avec une bougie derrière. 
 
 Que dire de plus ? Sortez les verres.
 
-*Marguerite L., 2026-01-30, votes utiles : 0*
+*Marguerite L., 2025-11-22, votes utiles : 0*
 
 ## 3. La Veuve Rieuse ★☆☆☆☆
 
@@ -38,7 +38,7 @@ J'ai mis le nez dans le verre, et j'y ai trouvé un mélange de botte en caoutch
 
 À offrir juste avant une rupture.
 
-*crodrigues, 2026-10-26, votes utiles : 1*
+*crodrigues, 2025-02-26, votes utiles : 1*
 
 ## 4. Château Montrevel Moelleux 2019 ★★★★★
 
@@ -52,7 +52,7 @@ C'est sucré sans coller, parce qu'il y a assez de fraîcheur pour porter le tou
 
 Prenez-en deux : une pour ce soir, et une pour vérifier que vous n'avez pas rêvé.
 
-*Bernard P., 2026-04-12, votes utiles : 0*
+*Bernard P., 2025-09-12, votes utiles : 0*
 
 ## 5. Domaine Pimprenelle Petit Manseng 2018 ★★★★☆
 
@@ -66,7 +66,7 @@ En revanche, on aimerait qu'il dure un peu plus, tellement c'est joli. La couleu
 
 Une bouteille à avoir sous la main pour les visites imprévues.
 
-*Martin B., 2026-10-10, votes utiles : 0*
+*Martin B., 2025-03-14, votes utiles : 0*
 
 ## 6. Nuage Doré ★★★★☆
 
@@ -80,7 +80,7 @@ En revanche, il est meilleur avant le repas que pendant, à mon avis. J'aurais a
 
 Il m'en reste deux, et elles ne verront pas la fin du mois.
 
-*fredericlegendre, 2026-06-02, votes utiles : 0*
+*fredericlegendre, 2025-07-23, votes utiles : 0*
 
 ## 7. Soleil de Novembre ★★☆☆☆
 
@@ -96,7 +96,7 @@ Cela dit, quelques fleurs par-ci par-là, et c'est ce qu'il a de plus charmant. 
 
 J'espère que le prochain millésime remettra les choses en ordre.
 
-*Julie T., 2026-04-18, votes utiles : 0*
+*Julie T., 2025-09-06, votes utiles : 0*
 
 ## 8. Lanterne d'Abricot ★★★★☆
 
@@ -110,7 +110,7 @@ Malheureusement, c'est un peu trop floral pour moi, mais ma sœur a trouvé que 
 
 Au final, une très bonne affaire.
 
-*agathelegros, 2025-10-02, votes utiles : 0*
+*agathelegros, 2026-03-22, votes utiles : 0*
 
 ## 9. Domaine du Moulin Bavard Melon 2022 ★★★★★
 
@@ -124,7 +124,7 @@ Il a un côté pierreux et salé qui donne envie d'être au bord de la mer. J'av
 
 J'ai gardé la bouteille vide sur l'étagère, ce que je ne fais jamais.
 
-*zlevy, 2025-12-07, votes utiles : 0*
+*zlevy, 2026-01-15, votes utiles : 0*
 
 ## 10. Domaine de Valombrelle Chenin 2020 ★★★★★
 
@@ -138,7 +138,7 @@ La texture est superbe, ronde sans jamais être lourde. Il est arrivé en deux j
 
 Voilà un domaine que je vais suivre de très près.
 
-*Madeleine V., 2026-11-12, votes utiles : 0*
+*Madeleine V., 2025-02-10, votes utiles : 0*
 
 ## 11. Miel de Minuit ★★★★☆
 
@@ -152,7 +152,7 @@ En revanche, sortez-le un peu avant, parce qu'il est assez muet quand il est tro
 
 Je recommande volontiers.
 
-*Paul P., 2026-05-09, votes utiles : 0*
+*Paul P., 2025-08-16, votes utiles : 0*
 
 ## 12. Château Montrevel Brut Nature ★★★☆☆
 
@@ -166,7 +166,7 @@ Heureusement, c'est un vin très harmonieux, et c'est bien plus difficile qu'il 
 
 Il fait le travail, comme on dit.
 
-*zcouturier, 2025-10-13, votes utiles : 0*
+*zcouturier, 2026-03-11, votes utiles : 0*
 
 ## 13. Maison Anselme Brut Millésimé 2016 ★★★☆☆
 
@@ -180,7 +180,7 @@ Malheureusement, il coûte autant qu'un bon dîner, et j'aurais préféré le d�
 
 Je lui redonnerais sa chance avec un vrai repas.
 
-*Célina L., 2026-03-14, votes utiles : 1*
+*Célina L., 2025-10-11, votes utiles : 1*
 
 ## 14. Bottes Rouges ★☆☆☆☆
 
@@ -192,7 +192,7 @@ On m'a offert cette bouteille, et je me demande ce que j'ai bien pu faire. Il m'
 
 Fuyez.
 
-*Monique M., 2026-04-11, votes utiles : 7*
+*Monique M., 2025-09-12, votes utiles : 7*
 
 ## 15. Soleil de Novembre ★★★★★
 
@@ -206,7 +206,7 @@ Il a le goût de la fin d'un long été, quand on n'a pas envie de rentrer. Tout
 
 10/10, et je me ressers pour fêter ça.
 
-*Arthur G., 2026-07-26, votes utiles : 0*
+*Arthur G., 2025-05-30, votes utiles : 0*
 
 ## 16. Clos des Trois Merles Melon 2022 ★☆☆☆☆
 
@@ -220,7 +220,7 @@ J'ai bu de meilleurs vins en cubi, et la compagnie était aussi bonne. Le boucho
 
 J'aimerais un remboursement, et une explication.
 
-*bmace, 2025-11-26, votes utiles : 0*
+*bmace, 2026-01-26, votes utiles : 0*
 
 ## 17. Château Tournebise Liquoreux 2017 ★★★★★
 
@@ -234,7 +234,7 @@ Il finit sur une petite note amère qui appelle la gorgée suivante. Ça sent le
 
 Si vous le croisez, ne le laissez pas repartir.
 
-*Marguerite V., 2025-08-21, votes utiles : 0*
+*Marguerite V., 2026-05-03, votes utiles : 0*
 
 ## 18. Maison Anselme Brut Millésimé 2016 ★★★★★
 
@@ -248,7 +248,7 @@ Il va avec tout, j'ai vérifié : fromage, pâtes, restes de la veille. Les bull
 
 Merci à la personne qui s'occupe de ces vignes.
 
-*pblot, 2025-10-14, votes utiles : 0*
+*pblot, 2026-03-10, votes utiles : 0*
 
 ## 19. Domaine des Oies Folles Merlot 2020 ★★★★☆
 
@@ -262,7 +262,7 @@ En revanche, il est plutôt riche, un verre a suffi. Il lui faut vraiment un pla
 
 8/10, et j'attends le prochain millésime avec curiosité.
 
-*Patrick P., 2025-02-01, votes utiles : 0*
+*Patrick P., 2026-11-20, votes utiles : 0*
 
 ## 20. Le Mulet Têtu ★★★☆☆
 
@@ -276,7 +276,7 @@ Cela dit, ça sent le sous-bois, le champignon et le vieux cuir, comme une belle
 
 Bien pour un soir de semaine, moins pour une grande occasion.
 
-*allardadrienne, 2025-06-10, votes utiles : 0*
+*allardadrienne, 2026-07-14, votes utiles : 0*
 
 ## 21. Crémant Clémentine Grande Cuvée ★★★☆☆
 
@@ -290,7 +290,7 @@ Heureusement, la mousse est si douce qu'on croirait boire un nuage bien élevé.
 
 Ni regret ni nostalgie, juste un verre vide.
 
-*delahayephilippe, 2025-06-17, votes utiles : 0*
+*delahayephilippe, 2026-07-07, votes utiles : 0*
 
 ## 22. Domaine de Valombrelle Rosé 2023 ★★★★☆
 
@@ -306,7 +306,7 @@ Malheureusement, il n'est pas tout à fait au niveau de la grande cuvée du doma
 
 J'en reprendrai sans hésiter.
 
-*Nathalie L., 2025-06-27, votes utiles : 0*
+*Nathalie L., 2026-06-27, votes utiles : 0*
 
 ## 23. La Colline au Citronnier ★☆☆☆☆
 
@@ -320,7 +320,7 @@ L'arrière-goût est resté après deux brossages de dents, et je ne l'avais pas
 
 2/10, et le point est pour le verrier.
 
-*lleconte, 2025-03-27, votes utiles : 0*
+*lleconte, 2026-09-27, votes utiles : 0*
 
 ## 24. Domaine de Valombrelle Vieux Muscat 2015 ★★★★☆
 
@@ -336,7 +336,7 @@ Par contre, le bouchon résiste un peu, prévoyez un bon tire-bouchon. Il a un p
 
 Un peu plus de profondeur, et ce serait parfait.
 
-*luce81, 2025-10-26, votes utiles : 0*
+*luce81, 2026-02-27, votes utiles : 0*
 
 ## 25. Château Bellecuisse Merlot 2020 ★★★★☆
 
@@ -350,7 +350,7 @@ Par contre, je ne le garderais pas trop longtemps, il est très bien maintenant.
 
 Un bon vin n'a pas besoin d'être compliqué.
 
-*audreynicolas, 2025-09-07, votes utiles : 0*
+*audreynicolas, 2026-04-16, votes utiles : 0*
 
 ## 26. Domaine des Oies Folles Rosé 2022 ★★★★★
 
@@ -364,7 +364,7 @@ Je ne sais jamais nommer les arômes, et là, même moi j'en ai trouvé quatre. 
 
 À garder pour les gens qu'on aime vraiment.
 
-*Nathalie D., 2025-03-25, votes utiles : 0*
+*Nathalie D., 2026-09-29, votes utiles : 0*
 
 ## 27. Château Tournebise Grains Nobles 2016 ★★★★★
 
@@ -378,7 +378,7 @@ Il se boit très bien maintenant, mais j'en ai mis trois de côté, juste pour v
 
 J'en ai recommandé un carton, et je ne partage pas.
 
-*Laure G., 2025-11-24, votes utiles : 2*
+*Laure G., 2026-01-29, votes utiles : 2*
 
 ## 28. Coup de Soleil ★★★☆☆
 
@@ -394,7 +394,7 @@ En revanche, je l'ai apporté à un dîner de connaisseurs, et j'en garde une gr
 
 6/10, sans rancune.
 
-*nhardy, 2025-04-15, votes utiles : 0*
+*nhardy, 2026-09-08, votes utiles : 0*
 
 ## 29. Château Montrevel Gamay 2022 ★★★★☆
 
@@ -410,7 +410,7 @@ Par contre, le bois est un peu présent pour l'instant, ça devrait se fondre av
 
 Un peu plus de profondeur, et ce serait parfait.
 
-*Jeannine D., 2026-03-26, votes utiles : 0*
+*Jeannine D., 2025-09-29, votes utiles : 0*
 
 ## 30. Château Montrevel Passerillé 2018 ★★★★☆
 
@@ -426,7 +426,7 @@ Malheureusement, il est plutôt timide au nez, mais il se rattrape ensuite. Il e
 
 Est-ce que je le servirais à mon père ? C'est fait, et il en a repris.
 
-*Timothée G., 2025-06-28, votes utiles : 0*
+*Timothée G., 2026-06-26, votes utiles : 0*
 
 ## 31. Château Montrevel Vendanges Tardives 2018 ★★★★☆
 
@@ -442,7 +442,7 @@ En revanche, donnez-lui de l'air, le premier verre ne lui rend pas justice. Il e
 
 Une bouteille à avoir sous la main pour les visites imprévues.
 
-*lmarty, 2025-10-09, votes utiles : 0*
+*lmarty, 2026-03-15, votes utiles : 0*
 
 ## 32. Domaine Pimprenelle Vin de Paille 2019 ★★★★☆
 
@@ -458,7 +458,7 @@ Par contre, il est un peu cher pour tous les jours. Il est un peu vif, servez-le
 
 Un bon vin n'a pas besoin d'être compliqué.
 
-*Danielle P., 2026-06-23, votes utiles : 2*
+*Danielle P., 2025-07-02, votes utiles : 2*
 
 ## 33. Clos des Trois Merles Syrah 2020 ★★★★★
 
@@ -472,7 +472,7 @@ Toute la table a demandé le nom, même la personne qui « n'aime pas le vin ».
 
 J'ai gardé la bouteille vide sur l'étagère, ce que je ne fais jamais.
 
-*Franck H., 2026-07-10, votes utiles : 0*
+*Franck H., 2025-06-15, votes utiles : 0*
 
 ## 34. Poussière d'Étoiles Brut ★☆☆☆☆
 
@@ -486,7 +486,7 @@ C'est si parfumé que j'avais l'impression de boire la salle de bains de ma tant
 
 Plus jamais.
 
-*Patrick B., 2025-02-23, votes utiles : 0*
+*Patrick B., 2026-10-29, votes utiles : 0*
 
 ## 35. Domaine des Oies Folles Vieilles Vignes 2020 ★☆☆☆☆
 
@@ -500,7 +500,7 @@ Le nez est muet, et j'ai eu beau faire tourner le verre, rien. On m'a envoyé un
 
 La vie est trop courte, et cet avis aussi.
 
-*sylvieboulanger, 2025-03-06, votes utiles : 0*
+*sylvieboulanger, 2026-10-18, votes utiles : 0*
 
 ## 36. Mas des Cigales Têtues Cinsault Rosé 2023 ★★★★☆
 
@@ -516,7 +516,7 @@ Par contre, l'étiquette ne lui rend pas justice, ne jugez pas trop vite. Il est
 
 J'en reprendrai sans hésiter.
 
-*bouviergeorges, 2025-11-29, votes utiles : 0*
+*bouviergeorges, 2026-01-24, votes utiles : 0*
 
 ## 37. Clos des Trois Merles Chenin 2020 ★★★★★
 
@@ -530,7 +530,7 @@ Il est facile à aimer sans être simple, et il garde l'intérêt en éveil jusq
 
 Voilà un domaine que je vais suivre de très près.
 
-*ujulien, 2025-01-19, votes utiles : 0*
+*ujulien, 2026-12-03, votes utiles : 0*
 
 ## 38. Encre et Mûres ★★★★★
 
@@ -544,7 +544,7 @@ Un peu de girofle, un peu de poivre noir, et d'un coup c'est l'hiver au coin du 
 
 C'est rare, et ça mérite une belle soirée.
 
-*barbierfranck, 2025-09-11, votes utiles : 3*
+*barbierfranck, 2026-04-13, votes utiles : 3*
 
 ## 39. Clos des Trois Merles Rosé de Saignée 2022 ★★★★★
 
@@ -558,7 +558,7 @@ J'ai payé deux fois plus cher des bouteilles deux fois moins bonnes. C'est un v
 
 Merci à la personne qui s'occupe de ces vignes.
 
-*David B., 2026-05-25, votes utiles : 0*
+*David B., 2025-07-31, votes utiles : 0*
 
 ## 40. Sieste sous les Pins ★★★★☆
 
@@ -572,7 +572,7 @@ En revanche, la finale est un peu courte, mais c'est une bonne raison d'y reveni
 
 Il m'en reste deux, et elles ne verront pas la fin du mois.
 
-*ferrandolivie, 2026-10-31, votes utiles : 0*
+*ferrandolivie, 2025-02-22, votes utiles : 0*
 
 ## 41. Château Ratapoil Merlot 2020 ★☆☆☆☆
 
@@ -586,7 +586,7 @@ C'est si parfumé que j'avais l'impression de boire la salle de bains de ma tant
 
 J'ai lavé le verre deux fois.
 
-*Diane J., 2026-07-23, votes utiles : 0*
+*Diane J., 2025-06-02, votes utiles : 0*
 
 ## 42. Domaine des Oies Folles Chardonnay 2021 ★★★★★
 
@@ -598,7 +598,7 @@ Il y a de la pomme verte, de la poire et un trait de citron vert, et chacun atte
 
 À garder pour les gens qu'on aime vraiment.
 
-*emilerenault, 2025-03-03, votes utiles : 0*
+*emilerenault, 2026-10-22, votes utiles : 0*
 
 ## 43. Bastide Clémentine Rosé de Presse 2022 ★★★★☆
 
@@ -614,7 +614,7 @@ Par contre, le fruit est un poil discret à mon goût. Le nez met du temps à s'
 
 Je recommande.
 
-*yvescollin, 2026-11-25, votes utiles : 1*
+*yvescollin, 2025-01-28, votes utiles : 1*
 
 ## 44. Une Raison de Trinquer ★★★☆☆
 
@@ -628,7 +628,7 @@ Malheureusement, le peu de charme qu'il a disparaît dès qu'il se réchauffe. L
 
 D'autres l'aimeront plus que moi, et je leur laisse volontiers ma bouteille.
 
-*paulette08, 2026-05-30, votes utiles : 3*
+*paulette08, 2025-07-26, votes utiles : 3*
 
 ## 45. Clos Sidonie Vin de Paille 2019 ★☆☆☆☆
 
@@ -642,7 +642,7 @@ L'étiquette parle quatre fois d'« émotion » et de « terroir », et je n'ai 
 
 Buvez de l'eau, c'est moins cher et ça a plus de caractère.
 
-*ribeirojoseph, 2025-06-05, votes utiles : 0*
+*ribeirojoseph, 2026-07-19, votes utiles : 0*
 
 ## 46. Château Tournebise Vin de Paille 2019 ★★★★☆
 
@@ -658,7 +658,7 @@ Malheureusement, il a augmenté depuis l'an dernier, mais ça reste honnête. C'
 
 Est-ce que je le servirais à mon père ? C'est fait, et il en a repris.
 
-*hugues66, 2026-04-11, votes utiles : 0*
+*hugues66, 2025-09-13, votes utiles : 0*
 
 ## 47. Craie et Tilleul ★★★★★
 
@@ -672,7 +672,7 @@ Il y a du citron, de la pêche blanche et un soupçon de melon, et chacun attend
 
 Que dire de plus ? Sortez les verres.
 
-*Nathalie A., 2026-12-18, votes utiles : 0*
+*Nathalie A., 2025-01-05, votes utiles : 0*
 
 ## 48. Domaine de Valombrelle Demi-Sec ★★☆☆☆
 
@@ -688,7 +688,7 @@ Tout de même, il est frais, et par temps chaud, ça compte. Il est très joli d
 
 Goûtez un verre avant d'acheter un carton, et encore.
 
-*Stéphane C., 2026-01-16, votes utiles : 0*
+*Stéphane C., 2025-12-06, votes utiles : 0*
 
 ## 49. Nuage Doré ★★★★★
 
@@ -702,7 +702,7 @@ Il a un côté pierreux et salé qui donne envie d'être au bord de la mer. Une 
 
 Si vous le croisez, ne le laissez pas repartir.
 
-*Susanne M., 2026-05-17, votes utiles : 0*
+*Susanne M., 2025-08-08, votes utiles : 0*
 
 ## 50. Clos des Trois Merles Vieux Muscat 2015 ★★★☆☆
 
@@ -716,4 +716,4 @@ Hélas, c'est si lourd qu'un seul verre valait un repas entier. J'ai bu de meill
 
 En promotion, pourquoi pas.
 
-*hvoisin, 2025-06-09, votes utiles : 9*
+*hvoisin, 2026-07-15, votes utiles : 9*

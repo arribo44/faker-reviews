@@ -212,3 +212,20 @@ def test_command_line_writes_files(tmp_path, capsys):
     with open(tmp_path / "a.csv", encoding="utf-8-sig", newline="") as file:
         assert len(list(csv.DictReader(file))) == 4
     assert len(json.loads((tmp_path / "a.json").read_text(encoding="utf-8"))) == 4
+
+
+def test_a_seed_gives_the_same_texts_on_windows(monkeypatch):
+    """There, Faker draws its dates with ``randint()``, which may take more than one random number."""
+
+    def reviews():
+        fake = Faker("en_US")
+        fake.add_provider(ReviewProvider)
+        fake.seed_instance(2026)
+        return [review["text"] for review in fake.reviews(50)]
+
+    expected = reviews()
+    monkeypatch.setattr(
+        "faker.providers.date_time.Provider._rand_seconds",
+        lambda self, start, end: self.generator.random.randint(int(start), int(end)),
+    )
+    assert reviews() == expected

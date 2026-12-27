@@ -12,7 +12,7 @@ It does with a tiny team what the giants of the industry have been failing to do
 
 I've uninstalled everything else to make room for it, and I'd do it again.
 
-*nancypadilla, 2026-02-21, helpful votes: 0*
+*nancypadilla, 2025-11-01, helpful votes: 0*
 
 ## 2. The Farm of Maplebrook ★★★★★
 
@@ -26,7 +26,7 @@ I've tried it on three different machines, and it ran better on my old laptop th
 
 Great game, great price, go.
 
-*Stephen H., 2026-11-05, helpful votes: 1*
+*Stephen H., 2025-02-17, helpful votes: 1*
 
 ## 3. The Quest of Marabelle ★★★★★
 
@@ -40,7 +40,7 @@ I laughed out loud several times, alone, in my living room. Some bosses gave me 
 
 One of those games everyone should play at least once.
 
-*athomas, 2025-03-03, helpful votes: 6*
+*athomas, 2026-10-21, helpful votes: 6*
 
 ## 4. Scrapyard ★★★★★
 
@@ -54,7 +54,7 @@ The ending took my breath away. Although the controls come down to four buttons,
 
 If you have friends, get it, and if you don't, this is how you make some.
 
-*jimenezsteven, 2026-03-23, helpful votes: 0*
+*jimenezsteven, 2025-10-02, helpful votes: 0*
 
 ## 5. The Village of Maplebrook ★★★★☆
 
@@ -68,7 +68,7 @@ That said, the last third gets a little repetitive. There are a lot of paid extr
 
 Good game, period.
 
-*xjimenez, 2026-08-13, helpful votes: 1*
+*xjimenez, 2025-05-12, helpful votes: 1*
 
 ## 6. Legend of the Seven Kingdoms ★★★★★
 
@@ -82,7 +82,7 @@ The tutorial covers the basics without holding your hand for hours. Every time I
 
 10/10, and I'm only stopping here because my break is over.
 
-*Jacob M., 2025-12-31, helpful votes: 0*
+*Jacob M., 2025-12-23, helpful votes: 0*
 
 ## 7. Greyscale ★☆☆☆☆
 
@@ -96,7 +96,7 @@ There are in-app purchases on every single screen. Two friends, one couch: that 
 
 If it's in your cart, take it out, close the tab and go outside.
 
-*Kayla M., 2025-07-31, helpful votes: 0*
+*Kayla M., 2026-05-25, helpful votes: 0*
 
 ## 8. Operation Stormfront ★★★★★
 
@@ -110,7 +110,7 @@ The difficulty is spot on, demanding but never unfair. The environments are pack
 
 Five stars, no hesitation whatsoever.
 
-*brian03, 2025-12-04, helpful votes: 0*
+*brian03, 2026-01-18, helpful votes: 0*
 
 ## 9. The Whispers of Saint Agony ★★★★★
 
@@ -124,7 +124,7 @@ You can play on the same screen, side by side, like in the good old days. Some e
 
 I've already recommended it to all my friends.
 
-*Stephanie J., 2026-11-30, helpful votes: 0*
+*Stephanie J., 2025-01-23, helpful votes: 0*
 
 ## 10. Super Hazelnut ★★★★★
 
@@ -138,7 +138,7 @@ My neighbors now know the main theme by heart, and one of them hums it in the el
 
 If you're still hesitating, don't.
 
-*jameschristina, 2026-04-13, helpful votes: 0*
+*jameschristina, 2025-09-11, helpful votes: 0*
 
 ## 11. The Great Escape of Marabelle ★★★★★
 
@@ -152,7 +152,7 @@ I bought it for my granddaughter, and we've played it together every Sunday sinc
 
 The studio has a loyal customer.
 
-*jimmy28, 2026-07-13, helpful votes: 2*
+*jimmy28, 2025-06-12, helpful votes: 2*
 
 ## 12. The Oath of Kaelis ★★★★☆
 
@@ -168,7 +168,7 @@ However, some mechanics could have been explained better. The youngest ones will
 
 Four well-earned stars.
 
-*sheila02, 2026-02-01, helpful votes: 23*
+*sheila02, 2025-11-21, helpful votes: 23*
 
 ## 13. The Night of Saint Agony ★★★★☆
 
@@ -182,7 +182,7 @@ Unfortunately, the first hour is a bit dull, so give it a second one. The music 
 
 Get a friend to buy it too, and you're set for the winter.
 
-*michael18, 2026-09-18, helpful votes: 25*
+*michael18, 2025-04-06, helpful votes: 25*
 
 ## 14. Nightlight ★★★★★
 
@@ -196,7 +196,7 @@ Every new mechanic shows up at just the right time. My brother lives two time zo
 
 Don't watch any videos, just discover it for yourself.
 
-*jacobbrown, 2025-05-10, helpful votes: 0*
+*jacobbrown, 2026-08-14, helpful votes: 0*
 
 ## 15. The Great Escape of the Blue Fox ★★★★☆
 
@@ -212,7 +212,7 @@ Unfortunately, it isn't quite the revolution that people had announced, although
 
 With a slightly bolder sequel, we'd be at five stars.
 
-*Stephen C., 2025-05-27, helpful votes: 0*
+*Stephen C., 2026-07-28, helpful votes: 0*
 
 ## 16. Crown of Kaelis ★★★☆☆
 
@@ -226,7 +226,7 @@ On the other hand, it's gorgeous, to the point where I kept stopping to take scr
 
 6/10, and I'll come back to it if they keep working on it.
 
-*Elizabeth N., 2025-06-30, helpful votes: 0*
+*Elizabeth N., 2026-06-24, helpful votes: 0*
 
 ## 17. Cogs & Gears ★★★★★
 
@@ -240,7 +240,7 @@ You can tell every menu was tested by people who actually play. After thirty hou
 
 Bring on the sequel!
 
-*zvaughn, 2025-06-18, helpful votes: 0*
+*zvaughn, 2026-07-06, helpful votes: 0*
 
 ## 18. Super Hazelnut ★★★★★
 
@@ -254,7 +254,7 @@ The jumping is spot on. The lighting is stunning. I'm at seventy hours, there's 
 
 Five stars from me, and six from my son.
 
-*Robert B., 2025-06-22, helpful votes: 0*
+*Robert B., 2026-07-02, helpful votes: 0*
 
 ## 19. Bounceback ★☆☆☆☆
 
@@ -268,7 +268,7 @@ It says that it's for ages seven and up, and my eight-year-old was in tears by t
 
 I want my money back, and my evening too.
 
-*anthonygutierrez, 2026-02-05, helpful votes: 0*
+*anthonygutierrez, 2025-11-17, helpful votes: 0*
 
 ## 20. Free Zone ★★★★☆
 
@@ -284,7 +284,7 @@ Unfortunately, the online mode is a bit quiet on weekdays. Wait for a small disc
 
 One small patch away from perfect.
 
-*Barbara M., 2025-05-06, helpful votes: 0*
+*Barbara M., 2026-08-18, helpful votes: 0*
 
 ## 21. The Manor of the Missing ★★★★★
 
@@ -298,7 +298,7 @@ You find a match in twenty seconds, and people are surprisingly polite. I bought
 
 And to think it costs the same as two movie tickets.
 
-*harrisvanessa, 2025-07-29, helpful votes: 0*
+*harrisvanessa, 2026-05-27, helpful votes: 0*
 
 ## 22. The Asylum of Ravenhurst ★★★☆☆
 
@@ -312,7 +312,7 @@ On the other hand, I set the difficulty to the minimum, and it was still unfair.
 
 If you have friends who already play it, join them, and otherwise take your time.
 
-*Lauren P., 2026-02-09, helpful votes: 2*
+*Lauren P., 2025-11-12, helpful votes: 2*
 
 ## 23. The Silence of Crowley Bay ★★★★☆
 
@@ -328,7 +328,7 @@ On the other hand, the middle of the game sags a little. The menus could use a l
 
 I'll be keeping an eye on this studio.
 
-*Cynthia C., 2026-03-28, helpful votes: 11*
+*Cynthia C., 2025-09-26, helpful votes: 11*
 
 ## 24. Twilight of Mistvale ★★★★☆
 
@@ -342,7 +342,7 @@ However, it's maybe a little pricey at launch. The case had a crack in it, but t
 
 All in all, the fun wins by a mile.
 
-*rogerbell, 2025-04-28, helpful votes: 0*
+*rogerbell, 2026-08-26, helpful votes: 0*
 
 ## 25. The Clock of Glass ★★★★★
 
@@ -356,7 +356,7 @@ Zero crash in forty hours, and that deserves a mention. The developers answer qu
 
 It'll take me a while to get over this one.
 
-*aarongonzalez, 2026-03-05, helpful votes: 0*
+*aarongonzalez, 2025-10-19, helpful votes: 0*
 
 ## 26. The Whispers of Crowley Bay ★★★★☆
 
@@ -370,7 +370,7 @@ Unfortunately, the map could be more practical. The expansion is a little short 
 
 It deserves more love.
 
-*brianperez, 2025-01-31, helpful votes: 0*
+*brianperez, 2026-11-21, helpful votes: 0*
 
 ## 27. Legend of Ysmar ★★★★★
 
@@ -382,7 +382,7 @@ Although the controls come down to four buttons, I was still finding new ways to
 
 Anyway, I'm going back to playing.
 
-*Jennifer J., 2026-12-01, helpful votes: 2*
+*Jennifer J., 2025-01-22, helpful votes: 2*
 
 ## 28. Eldermoor ★★★★★
 
@@ -394,7 +394,7 @@ I've paid more for a parking ticket that lasted ten minutes, and this has kept m
 
 I'd recommend it to anyone, even people who barely play.
 
-*torresanna, 2026-08-20, helpful votes: 1*
+*torresanna, 2025-05-05, helpful votes: 1*
 
 ## 29. Zero Impact ★★★☆☆
 
@@ -408,7 +408,7 @@ That said, the characters are lovable and beautifully written. You can't beat th
 
 I don't regret it, but I won't be going back.
 
-*kenneth01, 2025-07-26, helpful votes: 0*
+*kenneth01, 2026-05-29, helpful votes: 0*
 
 ## 30. Bounceback ★★★☆☆
 
@@ -424,7 +424,7 @@ On the other hand, the colors are splendid, and every level has its own mood. Yo
 
 So, it's up to you.
 
-*robertobrewer, 2025-07-17, helpful votes: 0*
+*robertobrewer, 2026-06-07, helpful votes: 0*
 
 ## 31. Myrhaven ★★★★☆
 
@@ -440,7 +440,7 @@ However, one or two difficulty spikes made me grumble. I may be giving it an ext
 
 If you like the genre, go for it.
 
-*Jeremiah P., 2025-10-18, helpful votes: 0*
+*Jeremiah P., 2026-03-06, helpful votes: 0*
 
 ## 32. Room 113 ★★★★☆
 
@@ -456,7 +456,7 @@ On the other hand, support takes a few days to answer, but they do answer. I ran
 
 Nothing that gets in the way of a great time.
 
-*David B., 2025-10-12, helpful votes: 0*
+*David B., 2026-03-12, helpful votes: 0*
 
 ## 33. The Village of Maplebrook ★☆☆☆☆
 
@@ -470,7 +470,7 @@ It installs its own launcher, which installs its own updates, and somewhere in t
 
 Buy your kids a ball.
 
-*sanchezjohn, 2025-01-23, helpful votes: 0*
+*sanchezjohn, 2026-11-29, helpful votes: 0*
 
 ## 34. Light & Shade ★★★★★
 
@@ -484,7 +484,7 @@ We play it every weekend, three on the couch and one on the floor, and the neigh
 
 The kids are already asking for the next one.
 
-*Gabrielle G., 2025-10-28, helpful votes: 0*
+*Gabrielle G., 2026-02-24, helpful votes: 0*
 
 ## 35. The Quest of the Little Robot ★★☆☆☆
 
@@ -500,7 +500,7 @@ On the other hand, there's one mechanic that's really clever, and I kept wishing
 
 There are much better games for the same money.
 
-*zacharyjackson, 2025-01-13, helpful votes: 0*
+*zacharyjackson, 2026-12-09, helpful votes: 0*
 
 ## 36. Twilight of Mistvale ★★★★★
 
@@ -512,7 +512,7 @@ I have a folder of eighty screenshots, and I don't usually take pictures of my o
 
 A big thank you to the developers.
 
-*patrickdiaz, 2026-06-23, helpful votes: 2*
+*patrickdiaz, 2025-07-02, helpful votes: 2*
 
 ## 37. The Village of Maplebrook ★★☆☆☆
 
@@ -526,7 +526,7 @@ To be fair, some of the environments are still worth a look. It's still more fun
 
 If you were on the fence, stay there, the view is better.
 
-*david06, 2025-05-16, helpful votes: 0*
+*david06, 2026-08-08, helpful votes: 0*
 
 ## 38. Ashes of Mistvale ★★★★★
 
@@ -540,7 +540,7 @@ There's a warmth to it that's hard to explain, as if the game were genuinely ple
 
 Already a classic in my book.
 
-*carolynking, 2025-03-21, helpful votes: 0*
+*carolynking, 2026-10-03, helpful votes: 0*
 
 ## 39. Super Hazelnut ★★★★★
 
@@ -554,7 +554,7 @@ I'm at seventy hours, there's a whole corner of the map I haven't touched, and I
 
 Bravo to the whole team, this is beautiful work.
 
-*ejordan, 2026-04-04, helpful votes: 0*
+*ejordan, 2025-09-20, helpful votes: 0*
 
 ## 40. One Tile Left ★★★★☆
 
@@ -568,7 +568,7 @@ Unfortunately, it isn't nearly as good on your own, so round up a friend first. 
 
 If you can forgive a few clumsy moments, you'll be rewarded many times over.
 
-*amarshall, 2026-03-27, helpful votes: 0*
+*amarshall, 2025-09-28, helpful votes: 0*
 
 ## 41. The Odyssey of the Blue Fox ★★★★☆
 
@@ -584,7 +584,7 @@ Unfortunately, veterans will probably find it a little easy. The mood takes a wh
 
 I'd happily recommend it.
 
-*johnsonashley, 2026-03-08, helpful votes: 0*
+*johnsonashley, 2025-10-17, helpful votes: 0*
 
 ## 42. Protocol Stormfront ★★★★★
 
@@ -598,7 +598,7 @@ You can't beat the value for money. It does with a tiny team what the giants of 
 
 If you buy one game this season, make it this one, and thank me later.
 
-*cleach, 2026-03-06, helpful votes: 0*
+*cleach, 2025-10-18, helpful votes: 0*
 
 ## 43. One Tile Left ★★★★★
 
@@ -612,7 +612,7 @@ The pacing is perfect, without a single dull moment. I have a folder of two hund
 
 I'd give it as a gift without thinking twice.
 
-*Brian P., 2025-08-28, helpful votes: 1*
+*Brian P., 2026-04-26, helpful votes: 1*
 
 ## 44. Heirs of Mistvale ★★★★☆
 
@@ -628,7 +628,7 @@ Sadly, the inventory is a bit small. I'd have happily stayed a few more hours.
 
 In short, I'd buy it again.
 
-*Marissa K., 2026-01-03, helpful votes: 0*
+*Marissa K., 2025-12-19, helpful votes: 0*
 
 ## 45. Ashes of Orval ★☆☆☆☆
 
@@ -642,7 +642,7 @@ For that money I could have had a very nice dinner, and dinner doesn't need upda
 
 Deleted without looking back.
 
-*Patricia R., 2025-07-10, helpful votes: 0*
+*Patricia R., 2026-06-14, helpful votes: 0*
 
 ## 46. The Mirrors of Amber ★☆☆☆☆
 
@@ -656,7 +656,7 @@ It's far too easy, you can play it without thinking. The servers were down the e
 
 The box is nice, and I've started keeping screws in it.
 
-*ibrewer, 2026-04-20, helpful votes: 0*
+*ibrewer, 2025-09-03, helpful votes: 0*
 
 ## 47. Ashes of the Seven Kingdoms ★★★☆☆
 
@@ -672,7 +672,7 @@ Unfortunately, the text is tiny and full of typos. They called it "like new", an
 
 Fun with friends, so bring some.
 
-*Jessica H., 2025-03-16, helpful votes: 3*
+*Jessica H., 2026-10-08, helpful votes: 3*
 
 ## 48. The Farm at World's End ★★★★★
 
@@ -686,7 +686,7 @@ You find a match in ten seconds, and people are surprisingly polite. I bought it
 
 I'd pay good money to forget it and discover it all over again.
 
-*michael48, 2025-05-14, helpful votes: 0*
+*michael48, 2026-08-10, helpful votes: 0*
 
 ## 49. Islets ★★★★★
 
@@ -700,7 +700,7 @@ It ends exactly when it should, and I can't tell you how rare that is. Some even
 
 Get it, seriously.
 
-*zowens, 2025-08-29, helpful votes: 0*
+*zowens, 2026-04-25, helpful votes: 0*
 
 ## 50. The Harbor at World's End ★★★★★
 
@@ -714,4 +714,4 @@ After forty hours, I'm still discovering things. There's no season pass, no loot
 
 Now, if you'll excuse me, my team is waiting.
 
-*Joseph T., 2026-12-16, helpful votes: 13*
+*Joseph T., 2025-01-07, helpful votes: 13*

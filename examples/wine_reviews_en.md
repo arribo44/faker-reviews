@@ -8,7 +8,7 @@ I wish I'd bought more of it, and that's the only bad thing I can say. It's bott
 
 There's a lot going on in there, and I found something new in every glass. I've ordered another case, and I'm not sharing.
 
-*Shannon B., 2026-05-10, helpful votes: 0*
+*Shannon B., 2025-08-14, helpful votes: 0*
 
 ## 2. Wandering Goat Estate Extra Brut ★★★★★
 
@@ -16,7 +16,7 @@ There's a lot going on in there, and I found something new in every glass. I've 
 
 There's a lovely tension to it, and it makes your mouth water long after you've swallowed.
 
-*michael61, 2025-10-13, helpful votes: 0*
+*michael61, 2026-03-11, helpful votes: 0*
 
 ## 3. Clos des Trois Merles Reserve Brut ★★★★★
 
@@ -26,7 +26,7 @@ I'm no expert, far from it, and I could still tell that something special was go
 
 It's a pure pleasure, and I don't have a more scientific word for it. It's rare, and it deserves a good evening.
 
-*David H., 2026-05-02, helpful votes: 0*
+*David H., 2025-08-22, helpful votes: 0*
 
 ## 4. Clos des Trois Merles Dessert Wine 2018 ★★★★★
 
@@ -34,7 +34,7 @@ It's a pure pleasure, and I don't have a more scientific word for it. It's rare,
 
 We poured Clos des Trois Merles Dessert Wine 2018 at my mother's seventieth birthday, and people still ask me about it. You can smell it from across the table, and it makes everybody come closer. What else is there to say? Get the glasses out.
 
-*Sara W., 2025-05-21, helpful votes: 4*
+*Sara W., 2026-08-04, helpful votes: 4*
 
 ## 5. Maison Mirabelune Blanc de Blancs ★★★★☆
 
@@ -44,7 +44,7 @@ Do you need a bottle that everybody will like? I may have found it. The color al
 
 I've paid twice as much for bottles that were half as good. The fruit is a touch discreet for my taste. I'll buy it again without hesitation.
 
-*Robert C., 2025-01-05, helpful votes: 18*
+*Robert C., 2026-12-17, helpful votes: 18*
 
 ## 6. Tenuta Sette Limoni Ice Wine 2017 ★★★★★
 
@@ -52,7 +52,7 @@ I've paid twice as much for bottles that were half as good. The fruit is a touch
 
 Do you ever take a sip and just put the glass down to think about it? It reminded me of one I'd tasted at a famous estate, minus the fuss.
 
-*susanliu, 2025-12-29, helpful votes: 0*
+*susanliu, 2025-12-24, helpful votes: 0*
 
 ## 7. Quinta do Moinho Azul Late Harvest Semillon 2017 ★★★★★
 
@@ -60,7 +60,7 @@ Do you ever take a sip and just put the glass down to think about it? It reminde
 
 I bought Quinta do Moinho Azul Late Harvest Semillon 2017 on a whim, and I've been telling everyone about it since. The fruit is juicy and precise.
 
-*Sarah L., 2025-01-13, helpful votes: 0*
+*Sarah L., 2026-12-09, helpful votes: 0*
 
 ## 8. Quinta do Moinho Azul Dry Rosé 2022 ★★★★★
 
@@ -70,7 +70,7 @@ At this price, it's almost suspicious. There's a stony, salty side to it that ma
 
 We had it with a mushroom risotto, and the two of them got along famously. Buy two: one for tonight, and one to prove to yourself that you weren't dreaming.
 
-*Glenn W., 2026-11-06, helpful votes: 0*
+*Glenn W., 2025-02-16, helpful votes: 0*
 
 ## 9. Maison Mirabelune Brut Rosé ★★★★★
 
@@ -78,7 +78,7 @@ We had it with a mushroom risotto, and the two of them got along famously. Buy t
 
 Everything is in its place, and nothing tries to show off.
 
-*yparrish, 2025-08-05, helpful votes: 1*
+*yparrish, 2026-05-19, helpful votes: 1*
 
 ## 10. Clos des Trois Merles Old Vines Rosé 2022 ★★★★☆
 
@@ -86,7 +86,7 @@ Everything is in its place, and nothing tries to show off.
 
 Simple, clean and well made.
 
-*johnsdebbie, 2025-10-20, helpful votes: 0*
+*johnsdebbie, 2026-03-05, helpful votes: 0*
 
 ## 11. Bodega Luna Torcida Old Vines Zinfandel 2019 ★★★★★
 
@@ -94,7 +94,7 @@ Simple, clean and well made.
 
 My wine merchant put Bodega Luna Torcida Old Vines Zinfandel 2019 in my hands and said, "trust me". I'll never doubt that shop again. I opened it an hour ahead, and it repaid me tenfold. It tastes like the end of a vacation, when you don't want to go home.
 
-*cole62, 2025-03-13, helpful votes: 5*
+*cole62, 2026-10-11, helpful votes: 5*
 
 ## 12. Wandering Goat Estate Ice Wine 2017 ★★★★☆
 
@@ -102,7 +102,7 @@ My wine merchant put Bodega Luna Torcida Old Vines Zinfandel 2019 in my hands an
 
 We tasted it blind among six others, and it came second, ahead of a bottle three times the price. There's a floral side, somewhere between violets and roses, and it's very elegant. It's rather shy on the nose, although it makes up for it afterwards.
 
-*david89, 2026-12-18, helpful votes: 0*
+*david89, 2025-01-05, helpful votes: 0*
 
 ## 13. Tenuta Sette Limoni Grande Cuvée ★★★★☆
 
@@ -112,7 +112,7 @@ It won't change your life, but it will do a lot for your evening. It tickles you
 
 It smells of warm hay and summer fruit. I'd have liked slightly riper fruit, although that's also what keeps it so light. Two bottles left, and they won't see the end of the month.
 
-*bflores, 2026-01-26, helpful votes: 3*
+*bflores, 2025-11-27, helpful votes: 3*
 
 ## 14. Château Tournebise Chardonnay 2021 ★★☆☆☆
 
@@ -120,7 +120,7 @@ It smells of warm hay and summer fruit. I'd have liked slightly riper fruit, alt
 
 I'd heard a lot of good things about this one, and I'd like to know who from. They say to keep it for ten years, and I think that's so that we forget where we bought it. It was delivered quickly, and very well wrapped. The rest of the bottle is waiting for a recipe.
 
-*Isaiah J., 2026-06-03, helpful votes: 10*
+*Isaiah J., 2025-07-22, helpful votes: 10*
 
 ## 15. The Lazy Sailor White ★★★★☆
 
@@ -128,7 +128,7 @@ I'd heard a lot of good things about this one, and I'd like to know who from. Th
 
 Pros: a lovely texture, a taste that wins you over, a wine that will age well. Cons: a closed nose. Would I serve it to my father? I did, and he asked for more.
 
-*Erin A., 2026-11-03, helpful votes: 62*
+*Erin A., 2025-02-19, helpful votes: 62*
 
 ## 16. Fox & Lantern Cellars Sweet Riesling 2019 ★★★★☆
 
@@ -136,7 +136,7 @@ Pros: a lovely texture, a taste that wins you over, a wine that will age well. C
 
 I was looking for something to drink without waiting ten years, and this is just the thing. What I liked: a hit with the guests, a wine that gets better in the glass, delicate floral notes. Cons: alcohol that burns.
 
-*devin10, 2026-01-19, helpful votes: 0*
+*devin10, 2025-12-03, helpful votes: 0*
 
 ## 17. The Patient Harvest ★★★★☆
 
@@ -146,7 +146,7 @@ I wasn't expecting much from The Patient Harvest, and I was wrong. The fruit com
 
 It has years ahead of it, and I'll need a lot of willpower. It's a little expensive for every day. I'm happy to recommend it.
 
-*michael63, 2026-12-09, helpful votes: 0*
+*michael63, 2025-01-14, helpful votes: 0*
 
 ## 18. Wandering Goat Estate Brut Rosé ★★★★★
 
@@ -154,7 +154,7 @@ It has years ahead of it, and I'll need a lot of willpower. It's a little expens
 
 The acidity is just right, and it keeps the whole thing on its toes.
 
-*Bryce T., 2026-01-18, helpful votes: 0*
+*Bryce T., 2025-12-04, helpful votes: 0*
 
 ## 19. Tiny Fireworks ★☆☆☆☆
 
@@ -162,7 +162,7 @@ The acidity is just right, and it keeps the whole thing on its toes.
 
 Although I've drunk my share of bad wine as a student, I'd never met one quite like this. It's far sweeter than the label lets on, and I'd planned dinner around a dry one. Life is too short, and so is this review.
 
-*stokeskimberly, 2025-07-07, helpful votes: 0*
+*stokeskimberly, 2026-06-17, helpful votes: 0*
 
 ## 20. Quinta do Moinho Azul Cuvée Rosé 2023 ★★★★☆
 
@@ -170,7 +170,7 @@ Although I've drunk my share of bad wine as a student, I'd never met one quite l
 
 Give it a little air and it really wakes up.
 
-*clewis, 2026-06-22, helpful votes: 0*
+*clewis, 2025-07-03, helpful votes: 0*
 
 ## 21. Petal & Pebble ★★★☆☆
 
@@ -178,7 +178,7 @@ Give it a little air and it really wakes up.
 
 Although there's nothing wrong with it, I kept waiting for something to happen. It tastes of wet stones after a storm, and before this I'd have laughed at anyone who said that. Unfortunately, I've had better wine on a train, and the company was just as good. Neither regret nor longing, just an empty glass.
 
-*Mark O., 2025-03-05, helpful votes: 2*
+*Mark O., 2026-10-19, helpful votes: 2*
 
 ## 22. Fox & Lantern Cellars Brut ★★★★★
 
@@ -186,7 +186,7 @@ Although there's nothing wrong with it, I kept waiting for something to happen. 
 
 I counted the seconds after swallowing, and I got bored of counting before the wine was gone. I brought it to a dinner full of people who know their stuff, and I went home with my head held high. I'll be watching this estate very closely.
 
-*todddaisy, 2026-04-22, helpful votes: 4*
+*todddaisy, 2025-09-01, helpful votes: 4*
 
 ## 23. Frost on the Vine ★★★★☆
 
@@ -194,7 +194,7 @@ I counted the seconds after swallowing, and I got bored of counting before the w
 
 What I liked: a well-judged touch of sweetness, a magnificent color, fast and careful delivery. The not so good: aggressive acidity. All in all, a very good buy.
 
-*sheila02, 2026-02-01, helpful votes: 23*
+*sheila02, 2025-11-21, helpful votes: 23*
 
 ## 24. Clos des Trois Merles Summer Rosé 2023 ★★★★☆
 
@@ -202,7 +202,7 @@ What I liked: a well-judged touch of sweetness, a magnificent color, fast and ca
 
 A friend brought Clos des Trois Merles Summer Rosé 2023 to dinner, and I ordered some the next day. The nose is expressive and very clean, and I spent five minutes just smelling it. It's better before the meal than with it, in my opinion.
 
-*Steven R., 2026-01-04, helpful votes: 1*
+*Steven R., 2025-12-19, helpful votes: 1*
 
 ## 25. Château Montrevel Grenache 2022 ★★★★☆
 
@@ -210,7 +210,7 @@ A friend brought Clos des Trois Merles Summer Rosé 2023 to dinner, and I ordere
 
 Although it's easy to like, it isn't simple, and it kept me interested until the end of the bottle. There's a bit of sediment at the bottom, so pour gently. A little more depth, and it would be perfect.
 
-*katherinemaynard, 2026-11-28, helpful votes: 0*
+*katherinemaynard, 2025-01-25, helpful votes: 0*
 
 ## 26. Domaine de Valombrelle Golden Muscat 2021 ★★★☆☆
 
@@ -218,7 +218,7 @@ Although it's easy to like, it isn't simple, and it kept me interested until the
 
 The sugar melts into the rest, and you finish the glass without even noticing. That said, one sip and my whole face tried to leave. Some will like it more than I did, and I'd be happy to give them my bottle.
 
-*Jessica L., 2026-03-14, helpful votes: 0*
+*Jessica L., 2025-10-11, helpful votes: 0*
 
 ## 27. Il Vecchio Trattore Rosso ★★★★★
 
@@ -226,7 +226,7 @@ The sugar melts into the rest, and you finish the glass without even noticing. T
 
 There's a touch of vanilla that comes and goes, just enough to make you look for it.
 
-*Karen F., 2025-10-24, helpful votes: 0*
+*Karen F., 2026-02-28, helpful votes: 0*
 
 ## 28. Sunburnt Shoulders ★★★★★
 
@@ -234,7 +234,7 @@ There's a touch of vanilla that comes and goes, just enough to make you look for
 
 10/10, and I'm stingy with my tens.
 
-*davisbrenda, 2026-05-25, helpful votes: 3*
+*davisbrenda, 2025-07-31, helpful votes: 3*
 
 ## 29. Late October ★★★★☆
 
@@ -242,7 +242,7 @@ There's a touch of vanilla that comes and goes, just enough to make you look for
 
 The first sip left me unsure, the second one convinced me. It isn't cheap, but I've never spent forty dollars and smiled so much. It split the table a little, although the bottle was empty in the end.
 
-*Stephen C., 2025-05-27, helpful votes: 0*
+*Stephen C., 2026-07-28, helpful votes: 0*
 
 ## 30. Tenuta Sette Limoni Red Blend 2020 ★★★☆☆
 
@@ -250,7 +250,7 @@ The first sip left me unsure, the second one convinced me. It isn't cheap, but I
 
 A decent bottle, a little short on personality. It ends on a slightly bitter note that calls for the next sip. On the other hand, it smells of nail polish.
 
-*Robin C., 2025-07-23, helpful votes: 1*
+*Robin C., 2026-06-01, helpful votes: 1*
 
 ## 31. Bodega Luna Torcida Rosé 2022 ★★★★★
 
@@ -258,7 +258,7 @@ A decent bottle, a little short on personality. It ends on a slightly bitter not
 
 Bodega Luna Torcida Rosé 2022 is one of the best bottles I've opened in years. The finish is endless, and it changes along the way. It holds its own against bottles with much bigger names, and I've put them side by side. I kept the empty bottle on the shelf, and I don't usually do that.
 
-*Kenneth M., 2025-01-25, helpful votes: 0*
+*Kenneth M., 2026-11-27, helpful votes: 0*
 
 ## 32. Domaine de Valombrelle Muscat 2020 ★★★★★
 
@@ -266,7 +266,7 @@ Bodega Luna Torcida Rosé 2022 is one of the best bottles I've opened in years. 
 
 You can drink it now, but I've put two bottles away, just to see what it becomes.
 
-*Kaitlyn J., 2026-03-11, helpful votes: 0*
+*Kaitlyn J., 2025-10-14, helpful votes: 0*
 
 ## 33. Quinta do Moinho Azul Pinot Gris 2022 ★★★★☆
 
@@ -276,7 +276,7 @@ The label is very funny, and the bottle now has a second life as a vase. It's pr
 
 The cork came out with a perfect little sigh, and it was all smiles from there. It's more charming than deep, and most evenings that's just what I need. A bottle to have on hand for unexpected guests.
 
-*Brianna G., 2025-12-13, helpful votes: 0*
+*Brianna G., 2026-01-09, helpful votes: 0*
 
 ## 34. Bodega Luna Torcida Malbec 2021 ★★★☆☆
 
@@ -284,7 +284,7 @@ The cork came out with a perfect little sigh, and it was all smiles from there. 
 
 I don't quite know what to say about Bodega Luna Torcida Malbec 2021. What I liked: an excellent value, impeccable bottling. What I didn't like: far too much oak, a taste of student parties.
 
-*Laurie T., 2025-10-26, helpful votes: 0*
+*Laurie T., 2026-02-27, helpful votes: 0*
 
 ## 35. Miel de Minuit ★☆☆☆☆
 
@@ -292,7 +292,7 @@ I don't quite know what to say about Bodega Luna Torcida Malbec 2021. What I lik
 
 I've cleaned windows with friendlier things.
 
-*Andrea J., 2026-11-27, helpful votes: 0*
+*Andrea J., 2025-01-26, helpful votes: 0*
 
 ## 36. Quinta do Moinho Azul Chardonnay 2021 ★★★★☆
 
@@ -300,7 +300,7 @@ I've cleaned windows with friendlier things.
 
 Not too much of anything, just enough of everything: I wish I could cook like that.
 
-*charles82, 2026-01-30, helpful votes: 1*
+*charles82, 2025-11-23, helpful votes: 1*
 
 ## 37. Château Montrevel Late Harvest Semillon 2017 ★★★★☆
 
@@ -308,7 +308,7 @@ Not too much of anything, just enough of everything: I wish I could cook like th
 
 A lovely bottle, and gone far too soon.
 
-*Gregory Y., 2026-02-07, helpful votes: 0*
+*Gregory Y., 2025-11-14, helpful votes: 0*
 
 ## 38. Bollicine di Zia Carmelina ★☆☆☆☆
 
@@ -316,7 +316,7 @@ A lovely bottle, and gone far too soon.
 
 Somebody gave me this bottle, and I'm now wondering what I did to them. The not so good: a heavy perfume, a watery body, strange smells.
 
-*qsoto, 2026-02-13, helpful votes: 3*
+*qsoto, 2025-11-09, helpful votes: 3*
 
 ## 39. The Paper Parasol ★★★★★
 
@@ -326,7 +326,7 @@ What a beauty! I'm usually hopeless at naming aromas, and even I could pick out 
 
 Everybody around the table asked for the name of it, even the one who "doesn't like wine". Ten out of ten, and I've poured myself another glass to celebrate.
 
-*adamrose, 2025-04-12, helpful votes: 1*
+*adamrose, 2026-09-11, helpful votes: 1*
 
 ## 40. Maison Mirabelune Demi-Sec ★★★★★
 
@@ -334,7 +334,7 @@ Everybody around the table asked for the name of it, even the one who "doesn't l
 
 I bought one bottle, then six, then I called my brother.
 
-*Scott W., 2026-11-13, helpful votes: 1*
+*Scott W., 2025-02-09, helpful votes: 1*
 
 ## 41. Bodega Luna Torcida Rosé 2022 ★★★★★
 
@@ -342,7 +342,7 @@ I bought one bottle, then six, then I called my brother.
 
 I don't know much about wine, but I know when I'm happy.
 
-*gabriel13, 2025-10-03, helpful votes: 0*
+*gabriel13, 2026-03-21, helpful votes: 0*
 
 ## 42. Crooked Fence Vineyard White Blend 2022 ★★★★☆
 
@@ -350,7 +350,7 @@ I don't know much about wine, but I know when I'm happy.
 
 Good wine, good price, good evening. What I liked: a gorgeous label, an expressive nose, remarkable balance. Downsides: better bottles on the same shelf.
 
-*rfields, 2025-02-07, helpful votes: 1*
+*rfields, 2026-11-14, helpful votes: 1*
 
 ## 43. The Patient Harvest ★★★☆☆
 
@@ -358,7 +358,7 @@ Good wine, good price, good evening. What I liked: a gorgeous label, an expressi
 
 Not bad at all, but I've already forgotten most of it. The good: a great match for food, beautiful fruit. Downsides: a crumbling cork, an unjustified price.
 
-*rodriguezjason, 2025-12-19, helpful votes: 0*
+*rodriguezjason, 2026-01-03, helpful votes: 0*
 
 ## 44. Fox & Lantern Cellars Brut ★★★★☆
 
@@ -368,7 +368,7 @@ Even the back label is worth reading, and I've already told the story twice at d
 
 I'd planned the wine around the dinner, and next time I'll do it the other way round. It's quite sweet, so a small glass will do. 8/10, and I'd be curious to try the next vintage.
 
-*Kathleen H., 2025-11-27, helpful votes: 0*
+*Kathleen H., 2026-01-25, helpful votes: 0*
 
 ## 45. Fox & Lantern Cellars Straw Wine 2019 ★★★☆☆
 
@@ -376,7 +376,7 @@ I'd planned the wine around the dinner, and next time I'll do it the other way r
 
 6/10: nothing wrong with it, nothing to write home about.
 
-*David S., 2025-11-30, helpful votes: 1*
+*David S., 2026-01-23, helpful votes: 1*
 
 ## 46. Domaine de Valombrelle Brut ★★★★☆
 
@@ -384,7 +384,7 @@ I'd planned the wine around the dinner, and next time I'll do it the other way r
 
 The mousse is so soft that it feels like drinking a cloud with good manners. It goes with everything, and I've checked: cheese, pasta, leftovers. The price has gone up since last year, although it's still fair.
 
-*carriemoody, 2025-07-02, helpful votes: 0*
+*carriemoody, 2026-06-22, helpful votes: 0*
 
 ## 47. Château Tournebise Cuvée Rosé 2023 ★★★★★
 
@@ -392,7 +392,7 @@ The mousse is so soft that it feels like drinking a cloud with good manners. It 
 
 It's just as good the next day, for those who manage to have some left.
 
-*allisonking, 2026-02-05, helpful votes: 0*
+*allisonking, 2025-11-17, helpful votes: 0*
 
 ## 48. Dusty Hat Winery Reserve White 2020 ★★★★☆
 
@@ -400,7 +400,7 @@ It's just as good the next day, for those who manage to have some left.
 
 The good: plenty of freshness, well-judged oak, better than many famous names. Cons: a dull taste. Good wine doesn't have to be complicated.
 
-*Chelsea L., 2026-12-09, helpful votes: 0*
+*Chelsea L., 2025-01-14, helpful votes: 0*
 
 ## 49. Quinta do Moinho Azul Passito 2018 ★☆☆☆☆
 
@@ -408,7 +408,7 @@ The good: plenty of freshness, well-judged oak, better than many famous names. C
 
 My guests said that it was "interesting", and then they all asked for water. The label is a crime against good taste, and I should have listened to it. Where's the fruit? I looked everywhere.
 
-*Kelly C., 2026-07-28, helpful votes: 0*
+*Kelly C., 2025-05-27, helpful votes: 0*
 
 ## 50. Six O'Clock Somewhere Else ★☆☆☆☆
 
@@ -416,4 +416,4 @@ My guests said that it was "interesting", and then they all asked for water. The
 
 It tastes like the inside of an old suitcase.
 
-*Amanda C., 2025-02-03, helpful votes: 0*
+*Amanda C., 2026-11-18, helpful votes: 0*

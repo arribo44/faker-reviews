@@ -12,7 +12,7 @@ Visuellement, c'est magnifique, au point que je m'arrêtais pour faire des captu
 
 Si vous hésitez encore, n'hésitez plus.
 
-*alexandreisabelle, 2026-02-04, votes utiles : 5*
+*alexandreisabelle, 2025-11-18, votes utiles : 5*
 
 ## 2. Le Comptoir des Quatre Vents ★★★★★
 
@@ -26,7 +26,7 @@ Une toute petite équipe réussit ici ce que les géants du secteur ratent depui
 
 Sur ce, mon équipe m'attend.
 
-*Claudine A., 2026-10-30, votes utiles : 1*
+*Claudine A., 2025-02-23, votes utiles : 1*
 
 ## 3. Mon Village de Port-Salins ★★★★☆
 
@@ -40,7 +40,7 @@ En revanche, je lui donne peut-être un point de trop par nostalgie, et je l'ass
 
 Je surveillerai le prochain jeu du studio.
 
-*hamelemilie, 2026-11-25, votes utiles : 0*
+*hamelemilie, 2025-01-28, votes utiles : 0*
 
 ## 4. La Légende d'Ysmar ★★★★★
 
@@ -54,7 +54,7 @@ Les animations sont superbes. Il y a une conversation, près d'un ascenseur en p
 
 Merci pour tout, et à bientôt pour la suite, j'espère.
 
-*Victor N., 2025-08-04, votes utiles : 26*
+*Victor N., 2026-05-20, votes utiles : 26*
 
 ## 5. Protocole Cobalt ★★★★★
 
@@ -68,7 +68,7 @@ On peut jouer sur le même écran, côte à côte, comme au bon vieux temps. La 
 
 10/10, et je m'arrête là parce que ma pause est finie.
 
-*dherve, 2025-05-04, votes utiles : 1*
+*dherve, 2026-08-20, votes utiles : 1*
 
 ## 6. La Couronne d'Orval ★★★★★
 
@@ -82,7 +82,7 @@ Le méchant est inoubliable, on finit presque par le comprendre. Certains soirs,
 
 Bon jeu, bon prix, allez-y.
 
-*isaac44, 2025-02-09, votes utiles : 0*
+*isaac44, 2026-11-12, votes utiles : 0*
 
 ## 7. Mon Village des Saules ★★★☆☆
 
@@ -96,7 +96,7 @@ En revanche, le rythme est parfaitement maîtrisé, sans aucun temps mort. Les e
 
 Essayez la démo d'abord, s'il y en a une.
 
-*Pauline R., 2025-07-31, votes utiles : 0*
+*Pauline R., 2026-05-25, votes utiles : 0*
 
 ## 8. Opération Orage ★★★★★
 
@@ -110,7 +110,7 @@ Mon frère habite à six cents kilomètres, et c'est comme ça qu'on se parle ma
 
 Je retourne jouer.
 
-*bertrand03, 2025-12-04, votes utiles : 0*
+*bertrand03, 2026-01-18, votes utiles : 0*
 
 ## 9. Les Murmures de Sainte-Agonie ★★★★★
 
@@ -124,7 +124,7 @@ J'ai mis le jeu en pause, allumé la lumière et vérifié la porte d'entrée, p
 
 Un jeu à garder précieusement.
 
-*Anaïs G., 2026-01-23, votes utiles : 0*
+*Anaïs G., 2025-11-29, votes utiles : 0*
 
 ## 10. Super Noisette ★★★★★
 
@@ -138,7 +138,7 @@ Je n'ai jamais eu besoin de chercher de l'aide, et pourtant je me perds dans une
 
 Un grand merci aux développeurs.
 
-*weberremy, 2026-03-21, votes utiles : 13*
+*weberremy, 2025-10-03, votes utiles : 13*
 
 ## 11. La Grande Évasion de Mirabelle ★★★★★
 
@@ -152,7 +152,7 @@ Tout est fluide, même sur ma vieille machine. Je l'ai pris d'occasion, et à pa
 
 On en voudrait un comme ça par an.
 
-*gabrielleleleu, 2025-03-26, votes utiles : 0*
+*gabrielleleleu, 2026-09-29, votes utiles : 0*
 
 ## 12. Le Voyage de Tom Pouce-Pouce ★★☆☆☆
 
@@ -168,7 +168,7 @@ Tout de même, la prise en main reste agréable, il faut le reconnaître. Mon ne
 
 Je passe mon tour pour la suite.
 
-*Jean M., 2025-08-09, votes utiles : 0*
+*Jean M., 2026-05-16, votes utiles : 0*
 
 ## 13. Orvalis ★☆☆☆☆
 
@@ -180,7 +180,7 @@ Il emprunte à une demi-douzaine de meilleurs jeux, et il m'a surtout donné env
 
 Gardez votre argent.
 
-*Christophe P., 2026-06-06, votes utiles : 0*
+*Christophe P., 2025-07-18, votes utiles : 0*
 
 ## 14. Le Port de Valombre ★★★★★
 
@@ -194,7 +194,7 @@ La boîte, le livret, la carte : tout y était, et ça sentait le neuf. Les temp
 
 J'ai désinstallé tout le reste pour lui faire de la place, et je recommencerais.
 
-*Arthur G., 2026-07-26, votes utiles : 0*
+*Arthur G., 2025-05-30, votes utiles : 0*
 
 ## 15. Protocole Omega 9 ★☆☆☆☆
 
@@ -208,7 +208,7 @@ J'attendais le moment où ça deviendrait drôle, et le générique est arrivé.
 
 Même gratuit, je ne le conseillerais pas.
 
-*bmace, 2025-11-26, votes utiles : 0*
+*bmace, 2026-01-26, votes utiles : 0*
 
 ## 16. L'Odyssée du Renard Bleu ★★★★★
 
@@ -222,7 +222,7 @@ La bande-son est superbe, je l'écoute même en travaillant. Explorer le moindre
 
 Si vous avez des amis, prenez-le, et sinon, c'est comme ça qu'on s'en fait.
 
-*Marguerite V., 2025-08-21, votes utiles : 0*
+*Marguerite V., 2026-05-03, votes utiles : 0*
 
 ## 17. Le Port de Valombre ★★★★★
 
@@ -236,7 +236,7 @@ Les décors fourmillent de détails. Le rapport qualité-prix est imbattable. Il
 
 Les enfants réclament déjà le prochain.
 
-*astrid07, 2025-06-26, votes utiles : 0*
+*astrid07, 2026-06-29, votes utiles : 0*
 
 ## 18. La Quête de Pixou ★★★★☆
 
@@ -252,7 +252,7 @@ Hélas, j'ai eu un plantage, le premier soir, et plus rien depuis. Le dernier ti
 
 Un bon jeu, point.
 
-*carpentiermaryse, 2026-09-02, votes utiles : 11*
+*carpentiermaryse, 2025-04-22, votes utiles : 11*
 
 ## 19. L'Horloge d'Ambre ★★★★★
 
@@ -266,7 +266,7 @@ J'ai pris l'extension le jour où j'ai fini le jeu, et je ne fais jamais ça. J'
 
 Le studio a gagné un client fidèle.
 
-*jeangomez, 2025-04-25, votes utiles : 0*
+*jeangomez, 2026-08-29, votes utiles : 0*
 
 ## 20. La Boîte sans Fin ★★☆☆☆
 
@@ -280,7 +280,7 @@ Tout de même, il n'était pas très cher, heureusement. J'avais prévu de le d�
 
 Peut-être qu'une mise à jour arrangera les choses, mais je n'attendrai pas.
 
-*Jeannine P., 2026-02-20, votes utiles : 3*
+*Jeannine P., 2025-11-02, votes utiles : 3*
 
 ## 21. Le Crépuscule de Brumeval ★★★★★
 
@@ -294,7 +294,7 @@ Le jeu ne dit jamais qu'on progresse, on remarque juste un soir que le passage d
 
 Vivement la suite !
 
-*capucine16, 2026-11-22, votes utiles : 21*
+*capucine16, 2025-01-31, votes utiles : 21*
 
 ## 22. Les Miroirs sans Fin ★★★★☆
 
@@ -308,7 +308,7 @@ Hélas, les musiques sont un peu discrètes à mon goût. Un ou deux textes déb
 
 Rien qui empêche de passer un très bon moment.
 
-*lleconte, 2025-03-27, votes utiles : 0*
+*lleconte, 2026-09-27, votes utiles : 0*
 
 ## 23. L'Odyssée du Petit Robot ★★★★☆
 
@@ -324,7 +324,7 @@ Hélas, l'ambiance met du temps à s'installer, mais ensuite, on n'a plus envie 
 
 On pardonne facilement ces petits défauts.
 
-*rousselgabriel, 2025-06-02, votes utiles : 0*
+*rousselgabriel, 2026-07-22, votes utiles : 0*
 
 ## 24. Mégapole Verte ★★★★★
 
@@ -338,7 +338,7 @@ On apprend de chaque erreur et on a toujours envie de réessayer. Il y a là-ded
 
 Et dire qu'il coûte le prix de deux places de cinéma.
 
-*wollivier, 2026-06-25, votes utiles : 0*
+*wollivier, 2025-06-30, votes utiles : 0*
 
 ## 25. Les Miroirs aux Énigmes ★★★★☆
 
@@ -352,7 +352,7 @@ Malheureusement, il faut créer un compte pour jouer, c'est un peu pénible, et 
 
 Je le garde sous le coude pour les vacances.
 
-*marc97, 2025-04-24, votes utiles : 0*
+*marc97, 2026-08-31, votes utiles : 0*
 
 ## 26. Super Noisette ★★★★★
 
@@ -366,7 +366,7 @@ On peut jouer sur le même écran, côte à côte, comme au bon vieux temps. Les
 
 Bravo à toute l'équipe, c'est du très beau travail.
 
-*bertrandgarnier, 2025-06-11, votes utiles : 8*
+*bertrandgarnier, 2026-07-13, votes utiles : 8*
 
 ## 27. La Légende d'Ysmar ★★★★★
 
@@ -380,7 +380,7 @@ Vous connaissez ce moment où les mains savent quoi faire avant la tête ? Ici, 
 
 Je l'ai déjà conseillé à tous mes amis.
 
-*Michelle R., 2025-02-14, votes utiles : 1*
+*Michelle R., 2026-11-07, votes utiles : 1*
 
 ## 28. Eldermoor ★★★★★
 
@@ -394,7 +394,7 @@ Je l'ai pris d'occasion, et à part une trace de café sur le livret, on n'y voi
 
 Je donnerais cher pour pouvoir le redécouvrir.
 
-*Amélie D., 2026-02-28, votes utiles : 3*
+*Amélie D., 2025-10-24, votes utiles : 3*
 
 ## 29. Archipel ★★☆☆☆
 
@@ -408,7 +408,7 @@ Cela dit, l'ambiance sonore est correcte. Par moments, en général quand il ne 
 
 Réservé aux inconditionnels du genre, et encore.
 
-*Stéphane B., 2025-11-08, votes utiles : 0*
+*Stéphane B., 2026-02-13, votes utiles : 0*
 
 ## 30. La Couronne d'Orval ★★★★★
 
@@ -422,7 +422,7 @@ La direction artistique a une vraie personnalité. Il y a là-dedans une chaleur
 
 Je le recommande à tout le monde, même à ceux qui jouent peu.
 
-*rogerbenoit, 2025-11-27, votes utiles : 3*
+*rogerbenoit, 2026-01-26, votes utiles : 3*
 
 ## 31. Lumen & Ombre ★★★★★
 
@@ -436,7 +436,7 @@ Les enfants y jouent sans se disputer, et j'aurais payé le double pour ça. C'e
 
 Un sans-faute.
 
-*Chantal D., 2025-01-26, votes utiles : 0*
+*Chantal D., 2026-11-26, votes utiles : 0*
 
 ## 32. Chambre 113 ★★★★☆
 
@@ -452,7 +452,7 @@ Dommage, le scénario reste assez classique, mais ce n'est pas bien grave. Quelq
 
 Je le recommande sans problème.
 
-*Anne F., 2026-02-07, votes utiles : 0*
+*Anne F., 2025-11-15, votes utiles : 0*
 
 ## 33. Sous le Plancher ★★★★★
 
@@ -464,7 +464,7 @@ Devoir se cacher sans jamais pouvoir se défendre fait monter la tension à chaq
 
 Cinq étoiles, sans la moindre hésitation.
 
-*emile10, 2025-05-10, votes utiles : 0*
+*emile10, 2026-08-14, votes utiles : 0*
 
 ## 34. Les Cendres d'Orval ★★★★☆
 
@@ -480,7 +480,7 @@ Je le croyais réservé aux enfants, et depuis, il a fallu leur présenter mes e
 
 Avec une suite un peu plus ambitieuse, ce sera cinq étoiles.
 
-*Marianne R., 2026-01-04, votes utiles : 0*
+*Marianne R., 2025-12-19, votes utiles : 0*
 
 ## 35. Le Cube sans Fin ★★★★☆
 
@@ -494,7 +494,7 @@ Par contre, la première heure est un peu longue, accordez-lui la deuxième. Il 
 
 Une valeur sûre.
 
-*Margaux R., 2026-07-28, votes utiles : 11*
+*Margaux R., 2025-05-28, votes utiles : 11*
 
 ## 36. L'Asile des Absents ★☆☆☆☆
 
@@ -506,7 +506,7 @@ Tout est tellement sombre qu'on ne voit rien, et ce n'est pas ça qui fait peur.
 
 S'il est dans votre panier, retirez-le, fermez l'onglet et allez prendre l'air.
 
-*Alice M., 2025-09-18, votes utiles : 0*
+*Alice M., 2026-04-05, votes utiles : 0*
 
 ## 37. L'Asile du Lac Noir ★★★★☆
 
@@ -520,7 +520,7 @@ En revanche, le mode en ligne est un peu désert en semaine. La caméra fait par
 
 Au final, le plaisir l'emporte largement.
 
-*Arthur F., 2025-05-22, votes utiles : 0*
+*Arthur F., 2026-08-03, votes utiles : 0*
 
 ## 38. Brasserie & Cie ★★★★★
 
@@ -534,7 +534,7 @@ J'ai un dossier de deux cents captures d'écran, alors que je ne photographie m�
 
 Achetez-le, vraiment.
 
-*adrientessier, 2026-12-10, votes utiles : 11*
+*adrientessier, 2025-01-13, votes utiles : 11*
 
 ## 39. La Couronne des Sept Royaumes ★★☆☆☆
 
@@ -550,7 +550,7 @@ Tout de même, certains décors valent quand même le coup d'œil. Je garde quan
 
 Dommage, l'idée méritait mieux.
 
-*Pierre J., 2026-07-01, votes utiles : 0*
+*Pierre J., 2025-06-23, votes utiles : 0*
 
 ## 40. Le Silence du Lac Noir ★★★★☆
 
@@ -566,7 +566,7 @@ Les doublages sont excellents. On en a vraiment pour son argent. Je raconte à t
 
 Avec une petite mise à jour, ce serait un sans-faute.
 
-*tjoseph, 2026-08-07, votes utiles : 0*
+*tjoseph, 2025-05-18, votes utiles : 0*
 
 ## 41. La Vallée des Quatre Vents ★★★★☆
 
@@ -582,7 +582,7 @@ Par contre, il y a beaucoup d'options payantes, mais on peut toutes les ignorer.
 
 Bref, un achat que je referais.
 
-*Dominique T., 2025-01-07, votes utiles : 0*
+*Dominique T., 2026-12-15, votes utiles : 0*
 
 ## 42. Kiko Kaboom ★★★★☆
 
@@ -596,7 +596,7 @@ Malheureusement, un ou deux pics de difficulté m'ont fait râler. L'extension e
 
 Trouvez un ami qui l'achète aussi, et votre hiver est réglé.
 
-*Martin T., 2026-12-23, votes utiles : 0*
+*Martin T., 2024-12-31, votes utiles : 0*
 
 ## 43. Mégapole Verte ★★★★★
 
@@ -610,7 +610,7 @@ Le travail sur la lumière est impressionnant. Le jeu se renouvelle à chaque ni
 
 C'est déjà un classique pour moi.
 
-*Laurent L., 2025-03-07, votes utiles : 0*
+*Laurent L., 2026-10-17, votes utiles : 0*
 
 ## 44. Le Crépuscule des Sept Royaumes ★★★★☆
 
@@ -626,7 +626,7 @@ En revanche, les plus petits auront besoin d'aide dans les menus. J'ai croisé q
 
 Un bon achat, tout simplement.
 
-*Alexandre G., 2025-02-09, votes utiles : 0*
+*Alexandre G., 2026-11-12, votes utiles : 0*
 
 ## 45. La Nuit de Sainte-Agonie ★★★★☆
 
@@ -642,7 +642,7 @@ Hélas, l'inventaire est un peu pénible à gérer. La carte pourrait être plus
 
 Est-ce qu'il vaut vos soirées ? Sans aucun doute.
 
-*remy80, 2025-08-26, votes utiles : 0*
+*remy80, 2026-04-28, votes utiles : 0*
 
 ## 46. La Nuit de Ravenne-sur-Mer ★★★★★
 
@@ -656,7 +656,7 @@ J'ai déjà payé plus cher pour un sandwich fini en dix minutes, et lui m'occup
 
 Ne regardez pas de vidéos, découvrez-le par vous-même.
 
-*clebreton, 2025-10-04, votes utiles : 0*
+*clebreton, 2026-03-21, votes utiles : 0*
 
 ## 47. Le Silence de Corbeval ★★★★☆
 
@@ -672,7 +672,7 @@ En revanche, ses influences se voient un peu trop, mais il a assez d'idées à l
 
 De quoi passer de bonnes soirées.
 
-*valentine80, 2026-08-09, votes utiles : 0*
+*valentine80, 2025-05-16, votes utiles : 0*
 
 ## 48. Le Voyage du Petit Robot ★☆☆☆☆
 
@@ -686,7 +686,7 @@ Pourquoi faut-il garder un bouton enfoncé trois secondes pour ramasser une cuil
 
 Il y a tant de bons jeux, ne perdez pas votre temps avec celui-là.
 
-*diane71, 2025-12-18, votes utiles : 0*
+*diane71, 2026-01-04, votes utiles : 0*
 
 ## 49. Mon Village du Bout du Monde ★★☆☆☆
 
@@ -702,7 +702,7 @@ En revanche, il a un petit charme d'autrefois, comme un jouet trouvé dans les c
 
 Deux étoiles pour la bonne volonté.
 
-*colettebousquet, 2026-01-06, votes utiles : 4*
+*colettebousquet, 2025-12-17, votes utiles : 4*
 
 ## 50. Brasserie & Cie ★★★☆☆
 
@@ -718,4 +718,4 @@ Heureusement, le tutoriel explique l'essentiel sans vous prendre par la main pen
 
 Je ne regrette pas, mais je n'y retournerai pas.
 
-*david58, 2025-10-01, votes utiles : 0*
+*david58, 2026-03-23, votes utiles : 0*

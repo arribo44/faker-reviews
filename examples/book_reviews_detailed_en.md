@@ -12,7 +12,7 @@ Nobody is perfect in this book, and that's what makes everyone so real. It says 
 
 I'm going to read everything this author has written.
 
-*Kelly E., 2026-09-27, helpful votes: 0*
+*Kelly E., 2025-03-28, helpful votes: 0*
 
 ## 2. The Prophecy of High Rune ★★★★★
 
@@ -26,7 +26,7 @@ It smells of my school holidays, and I don't say that about many books. You grow
 
 Thank you to the author for this journey.
 
-*dianaharper, 2025-11-25, helpful votes: 15*
+*dianaharper, 2026-01-27, helpful votes: 15*
 
 ## 3. A Short History of Patience ★★★★★
 
@@ -40,7 +40,7 @@ Although the sentences look simple, try taking one word out and the whole paragr
 
 10/10, and I'd like the author to know that I was late for work because of them.
 
-*Sharon G., 2025-12-06, helpful votes: 2*
+*Sharon G., 2026-01-16, helpful votes: 2*
 
 ## 4. The Riddle of Redstone ★★★★★
 
@@ -54,7 +54,7 @@ It broke my heart in the most polite way possible, and then it handed me a tissu
 
 Read it, really.
 
-*Erika J., 2025-10-13, helpful votes: 0*
+*Erika J., 2026-03-11, helpful votes: 0*
 
 ## 5. The Art of Patience ★★★★★
 
@@ -66,7 +66,7 @@ I kept stopping to read bits aloud to my husband, who was trying to watch the ga
 
 It deserves all the praise.
 
-*Sean R., 2026-01-13, helpful votes: 0*
+*Sean R., 2025-12-09, helpful votes: 0*
 
 ## 6. The Silence of Canal Street ★★★★☆
 
@@ -82,7 +82,7 @@ That said, some themes are skimmed over, which is a pity. I spotted two or three
 
 An ideal novel for the holidays.
 
-*robert00, 2025-03-06, helpful votes: 2*
+*robert00, 2026-10-18, helpful votes: 2*
 
 ## 7. The Grimoire of the Three Moons ★★★★★
 
@@ -94,7 +94,7 @@ The ending took my breath away. My copy has thick paper, a proper ribbon and a c
 
 A novel that consoles you.
 
-*Andrew F., 2025-05-19, helpful votes: 0*
+*Andrew F., 2026-08-05, helpful votes: 0*
 
 ## 8. The King's Apothecary ★★☆☆☆
 
@@ -110,7 +110,7 @@ That said, to its credit, the final chapter does try something, even if it comes
 
 I'd say wait for the movie, but I'm not sure I'd watch that either.
 
-*Susan P., 2025-07-07, helpful votes: 0*
+*Susan P., 2026-06-17, helpful votes: 0*
 
 ## 9. The Body of Old Square ★★★★★
 
@@ -124,7 +124,7 @@ It gave me back the feeling of reading under the blankets with a flashlight, and
 
 I'd love to forget it, just to read it again.
 
-*lutzandrew, 2025-06-02, helpful votes: 1*
+*lutzandrew, 2026-07-22, helpful votes: 1*
 
 ## 10. The Machines of the Blue Colony ★★★★★
 
@@ -138,7 +138,7 @@ The characters are so alive you feel you know them. The writing is magnificent. 
 
 A gem, quite simply.
 
-*Bryce T., 2026-01-18, helpful votes: 0*
+*Bryce T., 2025-12-04, helpful votes: 0*
 
 ## 11. Ariadne Protocol 0 ★☆☆☆☆
 
@@ -152,7 +152,7 @@ I read it at the wrong age, perhaps: at sixteen I might have copied it out by ha
 
 Would I recommend it? To an enemy, maybe, and not even my worst one.
 
-*ryanmurphy, 2025-03-22, helpful votes: 0*
+*ryanmurphy, 2026-10-02, helpful votes: 0*
 
 ## 12. The Summer of Hydrangea House ★★★★☆
 
@@ -166,7 +166,7 @@ That said, I'd have loved a little more of the place itself, because the few des
 
 Slip it into your suitcase.
 
-*Leah Y., 2025-12-14, helpful votes: 0*
+*Leah Y., 2026-01-09, helpful votes: 0*
 
 ## 13. The Days of Sorrow ★☆☆☆☆
 
@@ -180,7 +180,7 @@ After all that waiting, it simply stops, as though the author had run out of ink
 
 Life is too short.
 
-*Matthew R., 2026-03-14, helpful votes: 0*
+*Matthew R., 2025-10-11, helpful votes: 0*
 
 ## 14. The Riddle of the Estuary ★★★★☆
 
@@ -194,7 +194,7 @@ That said, it owes a lot to the classics of the genre, although it's the first t
 
 A generous book, and that's not so common.
 
-*royfoley, 2025-03-28, helpful votes: 0*
+*royfoley, 2026-09-26, helpful votes: 0*
 
 ## 15. The Summer of Fairbank ★★★★★
 
@@ -208,7 +208,7 @@ I told myself "just one chapter" at nine, and the next time I looked at the cloc
 
 I'm jealous of everyone who still has it ahead of them.
 
-*Susan T., 2026-01-06, helpful votes: 2*
+*Susan T., 2025-12-17, helpful votes: 2*
 
 ## 16. The Promise of White Lighthouse ★★★★☆
 
@@ -224,7 +224,7 @@ However, while the writing is lovely, it does like to stop for a photo from time
 
 Not perfect, but very endearing.
 
-*gomezerika, 2026-05-12, helpful votes: 0*
+*gomezerika, 2025-08-12, helpful votes: 0*
 
 ## 17. The Riddle of Old Square ★★★★★
 
@@ -238,7 +238,7 @@ I checked my door twice before going to sleep. Every sentence seems in its place
 
 If you read only one book this year, make it this one.
 
-*jonessandra, 2026-02-11, helpful votes: 0*
+*jonessandra, 2025-11-11, helpful votes: 0*
 
 ## 18. The Lady of the Square Tower ★★★★★
 
@@ -252,7 +252,7 @@ I cried at a paragraph about a shopping list, and I'd like to know how the autho
 
 A book to keep for a lifetime.
 
-*Paul J., 2025-12-01, helpful votes: 1*
+*Paul J., 2026-01-22, helpful votes: 1*
 
 ## 19. The Machines of New Lyon ★★★★☆
 
@@ -266,7 +266,7 @@ Sadly, I missed a little emotion. You get a little lost among the names at first
 
 I'd recommend it gladly.
 
-*Andrea J., 2026-11-27, helpful votes: 0*
+*Andrea J., 2025-01-26, helpful votes: 0*
 
 ## 20. The Ball of Capoliva ★★★★☆
 
@@ -280,7 +280,7 @@ Sadly, I'm still not sure what I think of the last chapter, although I haven't s
 
 Would I give it to my mother? Yes, and she's harder to please than I am.
 
-*georgemartin, 2025-05-20, helpful votes: 95*
+*georgemartin, 2026-08-04, helpful votes: 95*
 
 ## 21. The Archive ★☆☆☆☆
 
@@ -294,7 +294,7 @@ The plot is far-fetched. By the third funeral I felt nothing at all, apart from 
 
 One star, out of respect for the printer.
 
-*comptonmatthew, 2026-06-17, helpful votes: 0*
+*comptonmatthew, 2025-07-08, helpful votes: 0*
 
 ## 22. The Letters of White Lighthouse ★★★★☆
 
@@ -308,7 +308,7 @@ On the other hand, it kept me at arm's length for a while, although I did end up
 
 A book to pass around.
 
-*harrisvanessa, 2025-07-29, helpful votes: 0*
+*harrisvanessa, 2026-05-27, helpful votes: 0*
 
 ## 23. The Sound of Absence ★★★☆☆
 
@@ -322,7 +322,7 @@ On the other hand, the descriptions go on for pages, curtains included. There ar
 
 If you find it at the library, why not? I just wouldn't cross town for it.
 
-*Lauren P., 2026-02-09, helpful votes: 2*
+*Lauren P., 2025-11-12, helpful votes: 2*
 
 ## 24. A Short History of Lost Things ★★★★☆
 
@@ -336,7 +336,7 @@ Unfortunately, I probably loved it a little more because it reminded me of my ho
 
 I'll happily read the next one.
 
-*ellismichael, 2026-01-07, helpful votes: 0*
+*ellismichael, 2025-12-16, helpful votes: 0*
 
 ## 25. Black Ink ★★★★★
 
@@ -348,7 +348,7 @@ I could have drawn you a map of that village by the end, including the place whe
 
 If you've been in a reading slump, this is the one that will pull you out of it!
 
-*Bryan J., 2025-11-19, helpful votes: 0*
+*Bryan J., 2026-02-03, helpful votes: 0*
 
 ## 26. The Code of the Blue Colony ★★★★☆
 
@@ -364,7 +364,7 @@ On the other hand, I sometimes mixed up the two cousins, although that may say m
 
 You close it with a smile.
 
-*hmartin, 2025-08-08, helpful votes: 1*
+*hmartin, 2026-05-16, helpful votes: 1*
 
 ## 27. The Summer of White Lighthouse ★★★★☆
 
@@ -380,7 +380,7 @@ Unfortunately, it brushes against some big questions, and although it doesn't an
 
 Four stars and a fond memory.
 
-*millergregory, 2026-05-28, helpful votes: 0*
+*millergregory, 2025-07-28, helpful votes: 0*
 
 ## 28. The Missing Girl of Gull Bay ★★★★★
 
@@ -394,7 +394,7 @@ The pace never lets up, not once. I kept stopping to read bits aloud to my husba
 
 Have some tissues ready, and enjoy.
 
-*Amanda O., 2026-06-02, helpful votes: 0*
+*Amanda O., 2025-07-23, helpful votes: 0*
 
 ## 29. The Dream of Althea ★★★★★
 
@@ -408,7 +408,7 @@ The chapters are short and you keep telling yourself "okay, the last one". My co
 
 I'm waiting for the next one impatiently.
 
-*kristin22, 2025-04-14, helpful votes: 0*
+*kristin22, 2026-09-09, helpful votes: 0*
 
 ## 30. The Mages of the Gray Lands ★★★☆☆
 
@@ -424,7 +424,7 @@ Unfortunately, the heroine is unbearable from beginning to end. The dialogue sou
 
 So, it's up to you.
 
-*Alexander R., 2025-05-22, helpful votes: 0*
+*Alexander R., 2026-08-02, helpful votes: 0*
 
 ## 31. The Inventory of Lost Things ★★★☆☆
 
@@ -438,7 +438,7 @@ That said, I've read this book before, with other names, another village and a s
 
 I'll give the author another chance.
 
-*joshualewis, 2026-11-24, helpful votes: 49*
+*joshualewis, 2025-01-29, helpful votes: 49*
 
 ## 32. The Nine Gates ★★☆☆☆
 
@@ -454,7 +454,7 @@ Still, one or two of the supporting characters are endearing. One dinner scene i
 
 Others may find in it what I was looking for.
 
-*Crystal H., 2026-10-07, helpful votes: 0*
+*Crystal H., 2025-03-18, helpful votes: 0*
 
 ## 33. The Machines of Year 3000 ★★★★★
 
@@ -468,7 +468,7 @@ The author has a gift for detail, and a real voice. Some pages put a lump in my 
 
 It's going to stay on my nightstand for a long time.
 
-*bairdbrad, 2025-08-12, helpful votes: 0*
+*bairdbrad, 2026-05-13, helpful votes: 0*
 
 ## 34. The Servant of Montrevel ★★★☆☆
 
@@ -482,7 +482,7 @@ On the other hand, behind its simplicity, the book says profound things about fa
 
 It will find its audience, no doubt about it.
 
-*Adam S., 2025-04-26, helpful votes: 0*
+*Adam S., 2026-08-28, helpful votes: 0*
 
 ## 35. The Archive ★★★☆☆
 
@@ -498,7 +498,7 @@ That said, the characters spend their time telling each other things they alread
 
 Other readers will probably get more out of it.
 
-*hermantracie, 2026-11-02, helpful votes: 0*
+*hermantracie, 2025-02-20, helpful votes: 0*
 
 ## 36. The Lady of the Old Bridge ★★★★☆
 
@@ -514,7 +514,7 @@ Unfortunately, there's a subplot about a stolen painting that I could have lived
 
 Don't let my small reservations stop you.
 
-*Heather J., 2026-09-29, helpful votes: 0*
+*Heather J., 2025-03-26, helpful votes: 0*
 
 ## 37. The Silence of the Estuary ★★★★☆
 
@@ -530,7 +530,7 @@ However, the plot is a little predictable, but you get caught up in it. The font
 
 8/10, and I'll be first in line for the next one.
 
-*amyforbes, 2026-05-14, helpful votes: 0*
+*amyforbes, 2025-08-11, helpful votes: 0*
 
 ## 38. The Mist Weaver ★★★★☆
 
@@ -546,7 +546,7 @@ Sadly, I was hoping for a longer final chapter. A few descriptions could have be
 
 Good for an excellent weekend.
 
-*Mark R., 2025-10-04, helpful votes: 0*
+*Mark R., 2026-03-20, helpful votes: 0*
 
 ## 39. Coffee with You ★★★☆☆
 
@@ -562,7 +562,7 @@ Still, I grinned like a fool for entire chapters. You want to read some passages
 
 5/10, and I wouldn't argue with someone who gave it two more, or two less.
 
-*Justin H., 2026-05-12, helpful votes: 0*
+*Justin H., 2025-08-12, helpful votes: 0*
 
 ## 40. Zero Kelvin ★★★★★
 
@@ -576,7 +576,7 @@ There's an argument over a teapot that is one of the funniest things I've read i
 
 What else can I say? Clear your evening and turn off your phone.
 
-*scampbell, 2025-10-14, helpful votes: 0*
+*scampbell, 2026-03-11, helpful votes: 0*
 
 ## 41. The Lovers of Fairbank ★★★★☆
 
@@ -590,7 +590,7 @@ On the other hand, the style is sometimes a little ornate. It does slow down aro
 
 A very lovely moment, and I wish you the same.
 
-*osbornezachary, 2026-07-23, helpful votes: 0*
+*osbornezachary, 2025-06-02, helpful votes: 0*
 
 ## 42. The Ball of Capoliva ★★★★★
 
@@ -602,7 +602,7 @@ I had a theory, then another one, then a notebook, and I was wrong all the way t
 
 I still think about the characters when I'm falling asleep.
 
-*cleach, 2026-03-06, helpful votes: 0*
+*cleach, 2025-10-18, helpful votes: 0*
 
 ## 43. The Nine Gates ★★★★★
 
@@ -616,7 +616,7 @@ The atmosphere is incredible, you feel like you're there. Four hundred pages, an
 
 It has found its place on the favorites shelf.
 
-*englishelizabeth, 2026-04-06, helpful votes: 1*
+*englishelizabeth, 2025-09-18, helpful votes: 1*
 
 ## 44. The Archive ★★★★☆
 
@@ -630,7 +630,7 @@ On the other hand, some characters deserved more depth. I wish we had a map at t
 
 If the first chapters don't grab you, hang on, because it pays off.
 
-*Samantha J., 2026-04-01, helpful votes: 12*
+*Samantha J., 2025-09-23, helpful votes: 12*
 
 ## 45. The Last Suspect ★☆☆☆☆
 
@@ -642,7 +642,7 @@ I work in a hospital, and I laughed in places where I don't think I was supposed
 
 Move along.
 
-*christinereid, 2026-07-02, helpful votes: 0*
+*christinereid, 2025-06-23, helpful votes: 0*
 
 ## 46. The Sound of My Mother ★★★★★
 
@@ -656,7 +656,7 @@ The humor is subtle, and it lightens the hardest passages. I told myself "just o
 
 Five stars, obviously.
 
-*Ryan G., 2026-08-05, helpful votes: 0*
+*Ryan G., 2025-05-20, helpful votes: 0*
 
 ## 47. The Archive ★★★★☆
 
@@ -670,7 +670,7 @@ On the other hand, the middle of the book drags a little. I sometimes mixed up t
 
 It was one small step from a fifth star.
 
-*Margaret S., 2025-06-12, helpful votes: 74*
+*Margaret S., 2026-07-12, helpful votes: 74*
 
 ## 48. The Servant of the Square Tower ★★☆☆☆
 
@@ -686,7 +686,7 @@ To be fair, the premise was good, though. The cover is superb, I'll admit.
 
 No harm done, these things happen.
 
-*Brenda P., 2026-04-27, helpful votes: 8*
+*Brenda P., 2025-08-28, helpful votes: 8*
 
 ## 49. The Mages of High Rune ★☆☆☆☆
 
@@ -700,7 +700,7 @@ After all that waiting, it simply stops, as though the author had run out of ink
 
 2/10, and the extra point goes to whoever chose the paper.
 
-*Dominic J., 2025-02-26, helpful votes: 0*
+*Dominic J., 2026-10-26, helpful votes: 0*
 
 ## 50. The Code of Ixion ★☆☆☆☆
 
@@ -714,4 +714,4 @@ The hero is handsome, brave, tormented and allergic to asking for directions, an
 
 I'd rather reread the phone book.
 
-*ybarton, 2026-05-19, helpful votes: 52*
+*ybarton, 2025-08-06, helpful votes: 52*

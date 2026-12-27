@@ -6,7 +6,7 @@
 
 I've already looked up the prices for next summer.
 
-*Brenda A., 2026-03-19, helpful votes: 0*
+*Brenda A., 2025-10-05, helpful votes: 0*
 
 ## 2. Park Pampelune ★★★★☆
 
@@ -14,7 +14,7 @@ I've already looked up the prices for next summer.
 
 Do you want somewhere simple where everything works? Here it is. The good: a glorious shower, fast, reliable Wi-Fi, a very smooth check-in. Cons: an elevator on strike.
 
-*rossbrenda, 2025-12-25, helpful votes: 3*
+*rossbrenda, 2025-12-29, helpful votes: 3*
 
 ## 3. The Blue Door Barn ★★★★★
 
@@ -24,7 +24,7 @@ This was our third stay at The Blue Door Barn, and it's as good as ever. They pi
 
 We've tried four other hotels in the area, and we won't be trying a fifth. We left with a jar of jam, two addresses and a big smile.
 
-*David H., 2026-05-02, helpful votes: 0*
+*David H., 2025-08-22, helpful votes: 0*
 
 ## 4. Budget Suitcase ★★★★★
 
@@ -32,7 +32,7 @@ We've tried four other hotels in the area, and we won't be trying a fifth. We le
 
 I travel a lot for work, and I'd forgotten that a hotel could make me smile. When we opened the door, we both went looking for the catch, and there wasn't one. Our own bed has been a disappointment ever since.
 
-*Sara W., 2025-05-21, helpful votes: 4*
+*Sara W., 2026-08-04, helpful votes: 4*
 
 ## 5. The Old Mill House ★★★★☆
 
@@ -42,7 +42,7 @@ Good place, good people, and a few small things to improve. They came out to hel
 
 I took sixty photos from the window, and they're all the same, and I'm keeping them all. The mattress is a bit firm for me, although my back didn't complain. We'll be happy to go back.
 
-*Robert C., 2025-01-05, helpful votes: 18*
+*Robert C., 2026-12-17, helpful votes: 18*
 
 ## 6. Happy Bunk ★★★★★
 
@@ -50,7 +50,7 @@ I took sixty photos from the window, and they're all the same, and I'm keeping t
 
 Do you know that feeling when you open the door of your room and just say "oh"? There are books everywhere, and I wanted to ask where every lamp came from.
 
-*susanliu, 2025-12-29, helpful votes: 0*
+*susanliu, 2025-12-24, helpful votes: 0*
 
 ## 7. Smart Nap ★★★★★
 
@@ -58,7 +58,7 @@ Do you know that feeling when you open the door of your room and just say "oh"? 
 
 We've just come home from Smart Nap, and I'd like to turn around and go back. I slept nine hours without moving, and I usually wake up when a leaf falls.
 
-*Sarah L., 2025-01-13, helpful votes: 0*
+*Sarah L., 2026-12-09, helpful votes: 0*
 
 ## 8. The Silver Snowdrop ★★★★★
 
@@ -68,7 +68,7 @@ The location is perfect, and we did everything on foot. The curtains really clos
 
 They told us about a trail that isn't on any map, and it was the best day of the trip. What more can you ask of a hotel?
 
-*brandongardner, 2026-08-31, helpful votes: 0*
+*brandongardner, 2025-04-24, helpful votes: 0*
 
 ## 9. The Old Mill B&B ★★★★★
 
@@ -76,7 +76,7 @@ They told us about a trail that isn't on any map, and it was the best day of the
 
 They greeted us by name from the second day on, and I still don't know how they do it.
 
-*yparrish, 2025-08-05, helpful votes: 1*
+*yparrish, 2026-05-19, helpful votes: 1*
 
 ## 10. The Pine Clarines ★★★★☆
 
@@ -84,7 +84,7 @@ They greeted us by name from the second day on, and I still don't know how they 
 
 Good bed, good shower, good night.
 
-*johnsdebbie, 2025-10-20, helpful votes: 0*
+*johnsdebbie, 2026-03-05, helpful votes: 0*
 
 ## 11. The Old Montrevel ★★★★★
 
@@ -92,7 +92,7 @@ Good bed, good shower, good night.
 
 We had dinner at the hotel the first night because we were tired, and every other night because it was good. The light in the morning is so beautiful that I got up before the alarm, and I never do that. 10/10, and I'd give the pillow its own rating.
 
-*cole62, 2025-03-13, helpful votes: 5*
+*cole62, 2026-10-11, helpful votes: 5*
 
 ## 12. Mini Bunk ★★★★☆
 
@@ -100,7 +100,7 @@ We had dinner at the hotel the first night because we were tired, and every othe
 
 We needed a place to stop on a long drive, and we were lucky with this one. There's an elevator, a ramp and wide doors, and my grandmother went everywhere without asking for help. It could do with somewhere to put your things, because we lived out of our suitcases.
 
-*david89, 2026-12-18, helpful votes: 0*
+*david89, 2025-01-05, helpful votes: 0*
 
 ## 13. Willow Manor ★★★★☆
 
@@ -110,7 +110,7 @@ I wasn't sure what to expect from Willow Manor, and I was pleasantly surprised. 
 
 The pillows are so good that I turned one over to find out the brand. The room is a little small, but well laid out. A bit of polish here and there, and it would be perfect.
 
-*bflores, 2026-01-26, helpful votes: 3*
+*bflores, 2025-11-27, helpful votes: 3*
 
 ## 14. Hotel Mermaid ★★☆☆☆
 
@@ -118,7 +118,7 @@ The pillows are so good that I turned one over to find out the brand. The room i
 
 We used to go to Hotel Mermaid every year, and I think that's over now. The elevator holds two people who like each other a lot, or one suitcase. The building is beautiful from the outside, especially from a distance.
 
-*xbates, 2025-03-27, helpful votes: 0*
+*xbates, 2026-09-27, helpful votes: 0*
 
 ## 15. The Snowy Marmotte ★☆☆☆☆
 
@@ -126,7 +126,7 @@ We used to go to Hotel Mermaid every year, and I think that's over now. The elev
 
 What we didn't like: better hotels on the same street, doubtful cleanliness, misleading photos. We found another hotel at eleven at night, and we've never been so happy to pay twice.
 
-*burtonjohn, 2025-02-06, helpful votes: 0*
+*burtonjohn, 2026-11-15, helpful votes: 0*
 
 ## 16. Palais Altamira ★★★★★
 
@@ -134,7 +134,7 @@ What we didn't like: better hotels on the same street, doubtful cleanliness, mis
 
 Some places take care of you without making a show of it. The room was cleaned every day, and my pajamas were folded better than I've ever managed. The old elevator is a delight, with its little bench and its mirror. Go, and stay one night longer than planned.
 
-*Lisa C., 2026-05-23, helpful votes: 0*
+*Lisa C., 2025-08-02, helpful votes: 0*
 
 ## 17. Berghof Fir Tree ★★★★★
 
@@ -142,7 +142,7 @@ Some places take care of you without making a show of it. The room was cleaned e
 
 The kind of place that makes you cancel your plans for the day.
 
-*Stephanie J., 2026-11-30, helpful votes: 0*
+*Stephanie J., 2025-01-23, helpful votes: 0*
 
 ## 18. Sleep & Run ★★★★★
 
@@ -150,7 +150,7 @@ The kind of place that makes you cancel your plans for the day.
 
 From the moment we walked in, we were treated like old friends. The Wi-Fi works everywhere, even in the bathtub, for those who wonder. They kept our bags all day after we'd checked out, and even let us use the restroom to change.
 
-*Jacob B., 2025-01-01, helpful votes: 0*
+*Jacob B., 2026-12-21, helpful votes: 0*
 
 ## 19. The Imperial Castellane-Bleue ★★★★☆
 
@@ -158,7 +158,7 @@ From the moment we walked in, we were treated like old friends. The Wi-Fi works 
 
 A comfortable place where nobody makes a fuss.
 
-*carolwright, 2025-03-13, helpful votes: 6*
+*carolwright, 2026-10-11, helpful votes: 6*
 
 ## 20. Behind the Church ★★★★★
 
@@ -166,7 +166,7 @@ A comfortable place where nobody makes a fuss.
 
 It was freezing outside, and we never noticed. I keep the key card in my wallet, and I'm not even sorry.
 
-*stokeskimberly, 2025-07-07, helpful votes: 0*
+*stokeskimberly, 2026-06-17, helpful votes: 0*
 
 ## 21. The Silver Three Peaks ★★★★☆
 
@@ -174,7 +174,7 @@ It was freezing outside, and we never noticed. I keep the key card in my wallet,
 
 Simple, spotless and well placed.
 
-*clewis, 2026-06-22, helpful votes: 0*
+*clewis, 2025-07-03, helpful votes: 0*
 
 ## 22. The Warm Boot ★★★☆☆
 
@@ -182,7 +182,7 @@ Simple, spotless and well placed.
 
 On paper The Warm Boot ticks every box, and in real life it's a bit more complicated. The price is a very nice surprise for what you get. Unfortunately, we had a lovely view of the kitchen's trash cans, and of a very well-fed cat. No regrets, and no plans to go back.
 
-*Mark O., 2025-03-05, helpful votes: 2*
+*Mark O., 2026-10-19, helpful votes: 2*
 
 ## 23. Lavender Cottage ★★★★★
 
@@ -190,7 +190,7 @@ On paper The Warm Boot ticks every box, and in real life it's a bit more complic
 
 We were never rushed, and we were still at the table at eleven, planning to skip lunch. They'd put a little drawing kit on the kids' bed, and my son still talks about it. I'd like to live there, if they have a monthly rate.
 
-*todddaisy, 2026-04-22, helpful votes: 4*
+*todddaisy, 2025-09-01, helpful votes: 4*
 
 ## 24. The Folding Chair ★★★★☆
 
@@ -198,7 +198,7 @@ We were never rushed, and we were still at the table at eleven, planning to skip
 
 What we liked: decor full of charm, better than hotels twice the price, easy parking. The not so good: a leaking shower. Would I send a friend there? I already have.
 
-*sheila02, 2026-02-01, helpful votes: 23*
+*sheila02, 2025-11-21, helpful votes: 23*
 
 ## 25. Château Castellane-Bleue ★★★★☆
 
@@ -206,7 +206,7 @@ What we liked: decor full of charm, better than hotels twice the price, easy par
 
 We had a very good stay at Château Castellane-Bleue. What we liked: a spacious, bright room, an excellent hotel restaurant, lots of thoughtful little touches. The not so good: a spa that's always full.
 
-*briggsmichelle, 2026-06-09, helpful votes: 1*
+*briggsmichelle, 2025-07-16, helpful votes: 1*
 
 ## 26. Honeysuckle Rooms ★★★★★
 
@@ -214,7 +214,7 @@ We had a very good stay at Château Castellane-Bleue. What we liked: a spacious,
 
 What a wonderful stay! Parking is free, right in front of the door. They're lovely with children, and they never once looked at the crumbs.
 
-*jasonromero, 2026-01-14, helpful votes: 0*
+*jasonromero, 2025-12-08, helpful votes: 0*
 
 ## 27. The Majestic Beauregard-les-Cygnes ★★★★★
 
@@ -222,7 +222,7 @@ What a wonderful stay! Parking is free, right in front of the door. They're love
 
 I'd booked The Majestic Beauregard-les-Cygnes for the location, and I'd go back for everything else. The staff are adorable, and they mean it.
 
-*Michelle R., 2025-08-01, helpful votes: 38*
+*Michelle R., 2026-05-23, helpful votes: 38*
 
 ## 28. The Blue Palmera ★☆☆☆☆
 
@@ -230,7 +230,7 @@ I'd booked The Majestic Beauregard-les-Cygnes for the location, and I'd go back 
 
 Something was living in the bathroom, and it wasn't us.
 
-*pamela17, 2026-05-07, helpful votes: 0*
+*pamela17, 2025-08-18, helpful votes: 0*
 
 ## 29. Villa Bellafame ★☆☆☆☆
 
@@ -238,7 +238,7 @@ Something was living in the bathroom, and it wasn't us.
 
 You could sit on the toilet, wash your hands and take a shower without moving, and I don't mean it as a compliment. For that price, I expected at least a second pillow.
 
-*johnstanley, 2025-12-22, helpful votes: 8*
+*johnstanley, 2025-12-31, helpful votes: 8*
 
 ## 30. Willow House ★★★★★
 
@@ -246,7 +246,7 @@ You could sit on the toilet, wash your hands and take a shower without moving, a
 
 We celebrated the end of my exams at Willow House, and it couldn't have gone better. The shower is powerful and hot, and I may have used more than my share of water.
 
-*dariusharris, 2025-11-07, helpful votes: 0*
+*dariusharris, 2026-02-14, helpful votes: 0*
 
 ## 31. The Old Pampelune ★★★★★
 
@@ -254,7 +254,7 @@ We celebrated the end of my exams at Willow House, and it couldn't have gone bet
 
 Not a sound from the hallway, not a sound from the street: I'd forgotten that was possible. My kids only got out of the pool to eat, and I got to finish a sentence for the first time in years. They booked our table, drew us a map and lent us an umbrella, all before nine in the morning.
 
-*danielthomas, 2025-06-06, helpful votes: 2*
+*danielthomas, 2026-07-18, helpful votes: 2*
 
 ## 32. Château Montefiore d'Oro ★★★★★
 
@@ -262,7 +262,7 @@ Not a sound from the hallway, not a sound from the street: I'd forgotten that wa
 
 Everything works, everybody smiles, and the shower is glorious.
 
-*Kenneth M., 2025-01-25, helpful votes: 0*
+*Kenneth M., 2026-11-27, helpful votes: 0*
 
 ## 33. Eco Stopover ★★★★★
 
@@ -270,7 +270,7 @@ Everything works, everybody smiles, and the shower is glorious.
 
 It's even better than in the photos, and I didn't think that was still allowed.
 
-*currycharles, 2026-03-11, helpful votes: 0*
+*currycharles, 2025-10-14, helpful votes: 0*
 
 ## 34. The Gilded Swan ★★★☆☆
 
@@ -278,7 +278,7 @@ It's even better than in the photos, and I didn't think that was still allowed.
 
 We'd stayed at The Gilded Swan a few years ago, and it seems to have aged faster than we have. I checked the bill for the usual little extras, and there weren't any. Sadly, the Wi-Fi password is twenty-two characters long, and it doesn't work. 6/10, no hard feelings.
 
-*chapmanbrittany, 2025-12-13, helpful votes: 0*
+*chapmanbrittany, 2026-01-09, helpful votes: 0*
 
 ## 35. The Gilded Swan ★★★★★
 
@@ -286,7 +286,7 @@ We'd stayed at The Gilded Swan a few years ago, and it seems to have aged faster
 
 I'm writing this from the train home, and I already miss the place. They lend you boots, for free, and they really do want you to use them. Breakfast is generous and varied, with real bread and homemade jam. I've stopped looking for anywhere else in the area.
 
-*Brenda S., 2025-11-25, helpful votes: 0*
+*Brenda S., 2026-01-28, helpful votes: 0*
 
 ## 36. Willow Farm ★☆☆☆☆
 
@@ -294,7 +294,7 @@ I'm writing this from the train home, and I already miss the place. They lend yo
 
 Cons: imaginary Wi-Fi, a worn-out mattress, an endless check-in. Look at a map, and pick anywhere else.
 
-*grandall, 2026-03-31, helpful votes: 0*
+*grandall, 2025-09-23, helpful votes: 0*
 
 ## 37. Villa Bellafame ★★★★☆
 
@@ -302,7 +302,7 @@ Cons: imaginary Wi-Fi, a worn-out mattress, an endless check-in. Look at a map, 
 
 It's so quiet that I could hear my own watch.
 
-*charles82, 2026-01-30, helpful votes: 1*
+*charles82, 2025-11-23, helpful votes: 1*
 
 ## 38. Highway Nap ★★★★☆
 
@@ -310,7 +310,7 @@ It's so quiet that I could hear my own watch.
 
 Really nice stay, great location, fair price.
 
-*Gregory Y., 2026-02-07, helpful votes: 0*
+*Gregory Y., 2025-11-14, helpful votes: 0*
 
 ## 39. The Hydrangea House ★☆☆☆☆
 
@@ -318,7 +318,7 @@ Really nice stay, great location, fair price.
 
 We'd booked three nights at The Hydrangea House, and we left after the first. What we didn't like: an ice-cold room, indifferent staff, overpriced parking.
 
-*Tyler B., 2026-02-13, helpful votes: 3*
+*Tyler B., 2025-11-09, helpful votes: 3*
 
 ## 40. The Peacock & Pearl ★★★★☆
 
@@ -326,7 +326,7 @@ We'd booked three nights at The Hydrangea House, and we left after the first. Wh
 
 The bar is a lovely spot in the evening, and they make a proper cocktail.
 
-*Matthew D., 2026-06-01, helpful votes: 1*
+*Matthew D., 2025-07-24, helpful votes: 1*
 
 ## 41. Station Bunk ★☆☆☆☆
 
@@ -334,7 +334,7 @@ The bar is a lovely spot in the evening, and they make a proper cocktail.
 
 We waited forty minutes at the front desk, behind a plant.
 
-*stacy60, 2025-11-15, helpful votes: 0*
+*stacy60, 2026-02-06, helpful votes: 0*
 
 ## 42. The Millpond Lodge ★★★★★
 
@@ -344,7 +344,7 @@ The Millpond Lodge is easily the best place we've stayed in years. I was expecti
 
 The scrambled eggs were made to order, and the coffee was refilled before I'd even thought about it. If you're hesitating, stop.
 
-*Kathleen P., 2026-09-21, helpful votes: 0*
+*Kathleen P., 2025-04-03, helpful votes: 0*
 
 ## 43. The Shell Seahorse ★★★☆☆
 
@@ -352,7 +352,7 @@ The scrambled eggs were made to order, and the coffee was refilled before I'd ev
 
 The view is worth the trip on its own, and we had our coffee at the window every morning. Our room was ready early, and they let us have it without any fuss. However, all of the deck chairs were taken by seven in the morning, by towels without owners.
 
-*Mallory E., 2026-09-06, helpful votes: 120*
+*Mallory E., 2025-04-18, helpful votes: 120*
 
 ## 44. The Ambassador's Cat ★★★★★
 
@@ -360,7 +360,7 @@ The view is worth the trip on its own, and we had our coffee at the window every
 
 We've paid twice as much for half as many smiles. The decor is full of charm, and you can tell that someone chose each thing with care. Thank you to the whole team, who made all the difference.
 
-*xhughes, 2026-09-11, helpful votes: 0*
+*xhughes, 2025-04-13, helpful votes: 0*
 
 ## 45. The Night Tram ★★★★☆
 
@@ -368,7 +368,7 @@ We've paid twice as much for half as many smiles. The decor is full of charm, an
 
 I'd left my charger behind, and somebody ran after our car to give it back. The elevator is slow, but the stairs keep you fit. I recommend it.
 
-*ellismichael, 2026-01-07, helpful votes: 0*
+*ellismichael, 2025-12-16, helpful votes: 0*
 
 ## 46. Room for One More ★★★★★
 
@@ -376,7 +376,7 @@ I'd left my charger behind, and somebody ran after our car to give it back. The 
 
 We found Room for One More by chance, at the last minute, and what luck. Check-in took two minutes, with a glass of something cold. Everything in the room is where you'd want it to be, right down to the outlet by the bed.
 
-*scottsampson, 2026-10-26, helpful votes: 83*
+*scottsampson, 2025-02-27, helpful votes: 83*
 
 ## 47. The Commuter's Pillow ★★★★☆
 
@@ -386,7 +386,7 @@ A colleague had told me about The Commuter's Pillow, and now I'm the one telling
 
 Highlights: total silence at night, just like in the photos, a superb pool. Downsides: a location in the middle of nowhere. A good address to keep for next time.
 
-*Carrie M., 2025-07-02, helpful votes: 0*
+*Carrie M., 2026-06-22, helpful votes: 0*
 
 ## 48. The Alpine Three Peaks ★★★★★
 
@@ -394,7 +394,7 @@ Highlights: total silence at night, just like in the photos, a superb pool. Down
 
 It smells of wood and coffee, like the house where I spent my summers as a child.
 
-*allisonking, 2026-02-05, helpful votes: 0*
+*allisonking, 2025-11-17, helpful votes: 0*
 
 ## 49. Costa Beach House ★★★☆☆
 
@@ -404,7 +404,7 @@ On the last evening, nobody at our table wanted to be the first to stand up. The
 
 That said, the "private beach" is a strip of gravel shared with a family of angry geese. By nine there was nothing left but one lonely muffin, and nobody came to fill up the buffet. Good for a stopover, not for a honeymoon.
 
-*Chelsea L., 2026-12-09, helpful votes: 0*
+*Chelsea L., 2025-01-14, helpful votes: 0*
 
 ## 50. Smart Hostel ★☆☆☆☆
 
@@ -412,4 +412,4 @@ That said, the "private beach" is a strip of gravel shared with a family of angr
 
 The decor hasn't changed since 1984, and neither has the carpet. We asked for an extra blanket, and they brought us a second sheet. One of the lamps flickered, the other one didn't work, and the closet door came off in my hand.
 
-*Kelly C., 2026-07-28, helpful votes: 0*
+*Kelly C., 2025-05-27, helpful votes: 0*

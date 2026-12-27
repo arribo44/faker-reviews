@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterator
+from datetime import date, timedelta
 from typing import Any
 
 from faker.providers import BaseProvider
@@ -237,11 +238,15 @@ class ReviewProvider(BaseProvider):
                 "title": title,
                 "text": text,
                 "author": self._author(),
-                "date": self.generator.date_between("-2y", "today").isoformat(),
+                "date": self._date(),
                 "verified": random.random() < 0.8,
                 # Most reviews get no or few votes, a few get many
                 "helpful_votes": int(random.paretovariate(0.9)) - 1 if random.random() < 0.6 else 0,
             }
+
+    def _date(self) -> str:
+        """A day of the last two years. Not Faker's: on Windows, it would shift the texts of a same seed."""
+        return (date.today() - timedelta(days=int(self.generator.random.random() * 730))).isoformat()
 
     def _author(self) -> str:
         """A pseudonym, or a first name and an initial."""

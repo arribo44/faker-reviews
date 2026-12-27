@@ -12,7 +12,7 @@ There's a sauna with a view of the treetops, and it cured everything I had. The 
 
 I'd like to live there, if they have a monthly rate.
 
-*michael61, 2025-10-13, helpful votes: 0*
+*michael61, 2026-03-11, helpful votes: 0*
 
 ## 2. The Blue Door Barn ★★★★★
 
@@ -26,7 +26,7 @@ The Wi-Fi works everywhere, even in the bathtub, for those who wonder. Not a sou
 
 Our own bed has been a disappointment ever since.
 
-*flara, 2025-09-15, helpful votes: 0*
+*flara, 2026-04-09, helpful votes: 0*
 
 ## 3. Station Nap ★★★★★
 
@@ -40,7 +40,7 @@ The decor is elegant without being cold, and you can tell that someone chose eac
 
 What more can you ask of a hotel?
 
-*waltonstephanie, 2026-04-28, helpful votes: 0*
+*waltonstephanie, 2025-08-27, helpful votes: 0*
 
 ## 4. The Imperial Altamira ★★★☆☆
 
@@ -54,7 +54,7 @@ Still, it smells of wood and coffee, like the house where I spent my summers as 
 
 It's a roof and a bed, and sometimes that's enough.
 
-*Mark T., 2025-08-21, helpful votes: 0*
+*Mark T., 2026-05-03, helpful votes: 0*
 
 ## 5. The Sandy Seahorse ★★★★★
 
@@ -68,7 +68,7 @@ They lend you umbrellas, for free, and they really do want you to use them. The 
 
 We left with a jar of jam, two addresses and a big smile.
 
-*april71, 2026-01-15, helpful votes: 0*
+*april71, 2025-12-08, helpful votes: 0*
 
 ## 6. Low Tide Lodge ★★★★★
 
@@ -82,7 +82,7 @@ The bathroom is modern and spotless, with towels as thick as blankets. We've pai
 
 I keep the key card in my wallet, and I'm not even sorry.
 
-*carterleonard, 2025-07-04, helpful votes: 11*
+*carterleonard, 2026-06-20, helpful votes: 11*
 
 ## 7. The Old Mill Guesthouse ★★★☆☆
 
@@ -96,7 +96,7 @@ On the other hand, the location is ideal, and we did everything on foot. The own
 
 It depends on what you're looking for, and mostly on which room you get.
 
-*Kayla M., 2025-07-31, helpful votes: 0*
+*Kayla M., 2026-05-25, helpful votes: 0*
 
 ## 8. Hotel Cove Hotel ★★★★★
 
@@ -110,7 +110,7 @@ I was expecting a decent hotel, and I found a place I'd like to keep secret. The
 
 If you're hesitating, stop.
 
-*Angela S., 2026-11-28, helpful votes: 2*
+*Angela S., 2025-01-25, helpful votes: 2*
 
 ## 9. Hotel Pampelune ★★★★★
 
@@ -124,7 +124,7 @@ My kids only got out of the pool to eat, and I got to finish a sentence for the 
 
 Ten out of ten, and I'd give the pillow its own rating.
 
-*amy42, 2026-06-01, helpful votes: 0*
+*amy42, 2025-07-24, helpful votes: 0*
 
 ## 10. Maison Bellafame ★★★★★
 
@@ -138,7 +138,7 @@ Everything is spotless, and I'm the type who runs a finger along the shelves. Br
 
 Go, and stay one night longer than planned.
 
-*robertsonnicole, 2026-04-10, helpful votes: 0*
+*robertsonnicole, 2025-09-14, helpful votes: 0*
 
 ## 11. Exit 42 Motel ★★★☆☆
 
@@ -152,7 +152,7 @@ That said, the staff are always ready to help, and they mean it. They're lovely 
 
 Fine for one night, but I'd look elsewhere for a week.
 
-*Jeffrey N., 2025-09-06, helpful votes: 5*
+*Jeffrey N., 2026-04-17, helpful votes: 5*
 
 ## 12. Saltwater Letters ★★★★★
 
@@ -166,7 +166,7 @@ The bed is heavenly, and we missed breakfast because of it. The room is spacious
 
 Thank you to the whole team, who made all the difference.
 
-*Jennifer S., 2026-02-07, helpful votes: 2*
+*Jennifer S., 2025-11-14, helpful votes: 2*
 
 ## 13. The Millpond Inn ★☆☆☆☆
 
@@ -178,7 +178,7 @@ By nine there was nothing left but a slice of cucumber, and nobody came to fill 
 
 Life's too short for that mattress.
 
-*sheila02, 2026-02-01, helpful votes: 23*
+*sheila02, 2025-11-21, helpful votes: 23*
 
 ## 14. Château Castellane-Bleue ★★★★☆
 
@@ -192,7 +192,7 @@ That said, the photos make the rooms look a little bigger than they are, but not
 
 Good value, and a good night: that's all I ask.
 
-*michael18, 2026-09-18, helpful votes: 25*
+*michael18, 2025-04-06, helpful votes: 25*
 
 ## 15. The Orchid Room ★★★★★
 
@@ -206,7 +206,7 @@ Check-in took less time than finding my ID, with a glass of something cold. The 
 
 I've stopped looking for anywhere else in the area.
 
-*david22, 2026-05-16, helpful votes: 0*
+*david22, 2025-08-09, helpful votes: 0*
 
 ## 16. The Majestic Bellafame ★★★★☆
 
@@ -222,7 +222,7 @@ However, the hallways could use a coat of paint, but the rooms are nice. The Wi-
 
 I'm happy to recommend it.
 
-*dgriffith, 2026-09-12, helpful votes: 0*
+*dgriffith, 2025-04-11, helpful votes: 0*
 
 ## 17. Quick Sleep Inn ★★★★★
 
@@ -236,7 +236,7 @@ The location is perfect, and we did everything on foot. The shower is powerful a
 
 We'll be back, no question about it.
 
-*Elizabeth N., 2025-06-30, helpful votes: 0*
+*Elizabeth N., 2026-06-24, helpful votes: 0*
 
 ## 18. Two Feet of Snow ★★★★★
 
@@ -250,7 +250,7 @@ Parking is free, right in front of the door. I had two video calls from the room
 
 10/10, and I'd give the pillow its own rating.
 
-*zvaughn, 2025-06-18, helpful votes: 0*
+*zvaughn, 2026-07-06, helpful votes: 0*
 
 ## 19. Motel Seven and a Half ★★★★★
 
@@ -264,7 +264,7 @@ The bed is incredibly comfortable, and we missed breakfast because of it. The ro
 
 Next time we'll bring the whole family.
 
-*Laurie T., 2025-10-26, helpful votes: 0*
+*Laurie T., 2026-02-27, helpful votes: 0*
 
 ## 20. Pillow Included ★☆☆☆☆
 
@@ -278,7 +278,7 @@ There was a "service fee" on the bill, and I'm still wondering for which service
 
 Our dog has a better bed, and a better view.
 
-*smithpaul, 2025-03-01, helpful votes: 0*
+*smithpaul, 2026-10-23, helpful votes: 0*
 
 ## 21. Smart Motel ★★★★★
 
@@ -292,7 +292,7 @@ It was freezing outside, and we never noticed. There's a little market around th
 
 I'd like to live there, if they have a monthly rate.
 
-*John B., 2025-06-22, helpful votes: 0*
+*John B., 2026-07-02, helpful votes: 0*
 
 ## 22. Chalet Marmotte ★★★★☆
 
@@ -306,7 +306,7 @@ On the other hand, the mattress is a bit firm for me, although my back didn't co
 
 Would I send a friend there? I already have.
 
-*Scott J., 2025-10-03, helpful votes: 0*
+*Scott J., 2026-03-21, helpful votes: 0*
 
 ## 23. Lodge Three Peaks ★★★★☆
 
@@ -320,7 +320,7 @@ Sadly, it takes a while to understand the faucet, so allow a few minutes (and st
 
 All in all, a very pleasant stay.
 
-*kevinabbott, 2026-04-29, helpful votes: 0*
+*kevinabbott, 2025-08-25, helpful votes: 0*
 
 ## 24. The Ambassador's Cat ★★★★★
 
@@ -334,7 +334,7 @@ The curtains really close, and we slept until ten without a second thought. Ther
 
 Our own bed has been a disappointment ever since.
 
-*Nathaniel G., 2026-12-13, helpful votes: 0*
+*Nathaniel G., 2025-01-10, helpful votes: 0*
 
 ## 25. Palazzo Esmeralda ★★★☆☆
 
@@ -348,7 +348,7 @@ That said, the hotel is described as "central", and it's true, if you're a bird.
 
 5/10, no hard feelings.
 
-*Bryan J., 2025-11-19, helpful votes: 0*
+*Bryan J., 2026-02-03, helpful votes: 0*
 
 ## 26. The Blue Door Homestead ★★★★☆
 
@@ -364,7 +364,7 @@ However, the curtains let a little light in, so bring a sleep mask. The street s
 
 A bit of polish here and there, and it would be perfect.
 
-*Kerri G., 2025-04-24, helpful votes: 0*
+*Kerri G., 2026-08-31, helpful votes: 0*
 
 ## 27. Motel Seven and a Half ★★★★★
 
@@ -378,7 +378,7 @@ The bathroom is modern and spotless, with towels as thick as a good novel. They 
 
 I keep the key card in my wallet, and I'm not even sorry.
 
-*ryan64, 2026-10-25, helpful votes: 0*
+*ryan64, 2025-02-28, helpful votes: 0*
 
 ## 28. The Paper Umbrella ★★★★★
 
@@ -392,7 +392,7 @@ The room was cleaned every day, and my pajamas were folded better than I've ever
 
 I've stopped looking for anywhere else in the area.
 
-*Jennifer J., 2026-12-01, helpful votes: 2*
+*Jennifer J., 2025-01-22, helpful votes: 2*
 
 ## 29. Room for One More ★★★★★
 
@@ -406,7 +406,7 @@ Check-in took less time than finding my ID, with a glass of something cold. Not 
 
 If you're hesitating, stop.
 
-*kristin22, 2025-04-14, helpful votes: 0*
+*kristin22, 2026-09-09, helpful votes: 0*
 
 ## 30. The Silver Edelhorn ★★★☆☆
 
@@ -420,7 +420,7 @@ On the other hand, you put on your skis at the door, and you take them off by th
 
 I might go back, if the price drops a little.
 
-*howekelly, 2025-11-08, helpful votes: 0*
+*howekelly, 2026-02-13, helpful votes: 0*
 
 ## 31. The Little Pimprenelle ★★★★★
 
@@ -434,7 +434,7 @@ The room is cozy and well thought out, with enough hooks and shelves for once. T
 
 Go, and stay one night longer than planned.
 
-*Joseph S., 2025-06-08, helpful votes: 0*
+*Joseph S., 2026-07-16, helpful votes: 0*
 
 ## 32. The Velvet Staircase ★★★★★
 
@@ -448,7 +448,7 @@ The decor is full of charm, and you can tell that someone chose each thing with 
 
 We left with a jar of jam, two addresses and a big smile.
 
-*Jodi L., 2025-11-27, helpful votes: 0*
+*Jodi L., 2026-01-26, helpful votes: 0*
 
 ## 33. Station Snooze ★★★★★
 
@@ -462,7 +462,7 @@ The price is a very nice surprise for what you get. There's a little armchair by
 
 What more can you ask of a hotel?
 
-*raymond26, 2026-11-30, helpful votes: 1*
+*raymond26, 2025-01-23, helpful votes: 1*
 
 ## 34. Palazzo Bellafame ★★★★★
 
@@ -476,7 +476,7 @@ The light in the morning is so beautiful that I got up before the alarm, and I n
 
 Next time we'll bring the whole family.
 
-*Kevin A., 2025-02-25, helpful votes: 1*
+*Kevin A., 2026-10-27, helpful votes: 1*
 
 ## 35. Hotel Pampelune ★★★☆☆
 
@@ -492,7 +492,7 @@ Unfortunately, they couldn't find our booking, then found it, then lost it again
 
 With a bit of work, it could be a really nice place.
 
-*Gabrielle G., 2025-10-28, helpful votes: 0*
+*Gabrielle G., 2026-02-24, helpful votes: 0*
 
 ## 36. Mini Night ★★☆☆☆
 
@@ -506,7 +506,7 @@ That said, the location is excellent, and I think they're counting on it. The cl
 
 We spent as little time there as possible.
 
-*rshannon, 2026-12-19, helpful votes: 0*
+*rshannon, 2025-01-04, helpful votes: 0*
 
 ## 37. Honeysuckle B&B ★★★★★
 
@@ -520,7 +520,7 @@ It was freezing outside, and we never noticed. Not a sound from the hallway, not
 
 A big thank you to the whole team, who made all the difference.
 
-*Jesus B., 2025-04-09, helpful votes: 0*
+*Jesus B., 2026-09-14, helpful votes: 0*
 
 ## 38. Villa Altamira ★★★★★
 
@@ -532,7 +532,7 @@ My kids only got out of the pool to eat, and I got to finish a sentence for the 
 
 We'll be back, no question about it.
 
-*davidphillips, 2025-10-11, helpful votes: 0*
+*davidphillips, 2026-03-14, helpful votes: 0*
 
 ## 39. Lamplighter House ★★★★★
 
@@ -546,7 +546,7 @@ The bed is heavenly, and we missed breakfast because of it. I had two video call
 
 What more can you ask of a hotel?
 
-*mooremichael, 2025-04-20, helpful votes: 0*
+*mooremichael, 2026-09-03, helpful votes: 0*
 
 ## 40. Hotel Eagle's Rest ★★★★★
 
@@ -560,7 +560,7 @@ They lend you umbrellas, for free, and they really do want you to use them. We h
 
 I keep the key card in my wallet, and I'm not even sorry.
 
-*Jonathan A., 2025-11-05, helpful votes: 2*
+*Jonathan A., 2026-02-16, helpful votes: 2*
 
 ## 41. The Frozen Kettle ★★★★☆
 
@@ -574,7 +574,7 @@ However, check-in was a little slow, but they were apologetic about it. You can 
 
 We slept well, and that's what matters most.
 
-*scampbell, 2025-10-14, helpful votes: 0*
+*scampbell, 2026-03-11, helpful votes: 0*
 
 ## 42. The Coral Capoliva ★★★★☆
 
@@ -588,7 +588,7 @@ On the other hand, the double bed is really two singles that drift apart during 
 
 Ask for a room at the back, and you'll be very comfortable.
 
-*johnsonkatherine, 2026-08-11, helpful votes: 1*
+*johnsonkatherine, 2025-05-14, helpful votes: 1*
 
 ## 43. The Sapphire Serafina ★★☆☆☆
 
@@ -602,7 +602,7 @@ On the other hand, breakfast was decent, and I made it last. The sauna was excel
 
 A shame, because the building has charm.
 
-*Katherine R., 2025-11-14, helpful votes: 0*
+*Katherine R., 2026-02-08, helpful votes: 0*
 
 ## 44. The Hydrangea House ★★★★★
 
@@ -614,7 +614,7 @@ They picked us up at the station, although we'd never asked, with a thermos of t
 
 I've stopped looking for anywhere else in the area.
 
-*brianphillips, 2025-08-28, helpful votes: 1*
+*brianphillips, 2026-04-26, helpful votes: 1*
 
 ## 45. The New Tournesol ★★★★☆
 
@@ -630,7 +630,7 @@ Unfortunately, breakfast is good, although it doesn't change from one day to the
 
 We'll be happy to go back.
 
-*Caleb C., 2025-11-04, helpful votes: 0*
+*Caleb C., 2026-02-18, helpful votes: 0*
 
 ## 46. Rose Manor ★★★★☆
 
@@ -646,7 +646,7 @@ However, it's a little out of the way, although the bus stops right outside. The
 
 A good address to keep for next time.
 
-*john14, 2025-05-05, helpful votes: 2*
+*john14, 2026-08-19, helpful votes: 2*
 
 ## 47. Quick Nap ★★★★☆
 
@@ -662,7 +662,7 @@ That said, it isn't quite up to the hotels in the category above, but it isn't a
 
 All in all, a very pleasant stay.
 
-*eric69, 2026-01-25, helpful votes: 0*
+*eric69, 2025-11-28, helpful votes: 0*
 
 ## 48. Rose House ★★★☆☆
 
@@ -678,7 +678,7 @@ That said, I've slept better on a friend's floor, and there was a breakfast. The
 
 No regrets, and no plans to go back.
 
-*Daniel B., 2025-11-17, helpful votes: 1*
+*Daniel B., 2026-02-05, helpful votes: 1*
 
 ## 49. Villa Palmera ★★★★☆
 
@@ -692,7 +692,7 @@ Sadly, it could do with somewhere to put your things, because we lived out of ou
 
 We slept well, and that's what matters most.
 
-*Amber V., 2025-09-04, helpful votes: 0*
+*Amber V., 2026-04-20, helpful votes: 0*
 
 ## 50. Berghof Falkenried ★★★★☆
 
@@ -706,4 +706,4 @@ Unfortunately, the menu is a little short if you're staying several days. The fr
 
 A good address to keep for next time.
 
-*amanda77, 2025-12-02, helpful votes: 0*
+*amanda77, 2026-01-21, helpful votes: 0*

@@ -12,7 +12,7 @@ Il n'est pas donné, mais réparti sur toutes ces soirées, il coûte moins cher
 
 20/20, et je vais prendre mon temps pour la finir.
 
-*Emmanuel P., 2026-01-23, votes utiles : 2*
+*Emmanuel P., 2025-11-30, votes utiles : 2*
 
 ## 2. Dunhaggart Fût Marin ★★★★☆
 
@@ -28,7 +28,7 @@ En revanche, il n'est pas tout à fait au niveau de son grand frère, mais on le
 
 Une bouteille à garder à portée de main.
 
-*Madeleine C., 2026-05-20, votes utiles : 0*
+*Madeleine C., 2025-08-05, votes utiles : 0*
 
 ## 3. Lettres au Feu ★★★★★
 
@@ -42,7 +42,7 @@ Il laisse de longues larmes sur le verre, et je les ai regardées comme on regar
 
 Un petit verre suffit, et je ne connais pas de plus beau compliment.
 
-*bourdonstephanie, 2025-05-20, votes utiles : 1*
+*bourdonstephanie, 2026-08-04, votes utiles : 1*
 
 ## 4. The Brothers Muldoon Special Reserve ★☆☆☆☆
 
@@ -56,7 +56,7 @@ C'est amer du début à la fin. J'en ai servi à quatre amis, et j'ai retrouvé 
 
 Rendez-moi mon argent, et ma soirée avec.
 
-*Colette T., 2026-02-16, votes utiles : 1*
+*Colette T., 2025-11-05, votes utiles : 1*
 
 ## 5. Hoshizora 12 Ans ★★★★☆
 
@@ -72,7 +72,7 @@ Hélas, il pique un peu le nez, n'y plongez pas trop vite. La livraison a pris u
 
 J'en rachèterai.
 
-*sylvie13, 2025-06-13, votes utiles : 0*
+*sylvie13, 2026-07-12, votes utiles : 0*
 
 ## 6. Copper Possum Straight Bourbon ★★★★☆
 
@@ -86,7 +86,7 @@ En revanche, il se perd un peu en cocktail, gardez-le pour la dégustation. C'es
 
 Est-ce que je l'offrirais ? C'est déjà fait, deux fois.
 
-*Isaac B., 2025-07-01, votes utiles : 0*
+*Isaac B., 2026-06-24, votes utiles : 0*
 
 ## 7. Old Tobias Small Batch Bourbon ★★★☆☆
 
@@ -100,7 +100,7 @@ En revanche, il est velouté en bouche, et il tapisse tout avec de bonnes maniè
 
 Goûtez-le dans un bar avant d'acheter une bouteille entière.
 
-*Pauline R., 2025-07-31, votes utiles : 0*
+*Pauline R., 2026-05-25, votes utiles : 0*
 
 ## 8. Glenfarrow 18 Ans Sherry Cask ★★★★★
 
@@ -114,7 +114,7 @@ Les épices arrivent tard, le gingembre, puis le girofle, et elles réchauffent 
 
 Que demander de plus ? Un deuxième fauteuil, peut-être.
 
-*Valentine B., 2026-08-17, votes utiles : 3*
+*Valentine B., 2025-05-08, votes utiles : 3*
 
 ## 9. Duncan Pettigrew's Réserve Familiale ★☆☆☆☆
 
@@ -128,7 +128,7 @@ Il y a un gros chiffre sur l'étiquette, et j'aimerais voir son acte de naissanc
 
 La vie est courte, buvez autre chose.
 
-*Lucie G., 2025-02-25, votes utiles : 0*
+*Lucie G., 2026-10-27, votes utiles : 0*
 
 ## 10. MacTavers & Son Golden Blend ★★★☆☆
 
@@ -142,7 +142,7 @@ Tout de même, c'est doux et facile sans être ennuyeux, et c'est plus difficile
 
 6/10, sans rancune.
 
-*Agathe L., 2026-10-16, votes utiles : 0*
+*Agathe L., 2025-03-09, votes utiles : 0*
 
 ## 11. Captain Whitcombe Irish Blend ★★★★☆
 
@@ -156,7 +156,7 @@ En revanche, je l'aime sans doute davantage à cause des gens avec qui je l'ai p
 
 Prenez votre temps, il a des choses à dire.
 
-*Paul P., 2026-05-09, votes utiles : 0*
+*Paul P., 2025-08-16, votes utiles : 0*
 
 ## 12. Bluegrass Heron Bottled in Bond ★★★☆☆
 
@@ -170,7 +170,7 @@ Heureusement, la finale est longue et chaude, et je la sentais encore en me bros
 
 En promotion, pourquoi pas.
 
-*gabrielleleleu, 2025-03-26, votes utiles : 0*
+*gabrielleleleu, 2026-09-29, votes utiles : 0*
 
 ## 13. Akatonbo Harmony Blend ★★☆☆☆
 
@@ -186,7 +186,7 @@ Tout de même, le nez est très agréable, et j'aurais pu m'arrêter là. L'étu
 
 4/10, et c'est par gentillesse.
 
-*hmendes, 2026-05-07, votes utiles : 0*
+*hmendes, 2025-08-17, votes utiles : 0*
 
 ## 14. Marée de Nuit ★★★★★
 
@@ -198,7 +198,7 @@ Le bois est très bien dosé, et il porte tout le reste. Il est si bon sec que j
 
 Merci aux gens qui ont eu la patience d'attendre.
 
-*Laetitia R., 2026-09-10, votes utiles : 1*
+*Laetitia R., 2025-04-14, votes utiles : 1*
 
 ## 15. Pluie Douce ★★★★★
 
@@ -212,7 +212,7 @@ Il a un goût de train de nuit, et je sais que ce n'est pas un goût. Le nez est
 
 Si vous la croisez, ne réfléchissez pas trop longtemps.
 
-*Arthur G., 2026-07-26, votes utiles : 0*
+*Arthur G., 2025-05-30, votes utiles : 0*
 
 ## 16. Strathmirren 12 Ans Sherry Cask ★★★★★
 
@@ -226,7 +226,7 @@ La douceur est souple et naturelle, toute en miel et en caramel. Il a une vraie 
 
 Je garde le fond de la bouteille pour quelqu'un qui le mérite.
 
-*bmace, 2025-11-26, votes utiles : 0*
+*bmace, 2026-01-26, votes utiles : 0*
 
 ## 17. Yukimori Blended ★★★★★
 
@@ -240,7 +240,7 @@ Tout se tient, et rien ne crie. On goûte les années de fût, le vieux meuble e
 
 Versez-en un peu, asseyez-vous, et laissez le téléphone dans l'autre pièce.
 
-*Marguerite V., 2025-08-21, votes utiles : 0*
+*Marguerite V., 2026-05-03, votes utiles : 0*
 
 ## 18. Crooked Creek Rye ★★★★☆
 
@@ -254,7 +254,7 @@ Par contre, le nez est un peu fermé au début, laissez-lui dix minutes. Il lui 
 
 Au final, un très bon achat.
 
-*pblot, 2025-10-14, votes utiles : 0*
+*pblot, 2026-03-10, votes utiles : 0*
 
 ## 19. Inverbrochan Édition Tempête ★★★☆☆
 
@@ -268,7 +268,7 @@ Malheureusement, le bouchon s'est cassé à la deuxième utilisation, et la bout
 
 Il fait l'affaire un soir de froid.
 
-*Suzanne G., 2026-08-06, votes utiles : 0*
+*Suzanne G., 2025-05-19, votes utiles : 0*
 
 ## 20. Le Voleur de Raisins ★★★★☆
 
@@ -282,7 +282,7 @@ En revanche, son prix a pas mal grimpé, mais il les vaut encore. Il mord un peu
 
 Je recommande volontiers.
 
-*Diane G., 2026-01-24, votes utiles : 0*
+*Diane G., 2025-11-28, votes utiles : 0*
 
 ## 21. The Lazy Rooster ★☆☆☆☆
 
@@ -296,7 +296,7 @@ Je l'ai essayé en cocktail, et il a gâché le citron, le sucre et l'ambiance. 
 
 À éviter.
 
-*Noël F., 2025-09-27, votes utiles : 2*
+*Noël F., 2026-03-27, votes utiles : 2*
 
 ## 22. Glenfarrow 10 Ans ★★★★☆
 
@@ -312,7 +312,7 @@ Malheureusement, l'emballage en fait un peu trop, mais ça fait un beau cadeau. 
 
 7/10, et je le vois bien monter.
 
-*slelievre, 2026-09-15, votes utiles : 1*
+*slelievre, 2025-04-09, votes utiles : 1*
 
 ## 23. Balnacroft First Fill Sherry ★★★☆☆
 
@@ -326,7 +326,7 @@ Par contre, ça part dans tous les sens, comme quatre personnes qui indiquent le
 
 D'autres l'aimeront plus que moi, et je leur en sers un verre avec plaisir.
 
-*Juliette L., 2026-06-18, votes utiles : 1*
+*Juliette L., 2025-07-07, votes utiles : 1*
 
 ## 24. Balnacroft Single Sherry Butt ★★★★☆
 
@@ -340,7 +340,7 @@ En revanche, la finale est un peu courte à mon goût. Il est un peu jeune, avec
 
 Il ne fera pas de vous un expert, mais il vous fera du bien.
 
-*albertjosephine, 2025-09-05, votes utiles : 0*
+*albertjosephine, 2026-04-18, votes utiles : 0*
 
 ## 25. Seven Fence Posts ★★★★★
 
@@ -354,7 +354,7 @@ Il a un côté pain d'épices qui fait sourire tout le monde, même les gens sé
 
 J'en ai acheté une deuxième, et personne ne sait où elle est.
 
-*Christophe P., 2025-12-24, votes utiles : 0*
+*Christophe P., 2025-12-29, votes utiles : 0*
 
 ## 26. Porch Swing ★★★☆☆
 
@@ -368,7 +368,7 @@ En revanche, même noyé dans le cola, il a réussi à se faire remarquer. Ça a
 
 J'aimerais bien goûter une version plus âgée.
 
-*Raymond G., 2026-05-27, votes utiles : 0*
+*Raymond G., 2025-07-29, votes utiles : 0*
 
 ## 27. Balnacroft 10 Ans ★★★★★
 
@@ -382,7 +382,7 @@ Il ne dit pas son âge, et franchement, il n'en a pas besoin. J'ai bu à toutes 
 
 Elle a pris la meilleure place sur l'étagère, et elle ne la rendra pas.
 
-*Émilie V., 2025-03-20, votes utiles : 0*
+*Émilie V., 2026-10-04, votes utiles : 0*
 
 ## 28. La Loutre Fumeuse ★☆☆☆☆
 
@@ -396,7 +396,7 @@ Il disparaît si vite que j'ai regardé mon verre pour vérifier que j'en avais 
 
 Plus jamais.
 
-*Brigitte B., 2026-04-04, votes utiles : 4*
+*Brigitte B., 2025-09-19, votes utiles : 4*
 
 ## 29. The Preacher's Nephew ★★★★☆
 
@@ -412,7 +412,7 @@ Malheureusement, il est un peu cher pour ce que c'est, attendez une promotion. I
 
 Un peu plus de profondeur, et il serait parmi les meilleurs.
 
-*metienne, 2025-05-12, votes utiles : 0*
+*metienne, 2026-08-13, votes utiles : 0*
 
 ## 30. Kazemori Pure Malt ★★★★☆
 
@@ -428,7 +428,7 @@ Malheureusement, il est meilleur après le repas que pendant, sauf si vous aimez
 
 Un peu plus de profondeur, et il serait parmi les meilleurs.
 
-*vnormand, 2026-01-25, votes utiles : 6*
+*vnormand, 2025-11-28, votes utiles : 6*
 
 ## 31. Finnegan's Yard Blended Scotch ★★★★★
 
@@ -442,7 +442,7 @@ La couleur est d'un ambre très pur, et j'ai passé un moment à faire tourner l
 
 C'est une bouteille pour les bonnes nouvelles, et pour les autres aussi.
 
-*lmarty, 2025-10-09, votes utiles : 0*
+*lmarty, 2026-03-15, votes utiles : 0*
 
 ## 32. Captain Whitcombe Smooth Blend ★★★★★
 
@@ -456,7 +456,7 @@ Il laisse de longues larmes sur le verre, et je les ai regardées comme on regar
 
 Elle a pris la meilleure place sur l'étagère, et elle ne la rendra pas.
 
-*dominique41, 2026-04-01, votes utiles : 0*
+*dominique41, 2025-09-23, votes utiles : 0*
 
 ## 33. Strathmirren Cuvée de Printemps ★★★★★
 
@@ -470,7 +470,7 @@ Chaque fois que je revenais au verre, il y avait quelque chose de nouveau. La co
 
 Un petit verre suffit, et je ne connais pas de plus beau compliment.
 
-*Anne F., 2026-02-07, votes utiles : 0*
+*Anne F., 2025-11-15, votes utiles : 0*
 
 ## 34. Tweed et Chardon ★★★★★
 
@@ -482,7 +482,7 @@ C'est doux et facile sans être ennuyeux, et c'est plus difficile à faire qu'on
 
 Si vous la croisez, ne réfléchissez pas trop longtemps.
 
-*Thibault M., 2025-06-18, votes utiles : 0*
+*Thibault M., 2026-07-07, votes utiles : 0*
 
 ## 35. Corde et Braises ★☆☆☆☆
 
@@ -496,7 +496,7 @@ Au nez, il n'y a que de l'alcool. Il y a une bouteille de supermarché qui fait 
 
 1/10, et le point est pour le verre, qui est très joli.
 
-*Eugène B., 2025-10-28, votes utiles : 0*
+*Eugène B., 2026-02-24, votes utiles : 0*
 
 ## 36. Yukimori Distiller's Reserve ★★★★★
 
@@ -510,7 +510,7 @@ Il est si bon sec que j'ai caché le cola avant l'arrivée de mes cousins. Il a 
 
 J'en ai acheté une deuxième, et personne ne sait où elle est.
 
-*Jean B., 2025-01-13, votes utiles : 0*
+*Jean B., 2026-12-09, votes utiles : 0*
 
 ## 37. Inverbrochan Brut de Fût ★★★☆☆
 
@@ -524,7 +524,7 @@ En revanche, ça a un goût de pneu brûlé, et pourtant j'aime la fumée. C'est
 
 Bien pour les invités, moins pour la contemplation.
 
-*Alice M., 2025-09-18, votes utiles : 0*
+*Alice M., 2026-04-05, votes utiles : 0*
 
 ## 38. Captain Whitcombe Réserve Familiale ★★★★☆
 
@@ -538,7 +538,7 @@ Hélas, c'est plus un bon compagnon qu'une forte personnalité. Il est plus char
 
 Prenez votre temps, il a des choses à dire.
 
-*georges00, 2025-11-09, votes utiles : 0*
+*georges00, 2026-02-12, votes utiles : 0*
 
 ## 39. Lord Dunderby Blend 12 Ans ★★★★★
 
@@ -552,7 +552,7 @@ J'en ai servi à des gens qui « ne boivent pas de ça », et ils ont demandé l
 
 Que demander de plus ? Un deuxième fauteuil, peut-être.
 
-*clementrichard, 2026-01-18, votes utiles : 0*
+*clementrichard, 2025-12-04, votes utiles : 0*
 
 ## 40. Shirakumo 12 Ans ★★★★★
 
@@ -566,7 +566,7 @@ Avec quelques gouttes d'eau, il s'ouvre comme un parapluie, et on a droit à un 
 
 Versez-en un peu, asseyez-vous, et laissez le téléphone dans l'autre pièce.
 
-*bousquetmaryse, 2025-04-19, votes utiles : 0*
+*bousquetmaryse, 2026-09-04, votes utiles : 0*
 
 ## 41. L'Allée des Poiriers ★★★★☆
 
@@ -580,7 +580,7 @@ En revanche, il est plus pâle que prévu, mais ça ne dit rien du goût. Il ass
 
 Il ne fera pas de vous un expert, mais il vous fera du bien.
 
-*Christine B., 2025-03-15, votes utiles : 0*
+*Christine B., 2026-10-09, votes utiles : 0*
 
 ## 42. Première Hirondelle ★★★★★
 
@@ -594,7 +594,7 @@ Les épices arrivent tard, la cannelle d'abord, le poivre ensuite, et elles réc
 
 Merci aux gens qui ont eu la patience d'attendre.
 
-*Élisabeth P., 2025-10-21, votes utiles : 0*
+*Élisabeth P., 2026-03-03, votes utiles : 0*
 
 ## 43. La Loutre Fumeuse ★★★★★
 
@@ -608,7 +608,7 @@ Il est si bon sec que j'ai caché le cola avant l'arrivée de mes cousins. J'ai 
 
 10/10, et je vais prendre mon temps pour la finir.
 
-*Caroline G., 2025-04-20, votes utiles : 0*
+*Caroline G., 2026-09-03, votes utiles : 0*
 
 ## 44. La Bicyclette Jaune ★★★★★
 
@@ -622,7 +622,7 @@ C'est vif et fruité, comme un verger en septembre, avec juste assez de mordant.
 
 C'est une bouteille pour les bonnes nouvelles, et pour les autres aussi.
 
-*Marguerite R., 2026-04-06, votes utiles : 1*
+*Marguerite R., 2025-09-18, votes utiles : 1*
 
 ## 45. Rusty Harmonica ★★★★☆
 
@@ -636,7 +636,7 @@ En revanche, il ne cache pas beaucoup de surprises, mais ce qu'il fait, il le fa
 
 J'en rachèterai.
 
-*Benjamin L., 2025-11-26, votes utiles : 0*
+*Benjamin L., 2026-01-27, votes utiles : 0*
 
 ## 46. Neige sur les Cèdres ★★☆☆☆
 
@@ -650,7 +650,7 @@ Heureusement, la bouteille fera une jolie lampe, tout n'est pas perdu. Avec un g
 
 Je n'en rachèterai pas.
 
-*Luce L., 2026-07-02, votes utiles : 0*
+*Luce L., 2025-06-23, votes utiles : 0*
 
 ## 47. Captain Whitcombe Blend 12 Ans ★★★★★
 
@@ -664,7 +664,7 @@ Il finit sur une note de thé froid, et je jurerais qu'il fait un clin d'œil. I
 
 Je garde le fond de la bouteille pour quelqu'un qui le mérite.
 
-*Adrienne N., 2026-06-26, votes utiles : 0*
+*Adrienne N., 2025-06-29, votes utiles : 0*
 
 ## 48. Premier Givre ★☆☆☆☆
 
@@ -678,7 +678,7 @@ J'ai cherché une par une les notes annoncées sur l'étiquette, et j'ai trouvé
 
 La bouteille est encore pleine, si quelqu'un a une table à décaper.
 
-*yhebert, 2025-05-17, votes utiles : 2*
+*yhebert, 2026-08-08, votes utiles : 2*
 
 ## 49. Lune sur l'Orge ★☆☆☆☆
 
@@ -692,7 +692,7 @@ J'ai essayé de le sauver avec du chocolat, et j'ai fini par mettre le chocolat 
 
 J'ai fini mon verre d'eau avec grand plaisir.
 
-*Gilbert L., 2026-12-15, votes utiles : 0*
+*Gilbert L., 2025-01-08, votes utiles : 0*
 
 ## 50. Lord Dunderby Golden Blend ★☆☆☆☆
 
@@ -706,4 +706,4 @@ J'ai essayé de le sauver avec du chocolat, et j'ai fini par mettre le chocolat 
 
 Achetez plutôt un bon thé.
 
-*hbertin, 2026-10-13, votes utiles : 0*
+*hbertin, 2025-03-12, votes utiles : 0*

@@ -12,7 +12,7 @@ It isn't cheap, but split over all those evenings, it costs less than the movies
 
 10/10, and I'll take my time finishing it.
 
-*nancypadilla, 2026-02-21, helpful votes: 0*
+*nancypadilla, 2025-11-01, helpful votes: 0*
 
 ## 2. Whistling Pete Double Oaked ★★★★★
 
@@ -26,7 +26,7 @@ Everything holds together, and nothing pushes in front. The bottle is heavy and 
 
 Pour a little, sit down, and leave your phone in the other room.
 
-*Deborah H., 2026-08-06, helpful votes: 6*
+*Deborah H., 2025-05-19, helpful votes: 6*
 
 ## 3. Bonfire Letters ★★★★★
 
@@ -40,7 +40,7 @@ It's complex without being complicated, and I didn't need a dictionary to enjoy 
 
 One small glass is enough, and that's the highest praise I know.
 
-*davisshannon, 2026-01-29, helpful votes: 0*
+*davisshannon, 2025-11-23, helpful votes: 0*
 
 ## 4. The Velvet Badger ★★★★★
 
@@ -54,7 +54,7 @@ The spices arrive late, ginger, then clove, and they warm you up from the inside
 
 I'll keep the last inch for someone who deserves it.
 
-*jimenezsteven, 2026-03-23, helpful votes: 0*
+*jimenezsteven, 2025-10-02, helpful votes: 0*
 
 ## 5. Crooked Creek 8 Year Old ★★★★☆
 
@@ -70,7 +70,7 @@ Sadly, the nose is a little closed at first, so give it ten minutes. It doesn't 
 
 8/10, and I can see it climbing.
 
-*april71, 2026-01-15, helpful votes: 0*
+*april71, 2025-12-08, helpful votes: 0*
 
 ## 6. Christmas Coal ★★★★★
 
@@ -82,7 +82,7 @@ With a few drops of water it opens up like an umbrella, and you get a whole seco
 
 It has taken the best spot on the shelf, and it won't be giving it back.
 
-*Daniel E., 2026-02-28, helpful votes: 0*
+*Daniel E., 2025-10-24, helpful votes: 0*
 
 ## 7. The Early Skylark ★★★★☆
 
@@ -98,7 +98,7 @@ Sadly, it's a little young, and it has the energy that goes with it. It's a litt
 
 I'm happy to recommend it.
 
-*Kayla M., 2025-07-31, helpful votes: 0*
+*Kayla M., 2026-05-25, helpful votes: 0*
 
 ## 8. Glenfarrow 18 Year Old Sherry Cask ★★★★★
 
@@ -112,7 +112,7 @@ It isn't cheap, but split over all those evenings, it costs less than the movies
 
 What more could you want? A second armchair, maybe.
 
-*burtonjohn, 2025-02-06, helpful votes: 0*
+*burtonjohn, 2026-11-15, helpful votes: 0*
 
 ## 9. Duncan Pettigrew's Golden Blend ★★★★★
 
@@ -126,7 +126,7 @@ It wears its years beautifully, without ever feeling tired. With a square of dar
 
 If you see it, don't think too long.
 
-*Daniel T., 2025-10-06, helpful votes: 3*
+*Daniel T., 2026-03-18, helpful votes: 3*
 
 ## 10. Balnacroft Winter Edition ★★★★☆
 
@@ -140,7 +140,7 @@ Sadly, it gets a bit lost in a cocktail, so keep it for sipping. The oak is a to
 
 A bottle to keep within reach.
 
-*todd16, 2025-07-05, helpful votes: 1*
+*todd16, 2026-06-19, helpful votes: 1*
 
 ## 11. Port Skellan Sea Cask ★★★★★
 
@@ -154,7 +154,7 @@ With a few drops of water it opens up like a flower on fast-forward, and you get
 
 It's a bottle for good news, and for the other kind too.
 
-*mary54, 2026-09-01, helpful votes: 1*
+*mary54, 2025-04-22, helpful votes: 1*
 
 ## 12. Strathmirren Bourbon Cask ★★★★☆
 
@@ -170,7 +170,7 @@ That said, delivery took a little longer than announced, but nothing was broken.
 
 A bit more depth, and it would be up there with the best.
 
-*krystalrobertson, 2026-03-26, helpful votes: 0*
+*krystalrobertson, 2025-09-29, helpful votes: 0*
 
 ## 13. The Ferryman's Coat ★★★★★
 
@@ -184,7 +184,7 @@ It reminds me of the ones they used to make, back when nobody talked about them.
 
 I've bought a second bottle, and I've told no one where it is.
 
-*briggsmichelle, 2026-06-09, helpful votes: 1*
+*briggsmichelle, 2025-07-16, helpful votes: 1*
 
 ## 14. Three Barns Wheated Bourbon ★★★★☆
 
@@ -200,7 +200,7 @@ However, it isn't quite as good as its big brother, but it's a lot easier to fin
 
 All in all, a very good buy.
 
-*David C., 2026-04-20, helpful votes: 0*
+*David C., 2025-09-04, helpful votes: 0*
 
 ## 15. Lochan Ruie 14 Year Old ★★★☆☆
 
@@ -214,7 +214,7 @@ Sadly, there's a supermarket bottle that does all this better, and it doesn't co
 
 I'll finish the bottle, without rushing and without regrets.
 
-*martinjames, 2026-08-14, helpful votes: 6*
+*martinjames, 2025-05-10, helpful votes: 6*
 
 ## 16. The Red Armchair ★★★☆☆
 
@@ -228,7 +228,7 @@ That said, the fruit is artificial, like a candy you find in a coat pocket. It d
 
 It does the job on a cold evening.
 
-*raymond78, 2025-11-27, helpful votes: 103*
+*raymond78, 2026-01-26, helpful votes: 103*
 
 ## 17. Dunhaggart Dark Reserve ★★★★☆
 
@@ -244,7 +244,7 @@ Sadly, I'd have liked a bit more fruit to balance the wood. It bites a little on
 
 It won't make you an expert, but it'll make you happy.
 
-*Abigail O., 2026-09-13, helpful votes: 33*
+*Abigail O., 2025-04-11, helpful votes: 33*
 
 ## 18. Invermallow Founder's Choice ★★★★☆
 
@@ -260,7 +260,7 @@ However, it prickles the nose a bit, so don't dive in too fast. The finish is a 
 
 Take it slowly, it has things to say.
 
-*phamlinda, 2025-10-26, helpful votes: 0*
+*phamlinda, 2026-02-27, helpful votes: 0*
 
 ## 19. The Patient Fox ★☆☆☆☆
 
@@ -274,7 +274,7 @@ The spice covers everything, as if someone had dropped the pepper mill in the ca
 
 The bottle is still full, if anyone needs to strip a table.
 
-*smithpaul, 2025-03-01, helpful votes: 0*
+*smithpaul, 2026-10-23, helpful votes: 0*
 
 ## 20. Akatonbo Distiller's Reserve ★★★★★
 
@@ -288,7 +288,7 @@ The finish is endless, and I was still tasting it while brushing my teeth. There
 
 Thank you to whoever had the patience to wait for this one.
 
-*Matthew D., 2026-06-01, helpful votes: 1*
+*Matthew D., 2025-07-24, helpful votes: 1*
 
 ## 21. Mizunara Ridge 12 Year Old ★☆☆☆☆
 
@@ -300,7 +300,7 @@ I tried it in a cocktail, and it ruined the lemon, the sugar and the mood. One d
 
 I'd like my money back, and my evening too.
 
-*lisa19, 2026-01-30, helpful votes: 0*
+*lisa19, 2025-11-23, helpful votes: 0*
 
 ## 22. Finnegan's Yard Harbor Blend ★★★★★
 
@@ -314,7 +314,7 @@ There's a peppery little kick at the end that keeps things interesting. Even the
 
 It has taken the best spot on the shelf, and it won't be giving it back.
 
-*Cheryl R., 2026-08-02, helpful votes: 6*
+*Cheryl R., 2025-05-23, helpful votes: 6*
 
 ## 23. Thistlewick Club Edition ★★★★☆
 
@@ -330,7 +330,7 @@ However, it's a little light in the mouth, so don't add too much water. It's mor
 
 I'll buy it again.
 
-*Cynthia C., 2026-03-28, helpful votes: 11*
+*Cynthia C., 2025-09-26, helpful votes: 11*
 
 ## 24. Inverbrochan Storm Edition ★★★★★
 
@@ -344,7 +344,7 @@ The parcel was so well protected that it took me ten minutes to reach the bottle
 
 Pour a little, sit down, and leave your phone in the other room.
 
-*stephanie02, 2026-03-11, helpful votes: 5*
+*stephanie02, 2025-10-14, helpful votes: 5*
 
 ## 25. Four Uncles ★★★★☆
 
@@ -360,7 +360,7 @@ Sadly, it needs a splash of water to relax, so don't be too proud. It split the 
 
 Would I give it as a gift? I already have, twice.
 
-*Carolyn M., 2025-08-15, helpful votes: 0*
+*Carolyn M., 2026-05-09, helpful votes: 0*
 
 ## 26. Harlan's Rest Double Oaked ★★★★☆
 
@@ -376,7 +376,7 @@ However, the packaging is a bit much, although it does make a nice gift. It's pa
 
 I recommend it.
 
-*Susan F., 2025-03-11, helpful votes: 1*
+*Susan F., 2026-10-13, helpful votes: 1*
 
 ## 27. Figs & Leather ★★★☆☆
 
@@ -392,7 +392,7 @@ Unfortunately, it's watery, as though the ice had already melted. My eyes were w
 
 On sale, why not?
 
-*tabitha78, 2026-03-25, helpful votes: 5*
+*tabitha78, 2025-09-30, helpful votes: 5*
 
 ## 28. Port Skellan Storm Edition ★★★★☆
 
@@ -406,7 +406,7 @@ Unfortunately, it dries the mouth a bit at the end, so keep some water nearby. T
 
 Take it slowly, it has things to say.
 
-*cindymitchell, 2026-12-13, helpful votes: 0*
+*cindymitchell, 2025-01-10, helpful votes: 0*
 
 ## 29. Tullochmore 12 Year Old Sherry Cask ★★★★★
 
@@ -420,7 +420,7 @@ It's complex without being complicated, and I didn't need a dictionary to enjoy 
 
 Ten out of ten, and I'll take my time finishing it.
 
-*Bryan C., 2026-09-25, helpful votes: 0*
+*Bryan C., 2025-03-30, helpful votes: 0*
 
 ## 30. Crooked Creek Straight Bourbon ★★★★☆
 
@@ -436,7 +436,7 @@ However, the char is a little loud on the first evening, and it settles down onc
 
 I'll buy it again.
 
-*xbennett, 2026-09-26, helpful votes: 0*
+*xbennett, 2025-03-29, helpful votes: 0*
 
 ## 31. Balnacroft Orchard Edition ★★★★☆
 
@@ -452,7 +452,7 @@ That said, it's better after the meal than with it, unless you like a challenge.
 
 Would I give it as a gift? I already have, twice.
 
-*Joseph N., 2025-01-04, helpful votes: 18*
+*Joseph N., 2026-12-18, helpful votes: 18*
 
 ## 32. Strathmirren Unpeated ★★☆☆☆
 
@@ -466,7 +466,7 @@ On the other hand, there's a hint of apple that I quite liked. The nose is lovel
 
 I hope that it was just a bad cask.
 
-*gonzalezlarry, 2026-12-16, helpful votes: 0*
+*gonzalezlarry, 2025-01-07, helpful votes: 0*
 
 ## 33. Whistling Pete Small Batch Bourbon ★★★★★
 
@@ -478,7 +478,7 @@ You get warm cornbread, vanilla and burnt sugar, and it all makes perfect sense.
 
 I've bought a second bottle, and I've told no one where it is.
 
-*robinmiller, 2026-12-25, helpful votes: 2*
+*robinmiller, 2024-12-29, helpful votes: 2*
 
 ## 34. Mizunara Ridge Plum Cask Finish ★☆☆☆☆
 
@@ -492,7 +492,7 @@ Nothing in there gets along with anything else. I tried it in a cocktail, and it
 
 I finished my glass of water with great pleasure.
 
-*Cole J., 2026-07-23, helpful votes: 0*
+*Cole J., 2025-06-01, helpful votes: 0*
 
 ## 35. Shirakumo Pure Malt ★★★★★
 
@@ -506,7 +506,7 @@ It leaves long, slow legs on the glass, and I watched them like television. Even
 
 What more could you want? A second armchair, maybe.
 
-*Abigail L., 2025-11-19, helpful votes: 0*
+*Abigail L., 2026-02-02, helpful votes: 0*
 
 ## 36. Old Lighthouse Keeper ★★★★☆
 
@@ -522,7 +522,7 @@ However, it takes over your mouth for a while, so save it for the end of the eve
 
 It won't make you an expert, but it'll make you happy.
 
-*davidphillips, 2025-10-11, helpful votes: 0*
+*davidphillips, 2026-03-14, helpful votes: 0*
 
 ## 37. The Smoking Otter ★★★★☆
 
@@ -538,7 +538,7 @@ That said, I probably like it more because of the people I shared it with, and I
 
 A bit more depth, and it would be up there with the best.
 
-*aaronlevine, 2025-03-22, helpful votes: 0*
+*aaronlevine, 2026-10-02, helpful votes: 0*
 
 ## 38. Port Skellan Cask Strength ★★☆☆☆
 
@@ -554,7 +554,7 @@ Still, the wood is nice enough, like the smell of a new bookcase. It's drinkable
 
 There's much better for the same price.
 
-*Russell D., 2025-02-15, helpful votes: 0*
+*Russell D., 2026-11-06, helpful votes: 0*
 
 ## 39. Pear Tree Lane ★★★★☆
 
@@ -568,7 +568,7 @@ However, the price has gone up quite a bit lately, although it's still worth it.
 
 A bottle to keep within reach.
 
-*scampbell, 2025-10-14, helpful votes: 0*
+*scampbell, 2026-03-11, helpful votes: 0*
 
 ## 40. Glen Morrach Double Sherry ★★★★☆
 
@@ -584,7 +584,7 @@ Sadly, the sherry is a little dominant, so you have to like that style. It prick
 
 All in all, a very good buy.
 
-*farrellandre, 2025-02-27, helpful votes: 1*
+*farrellandre, 2026-10-25, helpful votes: 1*
 
 ## 41. Pear Tree Lane ★★★★☆
 
@@ -600,7 +600,7 @@ That said, the packaging is a bit much, although it does make a nice gift. It's 
 
 7/10, and I can see it climbing.
 
-*michelle18, 2026-10-30, helpful votes: 0*
+*michelle18, 2025-02-23, helpful votes: 0*
 
 ## 42. Figs & Leather ★★★★★
 
@@ -614,7 +614,7 @@ The color is magnificent, and I spent a while turning the glass in front of the 
 
 If you see it, don't think too long.
 
-*Austin S., 2026-06-04, helpful votes: 0*
+*Austin S., 2025-07-20, helpful votes: 0*
 
 ## 43. Bonfire Letters ★★★★★
 
@@ -628,7 +628,7 @@ The sweetness is perfectly judged, all honey and toffee. It isn't cheap, but spl
 
 One small glass is enough, and that's the highest praise I know.
 
-*Alexis B., 2026-02-19, helpful votes: 0*
+*Alexis B., 2025-11-02, helpful votes: 0*
 
 ## 44. Strathmirren Orchard Edition ★★☆☆☆
 
@@ -644,7 +644,7 @@ That said, it was delivered fast, and I had no idea what was coming. It's cheap,
 
 Try before you buy, that's my only advice.
 
-*Tracey M., 2026-06-14, helpful votes: 0*
+*Tracey M., 2025-07-11, helpful votes: 0*
 
 ## 45. Captain Whitcombe Irish Blend ★★★☆☆
 
@@ -658,7 +658,7 @@ On the other hand, I looked for the notes on the label one by one, and I found "
 
 I'd be curious to taste an older version.
 
-*Jeffrey J., 2025-07-14, helpful votes: 2*
+*Jeffrey J., 2026-06-11, helpful votes: 2*
 
 ## 46. MacTavers & Son Smooth Blend ★★★★★
 
@@ -672,7 +672,7 @@ It fades so slowly that I kept putting off the next sip. The spices arrive late,
 
 It's a bottle for good news, and for the other kind too.
 
-*Victoria M., 2025-01-04, helpful votes: 0*
+*Victoria M., 2026-12-18, helpful votes: 0*
 
 ## 47. Mountain Mist ★★★★★
 
@@ -686,7 +686,7 @@ It has real weight to it, and you feel like chewing. It leaves long, slow legs o
 
 Thank you to whoever had the patience to wait for this one.
 
-*natasha71, 2025-12-18, helpful votes: 0*
+*natasha71, 2026-01-04, helpful votes: 0*
 
 ## 48. Old Tobias Bottled in Bond ★★☆☆☆
 
@@ -702,7 +702,7 @@ To be fair, it has a beautiful color, so it looks great next to a fire. The box 
 
 A shame, because the distillery can do better.
 
-*Juan S., 2026-12-16, helpful votes: 0*
+*Juan S., 2025-01-07, helpful votes: 0*
 
 ## 49. Bamboo Hour ★★★★☆
 
@@ -716,7 +716,7 @@ Unfortunately, it's very subtle, so don't have it after a spicy dinner. The oak 
 
 I'll buy it again.
 
-*kylevelazquez, 2026-08-22, helpful votes: 0*
+*kylevelazquez, 2025-05-02, helpful votes: 0*
 
 ## 50. Glenfarrow Winter Edition ★★★★★
 
@@ -730,4 +730,4 @@ It ends on a note of dark chocolate, and I'd swear it winks at you. Everything h
 
 I'll keep the last inch for someone who deserves it.
 
-*williamsjennifer, 2025-04-11, helpful votes: 3*
+*williamsjennifer, 2026-09-12, helpful votes: 3*

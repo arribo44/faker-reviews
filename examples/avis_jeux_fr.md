@@ -8,7 +8,7 @@ J'avais décroché des jeux vidéo depuis des années, Les Miroirs de Verre m'a 
 
 Le rythme est parfaitement maîtrisé, sans aucun temps mort. Vivement la suite !
 
-*Catherine D., 2026-08-13, votes utiles : 0*
+*Catherine D., 2025-05-12, votes utiles : 0*
 
 ## 2. Mégapole Verte ★★★★★
 
@@ -18,7 +18,7 @@ J'ai lancé Mégapole Verte un soir pour essayer, et j'y étais encore à trois 
 
 La durée de vie est excellente et l'ennui ne pointe jamais. Et dire qu'il coûte le prix de deux places de cinéma.
 
-*jmary, 2025-12-25, votes utiles : 3*
+*jmary, 2025-12-29, votes utiles : 3*
 
 ## 3. Le Comptoir des Quatre Vents ★★★★★
 
@@ -28,7 +28,7 @@ Le Comptoir des Quatre Vents est tout simplement mon jeu préféré de ces derni
 
 Je l'ai pris d'occasion, et à part une trace de café sur le livret, on n'y voit que du feu. Bravo à toute l'équipe, c'est du très beau travail.
 
-*Cécile P., 2025-12-04, votes utiles : 0*
+*Cécile P., 2026-01-19, votes utiles : 0*
 
 ## 4. La Grande Évasion du Petit Robot ★★★★★
 
@@ -36,7 +36,7 @@ Je l'ai pris d'occasion, et à part une trace de café sur le livret, on n'y voi
 
 Je joue depuis plus de trente ans, et La Grande Évasion du Petit Robot entre dans mon top 5. On comprend tout en cinq minutes, et on découvre encore des subtilités dix heures plus tard. J'ai désinstallé tout le reste pour lui faire de la place, et je recommencerais.
 
-*Claudine A., 2026-10-30, votes utiles : 1*
+*Claudine A., 2025-02-23, votes utiles : 1*
 
 ## 5. Mon Village de Port-Salins ★★★★☆
 
@@ -46,7 +46,7 @@ Je joue très mal à ce genre de jeu, vraiment très mal, et quel régal quand m
 
 Je l'ai acheté pour ma petite-fille, et on y joue ensemble tous les dimanches depuis. Quelques textures font un peu datées si on y regarde de près. Avec une petite mise à jour, ce serait un sans-faute.
 
-*Antoinette R., 2025-11-19, votes utiles : 1*
+*Antoinette R., 2026-02-02, votes utiles : 1*
 
 ## 6. Les Aventures de Pixou ★★★★★
 
@@ -54,7 +54,7 @@ Je l'ai acheté pour ma petite-fille, et on y joue ensemble tous les dimanches d
 
 Il y a des jeux auxquels on joue, et d'autres qui restent. J'ai pris l'extension le jour où j'ai fini le jeu, et je ne fais jamais ça.
 
-*josephinejacquot, 2025-12-29, votes utiles : 0*
+*josephinejacquot, 2025-12-24, votes utiles : 0*
 
 ## 7. Le Voyage de Mirabelle ★★★★★
 
@@ -62,7 +62,7 @@ Il y a des jeux auxquels on joue, et d'autres qui restent. J'ai pris l'extension
 
 Un ami me l'avait conseillé et il avait mille fois raison. Le personnage est d'une souplesse incroyable.
 
-*Pénélope M., 2025-01-13, votes utiles : 0*
+*Pénélope M., 2026-12-09, votes utiles : 0*
 
 ## 8. L'Horloge sans Fin ★★★★★
 
@@ -72,7 +72,7 @@ Les menus sont clairs et on trouve tout du premier coup. J'en suis à soixante h
 
 Le jeu est très bien optimisé. Un grand merci aux développeurs.
 
-*Jérôme L., 2026-04-13, votes utiles : 8*
+*Jérôme L., 2025-09-10, votes utiles : 8*
 
 ## 9. Mon Village du Bout du Monde ★★★★★
 
@@ -80,7 +80,7 @@ Le jeu est très bien optimisé. Un grand merci aux développeurs.
 
 La musique change selon ce qui se passe à l'écran, et c'est d'une grande finesse.
 
-*ychevalier, 2025-08-05, votes utiles : 1*
+*ychevalier, 2026-05-19, votes utiles : 1*
 
 ## 10. Le Labyrinthe d'Ambre ★★★★☆
 
@@ -88,7 +88,7 @@ La musique change selon ce qui se passe à l'écran, et c'est d'une grande fines
 
 8/10, et j'ai mal aux pouces.
 
-*de-sousamadeleine, 2025-08-24, votes utiles : 0*
+*de-sousamadeleine, 2026-04-30, votes utiles : 0*
 
 ## 11. La Couronne des Sept Royaumes ★★★★★
 
@@ -96,7 +96,7 @@ La musique change selon ce qui se passe à l'écran, et c'est d'une grande fines
 
 J'adore ce jeu, et ça va se voir. La boîte, le livret, la carte : tout y était, et ça sentait le neuf.
 
-*Marguerite B., 2025-04-01, votes utiles : 0*
+*Marguerite B., 2026-09-22, votes utiles : 0*
 
 ## 12. Sous le Plancher ★★★★★
 
@@ -104,7 +104,7 @@ J'adore ce jeu, et ça va se voir. La boîte, le livret, la carte : tout y étai
 
 Il n'y a que quatre boutons, et je découvrais encore de nouvelles façons de les combiner à la toute fin.
 
-*Isaac B., 2025-07-01, votes utiles : 0*
+*Isaac B., 2026-06-24, votes utiles : 0*
 
 ## 13. Mon Village des Saules ★★★☆☆
 
@@ -112,7 +112,7 @@ Il n'y a que quatre boutons, et je découvrais encore de nouvelles façons de le
 
 J'ai aimé les premières heures, un peu moins la suite. Tout me ramène à la cave de mon cousin, avec un bol de céréales et rien de prévu. Hélas, rien n'est expliqué, débrouillez-vous. Drôle entre amis, donc prévoyez des amis.
 
-*Georges T., 2025-09-25, votes utiles : 0*
+*Georges T., 2026-03-29, votes utiles : 0*
 
 ## 14. Mégapole Verte ★☆☆☆☆
 
@@ -120,7 +120,7 @@ J'ai aimé les premières heures, un peu moins la suite. Tout me ramène à la c
 
 Est-ce qu'un être humain a déjà fini le niveau sept ? J'aimerais lui serrer la main. Un inconnu a hurlé dans son micro pendant une heure, et il n'y a aucun bouton pour couper le son des autres. On nous promettait un monde vivant, et j'ai eu quatre poules et un moulin.
 
-*Zacharie P., 2026-02-08, votes utiles : 1*
+*Zacharie P., 2025-11-13, votes utiles : 1*
 
 ## 15. Sanctuaire Noir ★★★★★
 
@@ -130,7 +130,7 @@ Le méchant est inoubliable, on finit presque par le comprendre. On y joue tous 
 
 Je n'ai jamais eu besoin de chercher de l'aide, et pourtant je me perds dans une notice de grille-pain. Merci, et à bientôt pour la suite, j'espère.
 
-*Jules A., 2025-01-15, votes utiles : 1*
+*Jules A., 2026-12-07, votes utiles : 1*
 
 ## 16. Ferraille ★★★★☆
 
@@ -138,7 +138,7 @@ Je n'ai jamais eu besoin de chercher de l'aide, et pourtant je me perds dans une
 
 J'ai trouvé Ferraille d'occasion, et j'y passe de très bonnes soirées. J'ai souvent tout arrêté juste pour regarder le paysage. L'extension est un peu courte pour son prix.
 
-*bertrand03, 2025-12-04, votes utiles : 0*
+*bertrand03, 2026-01-18, votes utiles : 0*
 
 ## 17. Les Murmures de Sainte-Agonie ★★★★★
 
@@ -146,7 +146,7 @@ J'ai trouvé Ferraille d'occasion, et j'y passe de très bonnes soirées. J'ai s
 
 Tout ce que je voulais. Merci !
 
-*zlevy, 2025-12-07, votes utiles : 0*
+*zlevy, 2026-01-15, votes utiles : 0*
 
 ## 18. Opération Minuit ★★★★★
 
@@ -156,7 +156,7 @@ Cela faisait des années qu'un jeu ne m'avait pas fait cet effet. Les personnage
 
 Le jeu ne vous dit pas quoi faire, il vous donne envie d'essayer. Sur ce, mon équipe m'attend.
 
-*Anaïs G., 2026-01-23, votes utiles : 0*
+*Anaïs G., 2025-11-29, votes utiles : 0*
 
 ## 19. Super Noisette ★★★★★
 
@@ -164,7 +164,7 @@ Le jeu ne vous dit pas quoi faire, il vous donne envie d'essayer. Sur ce, mon é
 
 J'ai acheté Super Noisette pour mon neveu, et il a fallu une deuxième manette. Les animations sont superbes.
 
-*agathe26, 2025-05-12, votes utiles : 1*
+*agathe26, 2026-08-12, votes utiles : 1*
 
 ## 20. Le Port du Bout du Monde ★★★★★
 
@@ -172,7 +172,7 @@ J'ai acheté Super Noisette pour mon neveu, et il a fallu une deuxième manette.
 
 Certains soirs, je n'ai pas avancé du tout, j'ai juste traîné dans le décor, et ce sont mes meilleurs souvenirs.
 
-*Maryse W., 2026-07-09, votes utiles : 0*
+*Maryse W., 2025-06-16, votes utiles : 0*
 
 ## 21. Les Aventures de Pixou ★★★★★
 
@@ -180,7 +180,7 @@ Certains soirs, je n'ai pas avancé du tout, j'ai juste traîné dans le décor,
 
 Quel super jeu ! À ce prix-là, c'est un cadeau. Les enfants réclament déjà le prochain.
 
-*Paul P., 2026-05-09, votes utiles : 0*
+*Paul P., 2025-08-16, votes utiles : 0*
 
 ## 22. Le Comptoir du Bout du Monde ★★★☆☆
 
@@ -188,7 +188,7 @@ Quel super jeu ! À ce prix-là, c'est un cadeau. Les enfants réclament déjà 
 
 Ma fille voulait Le Comptoir du Bout du Monde, et il y a au moins une personne contente à la maison. Les bruitages sont délicieux, jusqu'au clic des menus. Par contre, la difficulté fait n'importe quoi, tantôt ridicule, tantôt insurmontable. Prenez-le d'occasion, et vous n'aurez aucun regret.
 
-*Adèle L., 2026-08-25, votes utiles : 0*
+*Adèle L., 2025-04-29, votes utiles : 0*
 
 ## 23. Petite Gare ★★★★☆
 
@@ -198,7 +198,7 @@ Petite Gare est amusant, tout simplement. Chaque écran pourrait finir encadré 
 
 Points forts : une assistance aimable et efficace, très drôle entre amis, un délicieux goût d'enfance. À revoir : une boîte abîmée. 7/10, avec un point en réserve pour la prochaine mise à jour.
 
-*Yves G., 2026-05-06, votes utiles : 0*
+*Yves G., 2025-08-19, votes utiles : 0*
 
 ## 24. Le Comptoir des Saules ★★★★★
 
@@ -206,7 +206,7 @@ Points forts : une assistance aimable et efficace, très drôle entre amis, un d
 
 Visuellement, c'est magnifique, au point que je m'arrêtais pour faire des captures d'écran. Mon fils de huit ans a compris avant moi, et il me donne maintenant des conseils d'une voix très patiente. Si vous avez des amis, prenez-le, et sinon, c'est comme ça qu'on s'en fait.
 
-*boulaymatthieu, 2026-04-05, votes utiles : 0*
+*boulaymatthieu, 2025-09-19, votes utiles : 0*
 
 ## 25. Les Chroniques du Dernier Roi ★★★★☆
 
@@ -214,7 +214,7 @@ Visuellement, c'est magnifique, au point que je m'arrêtais pour faire des captu
 
 Les musiques accompagnent chaque moment à la perfection. Le scénario reste assez classique, mais ce n'est pas bien grave. Je le garde sous le coude pour les vacances.
 
-*Lucas S., 2026-05-02, votes utiles : 0*
+*Lucas S., 2025-08-23, votes utiles : 0*
 
 ## 26. Orvalis ★☆☆☆☆
 
@@ -222,7 +222,7 @@ Les musiques accompagnent chaque moment à la perfection. Le scénario reste ass
 
 À revoir : des idées prises à de meilleurs jeux, des ralentissements, un prix difficile à justifier. Je n'achèterai plus rien de ce studio.
 
-*Virginie D., 2025-01-21, votes utiles : 5*
+*Virginie D., 2026-12-01, votes utiles : 5*
 
 ## 27. Mégapole Verte ★★★★☆
 
@@ -230,7 +230,7 @@ Les musiques accompagnent chaque moment à la perfection. Le scénario reste ass
 
 Il ressemble aux jeux de mon enfance, ou plutôt au souvenir que j'en ai, qui est bien plus indulgent. Certains décors reviennent un peu trop souvent. Mes enfants mettraient cinq étoiles, et ils ont sans doute raison.
 
-*Dorothée G., 2025-08-20, votes utiles : 0*
+*Dorothée G., 2026-05-04, votes utiles : 0*
 
 ## 28. Les Miroirs d'Ambre ★★★★★
 
@@ -238,7 +238,7 @@ Il ressemble aux jeux de mon enfance, ou plutôt au souvenir que j'en ai, qui es
 
 Je pensais y jouer une heure, le week-end y est passé. Il n'y a rien là-dedans qu'il faudrait expliquer à table, et c'est plus rare qu'on ne croit. On peut y jouer hors ligne, dans un train, dans une cave, où on veut.
 
-*Richard D., 2026-09-25, votes utiles : 6*
+*Richard D., 2025-03-30, votes utiles : 6*
 
 ## 29. L'Horloge d'Ambre ★★★★★
 
@@ -246,7 +246,7 @@ Je pensais y jouer une heure, le week-end y est passé. Il n'y a rien là-dedans
 
 Les décors fourmillent de détails. La difficulté est parfaitement dosée, exigeante sans être injuste.
 
-*Joseph J., 2025-07-09, votes utiles : 0*
+*Joseph J., 2026-06-15, votes utiles : 0*
 
 ## 30. Ne Réponds Pas ★★★★★
 
@@ -254,7 +254,7 @@ Les décors fourmillent de détails. La difficulté est parfaitement dosée, exi
 
 Vous vous souvenez de l'époque où un jeu vous faisait oublier l'heure ? Celui-ci a caché ma montre. Après quarante heures, je découvre encore des choses. Je vais mettre du temps à m'en remettre.
 
-*georgesaime, 2025-02-06, votes utiles : 0*
+*georgesaime, 2026-11-15, votes utiles : 0*
 
 ## 31. La Boîte d'Ambre ★★★☆☆
 
@@ -264,7 +264,7 @@ Après tout le bien qu'on m'en avait dit, je reste un peu sur ma faim. J'ai lanc
 
 Points forts : un vrai succès auprès des enfants, une ambiance où l'on s'installe. À revoir : beaucoup d'ennui, des bugs partout. Trois étoiles, ni plus ni moins.
 
-*Gabrielle S., 2025-12-13, votes utiles : 0*
+*Gabrielle S., 2026-01-10, votes utiles : 0*
 
 ## 32. Les Miroirs aux Énigmes ★★☆☆☆
 
@@ -272,7 +272,7 @@ Points forts : un vrai succès auprès des enfants, une ambiance où l'on s'inst
 
 Pas ce que j'attendais.
 
-*William J., 2026-10-11, votes utiles : 3*
+*William J., 2025-03-14, votes utiles : 3*
 
 ## 33. Les Héritiers des Sept Royaumes ★★★★★
 
@@ -280,7 +280,7 @@ Pas ce que j'attendais.
 
 Le jeu s'adapte aux débutants sans ennuyer les autres. On peut y jouer par petites touches, ça marche toujours. On peut jouer sur le même écran, côte à côte, comme au bon vieux temps.
 
-*Marguerite V., 2025-08-21, votes utiles : 0*
+*Marguerite V., 2026-05-03, votes utiles : 0*
 
 ## 34. Le Port de Valombre ★★★★★
 
@@ -290,7 +290,7 @@ Attention, chef-d'œuvre. On trouve une partie en vingt secondes, et les gens so
 
 Les plus : une occasion en parfait état, un prix très correct, des menus clairs. C'est déjà un classique pour moi.
 
-*michauderic, 2025-04-27, votes utiles : 0*
+*michauderic, 2026-08-27, votes utiles : 0*
 
 ## 35. La Grande Évasion du Renard Bleu ★★★★☆
 
@@ -298,7 +298,7 @@ Les plus : une occasion en parfait état, un prix très correct, des menus clair
 
 J'ai raté le même passage onze fois de suite, et quand c'est enfin passé, j'ai crié si fort que le chien a quitté la pièce. Les enfants y jouent sans se disputer, et j'aurais payé le double pour ça. Le premier téléchargement est énorme, lancez-le avant d'aller dormir.
 
-*brigitteroche, 2026-07-10, votes utiles : 1*
+*brigitteroche, 2025-06-14, votes utiles : 1*
 
 ## 36. La Ferme des Saules ★★★★☆
 
@@ -306,7 +306,7 @@ J'ai raté le même passage onze fois de suite, et quand c'est enfin passé, j'a
 
 On m'avait conseillé La Ferme des Saules, et le conseil était bon. On retient : une prise en main exemplaire, une installation rapide, une livraison rapide. Ce qui coince : une longue liste de promesses oubliées.
 
-*Françoise P., 2025-11-25, votes utiles : 0*
+*Françoise P., 2026-01-28, votes utiles : 0*
 
 ## 37. La Vallée du Bout du Monde ★☆☆☆☆
 
@@ -314,7 +314,7 @@ On m'avait conseillé La Ferme des Saules, et le conseil était bon. On retient 
 
 Les moins : un mode en ligne désert, des mécaniques répétitives, une assistance aux abonnés absents. S'il est dans votre panier, retirez-le, fermez l'onglet et allez prendre l'air.
 
-*Auguste H., 2026-11-27, votes utiles : 0*
+*Auguste H., 2025-01-26, votes utiles : 0*
 
 ## 38. Commando Vautour ★★★★☆
 
@@ -322,7 +322,7 @@ Les moins : un mode en ligne désert, des mécaniques répétitives, une assista
 
 La bande-son est superbe, je l'écoute même en travaillant.
 
-*david82, 2026-01-30, votes utiles : 1*
+*david82, 2025-11-23, votes utiles : 1*
 
 ## 39. La Quête de Mirabelle ★★★★☆
 
@@ -330,7 +330,7 @@ La bande-son est superbe, je l'écoute même en travaillant.
 
 Pas révolutionnaire, mais vraiment très bien fait.
 
-*Joseph P., 2025-06-17, votes utiles : 0*
+*Joseph P., 2026-07-08, votes utiles : 0*
 
 ## 40. Les Murmures de Corbeval ★☆☆☆☆
 
@@ -338,7 +338,7 @@ Pas révolutionnaire, mais vraiment très bien fait.
 
 Le disque est arrivé en deux morceaux.
 
-*Tristan R., 2025-12-22, votes utiles : 0*
+*Tristan R., 2025-12-31, votes utiles : 0*
 
 ## 41. Le Silence de Sainte-Agonie ★★★★☆
 
@@ -346,7 +346,7 @@ Le disque est arrivé en deux morceaux.
 
 Le travail sur la lumière est impressionnant. Les différents niveaux de difficulté permettent à chacun d'y trouver son compte. J'ai relevé quelques fautes dans la traduction française.
 
-*leroyzacharie, 2026-10-29, votes utiles : 0*
+*leroyzacharie, 2025-02-24, votes utiles : 0*
 
 ## 42. Riposte Omega 9 ★★★★☆
 
@@ -354,7 +354,7 @@ Le travail sur la lumière est impressionnant. Les différents niveaux de diffic
 
 J'ai un dossier de deux cents captures d'écran, alors que je ne photographie même pas mes vacances.
 
-*henri60, 2025-11-15, votes utiles : 0*
+*henri60, 2026-02-06, votes utiles : 0*
 
 ## 43. La Ferme des Quatre Vents ★★★★★
 
@@ -364,7 +364,7 @@ J'ai rarement vu un jeu aussi soigné. J'ai déjà payé plus cher pour un ticke
 
 Je raconte à tout le monde que j'y joue pour le défi, mais j'y joue surtout parce que ça me met de bonne humeur. Cinq étoiles, sans la moindre hésitation.
 
-*Théodore M., 2026-12-11, votes utiles : 2*
+*Théodore M., 2025-01-12, votes utiles : 2*
 
 ## 44. Protocole Cobalt ★★☆☆☆
 
@@ -372,7 +372,7 @@ Je raconte à tout le monde que j'y joue pour le défi, mais j'y joue surtout pa
 
 J'ai offert Protocole Cobalt à mon fils, qui a été très poli. Il faut rester en ligne même pour jouer tout seul, et ma connexion saute dès qu'il neige. Au moins, le jeu ne manque pas de contenu.
 
-*Catherine B., 2025-05-03, votes utiles : 0*
+*Catherine B., 2026-08-21, votes utiles : 0*
 
 ## 45. Tessela ★★★★★
 
@@ -380,7 +380,7 @@ J'ai offert Protocole Cobalt à mon fils, qui a été très poli. Il faut rester
 
 Un jeu fait avec amour, et ça se sent.
 
-*Denise M., 2026-02-09, votes utiles : 2*
+*Denise M., 2025-11-12, votes utiles : 2*
 
 ## 46. Le Silence de Ravenne-sur-Mer ★★★★☆
 
@@ -390,7 +390,7 @@ On s'y met pour dix minutes, on y reste deux heures. Les temps de chargement son
 
 Points forts : jouable hors ligne, une bande-son mémorable, des mécaniques malines. Points faibles : une difficulté mal réglée. Est-ce qu'il vaut vos soirées ? Sans aucun doute.
 
-*bernadetteblanchet, 2025-05-13, votes utiles : 0*
+*bernadetteblanchet, 2026-08-11, votes utiles : 0*
 
 ## 47. Archipel ★★★★☆
 
@@ -398,7 +398,7 @@ Points forts : jouable hors ligne, une bande-son mémorable, des mécaniques mal
 
 Je connais mal le genre, et j'ai vite pris goût. La prise en main est immédiate et on progresse sans s'en rendre compte. J'aurais aimé quelques heures de plus. Avec une suite un peu plus ambitieuse, ce sera cinq étoiles.
 
-*pperrin, 2025-03-13, votes utiles : 0*
+*pperrin, 2026-10-12, votes utiles : 0*
 
 ## 48. Le Cube de Verre ★★★★☆
 
@@ -406,7 +406,7 @@ Je connais mal le genre, et j'ai vite pris goût. La prise en main est immédiat
 
 Sympa. J'y rejouerai.
 
-*Gilles R., 2025-01-10, votes utiles : 0*
+*Gilles R., 2026-12-12, votes utiles : 0*
 
 ## 49. La Ferme des Quatre Vents ★★★★☆
 
@@ -414,7 +414,7 @@ Sympa. J'y rejouerai.
 
 Le jeu se renouvelle à chaque niveau, c'est impressionnant.
 
-*Édith M., 2025-11-01, votes utiles : 7*
+*Édith M., 2026-02-21, votes utiles : 7*
 
 ## 50. L'Horloge de Verre ★★★★★
 
@@ -422,4 +422,4 @@ Le jeu se renouvelle à chaque niveau, c'est impressionnant.
 
 Que dire, à part que tout fonctionne à merveille ? Ce que j'ai aimé : un excellent mode à deux, une belle durée de vie, un vrai coup de neuf pour le genre.
 
-*edith74, 2025-10-24, votes utiles : 2*
+*edith74, 2026-03-01, votes utiles : 2*
