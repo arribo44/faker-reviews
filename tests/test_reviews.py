@@ -26,7 +26,7 @@ def fake(shared_fake):
 
 
 TOPICS = {
-    locale: ["book", "game", "hotel", "movie", "restaurant", "whisky", "wine"]
+    locale: ["book", "game", "hotel", "movie", "restaurant", "series", "whisky", "wine"]
     for locale in ReviewProvider.SUPPORTED_LOCALES
 }
 KINDS = {topic: load_content("en_US", topic).kinds for topic in TOPICS["en_US"]}
@@ -70,7 +70,7 @@ def test_a_method_by_topic(fake):
 
 def test_a_genre_alone_picks_its_topics(fake):
     assert {review["topic"] for review in fake.reviews(30, genre="rpg")} == {"game"}
-    assert {review["topic"] for review in fake.reviews(60, genre="scifi")} == {"book", "movie"}
+    assert {review["topic"] for review in fake.reviews(60, genre="scifi")} == {"book", "movie", "series"}
 
 
 def test_one_subject_keeps_one_topic(fake):

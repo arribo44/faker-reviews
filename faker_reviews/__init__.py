@@ -24,7 +24,7 @@ SOFT_ATTEMPTS = 5
 
 
 class ReviewProvider(BaseProvider):
-    """Reviews whose rating, title and text belong together. Games, movies, books, restaurants, wines..."""
+    """Reviews whose rating, title and text belong together. Games, movies, series, books, restaurants, wines..."""
 
     SUPPORTED_LOCALES = ("en_US", "fr_FR")
 
@@ -123,6 +123,10 @@ class ReviewProvider(BaseProvider):
     def movie_review(self, **options: Any) -> Review:
         """``review()`` of a movie."""
         return self.review(topic="movie", **options)
+
+    def series_review(self, **options: Any) -> Review:
+        """``review()`` of a TV series."""
+        return self.review(topic="series", **options)
 
     def book_review(self, **options: Any) -> Review:
         """``review()`` of a book."""

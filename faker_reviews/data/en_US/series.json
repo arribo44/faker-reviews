@@ -1,0 +1,1422 @@
+{
+  "subjects": {
+    "crime": {
+      "names": ["North Quay Squad", "Inspector Morvane", "Cold Front", "Badly Filed Cases", "Office 14", "Low Tide", "South Precinct", "The Coroner's Lunch", "Witness Number Six", "Gray Water", "Night Watch Lane", "Prosecutor Vaslin"],
+      "heads": ["The Missing", "The Case Files", "The Harbor Murders", "The Detectives", "The Killer", "Mysteries", "The Squad", "Cold Cases"],
+      "complements": ["of Port Navarre", "of Canal Street", "of Wexcombe", "of the Peninsula", "of the Old Lighthouse", "of Saint Albans Road", "of the Marshes", "of Rockburn"]
+    },
+    "sitcom": {
+      "names": [
+        "Third Floor, Left",
+        "Roomies & Co.",
+        "Coffee Break",
+        "My Mother Lives Across the Street",
+        "The Office Next Door",
+        "What Time Is Dinner?",
+        "Brothers-in-Law",
+        "The Copy Machine",
+        "Everybody's Asleep",
+        "Apartment 12B",
+        "The Substitutes",
+        "I'll Clean Up Tomorrow"
+      ],
+      "heads": ["The Family", "The Neighbors", "The Coworkers", "The Cousins", "The Roommates", "The Regulars", "The Uncles", "The Landlords"],
+      "complements": ["on Morrell Street", "on the Ground Floor", "from Apartment Nine", "Next Door", "at Gigi's Pizzeria", "Upstairs", "at the Garage", "of Building C"]
+    },
+    "drama": {
+      "names": ["The Tides", "What We Owe Each Other", "A House for Four", "Night Service", "The Delmare Inheritance", "What's Left of Us", "Linden Street", "Country ER", "After the Rain", "A Table for the Absent", "Salt Sisters", "The Estate"],
+      "heads": ["The Secrets", "The Children", "The Promises", "The Clan", "The Years", "The Clinic", "The Letters", "The Daughters"],
+      "complements": ["of Bellmarin", "of Linden Street", "of Hawcombe", "of Gull Cliff", "of the Delmares", "of Saint Orme", "of Lake Hollis", "of Clairmont Bay"]
+    },
+    "fantasy": {
+      "names": ["The Ash Crown", "The Nine Doors", "Blood of Crows", "Dragoness", "The Mist Apprentice", "Brambles", "The Seventh Witch", "Winter Realms", "The Wolf Pact", "Under the Mountain", "The Sword and the Ladle", "Midnight in Mournvale"],
+      "heads": ["The Kingdoms", "The Witches", "The Throne", "The Prophecy", "The Guardians", "The Shadow", "The Heirs", "The Legend"],
+      "complements": ["of Andara", "of Mournvale", "of the Mists", "of Karn", "of Nine Moons", "of Ysmeral", "of Blackwood", "of Valmorin"]
+    },
+    "scifi": {
+      "names": ["Low Orbit", "Colony 12", "The Sleepers", "Faint Signal", "We Were Mars", "Heliora Station", "Certified Copy", "The Last Time Zone", "Zero Kelvin", "Light-Years from Lunch", "Random Access", "The Drift"],
+      "heads": ["The Settlers", "The Station", "The Signal", "The Exiles", "The Mission", "The Archives", "The Crew", "The Protocol"],
+      "complements": ["of Kepra", "of Omega Prime", "of Titanis", "of Sector 7", "of Heliora", "of Vega Nine", "of the Outer Belt", "of the Kestrel"]
+    },
+    "historical": {
+      "names": [
+        "The Ladies of Brancourt",
+        "The Mill",
+        "The Exiles' Ball",
+        "A Season at Court",
+        "The Match Girls' Company",
+        "The Boy King's Guard",
+        "The Three Rivers Inn",
+        "Leather and Lace",
+        "The Telegraph Man",
+        "Winters at Saint Orme",
+        "Upstairs, Downstairs, Outside",
+        "The Unexpected Duke"
+      ],
+      "heads": ["The House", "The Servants", "The Court", "The Heiresses", "The Regiment", "The Manor", "The Seamstresses", "The Queen"],
+      "complements": ["of Brancourt", "of Arvel", "of Hawcombe", "of Saint Orme", "of the High Moors", "of the Black Coast", "of Merlander", "of Lost Valley"]
+    },
+    "reality": {
+      "names": [
+        "The Best Oven in Town",
+        "Rise and Prove",
+        "Forty Days on an Island",
+        "My Garden, Your Defeat",
+        "The Great Yard Sale",
+        "Needles and Bobbins",
+        "Apron or Exit",
+        "The Masked Potter",
+        "Surprise Renovation",
+        "Three Ingredients",
+        "Two Tents, One Stove",
+        "Going, Going, Gone Tomorrow"
+      ],
+      "heads": ["The Great Challenge", "The Battle", "The Contest", "The Champions", "The Duel", "The Big Final", "The Kings", "The Showdown"],
+      "complements": ["of Pastry", "of Gardening", "of Home Repair", "of Tailoring", "of the Flea Market", "of Bread", "of Camping", "of Chocolate"]
+    },
+    "animation": {
+      "names": ["Pip and Company", "The Zuzu Adventures", "Captain Noodle", "Lily Screwdriver", "Bao of the Clouds", "The Magic Mittens", "Owl School", "Robo-Toast", "The Snail Club", "Tilly the Armadillo", "Feather and Yarn", "Super Turbo Granny"],
+      "heads": ["The Pals", "The Gang", "The School", "The Little Heroes", "The Village", "The Train", "The Detectives", "The Friends"],
+      "complements": ["of the Forest", "of Firefly Hill", "of Turnip Lane", "of the Vegetable Patch", "of the Moon", "of the Clouds", "of the Duck Pond", "of the Attic"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Great show|Great series]",
+      "Love this show",
+      "Excellent",
+      {"text": "[Best show on TV|Best show in years]", "about": ["comparison"]},
+      {"text": "Hooked", "about": ["binge"]},
+      {"text": "Addictive", "about": ["binge"]},
+      "[Wow|Amazing]",
+      {"text": "More, please", "about": ["next"]},
+      {"text": "Can't wait for the next season", "about": ["next"]},
+      {"text": "A perfect season", "about": ["season"]},
+      {"text": "The whole family is hooked", "about": ["family"]},
+      {"text": "Watched it in one weekend", "about": ["binge"]},
+      "[Brilliant|Outstanding]",
+      {"text": "I have no life anymore", "about": ["binge"]},
+      {"text": "One more episode, I swear", "about": ["binge"]},
+      {"text": "[10/10|A perfect ten]", "about": ["stars"]},
+      {"text": "Hilarious", "kinds": ["sitcom"]},
+      {"text": "I want them as neighbors", "about": ["characters"], "kinds": ["sitcom"]},
+      {"text": "I suspect everyone", "about": ["plot"], "kinds": ["crime"]},
+      {"text": "Crime at its best", "kinds": ["crime"]},
+      {"text": "Have tissues ready", "about": ["emotion"], "kinds": ["drama"]},
+      {"text": "I'd move there tomorrow", "about": ["world"], "kinds": ["fantasy", "scifi"]},
+      {"text": "You can smell the candle wax", "about": ["period"], "kinds": ["historical"]},
+      {"text": "I had to try it at home", "about": ["inspiration"], "kinds": ["reality"]},
+      {"text": "My kids beg for it", "about": ["kids"], "kinds": ["animation"]},
+      {"text": "House favorite", "kinds": ["animation", "sitcom"]}
+    ],
+    "4": [
+      "[Good show|Very good show]",
+      "[Very entertaining|Fun to watch]",
+      {"text": "Goes down easy", "about": ["binge"]},
+      {"text": "A nice find", "about": ["surprise"]},
+      {"text": "Good start, let's see", "about": ["next"]},
+      {"text": "Give it three episodes", "about": ["pilot"]},
+      {"text": "Slow start, great finish", "about": ["pilot"]},
+      "Gripping",
+      "Well done",
+      {"text": "Recommended", "about": ["advice"]},
+      {"text": "I'll keep watching", "about": ["next"]},
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Perfect for weeknights", "about": ["place"]},
+      {"text": "Good old-fashioned detective work", "kinds": ["crime"]},
+      {"text": "Lots of laughs", "kinds": ["sitcom"]},
+      {"text": "Beautiful and sad", "about": ["emotion"], "kinds": ["drama"]},
+      {"text": "Good dragons", "about": ["world"], "kinds": ["fantasy"]},
+      {"text": "Smart ideas", "kinds": ["scifi"]},
+      {"text": "Gorgeous costumes", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Good-natured", "kinds": ["reality", "animation"]}
+    ],
+    "3": [
+      "[Meh|It's okay]",
+      "Not bad, not great",
+      "Uneven",
+      {"text": "First season was better", "about": ["season"]},
+      {"text": "Every other episode", "about": ["filler"]},
+      "Good for ironing",
+      {"text": "Torn", "about": ["split"]},
+      {"text": "Drags a bit", "about": ["filler"]},
+      {"text": "[5/10|6/10 on a good day]", "about": ["stars"]},
+      {"text": "Not sure I'll go on", "about": ["next"]},
+      {"text": "Good idea, too many episodes", "about": ["filler"]},
+      {"text": "Nice faces, clumsy lines", "about": ["dialogue"], "kinds": ["crime", "drama", "scifi", "fantasy", "historical"]},
+      {"text": "Too many ads for one knife", "about": ["placement"], "kinds": ["reality"]},
+      {"text": "The kids like it, I cope", "about": ["kids"], "kinds": ["animation"]}
+    ],
+    "2": [
+      {"text": "[Disappointing|What a letdown]", "about": ["letdown"]},
+      "Bored",
+      "All that for this",
+      {"text": "It lost its charm", "about": ["season"]},
+      {"text": "Gave up on episode four", "about": ["quit"]},
+      {"text": "What happened to this show?", "about": ["season"]},
+      {"text": "Too long", "about": ["filler"]},
+      {"text": "[Overrated|Very overrated]", "about": ["hype"]},
+      "Can't get into it",
+      {"text": "[3/10|4/10, reluctantly]", "about": ["stars"]},
+      {"text": "Laugh track, no thanks", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "Another rude genius", "about": ["characters"], "kinds": ["crime"]},
+      {"text": "Lots of capes, not much story", "about": ["plot"], "kinds": ["fantasy"]},
+      {"text": "It feels rigged", "about": ["fairness"], "kinds": ["reality"]}
+    ],
+    "1": [
+      "[Awful|Terrible]",
+      "Horrible",
+      {"text": "Skip it", "about": ["advice"]},
+      {"text": "One episode and done", "about": ["quit"]},
+      "What a waste",
+      {"text": "I want my weekend back", "about": ["time"]},
+      "Unbearable",
+      "Not even as background noise",
+      {"text": "[1/10|2/10, for the opening credits]", "about": ["stars"]},
+      {"text": "Where are the jokes?", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "My dog solved it first", "about": ["plot"], "kinds": ["crime"]},
+      {"text": "Nothing, with a countdown", "kinds": ["reality"]},
+      {"text": "Too loud, even for a toddler", "about": ["sound"], "kinds": ["animation"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "[Great show|Excellent series], can't wait for more.", "about": ["next"]},
+      {"text": "Finished the whole thing in [one weekend|three nights].", "about": ["binge"]},
+      {"text": "We sat down for one episode. We got up after five.", "about": ["binge"]},
+      "My favorite show, by a mile.",
+      {"text": "Love it. Not a weak episode in the bunch.", "about": ["filler"]},
+      {"text": "It was three in the morning when I looked up, and I blame this show.", "about": ["binge"]},
+      {"text": "My coworkers wouldn't stop talking about it, and now I'm the one who won't stop.", "about": ["hype"]},
+      {"text": "Every season tops the last.", "about": ["season"]},
+      {"text": "Third time through, and I still laugh in all the same places.", "about": ["rewatch"], "kinds": ["sitcom"]},
+      {"text": "I talk about these characters as if they were my cousins.", "about": ["characters"], "except": ["reality"]},
+      {"text": "We canceled dinner plans to see how it ended. No regrets.", "about": ["ending"]},
+      {"text": "Twenty minutes of good mood, every night.", "kinds": ["sitcom"]},
+      {"text": "I have never once guessed who did it, and I couldn't be happier.", "about": ["plot"], "kinds": ["crime"]},
+      {"text": "I cried in episode three, in episode six, and all through the last set of credits.", "about": ["emotion"], "kinds": ["drama"]},
+      {"text": "I know the map of this kingdom better than the map of my own town.", "about": ["world"], "kinds": ["fantasy"]},
+      {"text": "Finally, science fiction with a brain.", "kinds": ["scifi"]},
+      {"text": "I have very strong opinions about the housekeeper.", "about": ["characters"], "kinds": ["historical"]},
+      {"text": "Nice people bake cakes, and the world is a better place.", "kinds": ["reality"]},
+      {"text": "My son watches it, my daughter sings it, and I know it by heart.", "about": ["kids"], "kinds": ["animation"]},
+      {"text": "You laugh, you shiver, you start another episode.", "about": ["binge"], "except": ["reality", "animation"]},
+      {"text": "I wouldn't cut a thing, not even the opening credits.", "about": ["theme"]},
+      "A show that makes Mondays bearable.",
+      {"text": "I've recommended it to four people, and all four have thanked me.", "about": ["advice"]},
+      "Even the cat sat down to watch."
+    ],
+    "4": [
+      {"text": "Good show, and we're looking forward to the rest.", "about": ["next"]},
+      {"text": "Very good, apart from one or two sleepy episodes.", "about": ["filler"]},
+      {"text": "Gripping, well acted, easy to follow.", "except": ["reality", "animation"]},
+      {"text": "It starts slowly, and then you can't put the remote down.", "about": ["pilot"]},
+      "Just the right length for eating in front of.",
+      {"text": "I expected nothing, and here I am in season two.", "about": ["season", "surprise"]},
+      "Not the show of the century, but my Tuesdays are happy with it.",
+      {"text": "It makes me laugh often, which is all I ask of it.", "kinds": ["sitcom"]},
+      {"text": "One good case per episode, and I sleep soundly.", "kinds": ["crime"]},
+      {"text": "Very good, with a box of tissues within reach.", "about": ["emotion"], "kinds": ["drama"]},
+      {"text": "A little complicated, and very beautiful.", "kinds": ["fantasy", "scifi"]},
+      {"text": "Fine parlors, fine dresses, big secrets.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "I can't sew, and I shout advice at the screen.", "about": ["inspiration"], "kinds": ["reality"]},
+      {"text": "Pretty, funny, and the songs are bearable.", "about": ["theme"], "kinds": ["animation"]},
+      "A comfortable show, like a good armchair.",
+      {"text": "We're happy to come back to it every evening, which is a good sign.", "about": ["binge"]},
+      {"text": "A few slow stretches, quickly forgiven.", "about": ["filler"]}
+    ],
+    "3": [
+      "It's watchable, that's about all.",
+      "Fine in the background while you match socks.",
+      {"text": "Season one is good, and I'd stop there.", "about": ["season"]},
+      {"text": "Two good episodes, four average ones, and one I've already forgotten.", "about": ["filler"]},
+      {"text": "I like it, everyone else has left the living room.", "about": ["family"]},
+      {"text": "Some good jokes, always the same ones.", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "It's always the second person they question.", "about": ["plot"], "kinds": ["crime"]},
+      {"text": "Everybody suffers a great deal, and for a long time.", "about": ["emotion"], "kinds": ["drama"]},
+      {"text": "It needs an index for the names.", "about": ["characters"], "kinds": ["fantasy"]},
+      {"text": "Good ideas and gray corridors.", "about": ["world"], "kinds": ["scifi"]},
+      {"text": "The dresses are superb, and I forget the rest.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "Ten minutes of cooking, forty minutes of suspense.", "about": ["editing"], "kinds": ["reality"]},
+      {"text": "Cute, and a bit repetitive.", "about": ["filler"], "kinds": ["animation"]}
+    ],
+    "2": [
+      {"text": "I wanted to love it, and I lasted four episodes.", "about": ["quit"]},
+      {"text": "Too slow, too sad, too long.", "kinds": ["drama"]},
+      {"text": "A good idea, stretched like an old sweater.", "about": ["filler"]},
+      {"text": "I was promised that it picked up in episode five. It didn't.", "about": ["pilot"]},
+      {"text": "I ended up reading the summaries, it's faster.", "about": ["filler"]},
+      {"text": "The audience laughs, and I look around for the reason.", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "Three seasons, and nobody has thought of searching the garage.", "about": ["plot"], "kinds": ["crime"]},
+      {"text": "Plenty of fog, not many dragons.", "about": ["world"], "kinds": ["fantasy"]},
+      {"text": "They explain everything, and I understood nothing.", "about": ["plot"], "kinds": ["scifi"]},
+      {"text": "They have tea, they say nothing, they have more tea.", "about": ["filler"], "kinds": ["historical"]},
+      {"text": "The judge shouts, the contestant cries, repeat.", "about": ["judges"], "kinds": ["reality"]},
+      {"text": "My son asked for the weather report.", "about": ["kids"], "kinds": ["animation"]}
+    ],
+    "1": [
+      "Just terrible.",
+      {"text": "[Switched it off|Turned it off] halfway through episode one.", "about": ["quit"]},
+      "I'd sooner watch the washing machine, which has a better story.",
+      {"text": "A whole season to tell fifteen minutes of story.", "about": ["filler"]},
+      {"text": "Nobody in my house voted for a second episode.", "about": ["quit", "family"]},
+      {"text": "Six episodes, zero smiles, and it's a comedy.", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "Even the corpse looked bored.", "kinds": ["crime"]},
+      {"text": "I didn't cry, I yawned.", "about": ["emotion"], "kinds": ["drama"]},
+      {"text": "The elf ears keep slipping, and so does the story.", "about": ["effects"], "kinds": ["fantasy"]},
+      {"text": "The spaceship is made of cardboard, and so is the captain.", "about": ["effects"], "kinds": ["scifi"]},
+      {"text": "One of the footmen has a zipper.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "An hour of shouting over a quiche.", "about": ["editing"], "kinds": ["reality"]},
+      {"text": "I muted the TV, and the children thanked me.", "about": ["sound"], "kinds": ["animation"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I put on the first episode [while making dinner|to help me fall asleep], and [we ate cold food|my alarm rang before I was done].", "about": ["binge", "place"]},
+      {"text": "{subject} is the best show my TV has seen in [ages|years].", "about": ["comparison"]},
+      {"text": "I was looking for a show to last me [the winter|my whole vacation], and it lasted four days.", "about": ["binge"]},
+      {"text": "Everyone kept telling me to watch it, and I'd like to apologize to everyone.", "about": ["hype"]},
+      {"text": "I hardly ever give five stars, but I couldn't find anything to complain about.", "about": ["stars"]},
+      "There are shows you watch, and there are shows you talk about over breakfast.",
+      {"text": "I've just finished the season, and I don't know what to do with my evenings.", "about": ["season"]},
+      "What a show!",
+      {"text": "I went back to episode one ten minutes after finishing the last one.", "about": ["rewatch", "ending"]},
+      {"text": "We watch it as a couple, and getting ahead is grounds for a serious talk.", "about": ["family"]},
+      {"text": "I'm not really a TV person, and {subject} is turning me into one.", "about": ["surprise"]},
+      {"text": "From the first scene, you can tell that somebody knows where this is going.", "about": ["pilot"]},
+      {"text": "It's Sunday, it's three in the afternoon, I'm still in my pajamas, and {subject} is to blame.", "about": ["binge"]},
+      {"text": "I laughed so loud that my neighbor banged on the wall, then came over to ask for the title.", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "I like to brag that I always spot the killer, and {subject} has put me in my place.", "about": ["plot"], "kinds": ["crime"]},
+      {"text": "{subject} is about ordinary people, and there's nothing ordinary about it.", "about": ["characters"], "kinds": ["drama"]},
+      {"text": "I've always said that dragons weren't for me, and I take it all back.", "about": ["surprise"], "kinds": ["fantasy"]},
+      {"text": "{subject} asks one big question, and never treats you like a fool while you think about it.", "about": ["plot"], "kinds": ["scifi"]},
+      {"text": "I never thought that I'd lose sleep over the future of a button factory.", "about": ["plot"], "kinds": ["historical"]},
+      {"text": "I've never baked a loaf in my life, and I was shaking for somebody else's brioche.", "about": ["inspiration"], "kinds": ["reality"]},
+      {"text": "My kids picked it, and now I watch it without them.", "about": ["kids"], "kinds": ["animation"]},
+      "I meant to watch ten minutes, to be polite, and {subject} kept me company all winter.",
+      {"text": "I keep a notebook of shows to watch, and {subject} made me close the notebook.", "about": ["comparison"]},
+      {"text": "Somebody lent me a password and gave me some advice, and it was excellent advice.", "about": ["hype"]},
+      {"text": "Five stars, and here's why.", "about": ["stars"]},
+      {"text": "I never write reviews, because I'm usually busy with the next episode.", "about": ["binge"]},
+      {"text": "My friends have a new rule, which is that I can't bring up this show before dessert.", "about": ["hype"]}
+    ],
+    "4": [
+      {"text": "A solid show that [gets better with every episode|knows what it's doing].", "about": ["pilot"]},
+      {"text": "I nearly quit after the first episode, and that would have been a mistake.", "about": ["pilot"]},
+      "{subject} doesn't reinvent anything, but you feel at home very quickly.",
+      {"text": "We watch one episode a night, [like a little ritual|with a cup of tea], and we get grumpy if we miss it.", "about": ["binge", "place"]},
+      {"text": "My sister had been pushing it for months, and she had a point.", "about": ["hype"]},
+      {"text": "I'm halfway through, and I've slowed down on purpose to make it last.", "about": ["binge"]},
+      {"text": "The beginning asks for a little patience, and then it pays you back.", "about": ["pilot"]},
+      {"text": "{subject} ought to be better known.", "about": ["hype"]},
+      {"text": "A nice surprise, found at the very bottom of the catalog.", "about": ["surprise"]},
+      {"text": "This is the one I suggest to people who say there's nothing left to watch.", "about": ["advice"]},
+      {"text": "No thinking required, and some evenings that's exactly what the doctor ordered.", "kinds": ["sitcom", "reality", "animation"]},
+      {"text": "We've all met tired detectives before, but this one can cook, and it helps.", "about": ["characters"], "kinds": ["crime"]},
+      {"text": "Nothing blows up in {subject}, except a family dinner.", "kinds": ["drama"]},
+      {"text": "You need two episodes to learn the names, and after that it's a treat.", "about": ["pilot"], "kinds": ["fantasy"]},
+      {"text": "Fewer lasers than expected, more ideas than expected.", "about": ["surprise"], "kinds": ["scifi"]},
+      {"text": "Secrets below stairs, secrets above stairs, and I'd like some more.", "about": ["plot"], "kinds": ["historical"]},
+      {"text": "A competition where people help each other, and I had no idea that was allowed.", "about": ["judges"], "kinds": ["reality"]},
+      {"text": "A cartoon that parents can sit through, for once.", "about": ["kids"], "kinds": ["animation"]},
+      "{subject} is one of those shows you slip back into like a good sweater.",
+      "I started out watching it with one eye, and then I needed both.",
+      "It has its little flaws, and you end up fond of those too.",
+      "This show takes good care of its audience, and you notice."
+    ],
+    "3": [
+      {"text": "I can't make up my mind about {subject}.", "about": ["split"]},
+      {"text": "I really enjoyed the first season, and the rest a bit less.", "about": ["season"]},
+      {"text": "Some of it is very good and some of it isn't, often within the same episode.", "about": ["split"]},
+      {"text": "I'm still watching, more out of habit than anything else.", "about": ["next"]},
+      {"text": "I was hoping to love it, and I like it.", "about": ["letdown"]},
+      {"text": "Three episodes shorter, and they'd have had something.", "about": ["filler"]},
+      {"text": "{subject} starts with a bang, then seems to be looking for its keys.", "about": ["pilot"]},
+      {"text": "We're still arguing about it at home, and nobody has won.", "about": ["family"]},
+      {"text": "It's funny, then it's the same joke, then it's funny again.", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "Good cases, and far too much of the detective's private life.", "about": ["filler"], "kinds": ["crime"]},
+      {"text": "Very well acted, but it rains in every single scene.", "about": ["mood"], "kinds": ["drama"]},
+      {"text": "The world is magnificent, the people living in it a little less so.", "about": ["world"], "kinds": ["fantasy", "scifi"]},
+      {"text": "A handsome photo album, with a bit of story between the pictures.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "I like the contestants, and I've had enough of the countdown clock.", "about": ["editing"], "kinds": ["reality"]},
+      {"text": "My daughter gives it five stars, and I give it three, so there you go.", "about": ["kids", "stars"], "kinds": ["animation"]}
+    ],
+    "2": [
+      {"text": "{subject} should have been my kind of show.", "about": ["letdown"]},
+      {"text": "I liked the first season, and I don't recognize a thing in this one.", "about": ["season"]},
+      {"text": "I was told to hang on until episode [four|six], so I hung on, and I'm still hanging.", "about": ["pilot"]},
+      {"text": "I must have watched a different show from everybody else.", "about": ["hype"]},
+      {"text": "{subject} has one good idea, and repeats it eight times.", "about": ["filler"]},
+      {"text": "I kept going out of politeness.", "about": ["quit"]},
+      {"text": "I finished it while doing my accounts, and the accounts were more exciting.", "about": ["filler"]},
+      {"text": "There's a very good two-hour movie hiding inside these ten episodes.", "about": ["filler"]},
+      {"text": "The jokes arrive with a sign and a siren.", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "The detective has a painful past, an old car and nothing else.", "about": ["characters"], "kinds": ["crime"]},
+      {"text": "Everybody whispers in a dark kitchen, and this goes on for a season.", "about": ["mood"], "kinds": ["drama"]},
+      {"text": "There were three prophecies in the first episode, and I started counting candles.", "about": ["plot"], "kinds": ["fantasy"]},
+      {"text": "One mystery, then another, then another, and never an answer.", "about": ["plot"], "kinds": ["scifi"]},
+      {"text": "Picture a parade of hats, with subtitles.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "I liked this show back when you could still see people working.", "about": ["editing"], "kinds": ["reality"]},
+      {"text": "Everyone shouts, including the flowers.", "about": ["sound"], "kinds": ["animation"]},
+      {"text": "I gave this show a chance, and then a second one, and I should have stopped at zero.", "about": ["quit"]},
+      {"text": "There are slow shows, and then there's {subject}.", "about": ["filler"]}
+    ],
+    "1": [
+      {"text": "I lasted an episode and a half, and the half was a mistake.", "about": ["quit", "season", "ending", "next", "filler"]},
+      "Where to begin?",
+      {"text": "You have to wonder [who ordered a full season of this|how there can be a season two].", "about": ["season"]},
+      {"text": "{subject} did at least give me time to tidy the whole living room.", "about": ["place"]},
+      {"text": "I always give a show three episodes, and I have rarely regretted my principles so much.", "about": ["pilot", "season", "ending", "next"]},
+      "I thought there was something wrong with my TV, but no, it's on purpose.",
+      {"text": "Nothing works, and it doesn't work for ten episodes.", "about": ["filler"]},
+      {"text": "My other half still holds it against me that I picked this.", "about": ["family"]},
+      {"text": "I'm here to warn the others, which is the only service this show can offer.", "about": ["advice"]},
+      {"text": "I did my taxes during this comedy, and the taxes got more laughs.", "about": ["laughs"], "kinds": ["sitcom"]},
+      {"text": "The police should look into the script.", "about": ["plot"], "kinds": ["crime"]},
+      {"text": "Ten hours of misery, and not a minute of feeling.", "about": ["emotion"], "kinds": ["drama"]},
+      {"text": "The dragon looks embarrassed to be there.", "about": ["effects"], "kinds": ["fantasy"]},
+      {"text": "Humanity is in danger, and by the end I was rooting for the comet.", "about": ["plot"], "kinds": ["scifi"]},
+      {"text": "My grandmother lived through this period, and she switched it off.", "about": ["period"], "kinds": ["historical"]},
+      {"text": "They judge soup as if it had committed a crime.", "about": ["judges"], "kinds": ["reality"]},
+      {"text": "One minute of that voice, and I suggested a trip to the park in the rain.", "about": ["sound"], "kinds": ["animation"]},
+      "I'm still trying to work out who this show is for, and I hope that somebody has warned them.",
+      {"text": "{subject} manages to be too short to have a story and too long for the one it tells.", "about": ["filler"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Watch it, and warn your friends that you won't be answering.", "about": ["advice"]},
+      {"text": "Somebody give us another season, and quickly.", "about": ["next"]},
+      {"text": "Stock up on snacks.", "about": ["binge"]},
+      {"text": "I'm saving the last episode for a bad day.", "about": ["ending"]},
+      {"text": "Five stars, one for each night I didn't sleep.", "about": ["stars", "binge"]},
+      {"text": "I'm now looking for a show to replace it, and it isn't going well.", "about": ["comparison"]},
+      {"text": "Thank you to everyone who made it, and good luck to my sleep.", "about": ["binge"]},
+      {"text": "Start on a Friday, not on a Sunday night.", "about": ["advice"]},
+      "[A gem|A treasure], no question.",
+      {"text": "I recommend it to everybody, including strangers on the bus.", "about": ["advice"]},
+      {"text": "If they cancel it, I'm writing a letter.", "about": ["next"]},
+      {"text": "It has joined the little pile of shows I go back to when it rains.", "about": ["rewatch"]},
+      {"text": "My nightly good mood, in twenty minutes.", "kinds": ["sitcom"]},
+      {"text": "Best watched with someone who enjoys being wrong about the killer.", "about": ["plot", "advice"], "kinds": ["crime"]},
+      {"text": "I called my sister after the final episode, and you'll call yours.", "about": ["ending"], "kinds": ["drama"]},
+      {"text": "I want a map, a cloak and the next season.", "about": ["next"], "kinds": ["fantasy"]},
+      {"text": "You'll think about it the next time you look up at the sky.", "kinds": ["scifi"]},
+      {"text": "I've been saying \"very good, madam\" to my coworkers all week.", "about": ["dialogue"], "kinds": ["historical"]},
+      {"text": "Be careful, you'll end up buying a cake pan.", "about": ["inspiration"], "kinds": ["reality"]},
+      {"text": "It's now a fixture of our Saturday mornings.", "about": ["kids"], "kinds": ["animation"]},
+      {"text": "Its only flaw is the closing credits of the final episode.", "about": ["ending"]},
+      {"text": "Treat yourself, and hide the clock.", "about": ["advice", "binge"]},
+      {"text": "We weren't bored for a minute, and we're hard to please.", "about": ["family"]},
+      {"text": "Here's a show that has earned its reputation.", "about": ["hype"]},
+      {"text": "I'd give it as a present, if you could wrap a TV show.", "about": ["advice"]}
+    ],
+    "4": [
+      {"text": "Sign me up for another season.", "about": ["next"]},
+      {"text": "Give it three episodes, and it'll take care of the rest.", "about": ["pilot", "advice"]},
+      {"text": "It isn't perfect, but I'll be back next week.", "about": ["next"]},
+      {"text": "Four stars, and probably five if the next season keeps its word.", "about": ["stars", "next"]},
+      {"text": "Good company for a weeknight.", "about": ["place"]},
+      {"text": "Recommended, with a blanket.", "about": ["advice"]},
+      {"text": "Just right between two heavier shows.", "about": ["comparison"]},
+      "You get more attached to it than you'd think.",
+      {"text": "Good for a few laughs before bed.", "kinds": ["sitcom"]},
+      {"text": "A safe choice if you like a proper investigation.", "kinds": ["crime"]},
+      {"text": "Not for a gloomy evening, but don't miss it.", "about": ["advice"], "kinds": ["drama"]},
+      {"text": "Take notes at the start, then enjoy the ride.", "about": ["advice"], "kinds": ["fantasy", "scifi"]},
+      {"text": "Goes very well with tea and a cookie.", "kinds": ["historical", "reality"]},
+      {"text": "The little ones adore it, the big ones survive.", "about": ["kids"], "kinds": ["animation"]},
+      "Nothing revolutionary, and a lot of pleasure.",
+      {"text": "It leaves you in a good mood, and that's plenty.", "except": ["drama"]},
+      {"text": "More people should know about it, so pass it on.", "about": ["hype"]}
+    ],
+    "3": [
+      {"text": "One for when you've already seen everything else.", "about": ["advice"]},
+      {"text": "Three stars, and we'll see about next season.", "about": ["stars", "next"]},
+      {"text": "I won't tell you to watch it, and I won't tell you not to.", "about": ["advice"]},
+      {"text": "Watch the first season, and make up the rest yourself.", "about": ["season", "advice"]},
+      "Good company for a pile of ironing.",
+      "No regrets, and no memories either.",
+      {"text": "For fans of the genre, who are patient people.", "about": ["advice"]},
+      "An average show that has its good days.",
+      {"text": "I've seen worse, I've seen better, often on the same evening.", "about": ["comparison"]}
+    ],
+    "2": [
+      {"text": "Read the summary, and save yourself nine hours.", "about": ["advice", "time"]},
+      {"text": "Two stars for the actors, who are innocent.", "about": ["stars", "acting"], "except": ["reality", "animation"]},
+      {"text": "I'm stopping here, and I don't think anyone will mind.", "about": ["quit"]},
+      {"text": "They'll have to go on without me.", "about": ["next"]},
+      {"text": "There are so many other shows, just pick one at random.", "about": ["advice", "comparison"]},
+      {"text": "It's a pity, because there was an idea in there.", "about": ["letdown"]},
+      {"text": "I'll keep the opening credits, and they can have the rest back.", "about": ["theme"]}
+    ],
+    "1": [
+      {"text": "Run, or take a nap.", "about": ["advice"]},
+      {"text": "One star, because zero isn't on the menu.", "about": ["stars"]},
+      {"text": "If there's a second season, please don't tell me.", "about": ["next", "season"]},
+      {"text": "I deleted it from my list, and then I opened a window.", "about": ["quit"]},
+      {"text": "Look out of your own window instead, the characters are better.", "about": ["advice"]},
+      {"text": "My remote has never been so useful.", "about": ["quit"]},
+      {"text": "I'm going back to my old shows, they know me.", "about": ["comparison"]}
+    ]
+  },
+  "contrasts": [
+    "On the other hand,",
+    "However,",
+    "Unfortunately,",
+    "Sadly,",
+    "That said,"
+  ],
+  "lists": {
+    "pros": [
+      "Pros: {}.",
+      "The good: {}.",
+      "What I liked: {}.",
+      "Highlights: {}."
+    ],
+    "cons": [
+      "Cons: {}.",
+      "The bad: {}.",
+      "What didn't work: {}.",
+      "Lowlights: {}."
+    ]
+  },
+  "contexts": [
+    {"text": "We started it [when we were all down with the flu|during a week of rain|on moving day, sitting on boxes], [with soup and no plans|without even reading the summary].", "about": ["place"]},
+    {"text": "I watched it [on the train, morning and evening|on my phone, on my lunch breaks|while ironing shirts for the whole family], so I had it in small slices.", "about": ["place", "binge"]},
+    {"text": "[My sister-in-law|A guy at work|My neighbor|My hairdresser] had been talking about it since [Christmas|the summer|last fall], and I finally said yes to get some peace.", "about": ["place", "hype"]},
+    {"text": "There were [two|three|four] of us following it, with one rule: [nobody watches ahead|whoever falls asleep doesn't get to ask questions].", "about": ["place", "family"]},
+    {"text": "I should say that I had just finished a very [long|good|bad] show, so this one had a tough act to follow.", "about": ["place", "comparison"]},
+    {"text": "I signed up for a free month [to watch this show|for this and nothing else], and gave myself [ten days|two weeks] to get through it.", "about": ["place", "price"]},
+    {"text": "We needed something to watch [over dinner|once the kids were in bed], and [the coin toss|the third suggestion] won.", "about": ["place", "family"]},
+    {"text": "I'd started it [two years|ages] ago and forgotten about it, and I picked it up again [by accident|on a boring Sunday].", "about": ["place"]},
+    {"text": "I'm writing this [five|six|seven] episodes in, with [a cat on my lap|some leftover pizza], so don't expect anything scientific.", "about": ["place"]},
+    {"text": "My oldest [was home for the holidays|had a leg in a cast], and we had to find a show for two generations.", "about": ["place", "family"]}
+  ],
+  "premises": [
+    {"text": "I'm not going to tell you anything, because [the first surprise comes ten minutes in|even the official summary gives away too much].", "except": ["reality"]},
+    {"text": "It all starts with [a phone call in the middle of the night|a train that doesn't show up|a photograph in a drawer], and [every episode adds a question|the trouble moves in for good].", "except": ["reality", "sitcom", "animation"]},
+    {"text": "It follows a handful of people who should never have met, and [chance won't leave them alone|one secret forces them to stick together].", "except": ["reality", "animation"]},
+    {"text": "A detective [transferred to the middle of nowhere|back in her home town] looks into [a lawyer found in an empty swimming pool|three disappearances on the same Tuesday|a fire that everybody calls an accident], and [the mayor smiles a lot|nobody saw a thing, of course].", "kinds": ["crime"]},
+    {"text": "Every episode has its own case, and behind it there's [an old investigation|a name crossed out of a file] that keeps coming back [like a bad smell|just when you'd forgotten about it].", "kinds": ["crime"]},
+    {"text": "[Four roommates|Two sisters and their ex-brother-in-law|Three generations] share [an apartment that's too small|a pizzeria with no customers|a single bathroom], and [nobody ever reads the notes on the fridge|the landlord always drops by at the worst time].", "kinds": ["sitcom"]},
+    {"text": "It's set in [a small photocopier company|a town hall|a driving school], where [the boss thinks he's loved|nothing has been fixed in ten years].", "kinds": ["sitcom"]},
+    {"text": "A family gets together for [a funeral|the sale of the house|a birthday], and discovers [a fourth child|an enormous debt|a box of letters that were never sent].", "kinds": ["drama"]},
+    {"text": "It follows the night team at [a small hospital|a call center|a rescue service], where [everyone is hiding something in their locker|the troubles of the day always find a way in].", "kinds": ["drama"]},
+    {"text": "[An apprentice witch|A blacksmith's daughter|The castle cook] inherits [a throne that nobody wants|an egg that breathes|a curse that's already old], and [four kingdoms get involved|winter is coming in faster than planned].", "kinds": ["fantasy"]},
+    {"text": "In this world [magic is paid for in memories|the dead can vote|the maps change overnight], and [a thief|a librarian] has just worked out how to cheat.", "kinds": ["fantasy"]},
+    {"text": "The crew of a ship wakes up [eighty years late|with one passenger too many|in front of the wrong planet], and [the computer insists that all is well|somebody has wiped the logbook].", "kinds": ["scifi"]},
+    {"text": "In the fairly near future you can [rent out your face|back up your dreams|send a copy of yourself to work], and [a woman in customer service|a delivery man] finds the bug.", "kinds": ["scifi"]},
+    {"text": "It follows a big house in [1890|1912|1924], [with the family upstairs and the staff downstairs|where the money is gone and everyone pretends], until [a letter goes to the wrong floor|a cousin they thought was dead rings the bell].", "kinds": ["historical"]},
+    {"text": "Three women who work in [a match factory|a lace workshop|a printing house] decide to [start a business of their own|stand up to the boss], in an age that isn't asking for their opinion.", "kinds": ["historical"]},
+    {"text": "The idea is simple: [twelve|ten] amateurs, [a tent|a warehouse|a big garden], [three challenges|one absurd theme] a week, and somebody goes home [on Sunday|that same night].", "kinds": ["reality"]},
+    {"text": "Contestants who have never met have to [work in pairs|share the same tools], in front of a panel that is [kind but precise|fond of tasting, touching and sighing].", "kinds": ["reality"]},
+    {"text": "A gang of animals [runs a post office|fixes things for the whole village|runs a school without a teacher], and every episode brings [a small problem and a big song|an argument, an idea and a snack].", "kinds": ["animation"]},
+    {"text": "[A little inventor|A very careful armadillo|A jet-powered grandmother] has to [find a lost teddy bear|save the village fair|learn how to lose], in [ten|twelve] minutes and with a great deal of jam.", "kinds": ["animation"]}
+  ],
+  "upturns": [
+    "That said,",
+    "Still,",
+    "On the other hand,",
+    "To be fair,"
+  ],
+  "aspects": {
+    "plot": {
+      "positive": [
+        {"text": "The writers drop little details in episode one and pick them up in episode eight, and I clapped in my own living room.", "except": ["reality"]},
+        {"text": "The story moves forward in every episode, which ought to be the bare minimum and no longer is.", "except": ["reality"]},
+        {"text": "You think you've figured it out, you announce it proudly to the whole room, and the next episode makes a fool of you.", "except": ["reality"]},
+        {"text": "Nothing is there by accident, not even [the vase in the first episode|the neighbor watering her plants].", "except": ["reality"]}
+      ],
+      "negative": [
+        {"text": "The plot goes around in circles, and drives past the same house three times.", "except": ["reality"]},
+        {"text": "The writers have forgotten half of the questions they asked at the start, and I haven't.", "except": ["reality"]},
+        {"text": "A secret twin turns up along the way, and that's when I put my cup down.", "except": ["animation", "reality"]},
+        {"text": "I'd worked out the ending before the pasta water boiled.", "except": ["reality"]}
+      ],
+      "reservation": [
+        {"text": "One of the side stories leads nowhere, but it's pleasant company on the way.", "except": ["reality"]},
+        {"text": "You do have to pay attention, because one trip to the bathroom can cost you an uncle.", "except": ["animation", "sitcom", "reality"]}
+      ],
+      "concession": [
+        {"text": "The starting point is very good, and I'd have loved to see what somebody else did with it.", "except": ["reality"]}
+      ],
+      "pros": [
+        {"text": "a cleverly built plot", "except": ["reality"]}
+      ],
+      "cons": [
+        {"text": "a story that goes in circles", "except": ["reality"]}
+      ]
+    },
+    "characters": {
+      "positive": [
+        {"text": "The characters change little by little, the way people do, and you only notice when you go back to the beginning.", "except": ["reality"]},
+        {"text": "Even the neighbor with two lines per episode has a life, an opinion and a coat of his own.", "except": ["reality"]},
+        {"text": "I couldn't stand [the mother-in-law|the boss|the little brother] at first, and now I'm terrified that something will happen to them.", "except": ["reality"]},
+        {"text": "Everybody is wrong, everybody has their reasons, and you change sides with every episode.", "except": ["animation", "reality"]},
+        {"text": "Each of them has their own way of walking into a room, and that's how you know a good show.", "except": ["reality"]}
+      ],
+      "negative": [
+        {"text": "I couldn't hold on to a single name, so at home we say \"the tall one\" and \"the one who sighs\".", "except": ["reality"]},
+        {"text": "The characters get a new personality whenever the episode needs one.", "except": ["reality"]},
+        {"text": "Everyone is unpleasant, and the show seems to think that this is deep.", "except": ["animation", "reality"]}
+      ],
+      "reservation": [
+        {"text": "One or two characters vanish without a word of explanation, and I hope they're doing well.", "except": ["reality"]}
+      ],
+      "concession": [
+        {"text": "[The grandmother|The mailman|The waitress] is terrific, and deserves a better show.", "except": ["reality"]}
+      ],
+      "pros": [
+        {"text": "characters you worry about", "except": ["reality"]}
+      ],
+      "cons": [
+        {"text": "characters with no flavor", "except": ["reality"]}
+      ]
+    },
+    "acting": {
+      "positive": [
+        {"text": "The cast gets along so well that you feel you're intruding.", "except": ["reality", "animation"]},
+        {"text": "The lead actress can say anything with one eyebrow, and she makes full use of it.", "except": ["reality", "animation"]},
+        {"text": "They're all spot on, right down to the man who delivers the pizza.", "except": ["reality", "animation"]},
+        {"text": "There's an actor I had filed under \"perfect son-in-law\", and here he's unrecognizable and terrific.", "except": ["reality", "animation"]}
+      ],
+      "negative": [
+        {"text": "The actors are reading their lines from somewhere behind the camera, and you can nearly follow their eyes.", "except": ["reality", "animation"]},
+        {"text": "The leading man has one expression, and it would work best on a passport.", "except": ["reality", "animation"]},
+        {"text": "You can tell that the actors want to go home, and I sympathize.", "except": ["reality", "animation"]}
+      ],
+      "reservation": [
+        {"text": "The younger ones are a bit stiff at first, and it wears off after three episodes.", "except": ["reality", "animation"]}
+      ],
+      "concession": [
+        {"text": "The actors are trying hard, and you can even tell which ones have asked to leave.", "except": ["reality", "animation"]}
+      ],
+      "pros": [
+        {"text": "an excellent cast", "except": ["reality", "animation"]}
+      ],
+      "cons": [
+        {"text": "very stiff acting", "except": ["reality", "animation"]}
+      ]
+    },
+    "dialogue": {
+      "positive": [
+        {"text": "The writing is so good that I catch myself using their lines at work.", "except": ["reality", "animation"]},
+        {"text": "People cut each other off, take offense and change the subject, exactly like at my house.", "except": ["reality", "animation"]},
+        {"text": "We've adopted three of the lines at home, and our guests have no idea what we're talking about.", "except": ["reality", "animation"]},
+        {"text": "There's an argument about [an umbrella|a parking space] that lasts eight minutes, and I'd have listened for an hour.", "except": ["reality", "animation"]}
+      ],
+      "negative": [
+        {"text": "Everybody reminds everybody else of their job and how they're related, in case it had slipped their mind.", "except": ["reality", "animation"]},
+        {"text": "Nobody finishes a sentence, and everyone leaves by slamming the door.", "except": ["reality", "animation"]}
+      ],
+      "reservation": [
+        {"text": "Some of the lines are a bit too polished for somebody who has just got out of bed.", "except": ["reality", "animation"]}
+      ],
+      "concession": [
+        {"text": "Two or three lines are very funny, one of them on purpose.", "except": ["reality", "animation"]}
+      ],
+      "pros": [
+        {"text": "dialogue that rings true", "except": ["reality", "animation"]}
+      ],
+      "cons": [
+        {"text": "wooden dialogue", "except": ["reality", "animation"]}
+      ]
+    },
+    "binge": {
+      "positive": [
+        "Every episode stops at the worst possible moment, and my thumb hit \"next\" without consulting me.",
+        "My plan was one episode a night, an excellent plan that held until nine o'clock.",
+        "My TV keeps asking politely if I'm still watching, and the answer is always yes.",
+        "I missed [my bus stop|the farmers' market|a call from my mother] because of one episode, and I'd do it again."
+      ],
+      "negative": [
+        "Nothing makes you want to start the next episode, and then it starts by itself, the traitor.",
+        "After two episodes in a row, you can't tell which one you've just seen.",
+        "It took me three weeks to finish four episodes, and I wasn't savoring them."
+      ],
+      "reservation": [
+        "It's a delight in small doses, and three episodes back to back is a bit much."
+      ],
+      "concession": [
+        "You can skip an episode and miss nothing, and I took full advantage of that."
+      ],
+      "pros": [
+        "whole evenings gone in a flash"
+      ],
+      "cons": [
+        "no urge to see the next one"
+      ]
+    },
+    "length": {
+      "positive": [
+        {"text": "The episodes run [twenty-five|forty] minutes, with nothing to trim, and you can still get to bed at a decent hour.", "except": ["animation"]},
+        {"text": "Eight episodes, an actual story, an actual ending, and everybody goes home.", "about": ["season", "next", "filler", "ending"], "except": ["reality", "sitcom", "animation"]},
+        "An episode lasts as long as dinner, and at our house dinner now lasts as long as an episode."
+      ],
+      "negative": [
+        {"text": "The episodes run over an hour, and twenty minutes of that is people looking out of windows.", "except": ["reality", "sitcom", "animation"]},
+        {"text": "There are so few episodes that the season is over just as you get comfortable.", "about": ["filler"]}
+      ],
+      "reservation": [
+        "The episodes are a little long, so I cut them in half and everyone's happy."
+      ],
+      "concession": [
+        "The episodes are short, and I'm grateful for that."
+      ],
+      "pros": [
+        "episodes that are just long enough"
+      ],
+      "cons": ["endless episodes"]
+    },
+    "filler": {
+      "positive": [
+        "There isn't one episode that's just there to fill space, and each of them could be somebody's favorite.",
+        "I looked for an episode to skip to save time, and I couldn't find one.",
+        "Even the episode with [the dinner|the elevator|the blackout], where next to nothing happens, is a little jewel."
+      ],
+      "negative": [
+        "There's enough here for four good episodes, and unfortunately there are ten.",
+        {"text": "The middle episode is a recap of the earlier ones, with people staring into a fire and remembering.", "except": ["reality", "animation"]},
+        {"text": "You could take out every second episode, and only the actors would notice.", "except": ["animation"]}
+      ],
+      "reservation": [
+        "It slows down a little in the middle of the season, but hang in there, it picks up.",
+        "One episode in five is there to let you breathe, and I'd have been happy to keep running."
+      ],
+      "concession": [
+        "Three of the episodes are really good, and I can give you the numbers."
+      ],
+      "pros": ["no wasted episodes"],
+      "cons": ["a lot of padding"]
+    },
+    "pilot": {
+      "positive": [
+        "The first episode sets everything up in half an hour, without anybody explaining a thing out loud.",
+        "Ten minutes into the first episode, I'd already told people that I wasn't going out that night.",
+        "The first episode makes you curious without ever begging for it."
+      ],
+      "negative": [
+        "The first episode is basically one very long trailer for the second.",
+        "The beginning is so confusing that I checked twice whether I'd started on the wrong season.",
+        {"text": "The first episode introduces fourteen people in twenty minutes, like a wedding.", "except": ["animation"]}
+      ],
+      "reservation": [
+        "The first episode isn't the best one, so don't judge the show by it."
+      ],
+      "concession": [
+        "The first episode is excellent, and maybe that's what makes the rest so sad."
+      ],
+      "pros": ["a strong first episode"],
+      "cons": ["a clumsy start"]
+    },
+    "season": {
+      "positive": [
+        "The second season dares to pack up and go somewhere else, and it's even better than the first.",
+        "Several seasons in, it can still surprise me, and I can't say that about all of my friends.",
+        "Every season has a flavor of its own, and I couldn't tell you which one I like best."
+      ],
+      "negative": [
+        "The first season was a little gem, and the later ones are living off its savings.",
+        "It should have ended a season earlier, and you get the feeling that everyone on set knew.",
+        {"text": "With every new season somebody I liked leaves, and somebody with a motorcycle arrives.", "except": ["animation", "reality"]}
+      ],
+      "reservation": [
+        "The second season dips a little, and then the third puts everything right."
+      ],
+      "concession": [
+        "The first season is still very good, and nobody is forcing you to go any further."
+      ],
+      "pros": [
+        "a show that improves with age"
+      ],
+      "cons": ["one season too many"]
+    },
+    "next": {
+      "positive": [
+        "The date of the next season is already on my kitchen calendar, between the dentist and our vacation.",
+        "I read other fans' theories while I wait for the next season, and I even have my own, which is silly.",
+        "A new season has been announced, and I shouted loud enough to worry the dog."
+      ],
+      "negative": [
+        "They canceled it in the middle of a sentence, and I'm taking it personally.",
+        "There's [a year|eighteen months] between seasons, and by then I won't remember who anybody is."
+      ],
+      "reservation": [
+        "It'll be a long wait for the next season, so don't rush through this one."
+      ],
+      "concession": [
+        "Another season has been announced, and it can only go up from here."
+      ],
+      "pros": [
+        "every reason to want more"
+      ],
+      "cons": ["a show left unfinished"]
+    },
+    "ending": {
+      "positive": [
+        {"text": "The last episode answers nearly everything, and leaves just enough to argue about over breakfast.", "except": ["reality"], "about": ["next"]},
+        {"text": "The season finale got me up off the couch, which is more than the doorbell can do.", "except": ["reality"], "about": ["next"]},
+        {"text": "The last shot of the season lasts three seconds, and we talked about it for three days.", "except": ["reality"], "about": ["next"]}
+      ],
+      "negative": [
+        {"text": "The season ends on a door opening, and we'll never know who was behind it.", "except": ["sitcom", "animation", "reality"], "about": ["next"]},
+        {"text": "The last episode ties everything up in ten minutes, the way you tidy before guests arrive.", "except": ["reality"], "about": ["next"]}
+      ],
+      "reservation": [
+        {"text": "The ending is a little hurried, as if someone was waiting to lock up the studio.", "except": ["reality"], "about": ["next"]}
+      ],
+      "concession": [
+        {"text": "The ending is quite good, provided that you're still around for it.", "except": ["reality"], "about": ["next"]}
+      ],
+      "pros": [
+        {"text": "a season finale to remember", "except": ["reality"], "about": ["next"]}
+      ],
+      "cons": [
+        {"text": "a botched ending", "except": ["reality"], "about": ["next"]}
+      ]
+    },
+    "family": {
+      "positive": [
+        "There are three of us with three kinds of taste and one TV, and this is the first show we haven't had to negotiate.",
+        "My father only watches cycling and the weather, and now he asks me when we're doing the next one.",
+        "My mother and I go over each episode on the phone on Sundays, and it has become our little ritual.",
+        "Three generations on one couch, and the only argument was about the blanket."
+      ],
+      "negative": [
+        "I tried to show it to my family, and one after the other they remembered something urgent upstairs.",
+        "It did bring my two teenagers together, united in asking for something else."
+      ],
+      "reservation": [
+        "Agree on it before you start, because in our house one of us loves it and the other one sighs."
+      ],
+      "concession": [
+        "At least we all agreed on turning it off, and we rarely agree."
+      ],
+      "pros": [
+        "a show we can all agree on"
+      ],
+      "cons": [
+        "an empty living room by episode two"
+      ]
+    },
+    "price": {
+      "positive": [
+        "Counted in hours of fun, my subscription has never been such a bargain.",
+        "I bought the whole season, and I haven't regretted it once, not even when I saw the statement.",
+        "I was going to cancel my subscription this month, and this show won the negotiation."
+      ],
+      "negative": [
+        "Paying for this by the episode is like buying soup by the spoonful.",
+        "The first season is free, the others aren't, and you notice the trap a little late.",
+        "I signed up because of it, and I canceled because of it too."
+      ],
+      "reservation": [
+        "It's a bit pricey by the episode, so get the full season or wait for a deal."
+      ],
+      "concession": [
+        "It's included in the subscription, so all I lost was my evenings."
+      ],
+      "pros": [
+        "included with the subscription"
+      ],
+      "cons": ["an overpriced season"]
+    },
+    "streaming": {
+      "positive": [
+        "The picture is gorgeous, the video never hesitated, and it always picks up right where I dozed off.",
+        "I downloaded the season before a train ride, it all worked, and the ride felt too short."
+      ],
+      "negative": [
+        "The video cuts out [three|four] times per episode, always just before the answer.",
+        {"text": "The episodes are listed out of order, and I went to the wedding before they had met.", "except": ["reality", "animation"]},
+        "The sound runs a second ahead of the picture, so every door slams before it shuts."
+      ],
+      "reservation": [
+        "The app sometimes forgets where I was, and a small notebook has solved the problem."
+      ],
+      "concession": [
+        "The picture is very nice, so let's talk about the picture and leave it there."
+      ],
+      "pros": ["a flawless picture"],
+      "cons": [
+        "a video that keeps cutting out"
+      ]
+    },
+    "ads": {
+      "positive": [
+        "No breaks and no commercials, and I'd forgotten how restful that is.",
+        "You can go from one episode to the next without a car or a yogurt getting involved."
+      ],
+      "negative": [
+        {"text": "There are so many commercials that I know the car better than I know the characters.", "except": ["reality"]},
+        "They cut to commercials in the middle of a sentence, then play the sentence again, then cut again.",
+        "It's the same mattress commercial six times an episode, and the worst part is that I've started looking at mattresses."
+      ],
+      "reservation": [
+        "There are a few commercials in the middle, just long enough to go and get a yogurt."
+      ],
+      "concession": [
+        "The commercial breaks gave me time to empty the dishwasher."
+      ],
+      "pros": ["no commercials"],
+      "cons": ["constant interruptions"]
+    },
+    "subtitles": {
+      "positive": [
+        {"text": "I switched on the subtitles, and I discovered how many good jokes people mutter under their breath.", "except": ["animation"]},
+        {"text": "Everyone speaks clearly, even in the rain, and my remote has finally had some rest.", "except": ["animation"]}
+      ],
+      "negative": [
+        {"text": "The subtitles catch every other sentence, and never the one you needed.", "except": ["animation"]},
+        {"text": "Everybody mumbles, and I now know the volume button better than the plot.", "except": ["reality", "animation"]}
+      ],
+      "reservation": [
+        {"text": "The accents take some getting used to, and subtitles for the first two episodes will sort that out.", "except": ["animation"]}
+      ],
+      "concession": [
+        {"text": "The subtitles are very good, and may well be the best-written part.", "except": ["animation"]}
+      ],
+      "pros": [
+        {"text": "careful subtitles", "except": ["animation"]}
+      ],
+      "cons": [
+        {"text": "mumbling from start to finish", "except": ["animation"]}
+      ]
+    },
+    "theme": {
+      "positive": [
+        "I never skip the opening credits, and in my house that's a form of love.",
+        "The music is so well chosen that I'd looked up four songs before the end of the first episode.",
+        "One tiny detail changes in the opening credits every time, and we all race to spot it.",
+        "Three notes of that music, and everybody leaves the kitchen to come and sit down."
+      ],
+      "negative": [
+        "The opening credits last a minute forty, and by episode ten you feel every second.",
+        {"text": "There's a sad piano song at the end of every episode, in case we'd missed that we were supposed to be sad.", "except": ["sitcom", "animation"]},
+        "The music tells you when to laugh, when to cry and when to be scared, and I don't like taking orders."
+      ],
+      "reservation": [
+        "The music sometimes covers the voices a little, especially if you're eating chips."
+      ],
+      "concession": [
+        "The opening credits are magnificent, and I've watched them more often than the episodes."
+      ],
+      "pros": [
+        "a theme tune you'll hum all day"
+      ],
+      "cons": [
+        "music that won't leave you alone"
+      ]
+    },
+    "visuals": {
+      "positive": [
+        {"text": "It's shot with as much care as any movie, and I hit pause just to look at a hallway.", "except": ["sitcom", "animation", "reality"]},
+        {"text": "The light shifts with the mood of the characters, and you feel it long before you notice it.", "except": ["reality"]},
+        {"text": "Every apartment looks like the person who lives there, right down to [the fridge magnets|the slippers by the door].", "except": ["fantasy", "scifi", "historical", "animation", "reality"]}
+      ],
+      "negative": [
+        {"text": "It's all filmed in the dark, and what I mostly saw on the screen was my own reflection.", "except": ["sitcom", "animation", "reality"]},
+        {"text": "The walls shake when somebody shuts a door, and people shut a lot of doors.", "except": ["animation", "reality"]}
+      ],
+      "reservation": [
+        {"text": "The picture is a bit dark at times, so close the curtains before you start.", "except": ["sitcom", "animation", "reality"]}
+      ],
+      "concession": [
+        {"text": "It's pretty, you can't take that away from it.", "except": ["reality"]}
+      ],
+      "pros": [
+        {"text": "beautiful camera work", "except": ["reality"]}
+      ],
+      "cons": [
+        {"text": "a picture that's far too dark", "except": ["sitcom", "animation", "reality"]}
+      ]
+    },
+    "rewatch": {
+      "positive": [
+        "I watched it again with someone who had never seen it, and I kept an eye on their face all season.",
+        "On the second pass you see all the things you missed, and you wonder where you'd put your eyes.",
+        "It's my show for days when I have a cold, I know it by heart, and it still works."
+      ],
+      "negative": [
+        "I went back to give it a second chance, and I remembered why I'd forgotten the first."
+      ],
+      "reservation": [
+        "Once is enough, I think, but it was a very good once."
+      ],
+      "concession": [
+        {"text": "I might go back to one episode, the one with [the wedding|the power cut|the storm].", "except": ["reality", "animation"]}
+      ],
+      "pros": [
+        "a show worth going back to"
+      ],
+      "cons": ["nothing to go back for"]
+    },
+    "comparison": {
+      "positive": [
+        "People compare it to much bigger shows, and it's the bigger shows that should be worried.",
+        "I tried to start another show right afterwards, and the poor thing never stood a chance.",
+        "It has taken the place of my favorite show, which had held it for [ten|fifteen] years."
+      ],
+      "negative": [
+        "It's a copy of a show I used to love, made by someone who had it described to them over the phone.",
+        "There's a new show like this every week, and next week will be no different.",
+        "They took a little of everything that works elsewhere, and it tastes like a cold buffet."
+      ],
+      "reservation": [
+        "It often reminds you of an older show, and the memory doesn't always do it any favors."
+      ],
+      "concession": [
+        "It still beats what my brother-in-law makes us watch."
+      ],
+      "pros": ["a voice of its own"],
+      "cons": [
+        "a feeling of having seen it all before"
+      ]
+    },
+    "surprise": {
+      "positive": [
+        "I put it on for some background noise, and it was the housework that ended up in the background.",
+        "The summary did nothing for me, neither did the poster, and it's now my best memory of the winter.",
+        "I picked it [because of the title|by mistake, aiming for the one next to it], and I'd like to thank my thumb."
+      ],
+      "negative": [
+        "We were promised the event of the year, and the event was mostly the poster.",
+        "I'd read so much praise that I assumed I had the wrong episode, and then the wrong season."
+      ],
+      "reservation": [
+        "It isn't at all the show that the poster promised, and it took me two episodes to forgive it."
+      ],
+      "concession": [
+        "I was expecting worse, which isn't much of a compliment, but it's the one I have."
+      ],
+      "pros": ["a very nice surprise"],
+      "cons": [
+        "a balloon that slowly deflates"
+      ]
+    },
+    "content": {
+      "positive": [
+        {"text": "You can watch it with your parents or your teenagers, and nobody suddenly takes an interest in the ceiling.", "except": ["animation", "reality"]},
+        {"text": "It can scare you or hurt you without showing a thing, and that's much stronger.", "except": ["sitcom", "animation", "reality"]}
+      ],
+      "negative": [
+        {"text": "The bedroom scenes turn up on schedule, like trains, and add nothing to the story.", "except": ["animation", "reality"]},
+        {"text": "It's violent for the sake of it, and I spent half an episode behind a cushion.", "except": ["animation", "reality"]}
+      ],
+      "reservation": [
+        {"text": "A few scenes are pretty rough, so save it for when the kids are asleep.", "except": ["animation", "reality"]}
+      ],
+      "concession": [
+        {"text": "It keeps its language clean, and I'll give it credit for that.", "except": ["animation", "reality"]}
+      ],
+      "pros": [
+        {"text": "never crude", "except": ["animation", "reality"]}
+      ],
+      "cons": [
+        {"text": "violence for the sake of it", "except": ["animation", "reality"]}
+      ]
+    },
+    "laughs": {
+      "kinds": ["sitcom"],
+      "positive": [
+        "The jokes come back three episodes later, funnier than before, and you feel you're in on something.",
+        "I laughed out loud in an empty room, and then I laughed at myself for doing it.",
+        "It's only a story about [a lost key|a birthday cake|a couch that won't fit], and I had to hit pause to catch my breath."
+      ],
+      "negative": [
+        "The laugh track covers the jokes, and I think that's the idea.",
+        "The same mother-in-law joke, in every episode, at the same minute."
+      ],
+      "reservation": [
+        "Some of the jokes fall flat, but there's another one along in ten seconds."
+      ],
+      "concession": [
+        "I laughed twice, and I wrote down the times."
+      ],
+      "pros": [
+        "big laughs in every episode"
+      ],
+      "cons": ["worn-out jokes"]
+    },
+    "warmth": {
+      "kinds": ["sitcom", "animation"],
+      "positive": [
+        "They never stop bickering, they love each other to bits, and it warms the room better than my radiator."
+      ],
+      "negative": [
+        "Every episode ends with a hug and a lesson, and I've started to dread the hugs."
+      ],
+      "reservation": [
+        "It's a bit too nice at times, but nice isn't so easy to find."
+      ],
+      "concession": [
+        {"text": "The apartment is charming, and I mostly wonder who pays the rent.", "kinds": ["sitcom"]}
+      ],
+      "pros": ["real warmth"],
+      "cons": [
+        "a moral at the end of every episode"
+      ]
+    },
+    "suspects": {
+      "kinds": ["crime"],
+      "positive": [
+        "The clues are right there under your nose, and you slap your forehead in the last episode.",
+        "The investigation takes its time, everyone lies beautifully, and I even suspected the dog.",
+        "By episode four I had a board, some string and total confidence, and all of it was wrong."
+      ],
+      "negative": [
+        "The detective solves it by watching a spoon fall, and we're expected to applaud.",
+        "The killer is whoever has the most famous name in the credits, as always."
+      ],
+      "reservation": [
+        "Sharp-eyed viewers will get there early, and I got there early too, with the wrong man."
+      ],
+      "concession": [
+        "The interrogation scene is very strong, so strong that you forget the rest."
+      ],
+      "pros": [
+        "a well-run investigation"
+      ],
+      "cons": ["an obvious culprit"]
+    },
+    "duo": {
+      "kinds": ["crime"],
+      "positive": [
+        "The two detectives can't stand each other, understand each other without a word, and share a sandwich in episode six."
+      ],
+      "negative": [
+        "She follows the rules, he doesn't, and I believe I've now told you everything."
+      ],
+      "reservation": [
+        "The detectives' private lives take up a fair bit of room, and I was there for the body."
+      ],
+      "concession": [
+        "The coroner eats lunch during autopsies, and is the only one who seems alive."
+      ],
+      "pros": [
+        "a wonderful pair of detectives"
+      ],
+      "cons": ["a detective by numbers"]
+    },
+    "emotion": {
+      "kinds": ["drama", "historical", "fantasy"],
+      "positive": [
+        "There's a scene [in a parked car|around a ruined cake|on an empty platform] that still gets me when I think about it."
+      ],
+      "negative": [
+        "One tragedy per episode, carefully rationed, until you can't feel any of them."
+      ],
+      "reservation": [
+        "It's heavy going in one sitting, so take breaks and call a friend."
+      ],
+      "concession": [
+        "One scene got a tear out of me, and I don't hold it against them."
+      ],
+      "pros": ["scenes that hit home"],
+      "cons": [
+        "grief on an assembly line"
+      ]
+    },
+    "mood": {
+      "kinds": ["drama", "crime"],
+      "positive": [
+        "You watch people wash dishes without a word, and you realize you've stopped breathing."
+      ],
+      "negative": [
+        "Everyone stares at the sea, and the sea looks as if it's had enough."
+      ],
+      "reservation": [
+        "The mood is gray, magnificent, and a bit much on a Monday."
+      ],
+      "concession": [
+        "The landscapes are superb, and I'm looking into it for my vacation."
+      ],
+      "pros": [
+        "an atmosphere that draws you in"
+      ],
+      "cons": ["sadness for show"]
+    },
+    "world": {
+      "kinds": ["fantasy", "scifi"],
+      "positive": [
+        "This world has its own rules, dishes and swear words, and I now find my way around it better than my own neighborhood.",
+        "They show you things and don't explain them, and you get the pleasure of working it out for yourself."
+      ],
+      "negative": [
+        "You need a family tree, a map and a dictionary, and none of them is supplied.",
+        "The rules of this world change whenever the story gets stuck."
+      ],
+      "reservation": [
+        "It's easy to get lost in the names, especially as they all start with the same letter."
+      ],
+      "concession": [
+        "The world is beautifully imagined, and all it needs now is some people."
+      ],
+      "pros": ["a rich, detailed world"],
+      "cons": ["a muddled world"]
+    },
+    "effects": {
+      "kinds": ["fantasy", "scifi"],
+      "positive": [
+        "The special effects are excellent, and best of all, you forget that they're there."
+      ],
+      "negative": [
+        "[The dragon|The robot|The monster] looks like it was cut out and pasted in on a Friday evening."
+      ],
+      "reservation": [
+        "Some of the effects give the budget away, and you forgive them gladly."
+      ],
+      "concession": [
+        "One effect in three is very good, [the storm|the portal] for instance."
+      ],
+      "pros": ["convincing effects"],
+      "cons": ["dated effects"]
+    },
+    "ideas": {
+      "kinds": ["scifi"],
+      "positive": [
+        "It takes a mad idea, treats it seriously, and leaves you giving your phone a funny look."
+      ],
+      "negative": [
+        "Every answer opens two more mysteries, and I suspect that the writers don't have the key either."
+      ],
+      "reservation": [
+        "The technical explanations go on a bit, and I nodded along like everybody else on board."
+      ],
+      "concession": [
+        "The original idea would make a good novel."
+      ],
+      "pros": [
+        "intelligent science fiction"
+      ],
+      "cons": [
+        "mysteries without answers"
+      ]
+    },
+    "period": {
+      "kinds": ["historical"],
+      "positive": [
+        "You can hear the floorboards, you can smell the polish, and you can see how tired the women who apply it are.",
+        "The gowns are superb, but it's the worn-out aprons that steal the show."
+      ],
+      "negative": [
+        "There's [an electric socket|a set of very white teeth|a toothpaste smile] in every drawing room.",
+        "The characters all think the way we do now, only in hats."
+      ],
+      "reservation": [
+        "History gets pushed around a little, and a good book will put it back in place."
+      ],
+      "concession": [
+        "The costumes are magnificent, and they carry the whole show, quite literally."
+      ],
+      "pros": ["sumptuous costumes"],
+      "cons": ["a bargain-bin past"]
+    },
+    "intrigue": {
+      "kinds": ["historical"],
+      "positive": [
+        "A teacup is put down a little too hard, and the whole room understands that war has been declared."
+      ],
+      "negative": [
+        "We get four episodes about an inheritance, and the inheritance is a farm with a leak."
+      ],
+      "reservation": [
+        "There are a lot of cousins, and they all have the same mustache."
+      ],
+      "concession": [
+        "The old duchess is irresistible, and everything she says should be framed."
+      ],
+      "pros": [
+        "delicious family secrets"
+      ],
+      "cons": [
+        "endless drawing-room plots"
+      ]
+    },
+    "contestants": {
+      "kinds": ["reality"],
+      "positive": [
+        "The contestants are funny and gifted, and they lend each other flour, which did me a world of good.",
+        "We all have the same favorite at home, and the room goes silent when it's their turn.",
+        "One of the contestants dropped her work on the floor, the others ran over to help, and I got a little misty."
+      ],
+      "negative": [
+        "The contestants seem to have been picked for their tempers, not for what they can do.",
+        "We get everybody's childhood with a violin, and meanwhile nobody shows us the work."
+      ],
+      "reservation": [
+        "It's crowded at the start, so give it three episodes before you try to learn the names."
+      ],
+      "concession": [
+        "[The man in suspenders|The lady with the red glasses] is a ray of sunshine, and we needed one."
+      ],
+      "pros": [
+        "contestants you root for"
+      ],
+      "cons": ["manufactured arguments"]
+    },
+    "judges": {
+      "kinds": ["reality"],
+      "positive": [
+        "The judges really explain what went wrong, and I learned more than in ten years of my own failures.",
+        "When the judges smile you smile too, and when they frown I tidy my kitchen."
+      ],
+      "negative": [
+        "The judges have their pets, and they've stopped pretending otherwise.",
+        "One of the judges is always hunting for a clever line, and we all have to wait."
+      ],
+      "reservation": [
+        "The judges are a little harsh, considering that these people have day jobs."
+      ],
+      "concession": [
+        "The host is funny, and she's the one I watch."
+      ],
+      "pros": [
+        "fair and friendly judges"
+      ],
+      "cons": ["an insufferable panel"]
+    },
+    "editing": {
+      "kinds": ["reality"],
+      "positive": [
+        "No thunder music, no forty-second silences, just people doing good work."
+      ],
+      "negative": [
+        "Every result comes after a pause so long that I had time to make coffee.",
+        "They show us what's about to happen, then what's happening, then what happened."
+      ],
+      "reservation": [
+        "The editing adds a little drama, when a sticky dough was dramatic enough."
+      ],
+      "concession": [
+        "On fast forward each episode lasts twelve minutes, and they're a pretty good twelve minutes."
+      ],
+      "pros": [
+        "editing that gets to the point"
+      ],
+      "cons": ["artificial suspense"]
+    },
+    "inspiration": {
+      "kinds": ["reality"],
+      "positive": [
+        "I've since tried it at home, the result looked like a shoe, and I'm trying again on Saturday."
+      ],
+      "negative": [
+        "They never tell you how anything is done, and that's what I came for."
+      ],
+      "reservation": [
+        "I'd have liked more practical detail, because my notebook is still almost empty."
+      ],
+      "concession": [
+        "I picked up one trick, about [cold butter|seams|tomatoes], and it works."
+      ],
+      "pros": ["ideas to try at home"],
+      "cons": ["no useful explanations"]
+    },
+    "fairness": {
+      "kinds": ["reality"],
+      "positive": [
+        "The best work always wins, even when it breaks the heart of everyone on my couch.",
+        "The votes are explained, the rules don't change, and people get to lose with their heads held high."
+      ],
+      "negative": [
+        "The person they sent home was the best one, we all said so, and the cat agreed."
+      ],
+      "reservation": [
+        "I don't always agree with who goes home, but it keeps us talking until dessert."
+      ],
+      "concession": [
+        "The right person won, so there's some justice at least."
+      ],
+      "pros": ["fair eliminations"],
+      "cons": [
+        "a winner you can spot in week one"
+      ]
+    },
+    "placement": {
+      "kinds": ["reality"],
+      "positive": [],
+      "negative": [
+        "The same brand of mixer shows up every three minutes, beautifully lit, and it really ought to be a contestant."
+      ],
+      "reservation": [
+        "You see a little too much of the sponsors, but after a while you stop noticing."
+      ],
+      "concession": [],
+      "pros": [],
+      "cons": ["advertising in disguise"]
+    },
+    "kids": {
+      "kinds": ["animation"],
+      "positive": [
+        "My [four|five]-year-old acts out the episodes with socks, and I consider that a rave review.",
+        "It talks about sharing, anger and being afraid of the dark without ever wagging a finger.",
+        "It calms the whole house down before bath time, and I don't say that lightly."
+      ],
+      "negative": [
+        "My son watched for two minutes, then went off to play with a cardboard box.",
+        "The heroes are rude to each other, and we heard the same lines at dinner the next day."
+      ],
+      "reservation": [
+        "One episode, with [a thunderstorm|a wolf], might scare the smallest ones a little."
+      ],
+      "concession": [
+        "Toddlers like the colors, and I get it, because I mostly looked at the colors too."
+      ],
+      "pros": ["perfect for little ones"],
+      "cons": ["heroes with bad manners"]
+    },
+    "drawing": {
+      "kinds": ["animation"],
+      "positive": [
+        "The drawing is soft and full of detail, and we find a new snail every time we watch."
+      ],
+      "negative": [
+        "The characters slide when they should be walking, and once you've seen it, you can't see anything else."
+      ],
+      "reservation": [
+        "The drawing is very simple, the kids don't care, and they're right."
+      ],
+      "concession": [
+        "The backgrounds are lovely, like pages from a picture book."
+      ],
+      "pros": ["lovely drawings"],
+      "cons": ["cheap animation"]
+    },
+    "parents": {
+      "kinds": ["animation"],
+      "positive": [
+        "There are little jokes for the parents, well hidden, and I laugh for a second before I have to explain why."
+      ],
+      "negative": [
+        "After three episodes, one of the adults always stands up and offers to peel vegetables."
+      ],
+      "reservation": [
+        "It's made for children first and foremost, so bring a book."
+      ],
+      "concession": [
+        "It keeps them busy for eleven minutes, and eleven minutes is a shower."
+      ],
+      "pros": ["winks for the grown-ups"],
+      "cons": ["torture for parents"]
+    },
+    "sound": {
+      "kinds": ["animation"],
+      "positive": [
+        "The voices are warm, nobody screams, and you can leave it on during a headache."
+      ],
+      "negative": [
+        "The voices are so shrill that the dog asks to go out."
+      ],
+      "reservation": [
+        "The theme song sticks in your head, and there have been comments about it at my office."
+      ],
+      "concession": [
+        "The sound effects are fun, above all the frog."
+      ],
+      "pros": ["adorable voices"],
+      "cons": ["shrill voices"]
+    }
+  }
+}
