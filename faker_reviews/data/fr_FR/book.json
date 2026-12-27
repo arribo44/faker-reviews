@@ -1,0 +1,681 @@
+{
+  "subjects": {
+    "crime": {
+      "names": ["Encre Noire", "Le Dernier Suspect", "Marée Basse", "Les Ongles Rouges", "Trois Coups", "Garde à Vue"],
+      "heads": ["Le Mort", "L'Énigme", "Les Noyés", "Le Crime", "La Disparue", "Le Silence"],
+      "complements": ["de l'Estuaire", "de Rochebrune", "du Canal", "de la Villa Rose", "de Kermoal", "de la Place Vieille"]
+    },
+    "romance": {
+      "names": ["Un Café avec Toi", "Deux Valises", "Et Si C'était Lui", "La Librairie d'en Face", "Septembre, Peut-Être", "Mille Fois Oui"],
+      "heads": ["Les Amants", "La Promesse", "L'Été", "Le Bal", "Les Lettres", "Le Rendez-vous"],
+      "complements": ["de Capoliva", "des Hortensias", "de Belle-Rive", "de la Rue des Tilleuls", "de Clémence", "du Phare Blanc"]
+    },
+    "fantasy": {
+      "names": ["Lamefeu", "Le Trône de Givre", "Ombreterre", "La Tisseuse de Brume", "Sangsort", "Les Neuf Portes"],
+      "heads": ["La Prophétie", "Le Dragon", "L'Héritière", "Les Mages", "Le Grimoire", "La Guerre"],
+      "complements": ["d'Astrelune", "de Valgor", "des Terres Grises", "de Haute-Rune", "d'Eldrim", "des Trois Lunes"]
+    },
+    "scifi": {
+      "names": ["Zéro Absolu", "Mémoire Vive", "L'Archive", "Après la Terre", "Cent Mille Soleils", "Protocole Ariane 0"],
+      "heads": ["Les Naufragés", "La Dernière Ville", "Le Code", "L'Arche", "Les Machines", "Le Rêve"],
+      "complements": ["de Néo-Lyon", "d'Althéa", "du Vide", "de l'An 3000", "d'Ixion", "de la Colonie Bleue"]
+    },
+    "historical": {
+      "names": ["L'Apothicaire du Roi", "Poudre et Dentelle", "La Fille du Tisserand", "Le Temps des Moissons", "1788, Avant l'Orage"],
+      "heads": ["La Dame", "Le Maître", "Les Bâtisseurs", "La Servante", "L'Orfèvre", "Les Exilés"],
+      "complements": ["de Montrevel", "de la Tour Carrée", "de Fontbrune", "du Vieux Pont", "de l'Abbaye", "des Remparts"]
+    },
+    "literary": {
+      "names": ["Presque Rien", "Les Chaises Vides", "Une Vie de Côté", "Le Goût du Sel", "Rue des Oublis", "Tout Ce Bleu"],
+      "heads": ["L'Art", "Le Bruit", "Les Jours", "La Couleur", "Petit Traité", "L'Inventaire"],
+      "complements": ["de l'Absence", "des Dimanches", "du Chagrin", "de la Patience", "des Choses Perdues", "de ma Mère"]
+    }
+  },
+  "titles": {
+    "5": [
+      {"text": "[Coup de cœur|Énorme coup de cœur]", "about": ["heart"]},
+      {"text": "Impossible à lâcher", "about": ["pace"]},
+      "Une [merveille|splendeur]",
+      "Magnifique",
+      {"text": "À lire absolument", "about": ["advice"]},
+      {"text": "Dévoré", "about": ["pace"]},
+      "[Bouleversant|Somptueux|Lumineux]",
+      "Mon livre de l'année",
+      "Un grand roman",
+      {"text": "Quelle plume !", "about": ["style"]},
+      {"text": "À mettre entre toutes les mains", "about": ["advice"]},
+      {"text": "Déjà envie de le relire", "about": ["again"]},
+      {"text": "Une nuit blanche bien méritée", "about": ["pace"]},
+      "[Rare et précieux|Un livre rare]",
+      {"text": "Chef-d'œuvre", "about": ["masterpiece"]}
+    ],
+    "4": [
+      "[Très bon roman|Un très bon livre]",
+      {"text": "Une belle découverte", "about": ["surprise"]},
+      {"text": "[Un excellent moment|Un très bon moment] de lecture", "about": ["moment"]},
+      {"text": "Je recommande", "about": ["advice"]},
+      {"text": "Prenant", "about": ["pace"]},
+      "Une lecture [réjouissante|très agréable]",
+      {"text": "Bien construit", "about": ["plot"]},
+      {"text": "Une jolie surprise", "about": ["surprise"]},
+      {"text": "Presque parfait", "about": ["flawless"]},
+      "De belles qualités",
+      {"text": "À découvrir", "about": ["advice"]},
+      {"text": "Conseillé par ma libraire, et elle avait raison", "about": ["bookseller"]}
+    ],
+    "3": [
+      {"text": "Mitigé", "about": ["split"]},
+      "[Sympathique, sans plus|Agréable, sans plus]",
+      "Inégal",
+      {"text": "[Une lecture en demi-teinte|En demi-teinte]", "about": ["split"]},
+      "Pas mal",
+      "Peut mieux faire",
+      {"text": "Pour la plage", "about": ["beach"]},
+      "Il manque un petit quelque chose",
+      {"text": "Je reste sur ma faim", "about": ["hunger"]},
+      {"text": "Vite lu, vite oublié", "about": ["pace"]},
+      {"text": "Un avis partagé", "about": ["split"]}
+    ],
+    "2": [
+      {"text": "[Déception|Quelle déception]", "about": ["letdown"]},
+      "Pas pour moi",
+      {"text": "Rendez-vous manqué", "about": ["aside"]},
+      {"text": "Laborieux", "about": ["pace"]},
+      {"text": "Beaucoup de pages pour peu de choses", "about": ["length"]},
+      "Surcoté",
+      {"text": "Une bonne idée gâchée", "about": ["paper"]},
+      "[Peu convaincant|Pas convaincant]",
+      {"text": "Dommage", "about": ["pity"]},
+      {"text": "Je m'attendais à mieux", "about": ["letdown"]}
+    ],
+    "1": [
+      {"text": "Abandonné", "about": ["ending", "plot", "pace", "time"]},
+      {"text": "Illisible", "about": ["style"]},
+      {"text": "[À éviter|À fuir]", "about": ["flee"]},
+      {"text": "Quel ennui", "about": ["pace"]},
+      {"text": "Une perte de temps", "about": ["time"]},
+      "Pauvres arbres",
+      "Non, non et non",
+      "[Indigeste|Pénible|Navrant]",
+      {"text": "Je ne comprends pas", "about": ["why"]},
+      "Le pire livre de ma bibliothèque"
+    ]
+  },
+  "shorts": {
+    "5": [
+      "Commencé à vingt-deux heures, terminé à [quatre|cinq] heures du matin.",
+      "[Magnifique|Superbe], je n'ai pas d'autre mot.",
+      "J'ai ralenti sur les dernières pages pour ne pas le quitter.",
+      "Je l'ai déjà offert [trois|quatre] fois.",
+      "J'ai raté mon arrêt de bus [deux fois|trois jours de suite] à cause de ce livre.",
+      "Un de ces livres qu'on referme en silence.",
+      "{subject} a rejoint l'étagère de ceux que je ne prête pas.",
+      "Je n'avais pas lu un roman d'une traite depuis le lycée.",
+      "J'ai corné presque toutes les pages.",
+      "[Lisez-le|Offrez-le|Lisez-le, puis offrez-le].",
+      "Tout mon club de lecture l'a adoré, et c'est une première.",
+      "J'envie ceux qui ne l'ont pas encore lu.",
+      "Rendu à la bibliothèque le matin, acheté en librairie l'après-midi.",
+      "[Sublime|Bouleversant|Lumineux], du début à la fin.",
+      "Le livre que j'aurais aimé [écrire|lire à vingt ans].",
+      "Mon exemplaire est déjà tout [corné|gondolé], c'est bon signe.",
+      "J'ai fermé le livre, et je l'ai rouvert à la première page.",
+      "Mon mari m'a demandé trois fois d'éteindre la lumière.",
+      "On n'en écrit pas beaucoup, des livres comme celui-là.",
+      "Je l'ai lu [dans le train|au soleil|sous la couette], et je n'ai rien vu autour de moi.",
+      "Un livre qui donne envie [d'appeler sa grand-mère|de tout plaquer|de se remettre à écrire].",
+      "Il y a un avant et un après ce livre."
+    ],
+    "4": [
+      "[Une très belle lecture|Un très bon roman], je le conseille volontiers.",
+      "Lu en [deux|trois] soirées, avec beaucoup de plaisir.",
+      "Pas inoubliable, mais [très agréable|vraiment bien mené].",
+      "Le compagnon idéal pour [un long trajet en train|un week-end de pluie].",
+      "Emprunté à la bibliothèque, et je vais finir par l'acheter.",
+      "Il m'a redonné le goût de lire, ce n'est pas rien.",
+      "Un auteur que je vais suivre [de près|avec attention].",
+      "On s'y sent bien, tout simplement.",
+      "Quelques longueurs, vite pardonnées.",
+      "Ma mère me l'a prêté, je l'ai passé à ma fille.",
+      "Un roman [malin|délicat|chaleureux], qui se lit d'une traite.",
+      "Je l'ai glissé dans mon sac pour une journée, il y est resté [une semaine|jusqu'à la dernière page].",
+      "[Bien écrit, bien mené|Bien mené, bien écrit], que demander de plus ?",
+      "Mon ado l'a lu sans qu'on le lui demande, c'est dire.",
+      "Il [m'a tenu compagnie|a égayé mes trajets] toute la semaine.",
+      "Un auteur qui aime ses lecteurs, et ça se sent.",
+      "Une bonne histoire, un bon fauteuil, [un thé|un chat] : soirée réussie.",
+      "Ça faisait longtemps que je n'avais pas eu hâte de rentrer lire."
+    ],
+    "3": [
+      "[Agréable|Plaisant], mais [vite oublié|sans surprise].",
+      "Parfait pour la plage, pas pour les longues soirées d'hiver.",
+      "Un début [prometteur|passionnant], une suite plus poussive.",
+      "Ça se lit [bien|tout seul], et ça s'oublie aussi vite.",
+      "Mes collègues ont adoré, je reste plus sceptique.",
+      "Ni bon ni mauvais, un livre de salle d'attente.",
+      "J'ai mis un mois à le finir, ce n'est jamais très bon signe.",
+      "De belles pages, et d'autres que j'ai survolées.",
+      "Je l'ai fini par politesse envers l'amie qui me l'a offert.",
+      "Un livre [gentil|sage], peut-être un peu trop.",
+      "J'en attendais un festin, c'était un bon goûter.",
+      "Il plaira sûrement à ma tante."
+    ],
+    "2": [
+      "J'ai [lutté|bataillé] jusqu'à la dernière page.",
+      "Je n'ai jamais réussi à [entrer dedans|m'y intéresser].",
+      "La quatrième de couverture est meilleure que le livre.",
+      "J'ai fini par lire en diagonale.",
+      "Il prend la poussière sur ma table de nuit depuis [des semaines|deux mois].",
+      "Une nouvelle de vingt pages aurait suffi.",
+      "Je n'ai pas retrouvé la plume que j'aimais chez cet auteur.",
+      "Beaucoup de battage pour [pas grand-chose|un livre bien ordinaire].",
+      "J'ai compté les pages qui restaient, [souvent|à chaque chapitre].",
+      "Un livre qui parle beaucoup et qui dit peu.",
+      "Rangé tout en haut de l'étagère, là où je ne vais jamais."
+    ],
+    "1": [
+      "Abandonné [page 50|page 80|au troisième chapitre].",
+      "Il cale désormais [mon armoire|un pied de la table], et il le fait très bien.",
+      "Je l'ai déposé dans une boîte à livres, avec un peu de culpabilité.",
+      "Même l'insomnie est plus agréable.",
+      "J'ai relu trois fois la première page sans rien retenir.",
+      "Le papier est de bonne qualité.",
+      "Je n'ai pas réussi à le finir, et ce n'est pas faute d'avoir essayé.",
+      "Comment a-t-on pu publier ça ?",
+      "Je l'ai prêté en précisant qu'il ne fallait pas me le rendre.",
+      "[Cent|Trois cents] pages de trop.",
+      "Mon plus vieux marque-page y est coincé depuis le chapitre deux."
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "J'ai ouvert {subject} [un dimanche matin|un soir, pour lire dix pages], et je ne l'ai plus lâché.", "about": ["pace"]},
+      "Il y a des livres qui [vous accompagnent longtemps|arrivent au bon moment], et celui-ci en fait partie.",
+      {"text": "Cela faisait [longtemps|des mois|des années] que je n'avais pas lu quelque chose d'aussi [beau|fort].", "about": ["years"]},
+      {"text": "Ma libraire me l'a mis dans les mains en me disant « faites-moi confiance ».", "about": ["bookseller"]},
+      "Quel [livre|roman] !",
+      {"text": "Dès la première phrase, j'ai su que j'allais l'aimer.", "about": ["style"]},
+      {"text": "Je l'ai terminé hier et je n'arrive pas à en commencer un autre.", "about": ["ending"]},
+      {"text": "{subject} m'a [accompagné|tenu compagnie] pendant toute une semaine, et il me manque déjà.", "about": ["pace"]},
+      {"text": "Je ne connaissais pas l'auteur, [quelle découverte|quelle erreur].", "about": ["author"]},
+      "J'avais peur que le livre ne soit pas à la hauteur de sa réputation, il la dépasse.",
+      "J'ai [ri, pleuré, et souligné la moitié du livre|souligné une phrase par page].",
+      "Rares sont les romans qui [tiennent autant leurs promesses|donnent autant].",
+      "On m'a offert {subject} à Noël, et c'est le plus beau cadeau de l'année.",
+      "Je lis une cinquantaine de livres par an, et celui-ci est [au-dessus du lot|tout en haut de la pile].",
+      {"text": "Je l'ai lu deux fois de suite, ce qui ne m'arrive jamais.", "about": ["again"]},
+      {"text": "Attention, une fois commencé, on ne répond plus au téléphone.", "about": ["pace"]},
+      "{subject} fait partie de ces livres qu'on [referme à regret|relit en cachette].",
+      "J'ai commencé {subject} dans la salle d'attente du dentiste, et j'ai espéré qu'il prenne du retard.",
+      "Certains livres se lisent, celui-ci [se savoure|se vit].",
+      "Je l'avais dans ma pile depuis [un an|des mois], quelle erreur d'avoir attendu.",
+      "Je ne pensais pas qu'un livre pouvait encore me surprendre [autant|à ce point].",
+      "Par où commencer, tant il y a à aimer ?",
+      {"text": "Je l'ai écouté en livre audio, puis je l'ai acheté pour le relire.", "about": ["again"]},
+      {"text": "Ma fille me l'a prêté en disant « tu vas pleurer », elle avait raison.", "about": ["emotion"]}
+    ],
+    "4": [
+      {"text": "[Une bien belle lecture|Une très bonne surprise] que ce roman.", "about": ["surprise", "moment"]},
+      {"text": "J'ai mis [cinquante pages|quelques chapitres] à entrer dedans, puis impossible d'en sortir.", "about": ["pace"]},
+      "{subject} est un roman [attachant|intelligent|plein de charme].",
+      {"text": "Je l'ai pris pour la couverture, je l'ai gardé pour l'histoire.", "about": ["edition", "plot"]},
+      "Lu pour mon club de lecture, et pour une fois nous étions presque tous d'accord.",
+      "Le résumé ne lui rend pas justice.",
+      "Je ne lis pas beaucoup ce genre, et pourtant [j'ai adoré|le charme a opéré].",
+      "Voilà un livre [sans prétention, mais très bien fait|qui fait du bien].",
+      {"text": "J'avais aimé le précédent roman de l'auteur, celui-ci est encore meilleur.", "about": ["author"]},
+      {"text": "Un livre qu'on [prend plaisir à retrouver|retrouve avec plaisir] chaque soir.", "about": ["pace"]},
+      {"text": "Trouvé par hasard dans une boîte à livres, et le hasard a bon goût.", "about": ["bookseller"]},
+      {"text": "{subject} se lit avec [un vrai plaisir|gourmandise].", "about": ["moment"]},
+      {"text": "On m'avait dit que c'était addictif, je confirme.", "about": ["pace"]},
+      {"text": "Je l'ai emporté en week-end, et [j'ai à peine vu le paysage|le week-end est passé vite].", "about": ["pace"]},
+      {"text": "{subject} ne paie pas de mine, et c'est [tout son charme|une belle surprise].", "about": ["surprise"]},
+      "Il y a beaucoup de [tendresse|finesse|malice] dans ce livre.",
+      {"text": "Un premier roman, paraît-il, et on ne le devinerait [jamais|pas].", "about": ["author"]},
+      {"text": "J'en avais entendu parler à la radio, et [je confirme|le chroniqueur avait raison].", "about": ["hype"]},
+      {"text": "Quel plaisir de lire une histoire [aussi bien racontée|qui sait où elle va].", "about": ["plot"]}
+    ],
+    "3": [
+      {"text": "Cette lecture me laisse un avis [partagé|mitigé].", "about": ["split"]},
+      {"text": "{subject} avait [de quoi me plaire|beaucoup d'atouts], et il m'a manqué quelque chose.", "about": ["hunger"]},
+      {"text": "J'ai aimé [la première moitié|le début], beaucoup moins la suite.", "about": ["pace"]},
+      "Un roman [plaisant|agréable], mais dont il ne me reste pas grand-chose.",
+      {"text": "On m'en avait [trop|tellement] parlé que j'en attendais sans doute trop.", "about": ["hype"]},
+      {"text": "Difficile de dire du mal de ce livre, et difficile d'en dire vraiment du bien.", "about": ["split"]},
+      {"text": "Ce n'est pas le meilleur livre de l'auteur.", "about": ["author"]},
+      {"text": "Il y a de très belles choses dans {subject}, et des pages entières que j'ai survolées.", "about": ["split"]},
+      "Je l'ai lu sans déplaisir, mais sans passion.",
+      {"text": "Mon avis a changé [trois fois|plusieurs fois] au cours de la lecture.", "about": ["split"]},
+      {"text": "Je comprends son succès, sans le partager tout à fait.", "about": ["hype"]},
+      "Un livre qui a [du charme|des idées], mais pas toujours du souffle.",
+      {"text": "J'ai fait deux pauses pendant ma lecture, et c'est assez révélateur.", "about": ["pace"]},
+      "{subject} se laisse lire, [c'est déjà bien|c'est à peu près tout]."
+    ],
+    "2": [
+      {"text": "Entre ce livre et moi, le courant n'est [pas|jamais] passé.", "about": ["aside"]},
+      {"text": "Tout le monde l'adore, et je cherche encore pourquoi.", "about": ["hype"]},
+      {"text": "J'attendais [ce roman avec impatience|beaucoup de ce roman], et [la déception est à la hauteur|le charme n'a pas opéré].", "about": ["letdown"]},
+      {"text": "J'ai failli abandonner [plusieurs fois|dix fois].", "about": ["time"]},
+      "La quatrième de couverture promettait [monts et merveilles|un tout autre livre].",
+      {"text": "{subject} part d'une bonne idée, et s'arrête là.", "about": ["paper"]},
+      {"text": "Je l'ai fini, mais [par principe|par obstination].", "about": ["time"]},
+      {"text": "Peut-être n'était-ce pas le bon moment pour moi.", "about": ["aside"]},
+      {"text": "Je ne sais pas trop ce que l'auteur a voulu [faire|raconter].", "about": ["plot"]},
+      {"text": "J'ai connu cet auteur bien plus inspiré.", "about": ["author"]},
+      {"text": "J'ai relu le résumé pour vérifier que c'était bien le même livre.", "about": ["paper"]},
+      "Le livre est tombé deux fois de mes mains, au sens propre.",
+      {"text": "{subject} a sans doute ses lecteurs, je n'en fais pas partie.", "about": ["aside"]}
+    ],
+    "1": [
+      {"text": "J'ai [abandonné|jeté l'éponge] au bout de [cent|quatre-vingts] pages.", "about": ["ending", "time", "pace"]},
+      {"text": "Je n'abandonne jamais un livre, {subject} est l'exception.", "about": ["ending", "time", "pace"]},
+      "Quelle [purge|épreuve|corvée].",
+      {"text": "Je me demande encore comment ce livre a pu être publié.", "about": ["why"]},
+      "J'ai voulu lui laisser sa chance, [à tort|et je le regrette].",
+      {"text": "Je ne mets jamais une seule étoile, mais là, je ne vois pas comment faire autrement.", "about": ["stars"]},
+      "{subject} m'a mis en colère, et pas pour de bonnes raisons.",
+      {"text": "Il faut du courage pour aller au bout.", "about": ["time"]},
+      "Rien ne m'a plu, et j'ai pourtant cherché.",
+      {"text": "On me l'avait chaudement recommandé, je vais revoir mes amitiés.", "about": ["hype"]},
+      "Je l'ai lu pour un club de lecture, nous étions [neuf|dix], et personne n'a aimé.",
+      "[Rarement|Jamais] un livre ne m'avait autant tapé sur les nerfs.",
+      "{subject} m'a presque donné envie de regarder la télé."
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "[Lisez-le|Lisez-le vite], vraiment.", "about": ["advice"]},
+      {"text": "Je vais [l'offrir à tout le monde|en offrir trois à Noël].", "about": ["gift"]},
+      {"text": "Un livre à [garder|relire] toute sa vie.", "about": ["again"]},
+      {"text": "J'attends le prochain avec [impatience|une impatience folle].", "about": ["author"]},
+      "[Merci|Un immense merci] à l'auteur pour ce voyage.",
+      "Il a trouvé sa place sur l'étagère des préférés.",
+      {"text": "Cinq étoiles, évidemment.", "about": ["stars"]},
+      {"text": "Je vais lire tout ce que cet auteur a écrit.", "about": ["author"]},
+      "Un roman [qui rend meilleur|qui console|qui reste].",
+      {"text": "Faites-vous ce cadeau.", "about": ["gift"]},
+      {"text": "Je pense encore aux personnages en m'endormant.", "about": ["characters"]},
+      "Il mérite [tous les prix|toutes les louanges].",
+      {"text": "Si vous ne devez en lire qu'un cette année, [c'est celui-là|prenez celui-ci].", "about": ["advice"]},
+      "Prévoyez [des mouchoirs|du temps devant vous], et bonne lecture.",
+      "Il restera [longtemps|toujours] sur ma table de nuit.",
+      {"text": "Je l'ai déjà mis dans les mains de [trois amies|ma meilleure amie|mon père].", "about": ["gift"]},
+      "On en sort avec l'envie de [vivre|lire encore].",
+      "[Un bijou|Une perle|Un trésor], tout simplement.",
+      {"text": "Je voudrais l'oublier pour pouvoir le relire.", "about": ["again"]}
+    ],
+    "4": [
+      {"text": "Je le recommande [volontiers|chaudement|sans hésiter].", "about": ["advice"]},
+      {"text": "Je lirai [le prochain avec plaisir|sûrement ses autres romans].", "about": ["author"]},
+      {"text": "Un roman idéal pour [les vacances|l'été].", "about": ["beach"]},
+      {"text": "Quatre étoiles et un joli souvenir.", "about": ["stars"]},
+      {"text": "Pas parfait, mais [très attachant|plein de promesses].", "about": ["flawless"]},
+      {"text": "De quoi passer [quelques belles soirées|un excellent week-end].", "about": ["moment"]},
+      {"text": "Un livre à [prêter|faire tourner] autour de soi.", "about": ["gift"]},
+      "Mes petites réserves ne doivent pas vous arrêter.",
+      {"text": "On le referme avec le sourire.", "about": ["ending"]},
+      {"text": "Un [joli|très joli] moment, que je vous souhaite.", "about": ["moment"]},
+      {"text": "Je vais fouiller [les autres titres|la bibliographie] de l'auteur.", "about": ["author"]},
+      "[Un bon livre|Un livre généreux], et ce n'est pas si fréquent.",
+      {"text": "Glissez-le dans votre valise.", "about": ["beach"]},
+      {"text": "Il ne manquait [presque rien|qu'un petit quelque chose] pour la cinquième étoile.", "about": ["stars", "flawless"]}
+    ],
+    "3": [
+      {"text": "À emprunter plutôt qu'à acheter.", "about": ["gift"]},
+      {"text": "Une lecture de vacances, [ni plus ni moins|sans plus].", "about": ["beach"]},
+      {"text": "Je laisserai une autre chance à l'auteur.", "about": ["author"]},
+      "D'autres lecteurs y seront sans doute plus sensibles.",
+      {"text": "[Dommage|C'est rageant], il y avait matière à un très bon livre.", "about": ["pity"]},
+      {"text": "Trois étoiles, [pour les belles pages|en toute honnêteté].", "about": ["stars"]},
+      {"text": "Je ne le relirai pas, mais je ne regrette pas.", "about": ["again"]},
+      "À vous de voir, donc.",
+      "Un livre [honnête|correct], en somme.",
+      "Il trouvera [son public|ses lecteurs], sans aucun doute.",
+      {"text": "Je le prêterai [volontiers|sans insister].", "about": ["gift"]}
+    ],
+    "2": [
+      "Je ne [garderai pas|garderai aucun souvenir de] ce livre.",
+      {"text": "Il finira dans une boîte à livres, où il trouvera peut-être son lecteur.", "about": ["bookseller"]},
+      "Je ne lirai pas [la suite|le tome suivant].",
+      {"text": "Deux étoiles pour [l'idée de départ|la couverture].", "about": ["stars", "edition", "paper"]},
+      {"text": "Empruntez-le avant de l'acheter.", "about": ["advice"]},
+      "D'autres y trouveront peut-être ce que j'ai cherché.",
+      "La pile à lire est trop haute pour insister.",
+      {"text": "Une autre fois, peut-être.", "about": ["again"]},
+      "Je retourne à mes classiques.",
+      "[Rien de grave|Sans rancune], ce sont des choses qui arrivent."
+    ],
+    "1": [
+      {"text": "[Passez votre chemin|Passez au suivant].", "about": ["flee"]},
+      "Il y a tant de [bons|beaux] livres à lire à la place.",
+      {"text": "[Ne perdez pas votre temps|La vie est trop courte].", "about": ["time"]},
+      {"text": "Une étoile, par respect pour l'imprimeur.", "about": ["stars"]},
+      "Je l'ai rendu à la bibliothèque [avec soulagement|en m'excusant].",
+      {"text": "Je plains les correcteurs.", "about": ["edition"]},
+      "Très peu pour moi.",
+      "Plus jamais.",
+      "Même la quatrième de couverture est trop longue.",
+      "Je préfère encore relire [l'annuaire|une notice de lave-linge]."
+    ]
+  },
+  "contrasts": [
+    "En revanche,",
+    "Par contre,",
+    "Malheureusement,",
+    "À l'inverse,",
+    "Hélas,"
+  ],
+  "lists": {
+    "pros": [
+      "Les plus : {}.",
+      "Points forts : {}.",
+      "Ce que j'ai aimé : {}.",
+      "J'ai apprécié : {}."
+    ],
+    "cons": [
+      "Les moins : {}.",
+      "Points faibles : {}.",
+      "Ce que j'ai moins aimé : {}.",
+      "Ce qui freine : {}."
+    ]
+  },
+  "aspects": {
+    "style": {
+      "positive": [
+        "L'écriture est [magnifique|limpide|d'une grande délicatesse].",
+        "La plume est [vive|élégante|poétique] sans jamais être prétentieuse.",
+        "Chaque phrase semble [pesée|à sa place], et pourtant tout coule.",
+        "On a envie de lire certains passages à voix haute, [et je l'ai fait|et c'est bon signe].",
+        {"text": "Le style est [simple et direct|nerveux], parfaitement adapté à l'histoire.", "kinds": ["crime", "scifi", "fantasy", "romance"]},
+        "L'auteur a le sens [de la formule|du détail], et une vraie voix.",
+        "J'ai [souligné|recopié] des phrases entières dans un carnet.",
+        "Pas un mot [de trop|qui ne soit à sa place], et c'est un vrai bonheur."
+      ],
+      "negative": [
+        "Le style est [lourd|ampoulé|scolaire], avec trois adjectifs par nom.",
+        "Les phrases sont si [longues|alambiquées] qu'on oublie le début avant d'arriver au point.",
+        "L'écriture est [plate|sans relief|bourrée de clichés].",
+        "Les mêmes expressions reviennent [toutes les dix pages|sans arrêt]."
+      ],
+      "reservation": [
+        "Le style est parfois un peu [appuyé|chargé].",
+        "Il y a quelques répétitions, mais on les pardonne vite."
+      ],
+      "concession": [
+        "L'auteur sait [écrire|tourner une phrase], ce n'est pas la question.",
+        "Quelques belles phrases surnagent."
+      ],
+      "pros": [
+        "une plume [magnifique|élégante|très fluide]",
+        "une écriture [sensible|précise]"
+      ],
+      "cons": [
+        "un style [lourd|impersonnel|laborieux]",
+        "une écriture [plate|maniérée]"
+      ]
+    },
+    "plot": {
+      "positive": [
+        "L'intrigue est [parfaitement construite|captivante|d'une précision d'horloger].",
+        "On croit deviner la suite, et l'auteur nous [détrompe|surprend] à chaque chapitre.",
+        {"text": "Les différentes époques se répondent [avec brio|à merveille].", "kinds": ["historical", "literary"]},
+        {"text": "L'enquête est [passionnante|redoutablement bien menée], et je n'ai rien vu venir.", "kinds": ["crime"]},
+        {"text": "Les intrigues de cour sont [savoureuses|passionnantes].", "kinds": ["fantasy", "historical"]},
+        {"text": "L'idée de départ est [vertigineuse|géniale], et l'auteur va au bout.", "kinds": ["scifi"]},
+        {"text": "On connaît la musique, et pourtant on tremble pour les deux amoureux.", "kinds": ["romance"]},
+        "Tout s'emboîte [à la perfection|sans jamais sembler forcé].",
+        "On tourne les pages [de plus en plus vite|sans voir l'heure], pour enfin savoir.",
+        {"text": "L'auteur sème ses indices [avec malice|sous notre nez], et on tombe dans tous les pièges.", "kinds": ["crime", "scifi"]}
+      ],
+      "negative": [
+        "L'intrigue est [cousue de fil blanc|inexistante|tirée par les cheveux].",
+        "Les coïncidences sont tellement [énormes|nombreuses] qu'on n'y croit plus.",
+        "L'auteur ouvre dix pistes et n'en referme [aucune|que deux].",
+        {"text": "J'ai trouvé le coupable [à la page 40|avant le commissaire], et je n'ai rien d'un Sherlock Holmes.", "kinds": ["crime"]},
+        {"text": "Un malentendu qu'une simple conversation réglerait, étiré sur trois cents pages.", "kinds": ["romance"]},
+        {"text": "Encore un orphelin élu par une prophétie, [quelle originalité|il fallait oser].", "kinds": ["fantasy"]}
+      ],
+      "reservation": [
+        "L'intrigue est [assez classique|un peu prévisible], mais on se laisse prendre.",
+        "Une ou deux coïncidences sont un peu grosses."
+      ],
+      "concession": [
+        "L'idée de départ était [bonne|séduisante], pourtant.",
+        {"text": "Le mystère du début est [bien amené|intrigant].", "kinds": ["crime", "scifi", "fantasy"]}
+      ],
+      "pros": [
+        "une intrigue [captivante|bien ficelée|surprenante]"
+      ],
+      "cons": [
+        "une intrigue [prévisible|confuse|sans enjeu]"
+      ]
+    },
+    "characters": {
+      "positive": [
+        "Les personnages sont si [vivants|justes] qu'on croit les connaître.",
+        "L'héroïne est [formidable|inoubliable|drôle, têtue et touchante].",
+        "On s'attache à [chaque personnage|tout le monde], même aux plus [détestables|bougons].",
+        "Les personnages secondaires sont [aussi réussis que les autres|un vrai régal].",
+        {"text": "Le commissaire est [bourru à souhait|usé, drôle et terriblement humain].", "kinds": ["crime"]},
+        {"text": "La rencontre des deux héros est [d'une tendresse folle|à la fois drôle et délicate].", "kinds": ["romance"]},
+        "Les personnages m'ont manqué dès [le lendemain|la dernière page tournée].",
+        "Personne n'est parfait dans ce livre, et c'est ce qui rend tout le monde [aimable|si vrai].",
+        {"text": "Le narrateur est [irrésistible|d'une mauvaise foi délicieuse].", "kinds": ["literary", "romance", "crime"]}
+      ],
+      "negative": [
+        "Les personnages sont [plats|creux|des clichés ambulants].",
+        "Je n'ai réussi à m'attacher à [personne|aucun personnage].",
+        "L'héroïne est [agaçante|insupportable] du début à la fin.",
+        "Il y a tellement de personnages que j'ai dû [prendre des notes|dessiner un arbre généalogique]."
+      ],
+      "reservation": [
+        "Certains personnages auraient mérité [un chapitre de plus|d'être creusés].",
+        "On se perd un peu entre les noms au début."
+      ],
+      "concession": [
+        "Seule la grand-mère [sort du lot|m'a fait sourire].",
+        "Un ou deux personnages secondaires sont attachants."
+      ],
+      "pros": [
+        "des personnages [attachants|inoubliables|très humains]",
+        "une héroïne [formidable|forte et drôle]"
+      ],
+      "cons": [
+        "des personnages [creux|stéréotypés|antipathiques]"
+      ]
+    },
+    "pace": {
+      "positive": [
+        "Les chapitres sont courts et on se dit toujours [« encore un »|« allez, un dernier »].",
+        "Le rythme ne faiblit [jamais|pas une seconde].",
+        {"text": "Le livre prend son temps, et on le prend avec lui.", "kinds": ["literary", "historical", "romance"]},
+        "Quatre cents pages, et [j'en aurais voulu le double|pas une de trop].",
+        "Le récit avance [comme un train|sans jamais s'essouffler]."
+      ],
+      "negative": [
+        "C'est [lent|interminable|d'une lenteur désespérante].",
+        "Il faut attendre [la page 200|la moitié du livre] pour qu'il se passe quelque chose.",
+        "Les longueurs [plombent|étouffent] complètement le récit.",
+        "Les descriptions s'étirent sur des pages, [jusqu'au dernier bouton de guêtre|rideaux compris]."
+      ],
+      "reservation": [
+        "Le milieu du livre [traîne un peu|manque un peu de souffle].",
+        "Quelques [descriptions|longueurs] auraient pu être coupées."
+      ],
+      "concession": [
+        "Les chapitres sont courts, c'est déjà ça."
+      ],
+      "pros": [
+        "un rythme [soutenu|parfait]",
+        "des chapitres courts"
+      ],
+      "cons": [
+        "des longueurs",
+        "un rythme [poussif|très inégal]"
+      ]
+    },
+    "setting": {
+      "positive": [
+        "L'atmosphère est [envoûtante|incroyable], on s'y croirait.",
+        "On sent [l'odeur de la pluie|le vent, le sel et la poussière] à chaque page.",
+        {"text": "La reconstitution historique est [remarquable|minutieuse] sans être pesante.", "kinds": ["historical"]},
+        {"text": "L'univers est d'une richesse [folle|étonnante], et tout se tient.", "kinds": ["fantasy", "scifi"]},
+        {"text": "La ville est presque un personnage à part entière.", "kinds": ["crime", "scifi", "literary"]},
+        "L'auteur plante un décor en trois phrases, et [on y est|tout est là].",
+        {"text": "J'ai [regardé des billets de train|cherché les lieux sur une carte] après ma lecture.", "kinds": ["crime", "romance", "historical", "literary"]},
+        {"text": "Les règles de la magie sont [simples et originales|passionnantes à découvrir].", "kinds": ["fantasy"]}
+      ],
+      "negative": [
+        "L'ambiance est [inexistante|artificielle], l'histoire pourrait se passer n'importe où.",
+        {"text": "L'univers est [une copie de dix autres|un empilement d'idées déjà lues].", "kinds": ["fantasy", "scifi"]},
+        {"text": "Les anachronismes sont [nombreux|gênants], même pour un amateur.", "kinds": ["historical"]}
+      ],
+      "reservation": [
+        {"text": "J'aurais aimé [en voir davantage de cet univers|une carte au début du livre].", "kinds": ["fantasy", "scifi"]},
+        "Le décor reste un peu en arrière-plan."
+      ],
+      "concession": [
+        "L'atmosphère des premières pages est [réussie|très belle]."
+      ],
+      "pros": [
+        "une atmosphère [envoûtante|unique]",
+        {"text": "un univers [foisonnant|très riche]", "kinds": ["fantasy", "scifi"]},
+        {"text": "un vrai travail de documentation", "kinds": ["historical", "crime"]}
+      ],
+      "cons": [
+        "une ambiance [inexistante|froide]",
+        {"text": "un univers [déjà vu|mal expliqué]", "kinds": ["fantasy", "scifi"]}
+      ]
+    },
+    "dialogue": {
+      "positive": [
+        "Les dialogues sont [pleins d'esprit|vifs et naturels|un pur délice].",
+        "L'humour, discret, [arrive toujours au bon moment|allège les passages les plus durs].",
+        "On entend [la voix|l'accent] de chaque personnage."
+      ],
+      "negative": [
+        "Les dialogues sonnent [faux|terriblement faux], personne ne parle comme ça.",
+        "Les personnages passent leur temps à se raconter ce qu'ils savent déjà."
+      ],
+      "reservation": [
+        "Quelques dialogues sont un peu [convenus|trop écrits]."
+      ],
+      "concession": [
+        "Certains échanges sont [plutôt drôles|bien sentis]."
+      ],
+      "pros": [
+        "des dialogues [vifs|pleins d'humour|très justes]"
+      ],
+      "cons": [
+        "des dialogues [artificiels|creux]"
+      ]
+    },
+    "emotion": {
+      "positive": [
+        "J'ai [pleuré dans le métro|eu la gorge serrée pendant des pages], et je ne m'en excuse pas.",
+        "L'émotion est là, [à chaque page|sans un gramme de pathos].",
+        {"text": "J'ai [regardé sous mon lit|vérifié ma porte deux fois] avant de dormir.", "kinds": ["crime"]},
+        {"text": "J'ai souri bêtement pendant des chapitres entiers.", "kinds": ["romance"]},
+        "C'est [drôle et triste à la fois|doux sans être mièvre], un équilibre difficile à tenir.",
+        "Certaines pages m'ont [serré la gorge|fait rire tout haut dans le bus]."
+      ],
+      "negative": [
+        "Je n'ai [rien ressenti|pas ressenti grand-chose], et c'est bien le problème.",
+        "L'auteur tire sur [la corde sensible|les ficelles] avec une insistance pénible.",
+        {"text": "Le suspense est [aux abonnés absents|totalement absent].", "kinds": ["crime"]}
+      ],
+      "reservation": [
+        "Il m'a manqué [un peu d'émotion|un petit supplément d'âme]."
+      ],
+      "concession": [
+        "Un chapitre est tout de même [émouvant|très beau]."
+      ],
+      "pros": [
+        "beaucoup d'émotion",
+        {"text": "un suspense [haletant|constant]", "kinds": ["crime"]}
+      ],
+      "cons": [
+        "aucune émotion",
+        {"text": "zéro suspense", "kinds": ["crime"]}
+      ]
+    },
+    "depth": {
+      "positive": [
+        "Le roman [fait réfléchir|pose de vraies questions] sans jamais donner de leçon.",
+        {"text": "On apprend [énormément|une foule] de choses en s'amusant.", "kinds": ["historical", "scifi"]},
+        {"text": "Derrière sa simplicité, le livre dit des choses [profondes|très justes] sur la famille.", "kinds": ["literary", "romance", "historical"]},
+        {"text": "Je le relirai, ne serait-ce que pour tout ce qui m'a échappé.", "about": ["again"]},
+        "C'est un livre [intelligent|d'une grande humanité], qui ne le crie pas sur les toits.",
+        "On en discute [encore à la maison|pendant des heures], signe que le livre a touché juste."
+      ],
+      "negative": [
+        "Le propos est [simpliste|asséné au marteau].",
+        "L'auteur nous fait la morale [à chaque chapitre|pendant tout le livre].",
+        "C'est creux, malgré de grands airs."
+      ],
+      "reservation": [
+        "Certains thèmes sont [à peine effleurés|survolés], et c'est dommage."
+      ],
+      "concession": [
+        "Le sujet est important, et [il fallait en parler|c'est tout à son honneur]."
+      ],
+      "pros": [
+        "des thèmes [forts|bien traités]"
+      ],
+      "cons": [
+        "un propos [simpliste|moralisateur]"
+      ]
+    },
+    "edition": {
+      "positive": [
+        "L'objet est [superbe|magnifique], avec une couverture qui donne envie.",
+        {"text": "La traduction est [excellente|remarquable], on l'oublie complètement.", "kinds": ["fantasy", "scifi", "crime"]},
+        "Même la postface [vaut le détour|est passionnante]."
+      ],
+      "negative": [
+        "Le texte est truffé de coquilles, [au moins une par chapitre|à croire que personne ne l'a relu].",
+        {"text": "La traduction est [bâclée|maladroite], on devine l'anglais derrière chaque phrase.", "kinds": ["fantasy", "scifi", "crime"]},
+        "C'est écrit [si petit|tellement serré] que j'ai dû sortir la loupe."
+      ],
+      "reservation": [
+        "J'ai relevé [quelques|deux ou trois] coquilles.",
+        "La couverture ne lui rend pas service."
+      ],
+      "concession": [
+        "La couverture est [très belle|superbe], je dois l'admettre."
+      ],
+      "pros": [
+        "une [très belle|superbe] couverture"
+      ],
+      "cons": [
+        "des coquilles [à répétition|un peu partout]"
+      ]
+    },
+    "ending": {
+      "positive": [
+        "La fin m'a [coupé le souffle|serré le cœur].",
+        "Le dernier chapitre est [une merveille|d'une beauté rare].",
+        {"text": "La révélation finale [remet tout en question|est renversante].", "kinds": ["crime", "scifi", "fantasy"]},
+        "La dernière phrase est [parfaite|à elle seule un petit chef-d'œuvre]."
+      ],
+      "negative": [
+        "La fin est [bâclée|expédiée en trois pages|sans queue ni tête].",
+        {"text": "Tout ça pour ne pas avoir de fin et devoir acheter [la suite|le tome 2].", "kinds": ["fantasy", "scifi"]},
+        "Le dénouement [tombe comme un cheveu sur la soupe|ne répond à aucune question]."
+      ],
+      "reservation": [
+        "La fin est un peu [rapide|trop heureuse à mon goût].",
+        "J'aurais aimé [un dernier chapitre plus long|en savoir plus sur la suite]."
+      ],
+      "concession": [
+        "La fin rattrape un peu [l'ensemble|le reste]."
+      ],
+      "pros": [
+        "une fin [bouleversante|parfaite|inattendue]"
+      ],
+      "cons": [
+        "une fin [bâclée|frustrante|décevante]"
+      ]
+    }
+  }
+}

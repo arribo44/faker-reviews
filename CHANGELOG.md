@@ -1,0 +1,26 @@
+# Changelog
+
+Toutes les évolutions notables de `faker-reviews` sont documentées dans ce fichier.
+
+Le format s'inspire de [Keep a Changelog](https://keepachangelog.com/fr-FR/1.1.0/) et les versions suivent [Semantic Versioning](https://semver.org/lang/fr/).
+
+## [Non publié]
+
+### Ajouté
+
+- **Avis de jeux vidéo, de films et de livres, en `fr_FR` et `en_US`** : `review()`, `game_review()`, `movie_review()` et `book_review()` renvoient un avis dont la note, le titre et le texte se correspondent, avec le nom du jeu, l'auteur, la date, l'achat vérifié et les votes utiles. Options : `rating`, `length`, `subject` et `genre` (six genres par thème).
+- **Avis de restaurants, en `fr_FR` et `en_US`** : `restaurant_review()`, avec huit genres (italien, indien, japonais, français, bistrot, burgers, café, bar), plus de 2 000 noms inventés par langue et toutes les longueurs, avis détaillés compris.
+- **Avis de whiskies, en `fr_FR` et `en_US`** : `whisky_review()`, avec six genres (tourbé, fût de sherry, léger, bourbon, japonais, blend) et toutes les longueurs.
+- **Avis d'hôtels, en `fr_FR` et `en_US`** : `hotel_review()`, avec six genres (en ville, bord de mer, montagne, maison d'hôtes, petit budget, palace) et toutes les longueurs.
+- **Avis de vins, en `fr_FR` et `en_US`** : `wine_review()`, avec cinq genres (rouge, blanc, rosé, effervescent, liquoreux) et toutes les longueurs.
+- **Avis de jeux plus proches des vrais** : multijoueur, enfants et cadeaux, livraison et occasion, serveurs et installation, extensions, assistance et remboursement, avec des titres et des avis courts plus ordinaires.
+- **Textes variés** : plusieurs structures d'avis (avec ou sans accroche, listes « les plus / les moins »…) et des variantes à l'intérieur des phrases. Sur un lot de 50 avis d'un même thème, aucune phrase identique en moyenne.
+- **Lots d'avis** : `reviews(n)` renvoie des avis aux textes tous différents, en tirant d'abord les phrases les moins utilisées.
+- **Avis détaillés** : `length="detailed"` donne des avis de 100 à 200 mots en plusieurs paragraphes (contexte, histoire, points forts et faibles, conclusion), pour tous les thèmes en `en_US` et pour les jeux, les restaurants, les vins, les whiskies et les hôtels en `fr_FR`. Phrases plus variées : questions, parenthèses, notes chiffrées, nuances ; de nouveaux sujets (comparaisons, souvenirs, attentes, crédibilité, ambiance…).
+- `tools/check_originality.py` vérifie qu'aucune phrase anglaise ne partage 8 mots de suite avec de vrais avis gardés en local (`.txt`, `.csv`, `.tsv`, `.json`, `.jsonl`), et `tools/analyze_reviews.py` en donne les statistiques avant d'écrire un nouveau thème.
+- **Gros volumes** : `iter_reviews(n)` donne les avis un par un, et `faker_reviews.export.write_file()` les écrit au fur et à mesure en CSV, JSON ou JSON Lines.
+- **Plusieurs locales** : `ReviewProvider.register(fake)`. Les variantes régionales prennent les textes de leur langue, les autres locales sont refusées.
+- **Valeurs possibles** : `all_topics()`, `all_genres()`, `all_lengths()` et `all_subjects()`.
+- **Ligne de commande** : `python -m faker_reviews` (ou `faker-reviews`) affiche des avis en texte, JSON, JSON Lines ou CSV (`--format`), les écrit dans un fichier (`-o avis.csv`), et `--list` donne les valeurs possibles.
+- **Playground** (`playground/app.py`) : page web locale qui montre les avis en cartes, en JSON, en CSV et le code Python équivalent. Un onglet « Export de données » produit des fichiers CSV, JSON ou JSON Lines jusqu'à un million d'avis, avec aperçu et estimation de la taille et de la durée. L'interface est en français ou en anglais (bouton FR / EN en haut à droite), indépendamment de la langue des avis.
+- `examples/make_samples.py` génère 50 avis de chaque thème à relire.

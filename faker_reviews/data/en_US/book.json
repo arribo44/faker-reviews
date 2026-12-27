@@ -1,0 +1,898 @@
+{
+  "subjects": {
+    "crime": {
+      "names": ["Black Ink", "The Last Suspect", "Low Tide", "Red Fingernails", "Three Knocks", "In Custody"],
+      "heads": ["The Body", "The Riddle", "The Drowned", "The Crime", "The Missing Girl", "The Silence"],
+      "complements": ["of the Estuary", "of Redstone", "of Canal Street", "of the Pink Villa", "of Gull Bay", "of Old Square"]
+    },
+    "romance": {
+      "names": [
+        "Coffee with You",
+        "Two Suitcases",
+        "Maybe It's Him",
+        "The Bookshop Across the Street",
+        "September, Perhaps",
+        "A Thousand Times Yes"
+      ],
+      "heads": ["The Lovers", "The Promise", "The Summer", "The Ball", "The Letters", "The Rendezvous"],
+      "complements": ["of Capoliva", "of Hydrangea House", "of Fairbank", "of Linden Street", "of Clementine", "of White Lighthouse"]
+    },
+    "fantasy": {
+      "names": ["Flameblade", "The Frost Throne", "Shadowlands End", "The Mist Weaver", "Bloodspell", "The Nine Gates"],
+      "heads": ["The Prophecy", "The Dragon", "The Heiress", "The Mages", "The Grimoire", "The War"],
+      "complements": ["of Astrelune", "of Valgor", "of the Gray Lands", "of High Rune", "of Eldrim", "of the Three Moons"]
+    },
+    "scifi": {
+      "names": ["Zero Kelvin", "Live Memory", "The Archive", "After Earth's End", "A Hundred Thousand Suns", "Ariadne Protocol 0"],
+      "heads": ["The Castaways", "The Last City", "The Code", "The Ark", "The Machines", "The Dream"],
+      "complements": ["of New Lyon", "of Althea", "of the Void", "of Year 3000", "of Ixion", "of the Blue Colony"]
+    },
+    "historical": {
+      "names": ["The King's Apothecary", "Powder and Lace", "The Weaver's Daughter", "Harvest Time", "1788, Before the Storm"],
+      "heads": ["The Lady", "The Master", "The Builders", "The Servant", "The Goldsmith", "The Exiles"],
+      "complements": ["of Montrevel", "of the Square Tower", "of Brownwell", "of the Old Bridge", "of the Abbey", "of the Ramparts"]
+    },
+    "literary": {
+      "names": ["Almost Nothing", "The Empty Chairs", "A Life Sideways", "The Taste of Salt", "Forgotten Street", "All This Blue"],
+      "heads": ["The Art", "The Sound", "The Days", "The Color", "A Short History", "The Inventory"],
+      "complements": ["of Absence", "of Sundays", "of Sorrow", "of Patience", "of Lost Things", "of My Mother"]
+    }
+  },
+  "titles": {
+    "5": [
+      {"text": "[Loved it|Absolutely loved it]", "about": ["heart"]},
+      {"text": "Impossible to put down", "about": ["pace"]},
+      "A [wonder|treasure]",
+      "Magnificent",
+      {"text": "A must-read", "about": ["advice"]},
+      {"text": "Devoured it", "about": ["pace"]},
+      "[Moving|Luminous|Gorgeous]",
+      "My book of the year",
+      "A great novel",
+      {"text": "What a voice!", "about": ["style"]},
+      {"text": "Give this to everyone you know", "about": ["advice"]},
+      {"text": "Already want to reread it", "about": ["again"]},
+      {"text": "A sleepless night well spent", "about": ["pace"]},
+      "[Rare and precious|A rare book]",
+      {"text": "Masterpiece", "about": ["masterpiece"]},
+      {"text": "Where has this author been hiding?", "about": ["author"]},
+      "I'm not okay (in a good way)",
+      {"text": "[10/10|A clear 10/10]", "about": ["stars"]},
+      {"text": "Cancel your weekend", "about": ["pace"]}
+    ],
+    "4": [
+      "[Very good novel|A very good book]",
+      {"text": "A lovely find", "about": ["surprise"]},
+      {"text": "[A great read|A really good read]", "about": ["moment"]},
+      {"text": "Recommended", "about": ["advice"]},
+      {"text": "A page-turner", "about": ["pace"]},
+      {"text": "[A delightful|A very pleasant] read", "about": ["moment"]},
+      {"text": "Well constructed", "about": ["plot"]},
+      {"text": "A nice surprise", "about": ["surprise"]},
+      {"text": "Almost perfect", "about": ["flawless"]},
+      "Plenty to love",
+      {"text": "Worth discovering", "about": ["advice"]},
+      {"text": "My bookseller was right", "about": ["bookseller"]},
+      {"text": "[8/10|A happy 8/10]", "about": ["stars"]},
+      {"text": "Why did nobody tell me about this one?", "about": ["surprise"]},
+      {"text": "Slow start, great ride", "about": ["pace"]}
+    ],
+    "3": [
+      {"text": "Mixed feelings", "about": ["split"]},
+      "[Nice, but no more|Pleasant enough]",
+      "Uneven",
+      {"text": "Good in parts", "about": ["split"]},
+      "Not bad",
+      "Could do better",
+      {"text": "One for the beach", "about": ["beach"]},
+      "Something's missing",
+      {"text": "I wanted more", "about": ["hunger"]},
+      {"text": "Quickly read, quickly forgotten", "about": ["pace"]},
+      {"text": "Of two minds", "about": ["split"]},
+      {"text": "[5/10|6/10 on a good day]", "about": ["stars"]},
+      {"text": "Good book, wrong length", "about": ["length"]},
+      {"text": "Did I like it? Ask me next week", "about": ["split"]}
+    ],
+    "2": [
+      {"text": "[Disappointing|What a disappointment]", "about": ["letdown"]},
+      "Not for me",
+      {"text": "We didn't click", "about": ["aside"]},
+      {"text": "A slog", "about": ["pace"]},
+      {"text": "Lots of pages, not much to say", "about": ["length"]},
+      {"text": "Overrated", "about": ["hype"]},
+      {"text": "A good idea wasted", "about": ["paper"]},
+      "[Unconvincing|Not convinced]",
+      {"text": "A shame", "about": ["pity"]},
+      {"text": "I expected better", "about": ["letdown"]},
+      {"text": "[3/10|4/10, reluctantly]", "about": ["stars"]},
+      {"text": "What did everyone else see in this?", "about": ["hype"]},
+      {"text": "Great cover, though", "about": ["edition"]}
+    ],
+    "1": [
+      {"text": "Gave up", "about": ["ending", "plot", "pace", "time"]},
+      {"text": "Unreadable", "about": ["style"]},
+      {"text": "[Avoid|Steer clear]", "about": ["flee"]},
+      {"text": "So boring", "about": ["pace"]},
+      {"text": "A waste of time", "about": ["time"]},
+      "Those poor trees",
+      "No, no and no",
+      "[Indigestible|Painful|Dreadful]",
+      {"text": "I don't get it", "about": ["why"]},
+      "The worst book on my shelf",
+      {"text": "[1/10|2/10, for the font]", "about": ["stars"]},
+      {"text": "How did this get past an editor?", "about": ["why"]},
+      "I want my bus rides back"
+    ]
+  },
+  "shorts": {
+    "5": [
+      "Started at ten p.m., finished at [four|five] in the morning.",
+      "[Magnificent|Superb], I have no other word.",
+      "I slowed down for the last few pages so I wouldn't have to leave it.",
+      "I've already given away [three|four] copies.",
+      "I missed my stop [twice|three days in a row] because of this book.",
+      "One of those books you close in silence.",
+      "{subject} has joined the shelf of books I don't lend.",
+      "I hadn't read a novel in one sitting since high school.",
+      "I dog-eared nearly every page.",
+      "[Read it|Give it|Read it, then give it away].",
+      "My whole book club loved it, and that's a first.",
+      "I envy anyone who hasn't read it yet.",
+      "Returned it to the library in the morning, bought my own copy in the afternoon.",
+      "[Sublime|Heartbreaking|Luminous], from beginning to end.",
+      "The book I wish I had [written|read at twenty].",
+      "I closed it, then opened it again at page one.",
+      "My husband asked me three times to turn off the light.",
+      "They don't write many books like this one.",
+      "I read it [on the train|in the sun|under the covers] and didn't notice a thing around me.",
+      "It makes you want to [call your grandmother|quit your job|start writing again].",
+      "There's a before and an after this book.",
+      "Is it too early to call it my favorite book of all time?",
+      {"text": "[10/10|Ten out of ten], and I've already lent it out (I want it back, Karen).", "about": ["stars"]},
+      "I read the last chapter standing up in the kitchen, with the pasta boiling over."
+    ],
+    "4": [
+      "[A lovely read|A very good novel], I'd happily recommend it.",
+      "Read in [two|three] evenings, with great pleasure.",
+      "Not unforgettable, but [very enjoyable|really well done].",
+      "The ideal companion for [a long train ride|a rainy weekend].",
+      "Borrowed it from the library, and I'll probably end up buying it.",
+      "It gave me back my taste for reading, and that's no small thing.",
+      "An author I'll be following [closely|with interest].",
+      "You feel at home in it, quite simply.",
+      "A few slow parts, quickly forgiven.",
+      "My mother lent it to me, and I passed it on to my daughter.",
+      "A [smart|delicate|warm] novel you can read in one sitting.",
+      "[Well written, well paced|Well paced, well written], what more could you ask for?",
+      "My teenager read it without being asked, which says it all.",
+      "It [kept me company|brightened my commute] all week.",
+      "A good story, a good armchair, [a cup of tea|a cat]: evening sorted.",
+      "It had been a while since I'd looked forward to getting home to read.",
+      "Did I stay up too late? Yes. Was it worth it? Also yes.",
+      {"text": "[8/10|A solid 8], and a new name on my list of authors to follow.", "about": ["stars"]}
+    ],
+    "3": [
+      "[Pleasant|Enjoyable], but [soon forgotten|no surprises].",
+      "Perfect for the beach, less so for long winter evenings.",
+      "A [promising|fascinating] start, and then it becomes hard work.",
+      "It reads [well|easily], and you forget it just as easily.",
+      "My coworkers loved it, I'm more skeptical.",
+      "Neither good nor bad, a waiting-room kind of book.",
+      "It took me a month to finish, which is never a great sign.",
+      "Some beautiful pages, and others I skimmed.",
+      "I finished it out of politeness to the friend who gave it to me.",
+      "I was hoping for a feast, it was a decent snack.",
+      "My aunt will probably love it.",
+      "Would I read it again? No. Am I glad I read it? Sort of.",
+      {"text": "[5/10|6/10]: half of it sings, half of it hums.", "about": ["stars"]}
+    ],
+    "2": [
+      "I [struggled|fought] all the way to the last page.",
+      "I never managed to [get into it|care about it].",
+      "The blurb is better than the book.",
+      "I ended up skimming.",
+      "It's been gathering dust on my nightstand for [weeks|two months].",
+      "A twenty-page short story would have been enough.",
+      "I didn't find the voice I used to love in this author.",
+      "A lot of noise for [not much|a very ordinary book].",
+      "I counted the pages I had left, [often|at every chapter].",
+      "A book that talks a lot and says little.",
+      "Four hundred pages, and what do I remember? A dog and a staircase.",
+      {"text": "[3/10|4/10], mostly for the map on the inside cover.", "about": ["stars"]}
+    ],
+    "1": [
+      "Gave up [on page 50|on page 80|in the third chapter].",
+      "It's now propping up [my wardrobe|a table leg], and doing it very well.",
+      "I left it in a little free library, feeling slightly guilty.",
+      "Insomnia is more pleasant.",
+      "I read the first page three times and remembered nothing.",
+      "The paper is good quality.",
+      "I couldn't finish it, and not for lack of trying.",
+      "How did this get published?",
+      "I lent it to someone and told them not to give it back.",
+      "[A hundred|Three hundred] pages too long.",
+      "My oldest bookmark is still stuck in chapter two.",
+      "Is there a prize for finishing? There should be.",
+      {"text": "[1/10|1/10], and the bookmark deserves better.", "about": ["stars"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I opened {subject} [one Sunday morning|one evening, to read ten pages], and couldn't put it down.", "about": ["pace"]},
+      "Some books [stay with you for a long time|arrive at just the right moment], and this is one of them.",
+      {"text": "It had been [a long time|months|years] since I'd read anything this [beautiful|powerful].", "about": ["years"]},
+      {"text": "My bookseller put it in my hands and said \"trust me\".", "about": ["bookseller"]},
+      "What a [book|novel]!",
+      {"text": "From the very first sentence, I knew I was going to love it.", "about": ["style"]},
+      {"text": "I finished it yesterday and I can't bring myself to start another one.", "about": ["ending"]},
+      {"text": "{subject} [kept me company|followed me around] for a whole week, and I miss it already.", "about": ["pace"]},
+      {"text": "I didn't know this author, [and what a discovery|and that was my loss].", "about": ["author"]},
+      {"text": "I was afraid it wouldn't live up to its reputation, and it surpasses it.", "about": ["hype"]},
+      "I [laughed, cried, and underlined half the book|underlined something on every page].",
+      "Few novels [keep their promises like this|give you this much].",
+      {"text": "Someone gave me {subject} for Christmas, and it was the best present of the year.", "about": ["origin"]},
+      "I read about fifty books a year, and this one is [a cut above|at the very top of the pile].",
+      {"text": "I read it twice in a row, which never happens to me.", "about": ["again"]},
+      {"text": "Be warned, once you start, you stop answering the phone.", "about": ["pace"]},
+      "{subject} is one of those books you [close with regret|secretly reread].",
+      {"text": "I started {subject} in the dentist's waiting room, and found myself hoping for a delay.", "about": ["place"]},
+      "Some books are read, this one is [savored|lived].",
+      "It sat in my pile for [a year|months], and I should never have waited.",
+      "I didn't think a book could still surprise me [this much|like this].",
+      "Where do I begin, when there's so much to love?",
+      {"text": "I listened to the audiobook, then bought a copy so I could reread it.", "about": ["again", "origin"]},
+      {"text": "My daughter lent it to me and said \"you're going to cry\", and she was right.", "about": ["emotion", "origin"]},
+      "Can a book ruin all other books for you? I'm asking because I've tried to start three since, and nothing works.",
+      {"text": "Although I bought {subject} mostly because the shop was about to close, it turned out to be the best thing I've read in a very long time.", "about": ["bookseller", "origin"]},
+      "I underline maybe two sentences a year, and with this one I ran out of pencil.",
+      {"text": "I have a rule: fifty pages, and if I'm not hooked, I stop. I looked up at page two hundred.", "about": ["pace"]},
+      {"text": "Please excuse the state of this review, I finished {subject} an hour ago and I'm still a mess!", "about": ["ending"]}
+    ],
+    "4": [
+      {"text": "[A lovely read|A very nice surprise], this novel.", "about": ["surprise", "moment"]},
+      {"text": "It took me [fifty pages|a few chapters] to get into it, and then there was no way out.", "about": ["pace"]},
+      "{subject} is [an endearing|an intelligent|a charming] novel.",
+      {"text": "I picked it for the cover and kept it for the story.", "about": ["edition", "plot", "origin"]},
+      "Read it for my book club, and for once we almost all agreed.",
+      "The blurb doesn't do it justice.",
+      "I don't read much in this genre, and yet [I loved it|it charmed me].",
+      "Here's a book that's [unpretentious but very well done|good for the soul].",
+      {"text": "I'd liked the author's previous novel, and this one is even better.", "about": ["author"]},
+      {"text": "The kind of book you [look forward to|are happy to come back to] every night.", "about": ["pace"]},
+      {"text": "Found it by chance in a little free library, and chance has good taste.", "about": ["bookseller", "origin"]},
+      {"text": "{subject} is [a real pleasure|a treat] to read.", "about": ["moment"]},
+      {"text": "I'd been told it was addictive, and I can confirm.", "about": ["pace"]},
+      {"text": "I took it away for the weekend, and [barely saw the scenery|the weekend flew by].", "about": ["pace"]},
+      {"text": "{subject} doesn't look like much, and that's [part of its charm|a lovely surprise].", "about": ["surprise"]},
+      "There's a lot of [tenderness|subtlety|mischief] in this book.",
+      {"text": "It's a first novel, apparently, and you'd [never guess|hardly know].", "about": ["author"]},
+      {"text": "I heard about it on the radio, and [I can confirm|the host was right].", "about": ["hype"]},
+      {"text": "What a pleasure to read a story [this well told|that knows where it's going].", "about": ["plot"]},
+      "Do you ever pick up a book just to have something in your bag, and end up missing your stop?",
+      {"text": "While {subject} takes its sweet time to get going, I'm very glad I trusted it.", "about": ["pace"]},
+      {"text": "I'm a slow reader (two pages and I'm asleep, usually), and I went through this one in four days.", "about": ["pace"]},
+      "I wasn't sure I was the right audience for {subject}, and by the third chapter I'd stopped asking myself the question."
+    ],
+    "3": [
+      {"text": "This one left me [with mixed feelings|divided].", "about": ["split"]},
+      {"text": "{subject} had [plenty to please me|a lot going for it], and still something was missing.", "about": ["hunger"]},
+      {"text": "I liked [the first half|the beginning], the rest much less.", "about": ["pace"]},
+      "A [pleasant|likable] novel, but not much of it stayed with me.",
+      {"text": "I'd heard [so much|a little too much] about it, so I probably expected too much.", "about": ["hype"]},
+      {"text": "It's hard to say anything bad about this book, and hard to say anything really good.", "about": ["split"]},
+      {"text": "This isn't the author's best book.", "about": ["author"]},
+      {"text": "There are beautiful things in {subject}, and whole pages I skimmed.", "about": ["split"]},
+      "I read it without displeasure, but without passion.",
+      {"text": "I changed my mind [three times|several times] while reading.", "about": ["split"]},
+      {"text": "I understand its success, without quite sharing the enthusiasm.", "about": ["hype"]},
+      "A book with [charm|ideas], but not always enough breath.",
+      {"text": "I took two breaks while reading it, which tells you something.", "about": ["pace"]},
+      "{subject} is readable, [and that's already something|and that's about it].",
+      {"text": "What do you do with a book that's brilliant every other chapter?", "about": ["split"]},
+      {"text": "Although I admire what {subject} is trying to do, I kept putting it down to go and water the plants.", "about": ["pace"]},
+      {"text": "I've already given this book two different ratings, and I may well change my mind again before I post this.", "about": ["split"]},
+      {"text": "Our book club split right down the middle over this one, and I was the one sitting on the fence.", "about": ["split", "place"]}
+    ],
+    "2": [
+      {"text": "This book and I [never clicked|just didn't click].", "about": ["aside"]},
+      {"text": "Everybody loves it, and I'm still trying to work out why.", "about": ["hype"]},
+      {"text": "I'd been [waiting for this novel|looking forward to this novel], and [the disappointment is just as big|the charm didn't work].", "about": ["letdown"]},
+      {"text": "I nearly gave up [several times|ten times].", "about": ["time"]},
+      "The blurb promised [the moon|a completely different book].",
+      {"text": "{subject} starts from a good idea, and stops there.", "about": ["paper"]},
+      {"text": "I finished it, but [on principle|out of stubbornness].", "about": ["time"]},
+      {"text": "Maybe it just wasn't the right time for me.", "about": ["aside"]},
+      {"text": "I'm not sure what the author was trying to [do|say].", "about": ["plot"]},
+      {"text": "I've seen this author far more inspired.", "about": ["author"]},
+      {"text": "I reread the blurb to check it was the same book.", "about": ["paper"]},
+      "The book fell out of my hands twice, literally.",
+      {"text": "{subject} surely has its readers, I'm not one of them.", "about": ["aside"]},
+      "Am I the only one who found this exhausting?",
+      {"text": "I read the glowing reviews, I read the prizes on the cover, and then, unfortunately, I read the book.", "about": ["hype"]},
+      {"text": "Although I made it to the end of {subject}, I'd be lying if I said I hadn't skipped a page here and there.", "about": ["time"]},
+      {"text": "There's a good book hiding in {subject}, and I wish somebody had gone in to get it.", "about": ["paper"]}
+    ],
+    "1": [
+      {"text": "I [gave up|threw in the towel] after [a hundred|eighty] pages.", "about": ["ending", "time", "pace"]},
+      {"text": "I never abandon a book, and {subject} is the exception.", "about": ["ending", "time", "pace"]},
+      "What [a chore|an ordeal|a slog].",
+      {"text": "I still wonder how this book got published.", "about": ["why"]},
+      "I wanted to give it a chance, [and that was a mistake|and I regret it].",
+      {"text": "I never give one star, but I don't see what else I could do here.", "about": ["stars"]},
+      "{subject} made me angry, and not for good reasons.",
+      {"text": "It takes courage to get to the end.", "about": ["time"]},
+      "I didn't like anything about it, and I did look.",
+      {"text": "It came highly recommended, and I'm rethinking some friendships.", "about": ["hype"]},
+      "I read it for a book club, there were [nine|ten] of us, and nobody liked it.",
+      "[Rarely|Never] has a book got on my nerves this much.",
+      "{subject} almost made me want to watch TV instead.",
+      "How many trees was that?",
+      {"text": "I took {subject} on vacation as my only book, and I ended up reading the back of the sunscreen.", "about": ["place"]},
+      {"text": "I'm told it gets better after page three hundred, but I don't have that kind of faith.", "about": ["ending", "time", "pace"]},
+      "Although I never throw books away, I did hold this one over the recycling bin for quite a while."
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "[Read it|Read it soon], really.", "about": ["advice"]},
+      {"text": "I'm going to [give it to everyone|buy three for Christmas].", "about": ["gift"]},
+      {"text": "A book to [keep|reread] for a lifetime.", "about": ["again"]},
+      {"text": "I'm waiting for the next one [impatiently|with wild impatience].", "about": ["author"]},
+      "[Thank you|A huge thank you] to the author for this journey.",
+      "It has found its place on the favorites shelf.",
+      {"text": "Five stars, obviously.", "about": ["stars"]},
+      {"text": "I'm going to read everything this author has written.", "about": ["author"]},
+      "A novel that [makes you better|consoles you|stays with you].",
+      {"text": "Treat yourself.", "about": ["gift"]},
+      {"text": "I still think about the characters when I'm falling asleep.", "about": ["characters"]},
+      {"text": "It deserves [every award|all the praise].", "about": ["hype"]},
+      {"text": "If you read only one book this year, [make it this one|this is it].", "about": ["advice"]},
+      "Have [some tissues|a free weekend] ready, and enjoy.",
+      "It's going to stay on my nightstand [for a long time|forever].",
+      {"text": "I've already pressed it on [three friends|my best friend|my father].", "about": ["gift"]},
+      "[A jewel|A gem|A treasure], quite simply.",
+      {"text": "I'd love to forget it, just to read it again.", "about": ["again"]},
+      {"text": "10/10, and I'd like the author to know that I was late for work because of them.", "about": ["stars"]},
+      {"text": "What else can I say? Clear your evening and turn off your phone.", "about": ["advice"]},
+      {"text": "If you've been in a reading slump, this is the one that will pull you out of it!", "about": ["advice"]},
+      "I'm jealous of everyone who still has it ahead of them."
+    ],
+    "4": [
+      {"text": "I'd recommend it [gladly|warmly|without hesitation].", "about": ["advice"]},
+      {"text": "I'll [happily read the next one|surely read the author's other novels].", "about": ["author"]},
+      {"text": "An ideal novel for [the holidays|the summer].", "about": ["beach"]},
+      {"text": "Four stars and a fond memory.", "about": ["stars"]},
+      {"text": "Not perfect, but [very endearing|full of promise].", "about": ["flawless"]},
+      {"text": "Good for [a few lovely evenings|an excellent weekend].", "about": ["moment"]},
+      {"text": "A book to [lend|pass around].", "about": ["gift"]},
+      "Don't let my small reservations stop you.",
+      {"text": "You close it with a smile.", "about": ["ending"]},
+      {"text": "A [lovely|very lovely] moment, and I wish you the same.", "about": ["moment"]},
+      "[A good book|A generous book], and that's not so common.",
+      {"text": "Slip it into your suitcase.", "about": ["beach"]},
+      {"text": "It was [this close|one small step] from a fifth star.", "about": ["stars", "flawless"]},
+      {"text": "[8/10|7/10], and I'll be first in line for the next one.", "about": ["stars", "author"]},
+      {"text": "Would I give it to my mother? Yes, and she's harder to please than I am.", "about": ["gift"]},
+      {"text": "If the first chapters don't grab you, hang on, because it pays off.", "about": ["advice", "pace"]}
+    ],
+    "3": [
+      {"text": "One to borrow rather than buy.", "about": ["gift"]},
+      {"text": "A holiday read, [no more, no less|and nothing more].", "about": ["beach"]},
+      {"text": "I'll give the author another chance.", "about": ["author"]},
+      "Other readers will probably get more out of it.",
+      {"text": "[A shame|It's maddening], there was a very good book in there.", "about": ["pity"]},
+      {"text": "Three stars, [for the beautiful pages|in all honesty].", "about": ["stars"]},
+      {"text": "I won't reread it, but I don't regret it.", "about": ["again"]},
+      "So, it's up to you.",
+      "[An honest|A decent] book, all things considered.",
+      "It will find [its audience|its readers], no doubt about it.",
+      {"text": "[5/10|6/10], and I wouldn't argue with someone who gave it two more, or two less.", "about": ["stars"]},
+      {"text": "If you find it at the library, why not? I just wouldn't cross town for it.", "about": ["advice"]},
+      "Should you read it? I suppose that depends on how tall your reading pile is."
+    ],
+    "2": [
+      "I won't [be keeping|remember much of] this book.",
+      {"text": "It'll end up in a little free library, where it may find its reader.", "about": ["bookseller"]},
+      "I won't be reading [the sequel|the next volume].",
+      {"text": "Two stars for [the original idea|the cover].", "about": ["stars", "edition", "paper"]},
+      {"text": "Borrow it before you buy it.", "about": ["advice"]},
+      "Others may find in it what I was looking for.",
+      "My reading pile is too tall to insist.",
+      {"text": "Another time, maybe.", "about": ["again"]},
+      "I'm going back to my classics.",
+      "[No harm done|No hard feelings], these things happen.",
+      {"text": "[3/10|4/10], and I feel a little bad about it.", "about": ["stars"]},
+      {"text": "If you loved it, I'm happy for you, and slightly puzzled.", "about": ["hype"]},
+      "I'd say wait for the movie, but I'm not sure I'd watch that either."
+    ],
+    "1": [
+      {"text": "[Move along|On to the next one].", "about": ["flee"]},
+      "There are so many [good|beautiful] books to read instead.",
+      {"text": "[Don't waste your time|Life is too short].", "about": ["time"]},
+      {"text": "One star, out of respect for the printer.", "about": ["stars"]},
+      {"text": "I returned it to the library [with relief|and apologized].", "about": ["origin"]},
+      {"text": "I feel sorry for the proofreaders.", "about": ["edition"]},
+      "Count me out.",
+      "Never again.",
+      "I'd rather reread [the phone book|a washing machine manual].",
+      {"text": "[1/10|2/10], and the extra point goes to whoever chose the paper.", "about": ["stars"]},
+      {"text": "If you see it on a shelf, admire the spine and keep walking.", "about": ["flee"]},
+      {"text": "Would I recommend it? To an enemy, maybe, and not even my worst one.", "about": ["advice"]}
+    ]
+  },
+  "contrasts": [
+    "On the other hand,",
+    "However,",
+    "Unfortunately,",
+    "Sadly,",
+    "That said,"
+  ],
+  "lists": {
+    "pros": [
+      "Pros: {}.",
+      "The good: {}.",
+      "What I liked: {}.",
+      "What I enjoyed: {}."
+    ],
+    "cons": [
+      "Cons: {}.",
+      "The less good: {}.",
+      "What I didn't like: {}.",
+      "What held me back: {}."
+    ]
+  },
+  "aspects": {
+    "style": {
+      "positive": [
+        "The writing is [magnificent|crystal clear|very delicate].",
+        "The prose is [lively|elegant|poetic] without ever being pretentious.",
+        "Every sentence seems [carefully weighed|in its place], and yet it all flows.",
+        "You want to read some passages out loud, [and I did|which is a good sign].",
+        "The author has a gift for [the right phrase|detail], and a real voice.",
+        "I [underlined|copied out] entire sentences in a notebook.",
+        "Not a word [too many|out of place], and it's a real joy.",
+        {"text": "The style is [simple and direct|punchy], and perfectly suited to the story.", "kinds": ["crime", "scifi", "fantasy", "romance"]},
+        "Although the sentences look simple, try taking one word out and the whole paragraph [falls over|goes quiet].",
+        "I kept stopping to read bits aloud to [the cat|my husband, who was trying to watch the game], and that's always a good sign."
+      ],
+      "negative": [
+        "The style is [heavy|pompous|clumsy], with three adjectives for every noun.",
+        "The sentences are so [long|convoluted] that you forget the beginning before you reach the end.",
+        "The writing is [flat|bland|full of clichés].",
+        "The same expressions come back [every ten pages|constantly].",
+        "Was the author paid by the adjective? Nobody just walks in this book, they [stride|glide] through a [velvet|honeyed] dusk.",
+        "Every chapter ends on the kind of sentence you find [on a scented candle|printed on a mug]."
+      ],
+      "reservation": [
+        "The style is sometimes a little [heavy|ornate].",
+        "There's some repetition, but it's easily forgiven.",
+        "While the writing is lovely, it does like to [admire itself in the mirror|stop for a photo] from time to time."
+      ],
+      "concession": [
+        "The author can [write|turn a phrase], that's not the issue.",
+        "A few beautiful sentences stay afloat.",
+        "Now and then a sentence comes along that's so good it makes you wonder what happened to the others."
+      ],
+      "pros": [
+        "[magnificent|elegant|very fluid] prose",
+        "[sensitive|precise] writing"
+      ],
+      "cons": [
+        "a [heavy|clumsy|labored] style",
+        "[flat|affected] writing"
+      ]
+    },
+    "plot": {
+      "positive": [
+        "The plot is [perfectly constructed|captivating|as precise as a watch].",
+        "You think you can guess what's next, and the author [proves you wrong|surprises you] in every chapter.",
+        "It all fits together [perfectly|without ever feeling forced].",
+        "You turn the pages [faster and faster|and lose track of time], desperate to know.",
+        {"text": "The different time periods echo each other [brilliantly|beautifully].", "kinds": ["historical", "literary"]},
+        {"text": "The investigation is [fascinating|formidably well handled], and I didn't see any of it coming.", "kinds": ["crime"]},
+        {"text": "The author plants clues [with mischief|right under our noses], and you fall into every trap.", "kinds": ["crime", "scifi"]},
+        {"text": "The court intrigue is [delicious|fascinating].", "kinds": ["fantasy", "historical"]},
+        {"text": "The premise is [dizzying|brilliant], and the author sees it through.", "kinds": ["scifi"]},
+        {"text": "You know how these stories go, and you still worry for the two lovers.", "kinds": ["romance"]},
+        "What looked like a throwaway detail in chapter two came back [two hundred pages later|near the end] and knocked me sideways.",
+        "I had a theory, then another one, then a notebook, and I was wrong [every single time|all the way through]."
+      ],
+      "negative": [
+        "The plot is [transparent|nonexistent|far-fetched].",
+        "The coincidences are so [huge|numerous] that you stop believing.",
+        "The author opens ten threads and ties up [none|only two].",
+        {"text": "I spotted the culprit [on page 40|before the detective did], and I'm no Sherlock Holmes.", "kinds": ["crime"]},
+        {"text": "One misunderstanding that a simple conversation would fix, stretched over three hundred pages.", "kinds": ["romance"]},
+        {"text": "Yet another orphan chosen by a prophecy, [how original|the nerve of it].", "kinds": ["fantasy"]},
+        "How many secret letters can one attic hold? I counted [four|five], and I may have dozed off during one.",
+        "Although the opening is full of promise, the story then spends a hundred pages [looking for its keys|walking in circles]."
+      ],
+      "reservation": [
+        "The plot is [fairly classic|a little predictable], but you get caught up in it.",
+        "One or two coincidences are a bit much.",
+        "There's a subplot about [an inheritance|a stolen painting] that I could have lived without, although it does pay off eventually."
+      ],
+      "concession": [
+        "The premise was [good|appealing], though.",
+        {"text": "The mystery at the start is [well set up|intriguing].", "kinds": ["crime", "scifi", "fantasy"]},
+        "The first thirty pages are good enough to make you turn the next [hundred|fifty], out of pure hope."
+      ],
+      "pros": [
+        "a [captivating|well-crafted|surprising] plot"
+      ],
+      "cons": [
+        "a [predictable|confusing|pointless] plot"
+      ]
+    },
+    "characters": {
+      "positive": [
+        "The characters are so [alive|true] you feel you know them.",
+        "The heroine is [wonderful|unforgettable|funny, stubborn and touching].",
+        "You grow fond of [every character|everyone], even the [nasty|grumpy] ones.",
+        "The supporting characters are [just as good as the leads|an absolute treat].",
+        "I missed the characters [the very next day|as soon as I'd turned the last page].",
+        "Nobody is perfect in this book, and that's what makes everyone so [lovable|real].",
+        {"text": "The narrator is [irresistible|deliciously dishonest].", "kinds": ["literary", "romance", "crime"]},
+        {"text": "The detective is [gruff in all the right ways|worn out, funny and terribly human].", "kinds": ["crime"]},
+        {"text": "The way the two leads meet is [incredibly tender|both funny and delicate].", "kinds": ["romance"]},
+        "I got so attached to the [uncle|housekeeper|younger brother] that I caught myself worrying about him while doing the dishes.",
+        "Even the worst person in the book gets one page where you understand them, and I resented that [a little|enormously]."
+      ],
+      "negative": [
+        "The characters are [flat|hollow|walking clichés].",
+        "I couldn't bring myself to care about [anyone|a single character].",
+        "The heroine is [annoying|unbearable] from beginning to end.",
+        "There are so many characters that I had to [take notes|draw a family tree].",
+        "Why does everyone in this book speak, think and sulk in exactly the same way?",
+        "The hero is handsome, brave, tormented and [allergic to asking for directions|incapable of finishing a sentence], and I wanted to shake him."
+      ],
+      "reservation": [
+        "Some characters deserved [one more chapter|more depth].",
+        "You get a little lost among the names at first.",
+        "I sometimes mixed up the two [cousins|brothers|colleagues], although that may say more about me than about the book."
+      ],
+      "concession": [
+        "Only the grandmother [stands out|made me smile].",
+        "One or two of the supporting characters are endearing.",
+        "The [neighbor|old dog|postman] is a delight, and I'd have followed him into a better book."
+      ],
+      "pros": [
+        "[endearing|unforgettable|very human] characters",
+        "a [wonderful|strong, funny] heroine"
+      ],
+      "cons": [
+        "[hollow|stereotyped|unpleasant] characters"
+      ]
+    },
+    "pace": {
+      "positive": [
+        "The chapters are short and you keep telling yourself [\"one more\"|\"okay, the last one\"].",
+        "The pace never lets up, [not for a second|not once].",
+        "Four hundred pages, and [I'd have taken twice that|not one too many].",
+        "The story moves along [like a train|without ever running out of breath].",
+        {"text": "The book takes its time, and you take yours with it.", "kinds": ["literary", "historical", "romance"]},
+        "I told myself \"just one chapter\" at nine, and the next time I looked at the clock it was [well past one|the wrong side of midnight]."
+      ],
+      "negative": [
+        "It's [slow|endless|desperately slow].",
+        "You have to wait until [page 200|halfway through the book] for something to happen.",
+        "The slow passages completely [weigh down|smother] the story.",
+        "The descriptions go on for pages, [down to the last button|curtains included].",
+        "It takes them [sixty|eighty] pages to leave the house, and I started to think that they had the right idea.",
+        "Although each scene is fine on its own, the book has the energy of a [Sunday afternoon in November|queue at the post office]."
+      ],
+      "reservation": [
+        "The middle of the book [drags a little|lacks a bit of energy].",
+        "A few [descriptions|slow passages] could have been cut.",
+        "It does slow down around the middle (I put it aside for two days), and then it picks up beautifully."
+      ],
+      "concession": [
+        "The chapters are short, so there's that.",
+        "It's a quick read, partly because [there's so much white space|you can skip the weather]."
+      ],
+      "pros": ["[brisk|perfect] pacing", "short chapters"],
+      "cons": [
+        "too many slow passages",
+        "[plodding|very uneven] pacing"
+      ]
+    },
+    "setting": {
+      "positive": [
+        "The atmosphere is [bewitching|incredible], you feel like you're there.",
+        "You can almost [smell the rain|feel the wind, the salt and the dust] on every page.",
+        "The author sets a scene in three sentences, and [you're there|it's all there].",
+        {"text": "The historical detail is [remarkable|meticulous] without being heavy.", "kinds": ["historical"]},
+        {"text": "The world is [amazingly|incredibly] rich, and it all holds together.", "kinds": ["fantasy", "scifi"]},
+        {"text": "The city is almost a character in its own right.", "kinds": ["crime", "scifi", "literary"]},
+        {"text": "I [looked up train tickets|searched for the places on a map] after reading it.", "kinds": ["crime", "romance", "historical", "literary"]},
+        {"text": "The rules of magic are [simple and original|fascinating to discover].", "kinds": ["fantasy"]},
+        "I could have drawn you a map of that [village|harbor|house] by the end, including the place where the floor creaks.",
+        "It's set somewhere I've never been, and I now have strong opinions about [the bakery|the ferry timetable|the mayor]."
+      ],
+      "negative": [
+        "The atmosphere is [nonexistent|artificial], the story could take place anywhere.",
+        {"text": "The world is [a copy of ten others|a pile of ideas we've read before].", "kinds": ["fantasy", "scifi"]},
+        {"text": "The anachronisms are [numerous|embarrassing], even to an amateur.", "kinds": ["historical"]},
+        "Where are we, exactly? A village, a coast, some fog: it could be [anywhere|a jigsaw puzzle]."
+      ],
+      "reservation": [
+        {"text": "I wish we [saw more of this world|had a map at the front of the book].", "kinds": ["fantasy", "scifi"]},
+        "The setting stays a little in the background.",
+        "I'd have loved a little more of the place itself, because the few descriptions we get are [so good|so vivid]."
+      ],
+      "concession": [
+        "The atmosphere of the opening pages is [well done|very beautiful].",
+        "The house, at least, is a great idea, and I'd happily read a book about [the house|its previous owners]."
+      ],
+      "pros": [
+        "a [bewitching|unique] atmosphere",
+        {"text": "a [teeming|very rich] world", "kinds": ["fantasy", "scifi"]},
+        {"text": "real historical research", "kinds": ["historical"]}
+      ],
+      "cons": [
+        "a [cold|nonexistent] atmosphere",
+        {"text": "a [derivative|poorly explained] world", "kinds": ["fantasy", "scifi"]}
+      ]
+    },
+    "dialogue": {
+      "positive": [
+        "The dialogue is [witty|lively and natural|a pure delight].",
+        "The humor is subtle, and it [always lands at the right time|lightens the hardest passages].",
+        "You can hear [the voice|the accent] of every character.",
+        "There's an argument over [a teapot|a parking space|who gets the piano] that is one of the funniest things I've read in years."
+      ],
+      "negative": [
+        "The dialogue sounds [fake|terribly fake], nobody talks like that.",
+        "The characters spend their time telling each other things they already know.",
+        "Do people really call each other by their full names in the middle of a fight?"
+      ],
+      "reservation": [
+        "Some of the dialogue is a little [conventional|overwritten].",
+        "Although the conversations are fun to read, everyone is [a little wittier than real people|surprisingly quick with a comeback]."
+      ],
+      "concession": [
+        "Some of the exchanges are [quite funny|well observed].",
+        "One dinner scene is really well done, and I kept hoping that they'd sit down to eat again."
+      ],
+      "pros": [
+        "[lively|witty|very true] dialogue"
+      ],
+      "cons": [
+        "[artificial|hollow] dialogue"
+      ]
+    },
+    "emotion": {
+      "positive": [
+        "I [cried on the subway|had a lump in my throat for pages], and I make no apologies.",
+        "The emotion is there, [on every page|without an ounce of pathos].",
+        "It's [funny and sad at once|gentle without being sappy], a hard balance to strike.",
+        "Some pages [put a lump in my throat|made me laugh out loud on the bus].",
+        {"text": "I [looked under my bed|checked my door twice] before going to sleep.", "kinds": ["crime"]},
+        {"text": "I grinned like a fool for entire chapters.", "kinds": ["romance"]},
+        "I cried at a paragraph about [a pair of gloves|a shopping list|an empty chair], and I'd like to know how the author did that.",
+        "It broke my heart in the most polite way possible, and then it [handed me a tissue|made me laugh on the next page]."
+      ],
+      "negative": [
+        "I felt [nothing|next to nothing], and that's the whole problem.",
+        "The author pulls on [the heartstrings|every string] with tiresome insistence.",
+        {"text": "The suspense is [missing in action|completely absent].", "kinds": ["crime"]},
+        "By the third funeral I felt nothing at all, apart from a mild concern for [the flowers|the caterers].",
+        "Although terrible things happen on nearly every page, I never felt more than [a polite interest|vaguely sorry]."
+      ],
+      "reservation": [
+        "I missed [a little emotion|a little extra soul].",
+        "It kept me at arm's length for a while, although I did end up [reaching for a handkerchief|swallowing hard]."
+      ],
+      "concession": [
+        "One chapter is still [moving|very beautiful].",
+        "There's one letter, about halfway through, that got to me [in spite of everything|more than I'd like to admit]."
+      ],
+      "pros": [
+        "[a lot of|real] emotion",
+        {"text": "[breathless|constant] suspense", "kinds": ["crime"]}
+      ],
+      "cons": [
+        "no emotion at all",
+        {"text": "zero suspense", "kinds": ["crime"]}
+      ]
+    },
+    "depth": {
+      "positive": [
+        "The novel [makes you think|asks real questions] without ever lecturing.",
+        "It's [an intelligent|a deeply human] book that doesn't shout about it.",
+        "We're still discussing it [at home|days later], a sign that the book hit home.",
+        {"text": "You learn [a huge amount|a great many things] while having fun.", "kinds": ["historical", "scifi"]},
+        {"text": "Behind its simplicity, the book says [profound|very true] things about family.", "kinds": ["literary", "romance", "historical"]},
+        {"text": "I'll reread it, if only for everything I missed.", "about": ["again"]},
+        "It says more about [growing old|money|brothers and sisters] in one scene than some books do in five hundred pages, and it never raises its voice."
+      ],
+      "negative": [
+        "The message is [simplistic|delivered with a hammer].",
+        "The author lectures us [in every chapter|for the entire book].",
+        "It's hollow, for all its grand airs.",
+        "What is it trying to say? That war is bad and that mothers are important, as far as I could tell."
+      ],
+      "reservation": [
+        "Some themes are [barely touched on|skimmed over], which is a pity.",
+        "It brushes against some big questions, and although it doesn't answer them, I'm still [chewing on them|turning them over]."
+      ],
+      "concession": [
+        "The subject matters, and [it needed to be discussed|that's to its credit].",
+        "The author clearly cares about the subject, and that much [comes through|is never in doubt]."
+      ],
+      "pros": [
+        "[strong|well-handled] themes"
+      ],
+      "cons": [
+        "a [simplistic|preachy] message"
+      ]
+    },
+    "edition": {
+      "positive": [
+        "The book itself is a [superb|beautiful] object, with a cover that draws you in.",
+        "Even the afterword is [worth reading|fascinating].",
+        "My copy has thick paper, a proper ribbon and a cover that three strangers have asked me about."
+      ],
+      "negative": [
+        "The text is riddled with typos, [at least one per chapter|as if nobody had proofread it].",
+        "The print is [so small|so cramped] that I had to get out a magnifying glass.",
+        "There's a missing word on the very first page, and it's not the last one (I started circling them in red)."
+      ],
+      "reservation": [
+        "I spotted [a few|two or three] typos.",
+        "The cover doesn't do it any favors.",
+        "The font is on the small side, so keep [a good lamp|your glasses] within reach."
+      ],
+      "concession": [
+        "The cover is [very beautiful|superb], I'll admit.",
+        "It does look very good on a shelf, and that's where [it will stay|mine is going]."
+      ],
+      "pros": [
+        "a [very beautiful|superb] cover"
+      ],
+      "cons": [
+        "typos [everywhere|on every other page]"
+      ]
+    },
+    "ending": {
+      "positive": [
+        "The ending [took my breath away|broke my heart].",
+        "The last chapter is [a marvel|exceptionally beautiful].",
+        "The final sentence is [perfect|a small masterpiece on its own].",
+        {"text": "The final reveal [changes everything|is staggering].", "kinds": ["crime", "scifi", "fantasy"]},
+        "I read the last page twice, closed the book, and sat there in the dark like [a statue|someone who had just missed a train]."
+      ],
+      "negative": [
+        "The ending is [botched|wrapped up in three pages|nonsensical].",
+        {"text": "All that for no real ending, and the need to buy [the sequel|volume two].", "kinds": ["fantasy", "scifi"]},
+        "The resolution [comes out of nowhere|answers none of our questions].",
+        "After all that waiting, it simply stops, as though the author had [heard the doorbell|run out of ink]."
+      ],
+      "reservation": [
+        "The ending is a little [quick|too happy for my taste].",
+        "I was hoping for [a longer final chapter|a glimpse of what comes next].",
+        "I'm still not sure what I think of the last chapter, although I haven't stopped [thinking about it|arguing about it]."
+      ],
+      "concession": [
+        "The ending makes up for [some of it|a little of the rest].",
+        "To its credit, the final chapter does [try something|take a risk], even if it comes too late."
+      ],
+      "pros": [
+        "a [heartbreaking|perfect|surprising] ending"
+      ],
+      "cons": [
+        "a [botched|frustrating|disappointing] ending"
+      ]
+    },
+    "comparison": {
+      "positive": [
+        "Now I want to dig out all the books I loved at fifteen, just to check whether they were ever [this good|this clever].",
+        "It gets compared to a lot of famous names on the back cover, and for once [they aren't exaggerating|the famous names should be flattered]."
+      ],
+      "negative": [
+        "I've read this book before, with other names, another village and [a better cat|a shorter title]."
+      ],
+      "reservation": [
+        "It owes a lot to the classics of the genre, although it's the first to [say so|wink about it]."
+      ],
+      "concession": [
+        "It's no worse than most of the pile by the [airport|supermarket] checkout, if that helps."
+      ],
+      "pros": [
+        "a fresh take on a familiar story"
+      ],
+      "cons": [
+        "a story told better elsewhere"
+      ]
+    },
+    "memory": {
+      "positive": [
+        "It gave me back the feeling of reading under the blankets with a flashlight, and I didn't know how much I'd missed it.",
+        "It smells of my [grandparents' house|school holidays], and I don't say that about many books."
+      ],
+      "negative": [
+        "I read it at the wrong age, perhaps: at [thirteen|sixteen] I might have copied it out by hand, and today I just sighed."
+      ],
+      "reservation": [
+        "I probably loved it a little more because it reminded me of [my hometown|an old friend], so adjust accordingly."
+      ],
+      "concession": [
+        "It did bring back a few memories of [summer reading lists|rainy afternoons], and those were nice."
+      ],
+      "pros": [],
+      "cons": []
+    },
+    "believability": {
+      "positive": [
+        "The author has clearly spent time with [bakers|nurses|fishermen|lawyers], because every small gesture rings true.",
+        "Nothing in it is spectacular, and I believed [every word|all of it], down to the leaky tap."
+      ],
+      "negative": [
+        "She survives a fire, a flood and a divorce in a single week, and still finds the time to [bake|repaint the kitchen]?",
+        "I work in [a school|a hospital|an archive], and I laughed in places where I don't think I was supposed to."
+      ],
+      "reservation": [
+        "You have to swallow one enormous coincidence near the start, but after that it [goes down easily|all makes sense]."
+      ],
+      "concession": [
+        "The everyday details are well observed, so I know that the author can do it."
+      ],
+      "pros": ["a story that rings true"],
+      "cons": [
+        "situations that make no sense"
+      ]
+    },
+    "expectation": {
+      "positive": [
+        "I was expecting a pleasant little story for the train, and I got something I'll be [carrying around for years|pressing on people at parties].",
+        "The prizes on the cover had scared me off a little, and I was wrong, because it's [funny|a joy to read]."
+      ],
+      "negative": [
+        "The cover promises \"unforgettable\", and I had to check the hero's name twice while writing this."
+      ],
+      "reservation": [
+        "I'd been told it would change my life, and it changed my [weekend|Tuesday], which is already very good going."
+      ],
+      "concession": [
+        "My hopes were so low by the middle that the second half came almost as a relief."
+      ],
+      "pros": ["a wonderful surprise"],
+      "cons": [
+        "a blurb that oversells it"
+      ]
+    }
+  },
+  "contexts": [
+    {"text": "I read it [on my commute|during my lunch breaks], [ten pages at a time|standing up most days], which may not be what the author had in mind.", "about": ["place"]},
+    {"text": "It came with me on [a week by the lake|a camping trip|a long weekend at my in-laws'], and it has the [sand|coffee stains|bent corners] to prove it.", "about": ["place"]},
+    {"text": "We picked it for our book club, where [nobody ever agrees|half of us only come for the cake].", "about": ["place", "origin"]},
+    {"text": "My [grandmother|sister|neighbor|son] left it on my kitchen table with a note saying [\"no excuses\"|\"trust me\"|\"read this, then call me\"].", "about": ["place", "gift", "origin"]},
+    {"text": "I found my copy [at a yard sale|in a charity shop|on a train seat], with [someone else's notes in the margins|a grocery list still inside].", "about": ["place", "bookseller", "origin"]},
+    {"text": "I read most of it [in a hospital waiting room|during a power cut, by flashlight|with a newborn asleep on my arm], so my concentration wasn't always at its best.", "about": ["place"]},
+    {"text": "I alternated between [the paper copy and the audiobook|the e-reader and my old paperback], depending on [the light|how tired my eyes were].", "about": ["place"]},
+    {"text": "I bought it [three years ago|last winter], put it on a shelf, and [forgot I owned it|dusted it regularly without ever opening it].", "about": ["place", "origin"]}
+  ],
+  "premises": [
+    "I'll keep quiet about the story, since [the back cover already says too much|half the fun is working it out].",
+    "Everything starts with [a letter that was never meant to be opened|a key that fits nothing|an argument about a garden wall], and [everything spreads from there|it only gets stranger after that].",
+    "The story moves between [two periods|three voices|a city and a very small island], and [you soon stop noticing the joins|each one holds a piece of the puzzle].",
+    {"text": "A [retired teacher|ferry captain|locksmith] is found [at the bottom of a dry well|in a locked greenhouse], and the only detective available is [about to resign|allergic to the countryside|the victim's former son-in-law].", "kinds": ["crime"]},
+    {"text": "An inspector on [her last week|sick leave] reopens [a file everyone had agreed to lose|a drowning that was never really explained].", "kinds": ["crime"]},
+    {"text": "She runs [a failing bakery|a flower stall|a ferry company], he [has come to close it down|only came in to get out of the rain], and [neither of them is looking for anything|they can't stand each other for a good hundred pages].", "kinds": ["romance"]},
+    {"text": "Two people who [broke up ten years ago|write to each other by mistake] end up [stuck in the same hotel|organizing the same wedding].", "kinds": ["romance"]},
+    {"text": "A [mapmaker|blacksmith's daughter|failed apprentice] discovers that [the northern border moves at night|the king has been dead for a year|every spell has to be paid for by someone else].", "kinds": ["fantasy"]},
+    {"text": "Three kingdoms are at war over [a river|a sleeping dragon|a crown nobody can wear], and [a thief|a cook] happens to be [standing in the wrong place|carrying the answer in a bag of onions].", "kinds": ["fantasy"]},
+    {"text": "The last [library|garden|lighthouse] in the solar system has [one employee|a visitor for the first time in ninety years], and [the lights are starting to go out|something has been moving the books].", "kinds": ["scifi"]},
+    {"text": "An archivist is hired to [erase a planet from the records|teach an old machine how to forget], and [starts asking questions|finds her own name in the files].", "kinds": ["scifi"]},
+    {"text": "It follows [a wigmaker|a midwife|a printer's apprentice] through [one terrible winter|the year the river froze|the last months of a siege], when [paper was worth more than bread|the wrong word could get you hanged].", "kinds": ["historical"]},
+    {"text": "A [stonemason|governess] arrives in [a town that is building a cathedral|a house with too many portraits], with [a false name|a secret sewn into a coat].", "kinds": ["historical"]},
+    {"text": "It's about [a man who sorts his late father's tools|two sisters who no longer speak|a woman who stops answering her phone], and [not much more than that|everything that never gets said at dinner].", "kinds": ["literary"]},
+    {"text": "A family meets every [August|New Year's Eve] in [the same rented house|the same bad restaurant], and we watch them [grow older|run out of excuses] one year at a time.", "kinds": ["literary"]}
+  ],
+  "upturns": [
+    "That said,",
+    "Still,",
+    "On the other hand,",
+    "To be fair,"
+  ]
+}

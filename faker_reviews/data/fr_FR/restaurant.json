@@ -1,0 +1,1069 @@
+{
+  "subjects": {
+    "italian": {
+      "names": [
+        "Le Gnocchi Nerveux",
+        "La Tour de Pizz'",
+        "Quattro Gatti Affamati",
+        "Le Basilic Boudeur",
+        "Mezzaluna Pazza",
+        "Zio Tartufino",
+        "Pasta la Vista Bébé",
+        "La Tomate Pressée",
+        "Tre Forchette Storte",
+        "Mamma M'a Dit",
+        "Le Parmesan Voyageur",
+        "Al Dente et les Autres",
+        "La Louche de Nonna Peppina",
+        "Garage à Gondoles",
+        "Burrata Sociale",
+        "Un Olivier dans la Cour"
+      ],
+      "heads": ["Trattoria", "Osteria", "Pizzeria", "Cucina", "Locanda", "Antica Forneria", "Ristorante", "Taverna", "Pastificio", "Vineria", "Bottega", "Casa"],
+      "complements": ["Pomodorino", "del Gatto Rosso", "Zia Carmelina", "dei Sette Limoni", "Vecchio Mestolo", "Capoliva", "della Luna Storta", "Fratelli Brontolini", "del Pescatore Pigro", "Rosmarinella", "delle Tre Zie", "Bellafame", "del Forno Blu", "Zucchinetti", "dell'Orso Goloso", "Peperoncello", "del Vicolo Corto", "Santa Pazienza", "dei Due Gemelli", "Tortellone"]
+    },
+    "indian": {
+      "names": [
+        "Le Paon Maladroit",
+        "Cardamome et Tonnerre",
+        "Sept Pincées",
+        "L'Ombrelle au Curcuma",
+        "Clair de Masala",
+        "Deux Tandoors",
+        "Le Tamarin Bleu",
+        "Chutney d'Orage",
+        "La Deuxième Cuisine de l'Oncle",
+        "Le Rickshaw au Gingembre",
+        "Thali de Minuit",
+        "Le Mortier de Cuivre",
+        "Clou de Girofle et Compagnie",
+        "Naan Mais Quoi",
+        "La Mousson Tranquille",
+        "L'Éléphant dans l'Assiette"
+      ],
+      "heads": ["Le Jardin", "Le Palais", "La Lanterne", "Le Comptoir", "La Véranda", "Le Tigre", "La Caravane", "Le Perroquet", "Le Salon", "La Cour", "Le Paon", "La Table"],
+      "complements": ["de Safran", "de Cannelle", "du Jasmin", "de la Mousson", "d'Indigo", "du Mangoustan", "de Coriandre", "de Kesaripur", "du Curcuma", "des Mille Thalis", "de Velours", "du Lotus Peint", "des Sept Épices", "de Chandramahal", "de Rubis", "du Vieux Bazar", "de Shantibelle", "du Fleuve Calme", "des Lampions", "de Garam"]
+    },
+    "japanese": {
+      "names": [
+        "Un Temps à Nouilles",
+        "Le Poulpe Patient",
+        "Petit Bento Rouge",
+        "Aspirez en Silence",
+        "La Carpe en Papier",
+        "Onze Tabourets",
+        "La Gyoza Polie",
+        "Riz et Merveilles",
+        "Mardi Tofu",
+        "Bon Bouillon, Mauvaises Chaises",
+        "La Grue Pliée",
+        "Wasabi et Regrets",
+        "Sésame Ouvre-Toi",
+        "Nuage et Bouilloire",
+        "Le Chat du Comptoir",
+        "Tempura Mutantur"
+      ],
+      "heads": ["Izakaya", "Ramen-ya", "Sushi", "Robata", "Udon", "Kissaten", "Yakitori", "Soba-ya", "Donburi", "Shokudo", "Tempura", "Teppan"],
+      "complements": ["Kitsunebi", "Tanukiya", "Yukimori", "Hanabira", "Kojiro", "Mikazuki", "Amagumo", "Neko no Te", "Hoshizora", "Kawauso", "Momijiya", "Tsukimi-tei", "Kaminari", "Asagao", "Komorebi-ya", "Usagi", "Sazanami", "Donguri", "Fukurotei", "Akatonbo"]
+    },
+    "french": {
+      "names": [
+        "La Sardine Rêveuse",
+        "Le Homard Timide",
+        "Trois Échalotes et Demie",
+        "Le Canard Distrait",
+        "La Poularde Mélancolique",
+        "Madame Persil",
+        "La Truffe Curieuse",
+        "Entre Deux Sauces",
+        "L'Heure du Soufflé",
+        "Le Dernier Chaudron",
+        "Le Radis Rougissant",
+        "L'Huître Réticente",
+        "Le Sommelier Étourdi",
+        "La Seconde Baguette",
+        "Le Civet Bien Élevé",
+        "Beurre, Sel et Patience"
+      ],
+      "heads": ["L'Auberge", "La Table", "Le Jardin", "L'Assiette", "Le Relais", "Le Comptoir", "La Maison", "Le Pavillon", "L'Hostellerie", "Le Salon", "La Ferme", "Le Manoir"],
+      "complements": ["de Mirabelune", "du Vieux Beffroi", "de Tante Sidonie", "des Quatre Saules", "de Montrevel", "du Colombier Bleu", "du Canal Endormi", "de Maître Anselme", "des Trois Tilleuls", "de la Lanterne", "du Moulin Bavard", "d'Éléonore", "des Oies Blanches", "du Clos Pimprenelle", "du Vieux Cerisier", "de Valombrelle", "du Petit Pont", "de l'Écureuil", "des Vignes Folles", "de Dame Hortense"]
+    },
+    "bistro": {
+      "names": ["La Louche Tordue", "L'Oignon Tranquille", "Le Pigeon du Zinc", "L'Ardoise du Mardi", "Le Tablier Emprunté", "Le Pot de Moutarde", "Une Chaise en Trop", "Le Garçon Ronchon", "Poireau et Lanterne", "Le Coude sur la Table", "Monsieur Navet", "Plat du Jour, Peut-Être", "La Nappe à Carreaux", "Le Tire-Bouchon Rouillé", "Encore un Quart", "La Cocotte Bavarde"],
+      "heads": ["Bistrot", "Brasserie", "Café", "Chez", "Maison", "Le Petit", "Le Grand", "Au Bon", "Cantine", "Le Vieux", "Au Petit", "Comptoir"],
+      "complements": ["Tartempion", "Ratapoil", "Clafoutine", "Bellecuisse", "Mirliton", "Pampelune", "Cornichon", "Tournebroche", "Gaspard", "Barbotin", "Trompette", "Pimprenelle", "Gribouille", "Rigobert", "Filoche", "Balthazar", "Croquembouche", "Pistache", "Marcelin", "Tire-Larigot"]
+    },
+    "burger": {
+      "names": ["L'Astronaute Graisseux", "Deux Mains Minimum", "Double Serviette", "La Dernière Frite", "Supplément Cornichons", "Le Steak Buissonnier", "Ça Dégouline", "Pain Béni", "Coudes sur la Table", "Cheddar et Sentiments", "La Rondelle d'Oignon", "Le Bœuf Émissaire", "Fumée et Pickles", "Ketchup Majeur", "Le Bun de Trop", "Bacon Public"],
+      "heads": ["Big Earl", "Tata Dottie", "L'Élan Rouillé", "L'Opossum Veinard", "Capitaine Brisket", "Route de Nulle Part", "Smoky Joan", "Le Chien à Trois Pattes", "Tumbleweed", "Oncle Moe", "La Mule Bleue", "Dusty Pete"],
+      "complements": ["Burger", "Smokehouse", "Diner", "Grill", "Burger Garage", "Drive-In", "BBQ", "Burger Club", "Roadhouse", "Frites et Cie", "Burger Comptoir", "Barbecue", "Burger Bar", "Cantine", "Steakhouse", "Burger Shop", "Grange à Burgers", "Travers et Frites", "Saloon", "Kitchen"]
+    },
+    "cafe": {
+      "names": [
+        "Miettes et Virgules",
+        "Le Croissant Endormi",
+        "Deuxième Petit-Déjeuner",
+        "La Théière Tricotée",
+        "Le Scone Ponctuel",
+        "Pause Confiture",
+        "La Cuillère Fidèle",
+        "Tartine et Compagnie",
+        "Le Chat sur le Radiateur",
+        "Beurre Demi-Sommeil",
+        "Dimanche Toute la Semaine",
+        "L'Œuf Philosophe",
+        "Vapeur et Sucre",
+        "La Madeleine Têtue",
+        "Un Nuage de Lait",
+        "Le Muffin qui Lisait"
+      ],
+      "heads": ["Café", "Salon de Thé", "La Tasse", "La Théière", "Le Goûter", "Boulangerie", "La Brioche", "Le Comptoir", "L'Atelier", "La Tartine", "Le Petit Four", "La Verrière"],
+      "complements": ["de Marmelade", "du Dimanche", "de Porcelaine", "du Fouet Bleu", "des Nuages", "de Clémentine", "du Chat Bancal", "des Lève-Tard", "de Cannelle", "de la Cour Pavée", "des Miettes", "d'Hortense", "du Petit Matin", "de Praline", "de la Pie", "du Grand Bol", "de Pistache", "d'Octave", "du Facteur", "de la Sieste"]
+    },
+    "bar": {
+      "names": [
+        "Le Bibliothécaire Assoiffé",
+        "La Dernière Tournée",
+        "Le Phare Éméché",
+        "Héron Néon",
+        "Encore une Histoire",
+        "Le Tabouret Emprunté",
+        "Le Pianiste Impayé",
+        "Et Demie",
+        "Le Parapluie Perdu",
+        "Le Trombone Discret",
+        "Une Olive et au Lit",
+        "L'Heure Bleue et Quelques",
+        "Le Bouchon Vagabond",
+        "Minuit Moins le Quart",
+        "Le Zeste de Trop",
+        "La Cave à Ragots"
+      ],
+      "heads": ["Le Comptoir", "La Cave", "Le Bar", "Le Zinc", "La Taverne", "Le Cabaret", "L'Abreuvoir", "Le Tonneau", "La Buvette", "L'Estaminet", "Le Refuge", "La Tanière"],
+      "complements": ["du Renard", "des Insomniaques", "de la Pie Voleuse", "du Quai Vert", "de la Sirène", "du Bouc Honnête", "des Trois Lanternes", "du Capitaine Zéphyr", "de Minuit", "du Juke-Box", "de l'Ancre Tordue", "des Bavards", "du Hibou", "de Madame Yvonne", "du Perroquet", "de la Lune Rousse", "de l'Accordéon", "du Vieux Loup", "de la Boussole", "des Oiseaux de Nuit"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Exceptionnel|Remarquable]",
+      "[Quel régal !|Un vrai régal]",
+      "Ma nouvelle adresse préférée",
+      {"text": "J'y mangerais tous les jours", "about": ["again"]},
+      {"text": "On prépare déjà la prochaine visite", "about": ["again"]},
+      {"text": "Réservez, vite", "about": ["advice", "booking"]},
+      "[Du bonheur du début à la fin|Parfait du début à la fin]",
+      {"text": "Je pense encore à cette sauce", "about": ["food"]},
+      {"text": "Venez avec faim", "about": ["portion"]},
+      {"text": "Ça vaut le voyage", "about": ["location"]},
+      {"text": "Une petite pépite", "about": ["surprise"]},
+      {"text": "Courez-y", "about": ["advice"]},
+      {"text": "[20/20|10/10, sans hésiter]", "about": ["stars"]},
+      "Tout simplement excellent",
+      {"text": "Un accueil en or", "about": ["service"]},
+      {"text": "J'ai léché l'assiette (pardon)", "about": ["food"]},
+      {"text": "On peut habiter ici ?", "about": ["ambience"]}
+    ],
+    "4": [
+      "[Très bonne table|Très bon repas]",
+      {"text": "Une belle découverte", "about": ["surprise"]},
+      {"text": "Bon et chaleureux", "about": ["food", "service"]},
+      {"text": "On y retournera", "about": ["again"]},
+      {"text": "[Je recommande|À recommander]", "about": ["advice"]},
+      {"text": "Presque parfait", "about": ["flawless"]},
+      {"text": "Une très bonne soirée", "except": ["cafe"], "about": ["time"]},
+      {"text": "Très bon, à quelques détails près", "about": ["food", "flawless"]},
+      {"text": "Bon rapport qualité-prix", "about": ["price"]},
+      {"text": "Une valeur sûre du quartier", "about": ["location"]},
+      {"text": "[8/10|Un 8/10 bien mérité]", "about": ["stars"]},
+      {"text": "Le ventre plein, le cœur léger", "about": ["portion"]},
+      {"text": "Bonne surprise", "about": ["surprise"]},
+      "De la bonne humeur dans l'assiette"
+    ],
+    "3": [
+      "[Correct, sans plus|Pas mal, sans plus]",
+      {"text": "Inégal", "about": ["split"]},
+      {"text": "Bon dans l'assiette, moins en salle", "about": ["food", "service"]},
+      "[Moyen|Très moyen]",
+      {"text": "Joli cadre, cuisine sage", "about": ["ambience", "food"]},
+      "Ni bon ni mauvais",
+      "Peut mieux faire",
+      {"text": "Tout dépend de ce qu'on commande", "about": ["menu"]},
+      {"text": "Deux étoiles ou quatre ?", "about": ["split", "stars"]},
+      {"text": "Bien si on est dans le coin", "about": ["location"]},
+      {"text": "[5/10|6/10, un bon jour]", "about": ["stars"]},
+      {"text": "On s'attendait à mieux", "about": ["expectation"]},
+      {"text": "J'ai connu mieux, j'ai connu pire", "about": ["comparison"]}
+    ],
+    "2": [
+      "[Décevant|Quelle déception]",
+      {"text": "Ce n'est plus ce que c'était", "about": ["again"]},
+      {"text": "En dessous de tout ce qu'on m'avait dit", "about": ["hype"]},
+      {"text": "Longue attente, petite assiette", "about": ["wait", "portion"]},
+      {"text": "Trop cher", "about": ["price"]},
+      {"text": "On a encore faim", "about": ["portion"]},
+      {"text": "[3/10|4/10, à regret]", "about": ["stars"]},
+      {"text": "Tout dans le décor", "about": ["ambience", "food"]},
+      {"text": "Prévoyez de la patience", "about": ["wait"]},
+      {"text": "Dommage, le lieu est charmant", "about": ["ambience"]},
+      {"text": "Une fois suffit", "about": ["again"]},
+      "Mieux en photo"
+    ],
+    "1": [
+      {"text": "[À éviter|À fuir]", "about": ["advice"]},
+      {"text": "Plus jamais", "about": ["again"]},
+      "[Une catastrophe|Un naufrage]",
+      {"text": "On aurait dû partir", "about": ["time", "wait"]},
+      {"text": "Mangez avant d'y aller", "about": ["advice"]},
+      {"text": "Plat froid, accueil glacial", "about": ["food", "service"]},
+      {"text": "[1/10|0/10 si je pouvais]", "about": ["stars"]},
+      "Comment est-ce encore ouvert ?",
+      {"text": "Une erreur qui coûte cher", "about": ["price"]},
+      "J'aurais dû me faire un sandwich",
+      {"text": "Soirée gâchée", "except": ["cafe"], "about": ["time"]},
+      {"text": "Allez en face", "about": ["advice"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      "[Excellent|Délicieux], et une équipe [adorable|aux petits soins].",
+      "On venait pour [un plat|une entrée], on a fait toute la carte.",
+      "Tout ce qu'on a goûté était délicieux, et on a beaucoup goûté.",
+      "J'écris rarement des avis, mais ce repas en mérite un.",
+      {"text": "[20/20|10/10], et je mets un point de plus pour le pain.", "except": ["japanese"], "about": ["stars"]},
+      "Est-ce trop tôt pour y retourner demain ?",
+      "Ma mère a demandé la recette, et ma mère ne demande jamais la recette.",
+      "Pas une miette dans les assiettes, et on était six.",
+      "Généreux, chaleureux, plein de goût !",
+      "J'ai rêvé du dessert, et je n'exagère pas.",
+      "Le genre d'adresse qu'on voudrait garder pour soi.",
+      "Allez-y, commandez trop, et remerciez-moi plus tard."
+    ],
+    "4": [
+      "[Très bon|Vraiment bon], équipe sympathique, [prix corrects|addition raisonnable].",
+      "Un très bon moment, on reviendra goûter le reste de la carte.",
+      "Une jolie adresse, juste un peu [bruyante|à l'étroit] quand c'est plein.",
+      {"text": "[8/10|Un bon 8 sur 10], et j'ai la dent dure.", "about": ["stars"]},
+      "Simple, bon, et servi avec le sourire.",
+      "Avais-je besoin d'un deuxième dessert ? Non. L'ai-je pris ? Oui.",
+      "Rien de compliqué, juste une cuisine honnête et bien faite.",
+      "Venez tôt, les meilleures choses partent vite.",
+      "Une bonne surprise dans une rue où je n'en attendais plus.",
+      "L'étoile manquante est pour les chaises, pas pour la cuisine."
+    ],
+    "3": [
+      "Cuisine correcte, service [lent|distrait].",
+      "Ça dépanne quand on a faim et qu'on est dans le quartier.",
+      "Des entrées très réussies, des plats dont j'ai tout oublié.",
+      {"text": "[5/10|6/10] : jolie salle, assiettes ordinaires.", "about": ["stars"]},
+      "Pas mauvais du tout, mais je ne sais déjà plus ce que j'ai mangé.",
+      "Y retourner ? Si c'est quelqu'un d'autre qui choisit, pourquoi pas.",
+      "Bien pour boire un verre, moins pour dîner.",
+      "Un plat excellent, l'autre juste tiède.",
+      "L'accueil est charmant, la cuisine fait ce qu'elle peut.",
+      "Un repas moyen à un prix un peu au-dessus de la moyenne."
+    ],
+    "2": [
+      "[De belles assiettes|De belles photos], [peu de goût|pas grand-chose dedans].",
+      "Longue attente pour un plat tout à fait banal.",
+      {"text": "[3/10|4/10], et l'essentiel des points va au pain.", "except": ["japanese"], "about": ["stars"]},
+      "Un bel accueil, puis tout s'est gâté.",
+      "Trop salé, trop long, trop cher.",
+      "J'ai mieux déjeuné sur une aire d'autoroute.",
+      "La carte promet beaucoup, la cuisine regarde ailleurs.",
+      "Ils ont changé de chef ? On dirait bien.",
+      "J'avais encore faim en sortant, et c'est rare.",
+      "On paie surtout le papier peint."
+    ],
+    "1": [
+      "Froid, fade et en retard.",
+      {"text": "[1/10|1/10], pour la carafe d'eau.", "about": ["stars"]},
+      "J'aurais préféré manger la carte.",
+      "Une heure d'attente, puis on est rentrés faire des pâtes.",
+      "Désagréable, lent et [hors de prix|trop cuit].",
+      "Il y a un prix pour ceux qui finissent l'assiette ? Je ne l'ai pas gagné.",
+      "Le meilleur moment, c'était le parking.",
+      "Gardez votre argent et achetez un bon fromage.",
+      "Je ne sais pas ce que j'ai mangé, et je préfère ne pas savoir.",
+      "Même les pigeons de la terrasse n'insistaient plus."
+    ]
+  },
+  "openings": {
+    "5": [
+      "{subject} passe directement en tête de ma liste.",
+      "J'ai testé beaucoup d'adresses, et {subject} joue dans une autre catégorie.",
+      {"text": "On cherchait juste un abri contre la pluie, et on a passé un moment merveilleux.", "about": ["surprise", "booking", "before"]},
+      {"text": "On a fêté [les soixante ans de ma mère|notre anniversaire de mariage|le diplôme de ma sœur] ici, et c'était le bon choix.", "about": ["occasion"]},
+      {"text": "Cela faisait des mois que je voulais essayer {subject}, et je m'en veux d'avoir attendu si longtemps.", "about": ["again", "before"]},
+      {"text": "Par où commencer ? Par le pain, puisque c'est là que j'ai cessé de parler.", "except": ["japanese", "cafe"], "about": ["bread"]},
+      "Quel repas !",
+      {"text": "Troisième visite en un mois, et je n'ai même pas honte.", "about": ["again", "before"]},
+      "Peut-on tomber amoureux d'une adresse ? Je crois que ça vient de m'arriver.",
+      {"text": "Une amie a insisté pendant des semaines pour que j'y aille, et je lui dois une fière chandelle.", "about": ["tip"]},
+      "Je trouve toujours quelque chose à redire, et là, j'ai beau chercher, rien.",
+      "J'écris cet avis dans le bus du retour, le ventre plein et le sourire aux lèvres.",
+      "Toute la table s'est tue à la première bouchée, et chez nous, c'est un événement.",
+      "Il y a des endroits où tout tombe juste.",
+      {"text": "J'ai déjà envoyé l'adresse à [la moitié de mes contacts|toute ma famille].", "about": ["advice"]}
+    ],
+    "4": [
+      "On a passé un très bon moment.",
+      {"text": "{subject} est une très belle découverte.", "about": ["surprise", "before"]},
+      {"text": "On ne savait pas trop à quoi s'attendre avec {subject}, et la surprise est bonne.", "about": ["surprise", "expectation", "before"]},
+      {"text": "J'ai dû passer cent fois devant {subject}, et j'ai enfin poussé la porte.", "about": ["again", "before"]},
+      {"text": "Un bon repas, deux ou trois petits accrocs, et une impression générale très positive.", "about": ["flawless"]},
+      {"text": "Un collègue m'avait conseillé {subject}, et pour une fois, on a les mêmes goûts.", "about": ["tip"]},
+      {"text": "Deuxième visite, aussi réussie que la première.", "about": ["again", "before"]},
+      "On cherchait un endroit sans chichis, et {subject} remplit parfaitement le contrat.",
+      "Ça ne changera pas votre vie, mais ça améliorera nettement votre journée.",
+      {"text": "Vous connaissez ces endroits où l'on se sent bien tout de suite ? En voilà un.", "about": ["ambience"]},
+      {"text": "J'ai mis du temps à trouver la porte, et j'ai bien fait d'insister.", "about": ["location"]},
+      {"text": "On était [sept|neuf], avec [sept|neuf] avis différents, et chacun y a trouvé son compte.", "about": ["menu"]},
+      {"text": "Je venais pour grignoter, et il m'a fallu une longue marche pour digérer.", "about": ["portion"]}
+    ],
+    "3": [
+      {"text": "Je ne sais pas trop quoi penser de cette adresse.", "about": ["split"]},
+      "Pas une mauvaise table, pas une grande non plus.",
+      "{subject} a du potentiel, mais on n'y est pas encore.",
+      {"text": "On a aimé une partie du repas, et déjà oublié le reste.", "about": ["split"]},
+      {"text": "{subject}, on m'en avait beaucoup parlé, et j'en attendais peut-être trop.", "about": ["expectation"]},
+      {"text": "Comment une même cuisine peut-elle sortir une assiette superbe et une assiette triste ?", "about": ["split"]},
+      {"text": "La première visite était très bien, la deuxième beaucoup moins.", "about": ["again", "before"]},
+      "Sur le papier, {subject} a tout pour plaire, et dans l'assiette, c'est plus compliqué.",
+      "Le moment était agréable, surtout grâce à la compagnie.",
+      {"text": "La moitié de la table était ravie, l'autre lorgnait la boulangerie d'en face.", "about": ["split"]},
+      "Un repas honnête, sans grand éclat.",
+      "J'avais très envie d'adorer, et j'ai seulement bien aimé."
+    ],
+    "2": [
+      "{subject} est une déception.",
+      {"text": "On adorait {subject}, et quelque chose a clairement changé.", "about": ["again", "before"]},
+      "J'avais vraiment envie d'aimer cet endroit.",
+      {"text": "{subject} est superbe en photo, et il aurait fallu en rester là.", "about": ["ambience"]},
+      {"text": "J'ai lu tous les bons avis avant d'y aller, et j'aimerais savoir ce que ces gens ont commandé.", "about": ["hype"]},
+      {"text": "Tout commençait bien, et puis les plats sont arrivés.", "about": ["wait", "food"]},
+      {"text": "On a redonné sa chance à cette adresse, et le résultat est exactement le même.", "about": ["again", "before"]},
+      "Rien d'horrible, mais rien non plus qui donne envie de rester.",
+      "On a peut-être choisi le mauvais jour.",
+      "C'est moi, ou plus personne ne fait d'effort ici ?",
+      {"text": "On avait choisi {subject} pour [l'anniversaire de mon père|un pot de départ], et tout le monde est resté très poli.", "about": ["occasion", "time"]},
+      "Un repas à oublier, et j'ai déjà bien avancé."
+    ],
+    "1": [
+      {"text": "Quelle [soirée|sortie] gâchée.", "except": ["cafe"], "about": ["time"]},
+      "Je ne comprends pas comment {subject} tient encore debout.",
+      "Rien n'allait, et je pèse mes mots.",
+      {"text": "Je mets rarement une seule étoile, mais là, tout le monde y a mis du sien.", "about": ["stars"]},
+      {"text": "Une salle vide un samedi soir, on aurait dû se méfier.", "except": ["cafe"], "about": ["ambience", "wait", "noise", "time"]},
+      {"text": "Par où commencer ? L'attente, les plats froids ou l'addition ?", "about": ["wait", "price", "food"]},
+      {"text": "J'y ai invité [mes beaux-parents|mon patron], et je présente encore des excuses.", "about": ["occasion"]},
+      {"text": "J'avais une faim de loup en arrivant, et j'ai quand même laissé la moitié de l'assiette.", "about": ["portion"]},
+      "On a déjà mal mangé, mais jamais servi avec autant d'aplomb.",
+      {"text": "Quelqu'un m'a recommandé {subject}, et il va falloir qu'on en parle.", "about": ["tip"]},
+      {"text": "J'ai mieux mangé dans un avion, sur le siège du milieu.", "about": ["comparison"]},
+      {"text": "De l'accueil à l'addition, un long soupir.", "about": ["service", "price"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "On reviendra, et très vite.", "about": ["again"]},
+      {"text": "Si vous passez dans le coin, arrêtez-vous.", "about": ["advice"]},
+      {"text": "[Merci|Un grand merci] à toute l'équipe !", "about": ["service"]},
+      {"text": "Un seul regret : ne plus avoir eu de place pour la suite.", "about": ["portion"]},
+      {"text": "10/10, et je sais déjà ce que je prendrai la prochaine fois.", "about": ["stars", "again"]},
+      "Surtout, ne changez rien.",
+      {"text": "Emmenez-y les gens que vous aimez, ou allez-y en solo et ne partagez pas.", "about": ["advice"]},
+      {"text": "Mes dix prochains anniversaires sont réglés.", "about": ["occasion"]},
+      {"text": "Qu'est-ce que vous faites encore là ? Réservez !", "about": ["advice", "booking"]},
+      "En rentrant, j'ai regardé ma cuisine avec une vraie tristesse.",
+      {"text": "Cinq étoiles, et une sixième pour la personne qui chante à la plonge.", "about": ["stars"]},
+      {"text": "Pensez à desserrer la ceinture avant de vous asseoir.", "about": ["advice", "portion"]}
+    ],
+    "4": [
+      {"text": "On y retournera avec plaisir.", "about": ["again"]},
+      {"text": "[Je recommande|Je recommande volontiers].", "about": ["advice"]},
+      {"text": "Deux ou trois détails à régler, et ce sera parfait.", "about": ["flawless"]},
+      {"text": "[8/10|7/10], et ça peut vite monter.", "about": ["stars"]},
+      {"text": "Je sais déjà ce que je commanderai la prochaine fois.", "about": ["again"]},
+      "Une bonne adresse à garder dans un coin de la tête.",
+      {"text": "Venez avec de l'appétit et un peu de temps.", "about": ["advice", "wait"]},
+      {"text": "Est-ce que j'y enverrais mes parents ? C'est déjà fait.", "about": ["advice"]},
+      "Au final, un [très joli|excellent] moment.",
+      {"text": "S'ils corrigent les petites choses, je n'aurai plus de raison de cuisiner.", "about": ["flawless"]},
+      {"text": "Ça vaut le détour, et même la recherche d'une place de parking.", "about": ["location"]}
+    ],
+    "3": [
+      {"text": "J'y retournerai peut-être, un de ces jours.", "about": ["again"]},
+      {"text": "Bien pour manger sur le pouce, moins pour une grande occasion.", "about": ["occasion"]},
+      {"text": "[5/10|6/10], sans rancune.", "about": ["stars"]},
+      {"text": "À essayer si vous êtes à côté, inutile de traverser la ville.", "about": ["location", "advice"]},
+      "Avec un peu plus de soin, ce serait une très bonne table.",
+      {"text": "Prenez les plats les plus simples et tout ira bien.", "about": ["advice", "menu"]},
+      {"text": "Je ne vous en dissuaderai pas, je ne vous y traînerai pas non plus.", "about": ["advice"]},
+      {"text": "Pas de colère, juste un petit creux.", "about": ["portion"]},
+      "Disons que la compagnie était en forme, et la cuisine un peu moins.",
+      {"text": "La prochaine fois, je laisserai quelqu'un d'autre passer devant.", "about": ["again"]}
+    ],
+    "2": [
+      {"text": "Je ne pense pas y retourner.", "about": ["again"]},
+      {"text": "Il y a mieux dans la même rue.", "about": ["comparison", "location"]},
+      {"text": "[3/10|4/10], et c'est par gentillesse.", "about": ["stars"]},
+      {"text": "Dommage, parce que le lieu a du charme.", "about": ["ambience"]},
+      "J'espère que c'était juste un mauvais jour.",
+      {"text": "Si vous y allez, mangez un morceau avant.", "about": ["advice"]},
+      {"text": "On a fini la soirée devant un kebab, et c'était le meilleur moment.", "except": ["cafe"], "about": ["time"]},
+      {"text": "Deux étoiles, dont une pour l'effort.", "about": ["stars"]},
+      "Je garderai un meilleur souvenir du trajet de retour que du repas.",
+      {"text": "Je veux bien changer d'avis, mais pas à mes frais.", "about": ["price"]}
+    ],
+    "1": [
+      {"text": "[À fuir|Passez votre chemin].", "about": ["advice"]},
+      {"text": "Plus jamais.", "about": ["again"]},
+      {"text": "Continuez à marcher, il y a forcément mieux au coin de la rue.", "about": ["advice", "comparison"]},
+      {"text": "[1/10|2/10], et c'est pour les serviettes.", "about": ["stars"]},
+      {"text": "Rendez-moi ma soirée.", "except": ["cafe"], "about": ["time"]},
+      "On s'est arrêtés prendre des frites sur le retour, et personne n'a dit un mot.",
+      {"text": "Je n'y enverrais pas mon pire ennemi, enfin, peut-être lui.", "about": ["advice"]},
+      "Chez moi, j'ai mangé une biscotte, et c'était un triomphe.",
+      "La poignée de la porte était jolie, je suppose.",
+      "La vie est courte, et ma patience aussi."
+    ]
+  },
+  "contrasts": [
+    "En revanche,",
+    "Par contre,",
+    "Malheureusement,",
+    "Hélas,"
+  ],
+  "lists": {
+    "pros": [
+      "Les plus : {}.",
+      "Points forts : {}.",
+      "Ce qu'on a aimé : {}.",
+      "J'ai apprécié : {}."
+    ],
+    "cons": [
+      "Les moins : {}.",
+      "Points faibles : {}.",
+      "Ce qu'on a moins aimé : {}.",
+      "À revoir : {}."
+    ]
+  },
+  "contexts": [
+    {"text": "On y a dîné [un mardi soir|un jeudi de pluie|un vendredi soir], [à deux|avec un couple d'amis|avec mes cousins].", "except": ["cafe"], "about": ["time", "occasion"]},
+    {"text": "On s'est arrêtés pour un déjeuner tardif, [après une matinée au musée|en revenant de la mer|entre deux trains].", "except": ["bar"], "about": ["time", "occasion"]},
+    {"text": "On était [quatre|cinq|huit], dont [une petite fille aux idées très arrêtées|un grand-père qui ne fait confiance à aucune cuisine|un ado qui ne mange que des aliments beiges].", "except": ["bar"], "about": ["occasion"]},
+    {"text": "C'était [notre anniversaire de mariage|l'anniversaire de ma meilleure amie|le dernier jour des vacances], donc on était de bonne humeur en arrivant.", "about": ["occasion"]},
+    {"text": "On habite à [deux rues|dix minutes], et on n'y avait jamais [mis les pieds|poussé la porte].", "about": ["again", "location", "before"]},
+    {"text": "[Ma cousine|Mon frère|Ma voisine] m'en parlait depuis [des semaines|un an], [avec de grands gestes|photos à l'appui].", "about": ["tip"]},
+    {"text": "J'avais [un bon de réduction|une carte cadeau] sur le point d'expirer, et [le frigo vide|un après-midi de libre].", "about": ["price"]},
+    {"text": "On avait marché toute la journée, on avait mal aux pieds, et on aurait mangé [la nappe|à peu près n'importe quoi].", "about": ["time", "occasion"]},
+    {"text": "C'était un déjeuner d'équipe, [douze|dix] personnes autour d'une longue table, dont [trois qui ne mangent pas d'oignon|un chef qui commande pour tout le monde].", "except": ["bar"], "about": ["time", "occasion"]},
+    {"text": "On avait une soirée sans les enfants, la première depuis [six mois|le printemps], et on comptait bien en profiter.", "except": ["cafe"], "about": ["time", "occasion"]}
+  ],
+  "premises": [
+    {"text": "C'est une petite salle, avec [une dizaine de|douze] tables et [une cuisine ouverte|un comptoir d'où l'on voit tout se préparer].", "about": ["room"]},
+    {"text": "De l'extérieur, ça ne paie pas de mine, et à l'intérieur on découvre [un long comptoir en bois|une grande fresque bleue|un mur entier d'assiettes dépareillées].", "about": ["room"]},
+    {"text": "La carte tient sur [une ardoise|une feuille], et elle change [toutes les semaines|avec les saisons].", "about": ["menu"]},
+    {"text": "On mange [au coude à coude|sur de longues tables], à côté de gens qui [donnent volontiers leur avis|ont toujours commandé mieux que vous].", "about": ["room"]},
+    {"text": "L'endroit est tenu par [deux sœurs|un couple|un oncle et son neveu], qui [font presque tout sans aide|connaissent la moitié des clients par leur prénom].", "about": ["room"]},
+    {"text": "Entre ce qu'on a commandé et ce qu'on s'est volé d'une assiette à l'autre, on a [fait le tour de la carte|goûté presque tout].", "about": ["menu"]},
+    {"text": "On a partagé [deux pizzas|une pizza et une grande salade] et une assiette de [gnocchis|raviolis|tagliatelles], et [on s'est disputé la dernière bouchée|on a échangé à la moitié].", "kinds": ["italian"]},
+    {"text": "C'est un italien avec [un four à bois au fond de la salle|des jambons pendus au-dessus du bar|une machine à pâtes en vitrine], et [une carte de pizzas assez courte|des pâtes fraîches tous les jours].", "kinds": ["italian"]},
+    {"text": "On a pris [un curry d'agneau|un poulet au beurre|un curry de pois chiches], des naans et [un grand biryani|une assiette de samoussas] à partager.", "kinds": ["indian"]},
+    {"text": "C'est un indien avec [des casseroles en cuivre partout|un tandoor qu'on voit de la rue], et une carte qui [voyage du nord au sud|demande dix bonnes minutes de lecture].", "kinds": ["indian"], "about": ["menu"]},
+    {"text": "On a pris [deux bols de ramen|un grand plateau de sushis|une montagne de brochettes], des gyozas et [une salade d'algues|une assiette de tempuras].", "kinds": ["japanese"]},
+    {"text": "C'est un japonais avec [un comptoir et onze tabourets|des lanternes en papier dans la vitrine|une marmite de bouillon qui ne s'arrête jamais], où l'on [coche ses plats sur un petit papier|vous salue en chœur dès que la porte s'ouvre].", "kinds": ["japanese"]},
+    {"text": "On a pris [le bœuf bourguignon|la sole au beurre|le magret aux cerises], avec [des poireaux vinaigrette|une terrine de campagne|une douzaine d'escargots] pour commencer.", "kinds": ["french"]},
+    {"text": "C'est une maison de cuisine française, avec [des nappes blanches|une cheminée en pierre|un chariot de fromages qui grince], où [on prend son temps en trois services|la carte suit le marché] et où les sauces mijotent toute la journée.", "kinds": ["french"]},
+    {"text": "On a pris [une soupe à l'oignon|un œuf mayo|des harengs pommes à l'huile], puis [un steak frites|un confit de canard|une blanquette], comme il se doit dans un bistrot.", "kinds": ["bistro"]},
+    {"text": "C'est un vrai bistrot, avec [des nappes à carreaux|un comptoir en zinc|des banquettes rouges], et [le plat du jour écrit sur le miroir|des habitués qui ont leur rond de serviette].", "kinds": ["bistro"]},
+    {"text": "On a commandé [deux cheeseburgers|un burger au bacon et un végétarien|un sandwich au bœuf fumé], [des oignons frits|une montagne de frites] et [un milk-shake|du coleslaw] à partager.", "kinds": ["burger"]},
+    {"text": "C'est une adresse de burgers avec [des néons|de vieilles plaques d'immatriculation aux murs|un juke-box], où l'on mange avec les doigts et où [on use beaucoup de serviettes|personne ne vous juge].", "kinds": ["burger"]},
+    {"text": "On a pris [des pancakes|des œufs brouillés|une tartine à l'avocat], [un roulé à la cannelle|une part de gâteau à la carotte] et [deux cappuccinos|une grande théière].", "kinds": ["cafe"]},
+    {"text": "C'est un petit café avec [des plantes suspendues au plafond|une bibliothèque près de la fenêtre|des chaises toutes différentes], où l'on vient [lire|travailler] et où l'on reste [plus longtemps que prévu|jusqu'à la fermeture].", "kinds": ["cafe"]},
+    {"text": "On a pris [deux spritz|deux cocktails maison|deux verres de rouge], [une planche de fromages|une assiette de jambon] et [des olives tièdes|beaucoup trop de cacahuètes].", "kinds": ["bar"]},
+    {"text": "C'est un bar avec [un long comptoir en cuivre|des fauteuils dépareillés|un piano dans un coin], où [l'on finit par parler à ses voisins|chacun a son verre attitré], et où l'on peut grignoter autre chose que des chips.", "kinds": ["bar"]}
+  ],
+  "upturns": [
+    "Cela dit,",
+    "Tout de même,",
+    "En revanche,",
+    "Heureusement,"
+  ],
+  "aspects": {
+    "food": {
+      "positive": [
+        "Tout ce qu'on a commandé était [plein de goût|cuit à la perfection|assaisonné comme il faut].",
+        "On sent que quelqu'un goûte les plats avant de les envoyer.",
+        "La cuisine est [simple et précise|généreuse, avec du caractère].",
+        "J'ai fermé les yeux à la première bouchée, et la table d'à côté me regardait bizarrement.",
+        "Mon assiette était si bonne que j'ai refusé de partager, alors que d'habitude je partage tout.",
+        "Les recettes ont l'air toutes simples, et il y a toujours [un petit détail|une pointe de zeste|une herbe inattendue] qui donne envie de demander le secret."
+      ],
+      "negative": [
+        "C'était [fade|sans aucun goût], et le sel n'y a rien changé.",
+        "Mon plat est arrivé [froid|à peine tiède].",
+        "Presque tout était [trop cuit|noyé dans l'huile|beaucoup trop salé].",
+        "L'assiette était très jolie et n'avait le goût de rien, même pas de [sel|ce qui était écrit sur la carte].",
+        "J'ai renvoyé mon plat parce qu'il était froid, et il est revenu [cinq|dix] minutes plus tard, brûlant sur les bords et toujours froid au milieu."
+      ],
+      "reservation": [
+        "Mon plat aurait pu être un peu plus [chaud|relevé].",
+        "Une pincée de sel en moins ne ferait pas de mal."
+      ],
+      "concession": [
+        "La sauce, au moins, était bonne.",
+        "Un de nos plats était vraiment réussi, et il a fait le tour de la table."
+      ],
+      "pros": [
+        "une cuisine pleine de goût",
+        "des cuissons parfaites"
+      ],
+      "cons": ["une cuisine fade", "des plats servis froids"]
+    },
+    "dish": {
+      "positive": [
+        {"text": "La pâte est [fine, croustillante et un peu noircie|légère comme un nuage], exactement comme je l'aime.", "kinds": ["italian"]},
+        {"text": "Les pâtes étaient [parfaitement al dente|faites le matin même], et la sauce s'y accrochait comme il faut.", "kinds": ["italian"]},
+        {"text": "Les naans sortaient du four, [gonflés et brillants de beurre|trop chauds pour être tenus], et on en a recommandé avant d'avoir fini le premier panier.", "kinds": ["indian"]},
+        {"text": "Le curry monte doucement, une épice après l'autre, et il [réchauffe pour le reste de la journée|finit par faire couler une petite larme de bonheur].", "kinds": ["indian"]},
+        {"text": "Le bouillon est profond, riche, un peu fumé, et je l'ai bu jusqu'à la dernière goutte, [directement au bol|sans aucune gêne].", "kinds": ["japanese"]},
+        {"text": "Le poisson était si frais que j'ai oublié [la sauce soja|le wasabi], et ça ne m'arrive jamais.", "kinds": ["japanese"]},
+        {"text": "La viande avait mijoté depuis [la veille|l'aube], et elle se coupait à [la cuillère|la seule force du regard].", "kinds": ["french", "bistro"]},
+        {"text": "La sauce était [soyeuse|brillante et profonde], de celles qui demandent une journée de travail et disparaissent en deux coups de pain.", "kinds": ["french", "bistro"]},
+        {"text": "Le soufflé est arrivé [haut et tremblant|gonflé d'orgueil], et plus personne n'a parlé jusqu'à la dernière cuillère.", "kinds": ["french"]},
+        {"text": "Le chariot de fromages mérite le voyage à lui seul, et on vous raconte [une histoire|un petit secret] pour chacun.", "kinds": ["french"]},
+        {"text": "Les frites sont maison, croustillantes dehors, fondantes dedans, et [il n'y en a jamais assez|je les ai comptées pour partager équitablement].", "kinds": ["bistro", "burger"]},
+        {"text": "Le burger est juteux, débordant et [d'une hauteur déraisonnable|impossible à manger proprement], et le pain tient jusqu'au bout.", "kinds": ["burger"]},
+        {"text": "Les pancakes sont [épais et moelleux|légers comme un oreiller], et on ne lésine pas sur le sirop d'érable.", "kinds": ["cafe"]},
+        {"text": "Le café est excellent, et il arrive avec [un petit biscuit qui disparaît trop vite|une fougère dessinée dans la mousse].", "kinds": ["cafe"]},
+        {"text": "Le barman m'a posé [trois questions|une seule question], a disparu derrière ses bouteilles, et il est revenu avec exactement ce que je voulais.", "kinds": ["bar"]},
+        {"text": "Les petites assiettes valent bien mieux que des en-cas de comptoir, et [les croquettes|les olives|les tartines] ont disparu avant les verres.", "kinds": ["bar"]},
+        {"text": "Le cocktail maison est [vif, frais et très équilibré|fumé, un peu amer et terriblement facile à boire], dans un verre que j'ai failli emporter.", "kinds": ["bar"]},
+        {"text": "La spécialité de la maison mérite son nom, et je reviendrais rien que pour elle.", "about": ["again"]}
+      ],
+      "negative": [
+        {"text": "La pizza était [détrempée au milieu|brûlée dessous et crue dessus], et elle se pliait comme un journal mouillé.", "kinds": ["italian"]},
+        {"text": "Les pâtes étaient [trop cuites|collées entre elles], sous une sauce qui sortait très probablement d'un bocal.", "kinds": ["italian"]},
+        {"text": "Le curry n'avait aucune profondeur, juste [de la crème|du piment], et encore [de la crème|du piment].", "kinds": ["indian"]},
+        {"text": "Le riz était sec, et j'ai passé plus de temps à chercher [le poulet|les épices] qu'à manger.", "kinds": ["indian"]},
+        {"text": "Les nouilles étaient [molles|en paquets], dans un bouillon au goût [d'eau chaude ambitieuse|de cube].", "kinds": ["japanese"]},
+        {"text": "Le riz des sushis était [glacé|en train de se défaire], et le poisson posé dessus avait visiblement eu une longue semaine.", "kinds": ["japanese"]},
+        {"text": "La sauce avait [tranché|figé], et elle cachait un morceau de viande que personne n'a réussi à mâcher.", "kinds": ["french"]},
+        {"text": "Le soufflé avait renoncé bien avant d'arriver à table, et il avait surtout un goût [d'œuf|d'air tiède].", "kinds": ["french"]},
+        {"text": "J'avais demandé mon steak [saignant|à point], et il est arrivé gris, sous une sauce qui avait eu le temps de faire une peau.", "kinds": ["bistro", "french"]},
+        {"text": "Les frites étaient [molles|pâles et huileuses], et elles sortaient à l'évidence d'un sachet.", "kinds": ["bistro", "burger"]},
+        {"text": "Le steak était sec et grand comme un sous-verre, perdu dans [un pain énorme|une demi-miche].", "kinds": ["burger"]},
+        {"text": "Les œufs étaient [caoutchouteux|liquides là où il ne fallait pas], et on aurait pu réparer un toit avec le pain grillé.", "kinds": ["cafe"]},
+        {"text": "Le café était [tiède|âcre], ce qui est embêtant quand on a une tasse sur l'enseigne.", "kinds": ["cafe"]},
+        {"text": "Mon cocktail avait un goût de [sirop pour la toux|bonbon fondu], avec un petit parasol pour détourner l'attention.", "kinds": ["bar"]},
+        {"text": "La planche se résumait à [trois cubes et un grain de raisin|un saucisson à peine décongelé], pour le prix d'une bouteille.", "kinds": ["bar"]},
+        {"text": "La bière était [tiède|plate], et on m'a expliqué que c'était un style.", "kinds": ["bar"]},
+        "La spécialité de la maison est spéciale, en effet : je n'avais jamais rien mangé de tel, et j'espère ne jamais recommencer."
+      ],
+      "reservation": [
+        "J'attendais un peu plus de la spécialité de la maison, et j'ai préféré [les plats les plus simples|les accompagnements].",
+        {"text": "Tout [s'échappe|s'effondre] dès la première bouchée, tellement c'est garni.", "kinds": ["burger", "japanese"]},
+        {"text": "La pâte était un poil trop cuite pour moi, mais certains l'aiment comme ça.", "kinds": ["italian", "cafe"]},
+        {"text": "Les sauces sont très riches, prévoyez un lendemain léger.", "kinds": ["french", "bistro"]},
+        {"text": "Les cocktails sont assez sucrés, dites-le si vous les aimez secs.", "kinds": ["bar"]}
+      ],
+      "concession": [
+        {"text": "Le fromage était excellent, mais la cuisine n'y était pour rien.", "kinds": ["french", "bistro"]},
+        {"text": "Les olives étaient très bonnes, et j'ai eu tout le temps de les finir.", "kinds": ["bar"]},
+        {"text": "La petite salade était fraîche et bien assaisonnée, c'est donc elle que j'ai mangée.", "except": ["bar"]},
+        "La spécialité de la maison est le seul plat qu'on a terminé."
+      ],
+      "pros": [
+        "une excellente spécialité maison"
+      ],
+      "cons": [
+        "une spécialité maison décevante"
+      ]
+    },
+    "service": {
+      "positive": [
+        "Le service est [attentionné|chaleureux et efficace] sans jamais être envahissant.",
+        "L'équipe est [adorable|formidable], de la porte à la cuisine.",
+        "La personne qui nous servait connaissait la carte par cœur, et ses conseils étaient excellents.",
+        "À la fin du repas, on nous appelait par [nos prénoms|notre prénom], et même mes cousins n'y arrivent pas toujours.",
+        "J'ai fait tomber ma fourchette deux fois, et deux fois une autre est apparue avant que je lève les yeux.",
+        "La salle était pleine, et on a quand même pris le temps de nous expliquer chaque plat et de [rire à mes blagues|répondre à toutes nos questions]."
+      ],
+      "negative": [
+        "L'accueil est [froid|désagréable|glacial].",
+        "Il a fallu demander trois fois [une carafe d'eau|le sel|l'addition].",
+        "Pas un [bonjour|sourire], pas un au revoir.",
+        "On nous a regardés comme si on [entrait dans leur salon|venait demander un prêt], alors qu'on voulait juste une carte.",
+        "Ils ont oublié un de nos plats, et quand on l'a signalé, on nous a répondu qu'on avait « sûrement oublié de le commander »."
+      ],
+      "reservation": [
+        "Le service est un peu [dispersé|tête en l'air], mais toujours sympathique.",
+        "Il faut parfois faire de grands signes, mais on vous répond toujours avec le sourire."
+      ],
+      "concession": [
+        "La personne qui nous servait était très gentille, et faisait ce qu'elle pouvait.",
+        "Ils se sont excusés et nous ont [offert le café|retiré une boisson de l'addition], c'est à mettre à leur crédit."
+      ],
+      "pros": [
+        "un accueil chaleureux",
+        "un service aux petits soins"
+      ],
+      "cons": [
+        "un accueil glacial",
+        "un service qui vous oublie"
+      ]
+    },
+    "ambience": {
+      "positive": [
+        "La salle est [magnifique|chaleureuse|pleine de charme], et la lumière donne bonne mine à tout le monde.",
+        "L'ambiance est très agréable, détendue et joyeuse.",
+        "J'adore la décoration, [colorée sans en faire trop|simple et chaleureuse].",
+        "On s'assoit, on regarde autour de soi, et les épaules descendent de cinq bons centimètres.",
+        {"text": "On a l'impression de dîner chez des amis, à condition d'avoir des amis qui ont du goût et [savent cuisiner|assez de chaises].", "except": ["cafe", "bar"]},
+        "J'aurais pu rester des heures à regarder [les vieilles photos|les petits objets] sur les murs."
+      ],
+      "negative": [
+        "La salle est [triste|vieillotte|gaie comme une salle d'attente].",
+        "L'éclairage est si violent qu'on se croirait en plein interrogatoire.",
+        "Il y avait un courant d'air, et j'ai mangé avec mon manteau du début à la fin.",
+        "Quelqu'un a dépensé beaucoup d'argent dans la décoration, et l'endroit a la chaleur [d'un hall d'aéroport|d'une boutique de téléphones].",
+        "Notre table se trouvait [entre les toilettes et la cuisine|juste devant la porte], donc on a fait connaissance avec toute la salle."
+      ],
+      "reservation": [
+        "La décoration est un peu [datée|quelconque], mais on l'oublie vite.",
+        "Mon dos a eu deux mots à dire aux chaises, même si elles sont jolies."
+      ],
+      "concession": [
+        "La salle est vraiment jolie, il faut le reconnaître.",
+        "La terrasse est charmante, et on en a bien profité."
+      ],
+      "pros": ["une très jolie salle", "une ambiance détendue"],
+      "cons": [
+        "une salle triste",
+        "des chaises inconfortables"
+      ]
+    },
+    "price": {
+      "positive": [
+        "Les prix sont [très raisonnables|plus que corrects] pour cette qualité.",
+        "J'ai vérifié l'addition deux fois, je pensais qu'ils avaient oublié quelque chose.",
+        "On a mangé comme des rois, pour moins cher [qu'une soirée pizza ordinaire|qu'un plein d'essence].",
+        "Ce n'est pas l'adresse la moins chère du coin, mais chaque euro finit dans l'assiette."
+      ],
+      "negative": [
+        "Les prix sont [excessifs|difficiles à justifier].",
+        "On nous a facturé [la carafe d'eau|un supplément sauce], sans prévenir.",
+        "En voyant l'addition, il a fallu que je me rassoie, et j'ai cherché l'erreur ligne par ligne.",
+        "À ce prix-là, j'attendais un vrai repas, pas [trois carottes et un dessin en sauce|une très jolie bouchée].",
+        "Il y avait sur l'addition deux boissons qu'on n'avait jamais commandées, et il a fallu [dix minutes|un quart d'heure] pour les faire retirer."
+      ],
+      "reservation": [
+        "C'est un peu [cher|au-dessus de mon budget habituel], mais on voit où passe l'argent.",
+        "Les suppléments s'additionnent vite, gardez un œil dessus."
+      ],
+      "concession": [
+        "Ce n'est pas cher, c'est déjà ça.",
+        "La formule est à petit prix, ce qui explique le monde."
+      ],
+      "pros": [
+        "des prix raisonnables",
+        "un excellent rapport qualité-prix"
+      ],
+      "cons": [
+        "des prix gonflés",
+        "des surprises sur l'addition"
+      ]
+    },
+    "wait": {
+      "positive": [
+        {"text": "Les plats sont arrivés [vite|en un rien de temps], et bien chauds.", "about": ["food"]},
+        "Le rythme était parfait : jamais pressé, jamais oublié.",
+        {"text": "On avait un spectacle juste après, on l'a dit en arrivant, et on est sortis à l'heure, dessert compris.", "about": ["time", "dessert"]}
+      ],
+      "negative": [
+        "On a attendu nos plats [trois quarts d'heure|plus d'une heure].",
+        "La table arrivée après nous en était [au dessert|à l'addition] quand on nous a servis.",
+        "Tout prend un temps fou, même [l'eau|l'addition].",
+        "Au bout de quarante minutes, je regardais [les restes|les sachets de sucre] de la table d'à côté avec beaucoup d'intérêt, et je plaisante à peine.",
+        "Les assiettes sont arrivées une par une, si bien qu'on a mangé à tour de rôle en [se regardant|s'excusant]."
+      ],
+      "reservation": [
+        "C'est un peu long quand c'est plein, ne venez pas si le temps vous est compté.",
+        "On a attendu un peu entre les plats, mais ça nous a laissé le temps de discuter."
+      ],
+      "concession": [
+        "Au moins, c'était rapide.",
+        "Les plats sont arrivés très vite, on n'avait pas encore déplié les serviettes."
+      ],
+      "pros": ["un service rapide"],
+      "cons": [
+        "une attente interminable"
+      ]
+    },
+    "portion": {
+      "positive": [
+        "Les portions sont [généreuses|énormes], et on a emporté le reste.",
+        "Personne ne repart avec la faim, c'est promis.",
+        "J'ai pris la petite portion, et la petite portion aurait nourri [tout mon immeuble|une équipe de rugby].",
+        "Ils sont passés nous resservir sans qu'on demande rien, et j'ai failli embrasser quelqu'un."
+      ],
+      "negative": [
+        "Les portions sont [minuscules|ridicules].",
+        "Il y avait plus d'assiette que de plat.",
+        "J'ai compté [quatre|cinq] bouchées, et j'en faisais des petites pour que ça dure.",
+        "On a commandé trois plats de plus pour avoir l'impression de manger, et on s'est quand même acheté un sandwich en sortant."
+      ],
+      "reservation": [
+        "Les portions sont un peu justes pour les gros appétits.",
+        {"text": "C'est si copieux que je n'ai pas pu goûter les desserts, et j'y pense encore.", "about": ["dessert"]}
+      ],
+      "concession": [
+        "C'est copieux, on ne peut pas leur enlever ça.",
+        "Les portions sont grandes, même si ce n'était pas toujours une bonne nouvelle."
+      ],
+      "pros": ["des portions généreuses"],
+      "cons": ["des portions minuscules"]
+    },
+    "menu": {
+      "positive": [
+        "La carte est courte, et c'est bon signe.",
+        "Il y en a pour tous les goûts, même pour [mon neveu qui n'aime rien|les plus difficiles d'entre nous].",
+        {"text": "La carte change souvent, ce qui donne une excellente excuse pour revenir.", "about": ["again"]},
+        {"text": "J'avais envie de tout, et j'ai changé d'avis [trois|quatre] fois devant un serveur d'une patience infinie.", "about": ["service"]}
+      ],
+      "negative": [
+        "La moitié de la carte [n'était pas disponible|était barrée].",
+        "La carte est longue comme un annuaire, et c'est rarement bon signe.",
+        "On a choisi trois plats, l'un après l'autre, et chaque fois on nous a annoncé qu'il n'y en avait plus.",
+        "La carte passe [des sushis à la raclette|de la paella aux crêpes] en faisant un détour par les tacos, et ça se sent dans l'assiette."
+      ],
+      "reservation": [
+        "La carte mériterait un ou deux choix de plus.",
+        "J'aurais aimé quelques explications sur la carte, mais l'équipe répond volontiers aux questions."
+      ],
+      "concession": [
+        "Il y a beaucoup de choix, du moins sur le papier.",
+        "La carte est très drôle à lire, et je le dis sincèrement."
+      ],
+      "pros": [
+        "une carte courte et bien choisie"
+      ],
+      "cons": [
+        "la moitié de la carte indisponible"
+      ]
+    },
+    "freshness": {
+      "positive": [
+        "Les produits sont [frais|de grande qualité], et ça se sent.",
+        "Tout est préparé sur place, et on l'entend.",
+        "Les tomates avaient le goût de tomate, et j'avais presque oublié ce que c'était.",
+        {"text": "On nous a dit de quelle ferme venaient [les légumes|les œufs], et de quel champ, et je crois bien avoir croisé la fermière.", "about": ["room"]}
+      ],
+      "negative": [
+        "Les légumes sortaient [d'une boîte|tout droit du congélateur].",
+        "Plusieurs choses avaient un goût de réchauffé.",
+        "La salade était brune sur les bords, comme [une vieille carte postale|une plante oubliée tout l'été].",
+        {"text": "J'entendais le micro-ondes depuis ma place, et il a eu une soirée plus chargée que le chef.", "except": ["cafe"], "about": ["time", "room"]}
+      ],
+      "reservation": [
+        "J'aurais aimé quelques légumes de plus.",
+        "Un des accompagnements était moins frais que le reste, mais ils l'ont remplacé tout de suite."
+      ],
+      "concession": [
+        "Les légumes étaient frais, et je les ai tous mangés.",
+        {"text": "Le pain était frais, et on en a fini deux corbeilles.", "except": ["japanese", "indian"], "about": ["bread"]}
+      ],
+      "pros": ["des produits frais"],
+      "cons": ["un goût de réchauffé"]
+    },
+    "starter": {
+      "positive": [
+        {"text": "Les entrées valent la visite à elles seules.", "except": ["bar", "cafe"]},
+        {"text": "On a partagé [trois|quatre] entrées, et on aurait pu s'arrêter là avec le sourire.", "except": ["bar", "cafe"]},
+        "On vous apporte une petite chose à grignoter en attendant, et ça met tout de suite dans l'ambiance."
+      ],
+      "negative": [
+        {"text": "Les entrées étaient grasses et [sans intérêt|froides].", "except": ["bar", "cafe"]},
+        {"text": "La soupe du jour devait être celle [de la semaine|d'un autre jour].", "except": ["burger", "japanese", "cafe", "bar"]},
+        {"text": "Mon entrée est arrivée en même temps que mon plat, et j'ai dû choisir lequel des deux laisser refroidir.", "except": ["bar", "cafe"]},
+        "Les amuse-bouches étaient mous, comme s'ils avaient attendu toute la semaine que quelqu'un s'intéresse à eux."
+      ],
+      "reservation": [
+        {"text": "Les entrées étaient un peu moins réussies que la suite.", "except": ["bar", "cafe"]},
+        "Il n'y a jamais assez d'amuse-bouches pour tout le monde, comptez-les bien."
+      ],
+      "concession": [
+        {"text": "Les entrées étaient bonnes, et on aurait dû s'arrêter là.", "except": ["bar", "cafe"]},
+        "Les amuse-bouches étaient bons, et j'en aurais volontiers fait mon repas."
+      ],
+      "pros": [
+        "de délicieux amuse-bouches"
+      ],
+      "cons": [
+        "des amuse-bouches trop gras"
+      ]
+    },
+    "dessert": {
+      "positive": [
+        "Gardez une place pour le dessert, quoi qu'il arrive.",
+        "Le dessert était [le meilleur moment du repas|un pur bonheur].",
+        "Le gâteau au chocolat est [tiède, noir et dangereux|si bon que la conversation s'est arrêtée].",
+        "Je n'ai pas le bec sucré, et j'ai pourtant raclé la coupelle si fort qu'on m'en a proposé [une deuxième|une plus grande]."
+      ],
+      "negative": [
+        "Le dessert était [encore congelé|sec comme de la craie].",
+        "Le dessert venait du supermarché, et je le sais parce que j'achète le même.",
+        "On aurait pu patiner sur le glaçage du gâteau, et il n'y avait pas grand-chose à découvrir dessous."
+      ],
+      "reservation": [
+        "Les desserts sont un peu trop sucrés pour moi.",
+        "Il n'y a que [deux|trois] desserts, même si aucun ne m'a fait regretter les autres."
+      ],
+      "concession": [
+        "Le dessert a presque sauvé le repas.",
+        "[La glace|La tarte] était très bonne, et j'aurais dû commencer par là."
+      ],
+      "pros": ["des desserts à tomber"],
+      "cons": [
+        "des desserts industriels"
+      ]
+    },
+    "drinks": {
+      "positive": [
+        "Les boissons sont [excellentes|originales et bien dosées].",
+        "On m'a conseillé un verre que je n'aurais jamais choisi, et il allait parfaitement avec mon assiette.",
+        {"text": "La citronnade maison est si bonne que les enfants en ont redemandé le lendemain au petit-déjeuner.", "except": ["bar"], "about": ["occasion"]}
+      ],
+      "negative": [
+        "Les boissons étaient [coupées à l'eau|surtout composées de glaçons].",
+        {"text": "Mon verre portait encore le rouge à lèvres de quelqu'un d'autre.", "about": ["clean"]},
+        "On a commandé à boire en s'asseyant, et les verres sont arrivés [avec l'addition|juste à temps pour le dessert]."
+      ],
+      "reservation": [
+        "Le choix de boissons est un peu court, mais bien vu.",
+        {"text": "Les boissons coûtent presque aussi cher que les plats, même si elles sont délicieuses.", "about": ["price"]}
+      ],
+      "concession": [
+        "Les boissons étaient bonnes, et on était contents de les avoir.",
+        {"text": "La citronnade maison est excellente, et j'y retournerais juste pour en boire un verre au soleil.", "about": ["again"]}
+      ],
+      "pros": ["d'excellentes boissons"],
+      "cons": [
+        "des boissons noyées dans les glaçons"
+      ]
+    },
+    "clean": {
+      "positive": [
+        "Tout est impeccable, jusque dans [les toilettes|les coins].",
+        {"text": "La cuisine est ouverte et impeccable, et j'aimerais que la mienne lui ressemble.", "about": ["room"]}
+      ],
+      "negative": [
+        {"text": "La table collait, et la carte aussi.", "about": ["menu"]},
+        "Les toilettes étaient dans un [triste|piteux] état.",
+        "J'ai essuyé mes couverts avec ma serviette, et ensuite j'ai regardé la serviette.",
+        "Il y avait un cheveu dans mon assiette, et il était plus long que [les miens|tous ceux de notre table]."
+      ],
+      "reservation": [
+        "Les toilettes mériteraient un peu d'attention."
+      ],
+      "concession": [
+        "C'est propre, et c'est déjà quelque chose.",
+        "L'endroit est impeccable, rien à dire là-dessus."
+      ],
+      "pros": ["une salle impeccable"],
+      "cons": ["des tables collantes", "des couverts douteux"]
+    },
+    "noise": {
+      "positive": [
+        "On peut discuter sans crier, ce qui devient un luxe.",
+        "La musique est [bien choisie|juste assez forte], et j'ai passé une partie du repas à chercher les titres."
+      ],
+      "negative": [
+        "La musique est si forte qu'on commande [par gestes|en criant].",
+        {"text": "C'est tellement bruyant que j'ai tout appris sur la table voisine et rien sur la mienne.", "about": ["room"]},
+        "Ils ont passé les mêmes [quatre|cinq] chansons pendant tout le repas, et je connais maintenant tous les refrains."
+      ],
+      "reservation": [
+        "Ça devient un peu bruyant quand la salle se remplit.",
+        {"text": "Les tables sont assez serrées, gardez vos secrets pour plus tard.", "about": ["room"]}
+      ],
+      "concession": [
+        "La musique était bonne, et on a eu tout le temps d'en profiter.",
+        "C'est calme, on s'entend au moins réfléchir."
+      ],
+      "pros": ["une salle calme"],
+      "cons": [
+        "une musique assourdissante"
+      ]
+    },
+    "booking": {
+      "positive": [
+        {"text": "Ils nous ont trouvé une table un soir où c'était complet, avec le sourire.", "about": ["time"]},
+        "On est arrivés en retard, tous, et notre table nous attendait sans le moindre reproche.",
+        {"text": "J'avais parlé d'un anniversaire en réservant, et une bougie est apparue [comme par magie|avec le dessert].", "about": ["occasion", "dessert"]}
+      ],
+      "negative": [
+        "Ils avaient perdu notre réservation, et c'était apparemment notre faute.",
+        "On avait réservé une table près de la fenêtre, et on nous a installés [à côté des poubelles|sous l'escalier].",
+        "Ils voulaient récupérer la table au bout [d'une heure|d'une heure et quart], et on nous l'a rappelé à chaque assiette."
+      ],
+      "reservation": [
+        "Il faut vraiment réserver, surtout le week-end.",
+        "C'est difficile d'avoir une table, alors prévoyez large (j'ai dû m'y prendre à trois fois)."
+      ],
+      "concession": [
+        "Pas besoin de réserver, c'est certain.",
+        "Ils nous ont trouvé une table sans réservation, et j'ai apprécié."
+      ],
+      "pros": ["une réservation facile"],
+      "cons": ["une réservation perdue"]
+    },
+    "delivery": {
+      "positive": [
+        {"text": "On a aussi testé la livraison, et tout arrive [chaud|à l'heure et bien emballé].", "except": ["bar"], "about": ["before"]},
+        {"text": "J'ai aussi commandé à emporter un dimanche de flemme, et même dans un carton, c'était meilleur que ma cuisine.", "except": ["bar"], "about": ["before"]}
+      ],
+      "negative": [
+        {"text": "On avait déjà testé la livraison, et il manquait la moitié de la commande.", "except": ["bar"], "about": ["before"]},
+        {"text": "La seule fois où je me suis fait livrer, c'est arrivé avec une heure de retard, froid, et [à l'envers|avec la salade d'un autre].", "except": ["bar"], "about": ["before"]}
+      ],
+      "reservation": [
+        {"text": "C'est bien meilleur sur place qu'en livraison.", "except": ["bar"], "about": ["before"]}
+      ],
+      "concession": [
+        {"text": "La livraison est fiable, c'est peut-être la bonne solution.", "except": ["bar"], "about": ["before"]}
+      ],
+      "pros": [
+        {"text": "une livraison qui fonctionne", "except": ["bar"]}
+      ],
+      "cons": [
+        {"text": "une livraison qui arrive froide", "except": ["bar"]}
+      ]
+    },
+    "location": {
+      "positive": [
+        "L'adresse est [facile à trouver|en plein centre], et on se gare juste à côté.",
+        "On a mangé dehors, avec vue sur [la place|l'eau|le vieux pont], et personne ne voulait partir.",
+        "C'est dans une petite rue où personne ne passe par hasard, et ça vaut la peine de s'y perdre."
+      ],
+      "negative": [
+        "Il faut tourner vingt minutes avant de trouver une place de parking.",
+        "La terrasse donne sur la route, donc tout arrive avec un léger parfum de pot d'échappement."
+      ],
+      "reservation": [
+        "Se garer est une petite aventure, venez à pied si vous pouvez.",
+        "C'est un peu excentré, mais la marche du retour fait du bien."
+      ],
+      "concession": [
+        "C'est très bien situé, et je crois que ça explique beaucoup de choses.",
+        "La vue est superbe, asseyez-vous face à la fenêtre."
+      ],
+      "pros": ["un emplacement idéal"],
+      "cons": ["un parking introuvable"]
+    },
+    "kids": {
+      "positive": [
+        {"text": "Ils sont formidables avec les enfants, et les miens ne sont pas du genre facile.", "except": ["bar"], "about": ["occasion"]},
+        {"text": "Les enfants ont eu droit à [des crayons|une visite de la cuisine], et nous à vingt minutes de calme, ce qui vaut tous les desserts.", "except": ["bar"], "about": ["occasion"]}
+      ],
+      "negative": [
+        {"text": "Pas de chaise haute, pas de menu enfant et [aucune patience|très peu de compassion].", "about": ["occasion"], "except": ["bar"]},
+        {"text": "Le menu enfant, c'est nuggets ou nuggets, et ils sont arrivés noirs.", "about": ["occasion"], "except": ["bar"]}
+      ],
+      "reservation": [
+        {"text": "Il n'y a pas grand-chose pour les petits, mais on nous a partagé un plat sans problème.", "about": ["occasion"], "except": ["bar"]}
+      ],
+      "concession": [
+        {"text": "Les enfants ont aimé, mais ils aiment aussi [le sable|la banane au ketchup].", "except": ["bar"], "about": ["occasion"]}
+      ],
+      "pros": [
+        {"text": "un vrai accueil pour les enfants", "about": ["occasion"], "except": ["bar"]}
+      ],
+      "cons": [
+        {"text": "rien pour les enfants", "about": ["occasion"], "except": ["bar"]}
+      ]
+    },
+    "diet": {
+      "positive": [
+        "Il y a de vrais plats végétariens, et pas seulement [une salade triste|une assiette de garnitures].",
+        "J'ai une allergie, et pour une fois, je n'ai dérangé personne : ils ont tout vérifié et sont revenus me le dire."
+      ],
+      "negative": [
+        "Le seul choix végétarien était [une assiette de riz|un bol de frites].",
+        "J'ai demandé ce qu'il y avait dans la sauce à cause de mon allergie, et on m'a répondu en haussant les épaules."
+      ],
+      "reservation": [
+        "Il n'y a [qu'un ou deux|que deux] plats végétariens, mais ils sont bons."
+      ],
+      "concession": [
+        "Ils font un effort pour les végétariens, et ça se voit."
+      ],
+      "pros": [
+        "de vrais plats végétariens"
+      ],
+      "cons": [
+        "rien pour les végétariens"
+      ]
+    },
+    "comparison": {
+      "positive": [
+        "J'ai payé [deux|trois] fois plus cher dans des maisons étoilées, et j'y ai mangé deux fois moins bien.",
+        "C'est une des meilleures adresses du genre en ville, et je les ai [presque toutes|à peu près toutes] essayées."
+      ],
+      "negative": [
+        "Il y a [trois|quatre] adresses du même genre à cinq minutes à pied, et toutes font mieux.",
+        {"text": "Je ne cuisine pas très bien, mais je fais la même chose à la maison en semaine et personne ne se plaint.", "except": ["bar"]}
+      ],
+      "reservation": [
+        "Ça ne détrône pas tout à fait ma cantine habituelle, mais il s'en est fallu de peu."
+      ],
+      "concession": [
+        "J'ai connu pire, en général dans des aéroports."
+      ],
+      "pros": [
+        "une des meilleures adresses du quartier"
+      ],
+      "cons": [
+        "de meilleures tables juste à côté"
+      ]
+    },
+    "memory": {
+      "positive": [
+        "Une bouchée, et me voilà de retour [dans la cuisine de ma grand-mère|à la table de mon enfance] (j'ai accusé les oignons).",
+        "Ça m'a rappelé une minuscule adresse où je mangeais [en voyage|pendant mes études], il y a des années, et que je cherchais depuis."
+      ],
+      "negative": [
+        "J'ai cru retrouver la cantine du collège, jusqu'à [l'odeur|la couleur des petits pois]."
+      ],
+      "reservation": [
+        "Ce n'est pas tout à fait comme chez ma grand-mère, mais rien ne l'est jamais."
+      ],
+      "concession": [
+        "Ça m'a rappelé la cantine du collège, et j'aimais plutôt bien le collège."
+      ],
+      "pros": ["un goût d'enfance"],
+      "cons": ["un goût de cantine"]
+    },
+    "care": {
+      "positive": [
+        "On sent le soin dans chaque détail, jusque dans la façon dont [les serviettes sont pliées|les assiettes sont dressées].",
+        "La cheffe est venue demander si tout allait bien, et elle a vraiment écouté la réponse."
+      ],
+      "negative": [
+        "On a l'impression que personne, dans cette maison, n'a goûté ses propres plats depuis longtemps.",
+        "Quand on a dit que quelque chose n'allait pas, on nous a répondu que [ça plaisait à tout le monde|c'était fait exprès]."
+      ],
+      "reservation": [
+        "Quelques détails cherchent encore leur place, ce qui est normal pour une jeune équipe."
+      ],
+      "concession": [
+        "On voit bien qu'il y a de la bonne volonté, et j'aimerais que ça marche pour eux."
+      ],
+      "pros": [
+        "du soin dans chaque détail"
+      ],
+      "cons": ["un manque de soin"]
+    }
+  }
+}

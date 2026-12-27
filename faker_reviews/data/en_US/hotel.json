@@ -1,0 +1,959 @@
+{
+  "subjects": {
+    "city": {
+      "names": ["The Paper Umbrella", "Room for One More", "The Night Tram", "The Folded Map", "Seven Keys", "The Brass Elevator", "Corner of Elm & Nowhere", "The Commuter's Pillow", "The Revolving Door", "Hotel Quiet Please", "The Red Awning", "Lamplighter House"],
+      "heads": ["Hotel", "The Grand", "The Old", "The Little", "Hotel de", "Casa", "The New", "Park", "Central", "The Royal"],
+      "complements": ["Pimprenelle", "Balthazar", "Marabelle", "Tournesol", "Zephyrine", "Montrevel", "Lanterna", "Corvino", "Bellavance", "Ottoline", "Pampelune", "Merriwether", "Castafiore", "Violette"]
+    },
+    "seaside": {
+      "names": ["The Salty Pillow", "Low Tide Lodge", "The Sleeping Gull", "Barefoot Bay Hotel", "The Striped Deckchair", "Driftwood & Sons", "The Seventh Wave", "Lighthouse Left", "The Sunburnt Crab", "Villa Bonaccia", "The Pelican's Nap", "Saltwater Letters"],
+      "heads": ["The Coral", "Hotel", "The Blue", "The Sandy", "Villa", "The Harbor", "The Windy", "Playa", "The Shell", "Costa"],
+      "complements": ["Mermaid", "Anchor", "Cove Hotel", "Lagoon Resort", "Sirena", "Capoliva", "Seahorse", "Beach House", "Marina", "Starfish", "Dunes", "Palmera", "Sails", "Cormorant"]
+    },
+    "mountain": {
+      "names": ["The Woolly Marmot", "Two Feet of Snow", "The Creaking Sled", "Hotel Above the Clouds", "The Last Cable Car", "The Yodeling Goat", "Pine Needle Inn", "The Warm Boot", "Cowbell Lodge", "Edelweiss & Company", "The Frozen Kettle", "Summit, Almost"],
+      "heads": ["Chalet", "The Alpine", "Hotel", "The Snowy", "Berghof", "The Pine", "Refuge", "The Silver", "The Hidden", "Lodge"],
+      "complements": ["Marmotte", "Eulenstein", "Fir Tree", "Ibex", "Glacier View", "Edelhorn", "Three Peaks", "Snowdrop", "Clarines", "Eagle's Rest", "Falkenried", "Juniper", "Bellecombette", "Stag"]
+    },
+    "guesthouse": {
+      "names": ["Aunt Clementine's", "The Squeaky Gate", "Jam on the Windowsill", "The Two Geese", "Behind the Church", "The Hydrangea House", "The Borrowed Slippers", "The Lazy Donkey", "Quilts & Kettles", "The Apple Ladder", "Grandfather's Clock Inn", "Hens in the Yard"],
+      "heads": ["The Old Mill", "Rose", "Orchard", "Willow", "The Blue Door", "Lavender", "Thistle", "The Millpond", "Honeysuckle", "Barley"],
+      "complements": ["Cottage", "Guesthouse", "B&B", "Farm", "House", "Inn", "Barn", "Lodge", "Rooms", "Manor", "Retreat", "Homestead"]
+    },
+    "budget": {
+      "names": ["Just a Bed", "The Cheerful Bunk", "Sleep & Run", "Motel Seven and a Half", "The Plastic Kettle", "Pillow Included", "The Early Train", "Hostel Hullabaloo", "The Thin Wallet", "Exit 42 Motel", "The Folding Chair", "Simple as That"],
+      "heads": ["Eco", "Quick", "City", "Happy", "Budget", "Easy", "Smart", "Station", "Highway", "Mini"],
+      "complements": ["Snooze", "Bunk", "Stopover", "Sleep Inn", "Motel", "Hostel", "Nap", "Pillow", "Suitcase", "Night", "Pit Stop", "Bed & Go"]
+    },
+    "luxury": {
+      "names": ["The Velvet Staircase", "The Peacock & Pearl", "Palazzo Bellafame", "The Silver Bathrobe", "The Ambassador's Cat", "The Whispering Fountain", "Palais Mirabelune", "The Gilded Swan", "Maison Éléonore", "The Orchid Room", "The Marble Heron", "The Third Chandelier"],
+      "heads": ["Grand Hotel", "Palazzo", "The Imperial", "Palais", "The Regent", "Château", "The Sapphire", "Villa", "The Majestic", "Maison"],
+      "complements": ["Bellafame", "Mirabelune", "Valombrelle", "Aurelia", "Montefiore d'Oro", "Castellane-Bleue", "Esmeralda", "Florizel", "Altamira", "Serafina", "Beauregard-les-Cygnes", "Celestine"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Exceptional|Outstanding]",
+      "Didn't want to leave",
+      "[A perfect stay|A flawless stay]",
+      {"text": "Best night's sleep in years", "about": ["bed"]},
+      "Like home, but with fresh towels",
+      {"text": "We've already booked again", "about": ["again"]},
+      {"text": "What a view!", "about": ["view"]},
+      {"text": "A real gem", "about": ["surprise"]},
+      {"text": "The staff make the place", "about": ["staff"]},
+      {"text": "[Book it|Book it now]", "about": ["advice"]},
+      {"text": "[10/10|A full 10/10]", "about": ["stars"]},
+      "Can I move in?",
+      {"text": "Everything we'd hoped for", "about": ["photos"]},
+      "I miss it already",
+      "Pure happiness"
+    ],
+    "4": [
+      "[Very good stay|A very pleasant stay]",
+      {"text": "Great location", "about": ["location"]},
+      {"text": "We'd come back", "about": ["again"]},
+      {"text": "[Recommended|Happy to recommend it]", "about": ["advice"]},
+      {"text": "Comfortable and friendly", "about": ["bed", "staff"]},
+      {"text": "A lovely surprise", "about": ["surprise"]},
+      {"text": "Good value", "about": ["price"]},
+      {"text": "Nearly perfect", "about": ["flawless"]},
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Ideal for a weekend", "about": ["time"]},
+      {"text": "Small details to fix", "about": ["flawless"]},
+      {"text": "A very good breakfast and the rest follows", "about": ["breakfast"]},
+      {"text": "Quiet and well run", "about": ["noise"]}
+    ],
+    "3": [
+      "[Fine for one night|OK for a night]",
+      "[Average|Just average]",
+      {"text": "Good location, tired rooms", "about": ["location", "room"]},
+      "Does the job",
+      {"text": "Mixed feelings", "about": ["split"]},
+      {"text": "Friendly staff, thin walls", "about": ["staff", "noise"]},
+      "Not bad, not memorable",
+      {"text": "[5/10|6/10 on a good day]", "about": ["stars"]},
+      "Could be so much better",
+      {"text": "We expected a bit more", "about": ["photos"]},
+      "Fine if you only sleep there",
+      {"text": "Depends on your room", "about": ["room"]}
+    ],
+    "2": [
+      "[Disappointing|A letdown]",
+      {"text": "Not like the photos", "about": ["photos"]},
+      {"text": "Needs a makeover", "about": ["decor"]},
+      {"text": "A long night", "about": ["bed", "noise"]},
+      {"text": "Overpriced", "about": ["price"]},
+      {"text": "Once was enough", "about": ["again"]},
+      {"text": "[3/10|4/10, reluctantly]", "about": ["stars"]},
+      {"text": "Bring earplugs", "about": ["noise"]},
+      {"text": "Pretty lobby, sad room", "about": ["decor", "room"]},
+      {"text": "We expected better", "about": ["expectation"]},
+      "Seen better days",
+      {"text": "Not again at that price", "about": ["price", "again"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this place]", "about": ["advice"]},
+      "[Awful|A nightmare]",
+      "We left early",
+      {"text": "Never again", "about": ["again"]},
+      {"text": "Run", "about": ["advice"]},
+      {"text": "[1/10|0/10 if I could]", "about": ["stars"]},
+      {"text": "I slept in my coat", "about": ["temperature", "bed"]},
+      "Who inspects these places?",
+      {"text": "I'd have slept better in the car", "about": ["bed"]},
+      "How is this a hotel?",
+      "Ruined our trip",
+      {"text": "Dirty and loud", "about": ["clean", "noise"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      "[Perfect|Wonderful] from the first hello to the last coffee.",
+      "I slept like a baby, and I hadn't done that since I was one.",
+      {"text": "[10/10|Ten out of ten], and I'm the one who always complains.", "about": ["stars"]},
+      "We came for two nights, and stayed for four.",
+      "Is it strange to miss a pillow?",
+      "Lovely room, lovely people, and breakfast until eleven!",
+      "My daughter cried when we left, and I wasn't far off.",
+      "Clean, quiet and full of little kindnesses.",
+      "I've already looked up the prices for next summer.",
+      "Everything works, everybody smiles, and the shower is glorious.",
+      "The kind of place that makes you cancel your plans for the day.",
+      "We slept, we ate, we slept again."
+    ],
+    "4": [
+      "[Very good stay|Really nice stay], [helpful staff|great location], fair price.",
+      "A comfortable place where nobody makes a fuss.",
+      {"text": "[8/10|A solid 8], and I'd go back tomorrow.", "about": ["stars"]},
+      "Good bed, good shower, good night.",
+      "Would I stay there again? Yes, on the garden side.",
+      "Simple, spotless and well placed.",
+      "A few small things to fix, nothing that kept us awake.",
+      "Great breakfast, thin curtains.",
+      "A nice surprise at the end of a very long drive.",
+      "Exactly what we needed, no more, no less."
+    ],
+    "3": [
+      "Fine for one night, long for three.",
+      {"text": "[5/10|6/10]: good bed, sad carpet.", "about": ["stars"]},
+      "Does what a hotel should do, and stops there.",
+      "Helpful staff, tired building.",
+      "Handy for the station, less so for your ears.",
+      "OK if you're out all day.",
+      "Neither a good memory nor a bad one.",
+      "The bed was fine, the rest was there.",
+      "Would I go back? If the others were full, yes.",
+      "Clean enough, big enough, quiet enough, almost."
+    ],
+    "2": [
+      "The lobby gets four stars, the room gets one.",
+      {"text": "[3/10|4/10], mostly for the location.", "about": ["stars"]},
+      "Thin walls, thin towels, thin smiles.",
+      "I've had better nights in airports.",
+      "The pictures must have been taken a long time ago.",
+      "We asked for a quiet room, and they laughed.",
+      "A lot of money for a view of a parking lot.",
+      "Tired, dusty and a bit proud of it.",
+      "Did anyone check the room before giving us the key?",
+      "Not terrible, but I was happy to see my own bed."
+    ],
+    "1": [
+      "Dirty, loud and [expensive|overpriced].",
+      {"text": "[1/10|1/10], for the pen on the desk.", "about": ["stars"]},
+      "We lasted one night out of three.",
+      "I slept with my shoes on.",
+      "The best part of our stay was the taxi leaving.",
+      "Even the plants in the lobby had given up.",
+      "Is a working lock too much to ask?",
+      "Something was living in the bathroom, and it wasn't us.",
+      "I'd rather sleep at the station.",
+      "They should pay us for that night."
+    ]
+  },
+  "openings": {
+    "5": [
+      "{subject} is easily the best place we've stayed in years.",
+      "We've just come home from {subject}, and I'd like to turn around and go back.",
+      {"text": "We celebrated [our anniversary|my sixtieth birthday|the end of my exams] at {subject}, and it couldn't have gone better.", "about": ["occasion"]},
+      "What a wonderful stay!",
+      {"text": "From the moment we walked in, we were treated like old friends.", "about": ["staff"]},
+      {"text": "I travel a lot for work, and I'd forgotten that a hotel could make me smile.", "about": ["work"]},
+      {"text": "Do you know that feeling when you open the door of your room and just say \"oh\"?", "about": ["room"]},
+      {"text": "We found {subject} by chance, at the last minute, and what luck.", "about": ["surprise", "booking", "before"]},
+      {"text": "This was our third stay at {subject}, and it's as good as ever.", "about": ["again", "before"]},
+      "Although we're rather fussy, we couldn't find a single thing to complain about.",
+      {"text": "I'd booked {subject} for the location, and I'd go back for everything else.", "about": ["location", "booking"]},
+      {"text": "Some places take care of you without making a show of it.", "about": ["staff"]},
+      {"text": "I'm writing this from the train home, and I already miss the place.", "about": ["car"]},
+      {"text": "We'd been dreaming of this trip for a long time, and {subject} was the best part of it.", "about": ["occasion"]}
+    ],
+    "4": [
+      "We had a very good stay at {subject}.",
+      {"text": "{subject} is a lovely place, and we'd be happy to go back.", "about": ["again"]},
+      {"text": "A comfortable hotel, well run and well placed.", "about": ["location"]},
+      {"text": "We only spent [one night|two nights] there, and we'd have liked to stay longer.", "about": ["time"]},
+      {"text": "I wasn't sure what to expect from {subject}, and I was pleasantly surprised.", "about": ["surprise", "expectation"]},
+      {"text": "While it isn't perfect, {subject} has a lot going for it.", "about": ["flawless"]},
+      {"text": "We needed a place to stop on a long drive, and we were lucky with this one.", "about": ["surprise", "time"]},
+      {"text": "A colleague had told me about {subject}, and now I'm the one telling everybody.", "about": ["tip"]},
+      {"text": "Good place, good people, and a few small things to improve.", "about": ["flawless", "staff"]},
+      {"text": "It took me a while to find the entrance, and it was worth looking for.", "about": ["location"]},
+      "Do you want somewhere simple where everything works? Here it is.",
+      {"text": "Second stay at {subject}, and no bad surprises.", "about": ["again", "before"]}
+    ],
+    "3": [
+      "An OK stay, without much to say about it.",
+      {"text": "{subject} has its good sides and its less good ones.", "about": ["split"]},
+      {"text": "We were happy with the area, a little less with the hotel.", "about": ["location"]},
+      "On paper {subject} ticks every box, and in real life it's a bit more complicated.",
+      "Although we didn't have any real trouble, we won't be telling our grandchildren about it.",
+      {"text": "I'd seen the photos, and I may have dreamed a little too much.", "about": ["photos"]},
+      {"text": "One of our rooms was lovely, and the other one made us laugh nervously.", "about": ["room", "split"]},
+      "It's a hotel for sleeping, and for that it's fine.",
+      {"text": "Is it a good hotel having a bad week, or the other way round?", "about": ["split"]},
+      {"text": "We'd stayed at {subject} a few years ago, and it seems to have aged faster than we have.", "about": ["again", "before"]},
+      {"text": "The first night went well, and the second one much less so.", "about": ["time"]},
+      {"text": "I've stayed in better places, and in much worse ones.", "about": ["comparison"]}
+    ],
+    "2": [
+      "We were disappointed by {subject}.",
+      {"text": "I really wanted to like {subject}, because the reviews were so good.", "about": ["hype"]},
+      {"text": "The lobby is very nice, and then you take the elevator.", "about": ["decor", "elevator"]},
+      "{subject} must have been a lovely hotel, once.",
+      {"text": "We changed rooms twice, and I'm not sure we came out ahead.", "about": ["room"]},
+      {"text": "Although nobody was rude to us, nobody seemed very happy to see us either.", "about": ["staff"]},
+      {"text": "I'd booked {subject} for a quiet weekend, and quiet isn't the word I'd use.", "about": ["noise", "time", "booking"]},
+      {"text": "Did we visit the same hotel as everyone else on this site?", "about": ["hype"]},
+      {"text": "It all started badly, with a key that didn't open our door.", "about": ["checkin"]},
+      {"text": "We used to go to {subject} every year, and I think that's over now.", "about": ["again", "before"]},
+      "Some hotels save money where you don't see it, and this one does it where you do."
+    ],
+    "1": [
+      "What a nightmare.",
+      {"text": "Don't let the photos of {subject} fool you.", "about": ["photos"]},
+      {"text": "We'd booked three nights at {subject}, and we left after the first.", "about": ["time"]},
+      "I've been traveling for thirty years, and I'd never seen anything like it.",
+      {"text": "I don't often leave one star, but I don't often check under the bed either.", "about": ["stars", "clean"]},
+      {"text": "Where should I start? With the smell, the noise or the bill?", "about": ["clean", "noise", "price"]},
+      {"text": "We arrived tired, and we left exhausted.", "about": ["bed"]},
+      {"text": "How can anyone rent out a room in that state?", "about": ["room"]},
+      {"text": "Although the website talks about \"charm\", I'd use another word.", "about": ["decor", "photos"]},
+      {"text": "I took [my parents|my husband] to {subject} as a treat, and I haven't heard the end of it.", "about": ["occasion"]},
+      {"text": "It was supposed to be our honeymoon, and it's now our favorite horror story.", "about": ["occasion"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "We'll be back, no question about it.", "about": ["again"]},
+      {"text": "If you're hesitating, stop.", "about": ["advice"]},
+      {"text": "[Thank you|A big thank you] to the whole team, who made all the difference.", "about": ["staff"]},
+      {"text": "I'd like to live there, if they have a monthly rate.", "about": ["price"]},
+      {"text": "[10/10|Ten out of ten], and I'd give the pillow its own rating.", "about": ["stars", "bed"]},
+      "We left with a jar of jam, two addresses and a big smile.",
+      {"text": "Go, and stay one night longer than planned.", "about": ["advice", "time"]},
+      "I keep the key card in my wallet, and I'm not even sorry.",
+      {"text": "Next time we'll bring the whole family.", "about": ["again", "kids"]},
+      "What more can you ask of a hotel?",
+      {"text": "I've stopped looking for anywhere else in the area.", "about": ["again"]},
+      {"text": "Our own bed has been a disappointment ever since.", "about": ["bed"]}
+    ],
+    "4": [
+      {"text": "We'll be happy to go back.", "about": ["again"]},
+      {"text": "[I recommend it|I'm happy to recommend it].", "about": ["advice"]},
+      {"text": "[8/10|7/10], and with two or three repairs, it's a nine.", "about": ["stars", "flawless"]},
+      {"text": "A good address to keep for next time.", "about": ["again"]},
+      {"text": "Ask for a room at the back, and you'll be very comfortable.", "about": ["advice", "noise"]},
+      "All in all, a very pleasant stay.",
+      {"text": "Would I send a friend there? I already have.", "about": ["advice"]},
+      {"text": "A bit of polish here and there, and it would be perfect.", "about": ["flawless"]},
+      {"text": "Good value, and a good night: that's all I ask.", "about": ["price", "bed"]},
+      {"text": "We slept well, and that's what matters most.", "about": ["bed"]}
+    ],
+    "3": [
+      {"text": "Fine for one night, but I'd look elsewhere for a week.", "about": ["time"]},
+      {"text": "[5/10|6/10], no hard feelings.", "about": ["stars"]},
+      "With a bit of work, it could be a really nice place.",
+      {"text": "I might go back, if the price drops a little.", "about": ["price", "again"]},
+      "It's a roof and a bed, and sometimes that's enough.",
+      {"text": "Check the room before you unpack.", "about": ["advice", "room"]},
+      {"text": "Good for a stopover, not for a honeymoon.", "about": ["occasion"]},
+      {"text": "No regrets, and no plans to go back.", "about": ["again"]},
+      {"text": "It depends on what you're looking for, and mostly on which room you get.", "about": ["room"]}
+    ],
+    "2": [
+      {"text": "We won't be going back.", "about": ["again"]},
+      {"text": "There's better for the same price a few streets away.", "about": ["price", "comparison"]},
+      {"text": "[3/10|4/10], and I'm being generous.", "about": ["stars"]},
+      {"text": "I hope that they'll spend a little money on the rooms one day.", "about": ["room"]},
+      {"text": "A shame, because the building has charm.", "about": ["decor"]},
+      {"text": "I'd think twice before booking, and then a third time.", "about": ["advice"]},
+      "We spent as little time there as possible.",
+      {"text": "Two stars, one of them for the lady at breakfast, who was lovely.", "about": ["stars", "breakfast", "staff"]},
+      {"text": "If you do go, pack earplugs and low expectations.", "about": ["advice", "noise"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Stay away].", "about": ["advice"]},
+      {"text": "Never again.", "about": ["again"]},
+      {"text": "Sleep in your car, it's cheaper and the seats are softer.", "about": ["advice", "price"]},
+      {"text": "[1/10|2/10], and the extra point is for the exit sign, which worked.", "about": ["stars"]},
+      {"text": "I asked for a refund, and I'm still waiting for an answer.", "about": ["price"]},
+      {"text": "We found another hotel at eleven at night, and we've never been so happy to pay twice.", "about": ["time"]},
+      {"text": "Look at a map, and pick anywhere else.", "about": ["advice", "location"]},
+      {"text": "I washed all of our clothes when we got home, even the clean ones.", "about": ["clean"]},
+      {"text": "Life's too short for that mattress.", "about": ["bed"]},
+      "Our dog has a better bed, and a better view."
+    ]
+  },
+  "contrasts": [
+    "However,",
+    "On the other hand,",
+    "That said,",
+    "Unfortunately,",
+    "Sadly,"
+  ],
+  "lists": {
+    "pros": [
+      "Pros: {}.",
+      "What we liked: {}.",
+      "The good: {}.",
+      "Highlights: {}."
+    ],
+    "cons": [
+      "Cons: {}.",
+      "What we didn't like: {}.",
+      "The not so good: {}.",
+      "Downsides: {}."
+    ]
+  },
+  "contexts": [
+    {"text": "We stayed [two nights|a long weekend|five days], [just the two of us|with our two kids|with my parents], in [early spring|the middle of August|the week before Christmas].", "about": ["time", "occasion"]},
+    {"text": "We were there for [a wedding|a trade show|a cousin's birthday], and we needed [a good night's sleep|an iron and some silence] more than anything.", "about": ["time", "occasion", "work"]},
+    {"text": "We'd driven [six|nine] hours, [the kids were asleep in the back|it was pouring rain], and all we wanted was [a bed|a hot shower].", "about": ["time", "occasion", "car"]},
+    {"text": "It was a gift from [our children|my colleagues], for [our thirty years of marriage|my retirement], so we'd been looking forward to it for [weeks|months].", "about": ["occasion", "price", "booking"]},
+    {"text": "We'd booked [the day before|six months ahead], [on the phone|after an hour of comparing photos], in the [smallest|second cheapest] category.", "about": ["booking", "price"]},
+    {"text": "We were [three friends|a family of five|two couples], with [far too much luggage|one suitcase each and a guitar|a baby who doesn't believe in sleep].", "about": ["occasion", "kids"]},
+    {"text": "I always book [the same kind of place|a room on the top floor], and this time I wanted to [try something new|treat myself a little].", "about": ["room", "before"]}
+  ],
+  "premises": [
+    {"text": "It's a [tall, narrow|big, square] building [behind the station|next to a small park|on a square with a fountain], with [about sixty rooms|a revolving door that children love].", "kinds": ["city"], "about": ["size", "location"]},
+    {"text": "We had a room on the [fifth|seventh] floor, with a view over [the rooftops|a busy avenue|the courtyard and its bicycles].", "kinds": ["city"], "about": ["room", "view", "elevator"]},
+    {"text": "The hotel is [right on the beach|two steps from the harbor|up on a small cliff], and you can hear [the waves|the masts clinking] from the room.", "kinds": ["seaside"], "about": ["location", "noise"]},
+    {"text": "It's a white building with [blue shutters|striped awnings], and there's [sand in the lobby|salt on the windows], as there should be.", "kinds": ["seaside"], "about": ["decor"]},
+    {"text": "It's a big wooden chalet, [at the foot of the slopes|at the end of a winding road|just above the village], with [a fireplace in the lobby|boots lined up by the door].", "kinds": ["mountain"], "about": ["location", "decor"]},
+    {"text": "From the window we could see [three peaks and a cable car|cows, fir trees and not much else], and in the evening it smelled of [melted cheese|wood smoke].", "kinds": ["mountain"], "about": ["view"]},
+    {"text": "There are only [four|five] rooms, in [an old farmhouse|a former school|a miller's house], and the owners live [next door|downstairs with two cats].", "kinds": ["guesthouse"], "about": ["size"]},
+    {"text": "It's a real family home, with [creaking floors|a piano nobody can play], [a vegetable garden|hens at the back], and one big table for everybody.", "kinds": ["guesthouse"], "about": ["decor"]},
+    {"text": "It's a simple place by [the highway|the train station], with [a keypad instead of a front desk|vending machines on every floor], made for [short nights|early starts].", "kinds": ["budget"], "about": ["location", "checkin", "staff"]},
+    {"text": "The rooms have a bed, a hook and [a very small desk|a folding stool], and that's what we'd paid for.", "kinds": ["budget"], "about": ["room"]},
+    {"text": "It's one of those grand old places with [a marble staircase|chandeliers everywhere|a doorman in white gloves], where you [lower your voice without knowing why|suddenly notice the state of your shoes].", "kinds": ["luxury"], "about": ["decor"]},
+    {"text": "We had a [junior suite|room with a balcony], with [a bathtub as big as our car|two bathrobes and a pillow menu], and a bowl of fruit that we [didn't dare touch|finished in ten minutes].", "kinds": ["luxury"], "about": ["room", "bathroom"]},
+    {"text": "The place has been [in the same family for three generations|taken over recently by a young couple], and they [seem to know every stone of it|are redoing it one floor at a time].", "about": ["decor"]},
+    {"text": "You choose your room when you book: [garden side or street side|with or without a balcony], and we'd gone for [the quiet option|the cheaper one].", "about": ["room", "booking"]}
+  ],
+  "upturns": [
+    "That said,",
+    "Still,",
+    "On the other hand,",
+    "To be fair,"
+  ],
+  "aspects": {
+    "room": {
+      "positive": [
+        "The room is [spacious and bright|cozy and well thought out], with enough hooks and shelves for once.",
+        "Everything in the room is where you'd want it to be, right down to the outlet by the bed.",
+        "When we opened the door, we both went looking for the catch, and there wasn't one.",
+        "There's a little armchair by the window, and I read half a book in it instead of going sightseeing."
+      ],
+      "negative": [
+        "The room was so small that we had to [take turns standing up|open the suitcase on the bed].",
+        "The room is [dark|gloomy], with a window that looks onto a wall.",
+        "One of the lamps flickered, the other one didn't work, and the closet door came off in my hand.",
+        "There was exactly one outlet in the whole room, and it was behind the wardrobe."
+      ],
+      "reservation": [
+        "The room is a little small, but well laid out.",
+        "It could do with somewhere to put your things, because we lived out of our suitcases."
+      ],
+      "concession": [
+        "The room was a decent size, at least.",
+        "There was plenty of storage, which would have been useful if we'd felt like unpacking."
+      ],
+      "pros": ["a spacious, bright room"],
+      "cons": ["a tiny room"]
+    },
+    "bed": {
+      "positive": [
+        {"text": "The bed is [heavenly|incredibly comfortable], and we missed breakfast because of it.", "about": ["breakfast"]},
+        "I slept [eight|nine] hours without moving, and I usually wake up when a leaf falls.",
+        "The pillows are so good that I turned one over to find out the brand."
+      ],
+      "negative": [
+        "The mattress has [a hole in the middle|springs you can count], and we both kept rolling into it.",
+        "The pillows are as thick as [a pancake|a paperback], so I folded my sweater and used that.",
+        "The bed squeaked every time one of us breathed, and by morning neither of us dared to."
+      ],
+      "reservation": [
+        "The mattress is a bit firm for me, although my back didn't complain.",
+        "The double bed is really two singles that drift apart during the night."
+      ],
+      "concession": [
+        "The bed was comfortable, I have to admit.",
+        "The sheets were nice and crisp, and I hid under them."
+      ],
+      "pros": ["a wonderful bed"],
+      "cons": ["a worn-out mattress"]
+    },
+    "bathroom": {
+      "positive": [
+        "The shower is [powerful and hot|a pure pleasure], and I may have used more than my share of water.",
+        "The bathroom is modern and spotless, with towels as thick as [blankets|a good novel].",
+        "There's even a real place to put your toiletry bag, and I'd stopped hoping for that."
+      ],
+      "negative": [
+        "The water was [barely warm|brown for the first minute].",
+        "The shower flooded the whole floor, and we used every towel we had to build a dam.",
+        {"text": "The toilet door didn't close, and we've been married for [three weeks|twenty years] but still.", "about": ["occasion"]},
+        "You could sit on the toilet, wash your hands and take a shower without moving, and I don't mean it as a compliment."
+      ],
+      "reservation": [
+        "The bathroom is a bit dated, but everything works.",
+        "It takes a while to understand the faucet, so allow a few minutes (and stand back)."
+      ],
+      "concession": [
+        "The shower was hot, and that's when I was happiest.",
+        "The soap smelled lovely, and I took it home as compensation."
+      ],
+      "pros": ["a glorious shower"],
+      "cons": ["a leaking shower"]
+    },
+    "breakfast": {
+      "positive": [
+        "Breakfast is [generous and varied|worth getting up for], with real bread and homemade jam.",
+        "The scrambled eggs were made to order, and the coffee was refilled before I'd even thought about it.",
+        "We were never rushed, and we were still at the table at [ten-thirty|eleven], planning to skip lunch."
+      ],
+      "negative": [
+        "Breakfast is [sad|very basic]: [a dry croissant and a glass of orange powder|sliced bread and four kinds of nothing].",
+        "By nine there was nothing left but [a slice of cucumber|one lonely muffin], and nobody came to fill up the buffet.",
+        "The coffee tasted like [the pot|yesterday], and the milk was having doubts too."
+      ],
+      "reservation": [
+        "Breakfast is good, although it doesn't change from one day to the next.",
+        "It gets crowded around nine, so go early or go late."
+      ],
+      "concession": [
+        "Breakfast was decent, and I made it last.",
+        "The pancakes were good, and the kids will remember them."
+      ],
+      "pros": ["an excellent breakfast"],
+      "cons": ["a sad breakfast"]
+    },
+    "staff": {
+      "positive": [
+        "The staff are [adorable|always ready to help], and they mean it.",
+        "They greeted us by name from the second day on, and I still don't know how they do it.",
+        {"text": "I'd left my charger behind, and somebody ran after our car to give it back.", "about": ["car"]},
+        "They booked our table, drew us a map and lent us an umbrella, all before nine in the morning."
+      ],
+      "negative": [
+        "The staff were [cold|unhelpful], and a \"good morning\" seemed to cost extra.",
+        "I reported a problem [three|four] times, to three different people, and each one wrote it down on a different piece of paper.",
+        "When I asked for a second pillow, the person at the desk sighed as if I'd asked for a second mortgage."
+      ],
+      "reservation": [
+        "The staff are very kind, but there aren't enough of them.",
+        "The front desk isn't always manned, so you sometimes have to ring twice."
+      ],
+      "concession": [
+        "The young man at the desk was very kind, and he seemed as sorry as we were.",
+        "The cleaning lady was a ray of sunshine, and she deserves a better hotel."
+      ],
+      "pros": ["wonderful staff"],
+      "cons": ["indifferent staff"]
+    },
+    "checkin": {
+      "positive": [
+        "Check-in took [two minutes|less time than finding my ID], with a glass of something cold.",
+        "Our room was ready early, and they let us have it without any fuss.",
+        "They kept our bags all day after we'd checked out, and even let us use the restroom to change."
+      ],
+      "negative": [
+        "We waited [forty minutes|an hour] at the front desk, behind a plant.",
+        {"text": "They couldn't find our booking, then found it, then lost it again.", "about": ["booking"]},
+        {"text": "Our room wasn't ready at [four|five], and they suggested that we \"enjoy the area\", in the rain.", "about": ["time"]}
+      ],
+      "reservation": [
+        "Check-in was a little slow, but they were apologetic about it."
+      ],
+      "concession": [
+        "Check-in was quick, and that's when I should have suspected something."
+      ],
+      "pros": ["a very smooth check-in"],
+      "cons": ["an endless check-in"]
+    },
+    "clean": {
+      "positive": [
+        "Everything is [spotless|impeccably clean], and I'm the type who runs a finger along the shelves.",
+        "The room was cleaned every day, and my pajamas were folded better than I've ever managed."
+      ],
+      "negative": [
+        {"text": "There was hair in the shower, and it had been there longer than us.", "about": ["bathroom"]},
+        "The carpet is [stained|sticky], and I kept my shoes on.",
+        "We found a sock under the bed, and it wasn't ours, and it wasn't new.",
+        "The room smelled of [cold tobacco|damp|something I'd rather not identify], even with the window open."
+      ],
+      "reservation": [
+        "A little dust on top of the wardrobe, but I admit that I went looking for it."
+      ],
+      "concession": [
+        "It was clean, and I'll give them credit for that.",
+        "The sheets were clean, I checked twice."
+      ],
+      "pros": ["impeccable cleanliness"],
+      "cons": ["doubtful cleanliness"]
+    },
+    "noise": {
+      "positive": [
+        "It's so quiet that I could hear [my own watch|my husband thinking].",
+        "Not a sound from the hallway, not a sound from the street: I'd forgotten that was possible."
+      ],
+      "negative": [
+        "I now know everything about our neighbors, including [their vacation plans|what she really thinks of his mother].",
+        "The walls are so thin that when the man next door sneezed, I said \"bless you\", and he said \"thanks\".",
+        {"text": "There was [a disco|a delivery truck] under our window until [three|four] in the morning.", "about": ["time"]},
+        {"text": "The ice machine sits right outside the door, and it never sleeps either.", "except": ["guesthouse"]}
+      ],
+      "reservation": [
+        "You can hear the hallway a little, so bring earplugs if you're a light sleeper.",
+        "The street side is a bit noisy, although the windows do their best."
+      ],
+      "concession": [
+        "It was quiet, at least on Sunday.",
+        "The neighbors were discreet, and I thank them for it."
+      ],
+      "pros": ["total silence at night"],
+      "cons": ["paper-thin walls"]
+    },
+    "location": {
+      "positive": [
+        "The location is [ideal|perfect], and we did everything on foot.",
+        "There's a [bakery|little market] around the corner, and we became regulars in three days.",
+        {"text": "We left the car keys in a drawer when we arrived, and we didn't touch them again until the end.", "about": ["car"]}
+      ],
+      "negative": [
+        "The hotel is described as \"central\", and it's true, if you're a bird.",
+        "There's nothing around, except [a roundabout|a tire store] and a certain sadness.",
+        "It's a \"ten-minute walk\" from everything, provided that you run."
+      ],
+      "reservation": [
+        "It's a little out of the way, although the bus stops right outside.",
+        "It's uphill all the way back, so you'll have earned your dessert."
+      ],
+      "concession": [
+        "The location is excellent, and I think they're counting on it.",
+        {"text": "It's right by the station, so you can leave quickly.", "kinds": ["city", "budget"]}
+      ],
+      "pros": ["an ideal location"],
+      "cons": [
+        "a location in the middle of nowhere"
+      ]
+    },
+    "price": {
+      "positive": [
+        "The price is [more than fair|a very nice surprise] for what you get.",
+        "We've paid twice as much for half as many smiles.",
+        "I checked the bill for the usual little extras, and there weren't any."
+      ],
+      "negative": [
+        {"text": "They charge for [parking, Wi-Fi and the kettle|towels, late checkout and probably the air].", "about": ["extras"]},
+        "For that price, I expected at least [a door that closes|a second pillow].",
+        "There was a \"service fee\" on the bill, and I'm still wondering for which service."
+      ],
+      "reservation": [
+        "It's a little expensive in high season.",
+        {"text": "Breakfast isn't included, so check before you go down in your slippers.", "about": ["breakfast"]}
+      ],
+      "concession": [
+        "It's cheap, and you do get what you pay for.",
+        "The price was fair, let's say honest."
+      ],
+      "pros": ["very good value"],
+      "cons": [
+        "hidden extras on the bill"
+      ]
+    },
+    "wifi": {
+      "positive": [
+        "The Wi-Fi works everywhere, even in the bathtub, for those who wonder.",
+        {"text": "I had two video calls from the room, and nobody noticed that I was on a bed.", "about": ["work"]}
+      ],
+      "negative": [
+        "The Wi-Fi only works [in the lobby|on the stairs], between two plants, standing on one leg.",
+        "The Wi-Fi password is [twenty-two|eighteen] characters long, and it doesn't work."
+      ],
+      "reservation": [
+        "The Wi-Fi gets tired in the evening, when everybody is watching something."
+      ],
+      "concession": [
+        "The Wi-Fi was fast, so I had time to look for another hotel."
+      ],
+      "pros": ["fast, reliable Wi-Fi"],
+      "cons": ["imaginary Wi-Fi"]
+    },
+    "pool": {
+      "kinds": ["city", "seaside", "luxury"],
+      "positive": [
+        "The pool is [heated and spotless|beautiful, especially in the early morning], and we often had it to ourselves.",
+        {"text": "My kids only got out of the pool to eat, and I got to finish a sentence for the first time in years.", "about": ["kids", "occasion"]}
+      ],
+      "negative": [
+        "The pool is the size of [a large bathtub|two parking spaces], and there were fourteen of us in it.",
+        "The pool was [closed for repairs|green], and they told us once we were in our swimsuits.",
+        "All of the deck chairs were taken by seven in the morning, by towels without owners."
+      ],
+      "reservation": [
+        "The pool is a bit chilly, although the brave say you get used to it."
+      ],
+      "concession": [
+        "The pool was nice, and I spent as much time there as possible."
+      ],
+      "pros": ["a superb pool"],
+      "cons": [
+        "a pool closed without warning"
+      ]
+    },
+    "spa": {
+      "kinds": ["luxury", "mountain"],
+      "positive": [
+        "The spa is a dream, and I came out of it [two inches taller|unable to pronounce my own name].",
+        "There's a sauna with a view of [the garden|the treetops], and it cured everything I had."
+      ],
+      "negative": [
+        "You have to book the spa [three days ahead|before you're born], and nobody tells you.",
+        "The hot tub was lukewarm, crowded and a little too foamy for my taste."
+      ],
+      "reservation": [
+        "The spa is lovely, but it closes early, so plan your day around it."
+      ],
+      "concession": [
+        "The sauna was excellent, and I hid in there."
+      ],
+      "pros": ["a dream of a spa"],
+      "cons": [
+        "a spa that's always full"
+      ]
+    },
+    "view": {
+      "positive": [
+        "The view is [breathtaking|worth the trip on its own], and we had our coffee at the window every morning.",
+        "I took [forty|sixty] photos from the window, and they're all the same, and I'm keeping them all."
+      ],
+      "negative": [
+        "Our \"partial view\" was [a drainpipe|the back of a billboard], if you leaned out far enough.",
+        "We had a lovely view of the kitchen's trash cans, and of a very well-fed cat."
+      ],
+      "reservation": [
+        {"text": "Not every room has the view, so ask when you book.", "about": ["booking"]}
+      ],
+      "concession": [
+        "The view was beautiful, so I'd suggest looking outside."
+      ],
+      "pros": ["a breathtaking view"],
+      "cons": ["a view of a wall"]
+    },
+    "temperature": {
+      "positive": [
+        "The room was at just the right temperature, and you can actually set it yourself.",
+        {"text": "It was [ninety-five degrees outside|freezing outside], and we never noticed.", "about": ["time"]}
+      ],
+      "negative": [
+        "The heating has two settings: [the Sahara and the North Pole|off and broken].",
+        "The air conditioning sounds like [a tractor|a plane taking off], so you can choose between sweating and not sleeping.",
+        "We asked for an extra blanket, and they brought us [a tablecloth|a second sheet]."
+      ],
+      "reservation": [
+        "The room takes a while to warm up, so turn the heat on before dinner."
+      ],
+      "concession": [
+        "The heating worked very well, a bit too well, but I'm not complaining."
+      ],
+      "pros": [
+        "a room at the perfect temperature"
+      ],
+      "cons": ["an ice-cold room"]
+    },
+    "elevator": {
+      "positive": [
+        {"text": "The old elevator is a delight, with its little bench and its mirror.", "except": ["guesthouse"]},
+        {"text": "There's an elevator, a ramp and wide doors, and my grandmother went everywhere without asking for help.", "except": ["guesthouse"]}
+      ],
+      "negative": [
+        {"text": "The elevator was out of order, and we were on the [fifth|sixth] floor with [three suitcases|a stroller].", "except": ["guesthouse"]},
+        {"text": "The elevator holds two people who like each other a lot, or one suitcase.", "except": ["guesthouse"]}
+      ],
+      "reservation": [
+        {"text": "The elevator is slow, but the stairs keep you fit.", "except": ["guesthouse"]}
+      ],
+      "concession": [
+        {"text": "The elevator worked, and I mention it because it was the only thing.", "except": ["guesthouse"]}
+      ],
+      "pros": [
+        {"text": "easy access for everyone", "except": ["guesthouse"]}
+      ],
+      "cons": [
+        {"text": "an elevator on strike", "except": ["guesthouse"]}
+      ]
+    },
+    "parking": {
+      "positive": [
+        {"text": "Parking is [free|easy and safe], right in front of the door.", "about": ["car"]},
+        {"text": "They came out to help me park, and nobody laughed (not in front of me).", "about": ["car"]}
+      ],
+      "negative": [
+        {"text": "The parking lot costs almost as much as [the room|a second car].", "about": ["car"]},
+        {"text": "The parking garage was designed for bicycles, and my side mirror has the scar to prove it.", "about": ["car"]}
+      ],
+      "reservation": [
+        "There are only a few parking spots, so call ahead."
+      ],
+      "concession": [
+        "There was parking, and it was the best-lit part of the hotel."
+      ],
+      "pros": ["easy parking"],
+      "cons": ["overpriced parking"]
+    },
+    "decor": {
+      "positive": [
+        "The decor is [elegant without being cold|full of charm], and you can tell that someone chose each thing with care.",
+        "There are [books everywhere|old maps on the walls], and I wanted to ask where every lamp came from."
+      ],
+      "negative": [
+        "The decor hasn't changed since [1984|the invention of beige], and neither has the carpet.",
+        {"text": "The wallpaper is coming off, and in our room it was being held up by the TV.", "about": ["room"]}
+      ],
+      "reservation": [
+        "The decor is a bit old-fashioned, although it has its charm.",
+        "The hallways could use a coat of paint, but the rooms are nice."
+      ],
+      "concession": [
+        "The lobby is magnificent, and I sat there quite a lot.",
+        "The building is beautiful from the outside, especially from a distance."
+      ],
+      "pros": ["decor full of charm"],
+      "cons": [
+        "decor from another century"
+      ]
+    },
+    "restaurant": {
+      "positive": [
+        {"text": "We had dinner at the hotel the first night because we were tired, and every other night because it was good.", "except": ["budget", "guesthouse"], "about": ["time"]},
+        {"text": "The bar is a lovely spot in the evening, and they make [a proper cocktail|an excellent hot chocolate].", "except": ["budget", "guesthouse"]}
+      ],
+      "negative": [
+        {"text": "We had dinner at the hotel, [an hour|fifty minutes] after ordering it, in complete silence.", "except": ["budget", "guesthouse"]},
+        {"text": "The minibar was empty, and there was still a charge for it.", "except": ["budget", "guesthouse"], "about": ["price"]}
+      ],
+      "reservation": [
+        {"text": "The menu is a little short if you're staying several days.", "except": ["budget", "guesthouse"]}
+      ],
+      "concession": [
+        {"text": "The hotel bar was pleasant, and we needed it.", "except": ["budget", "guesthouse"]}
+      ],
+      "pros": [
+        {"text": "an excellent hotel restaurant", "except": ["budget", "guesthouse"]}
+      ],
+      "cons": [
+        {"text": "a restaurant to avoid", "except": ["budget", "guesthouse"]}
+      ]
+    },
+    "kids": {
+      "positive": [
+        {"text": "They'd put a little [stuffed bear|drawing kit] on the kids' bed, and my son still talks about it.", "about": ["occasion"]},
+        {"text": "They're lovely with children, and they never once looked at the crumbs.", "about": ["occasion"]}
+      ],
+      "negative": [
+        {"text": "The \"family room\" is a normal room with a cot pushed in front of the door.", "about": ["room", "occasion"]},
+        {"text": "There's nothing for children to do, except [press the elevator buttons|run down the hallway], and they did.", "except": ["guesthouse"], "about": ["occasion"]}
+      ],
+      "reservation": [
+        {"text": "They only have two high chairs, so breakfast with a toddler takes some strategy.", "about": ["occasion"]}
+      ],
+      "concession": [
+        {"text": "The kids had a great time, but they also love [puddles|airport carpets].", "about": ["occasion"]}
+      ],
+      "pros": [
+        "a real welcome for families"
+      ],
+      "cons": ["nothing for families"]
+    },
+    "light": {
+      "positive": [
+        "The curtains really close, and we slept until [nine|ten] without a second thought.",
+        "The light in the morning is so beautiful that I got up before the alarm, and I never do that."
+      ],
+      "negative": [
+        "The curtains stop two inches short, right at eye level, and the sun comes up at five.",
+        "There's a green light on the smoke detector that blinks all night, like a very small nightclub."
+      ],
+      "reservation": [
+        "The curtains let a little light in, so bring a sleep mask."
+      ],
+      "concession": [
+        "The room is bright, and in the morning that's quite nice."
+      ],
+      "pros": [
+        "proper blackout curtains"
+      ],
+      "cons": [
+        "curtains that hide nothing"
+      ]
+    },
+    "photos": {
+      "positive": [
+        "It's even better than in the photos, and I didn't think that was still allowed.",
+        "I was expecting a decent hotel, and I found a place I'd like to keep secret."
+      ],
+      "negative": [
+        "The photos were taken by a genius, with a very wide lens and no conscience.",
+        {"text": "I spent ten minutes looking for the room I'd seen on the website, and we were standing in it.", "about": ["room"]}
+      ],
+      "reservation": [
+        "The photos make the rooms look a little bigger than they are, but nothing dramatic."
+      ],
+      "concession": [
+        "The photos of the garden are accurate, I'll say that for them."
+      ],
+      "pros": ["just like in the photos"],
+      "cons": ["misleading photos"]
+    },
+    "extras": {
+      "positive": [
+        "There's a kettle, real tea and [little homemade cookies|a jar of candy], and that's how you win me over.",
+        "They lend you [bicycles|umbrellas|boots], for free, and they really do want you to use them."
+      ],
+      "negative": [
+        "There was a kettle and no cups, or cups and no kettle, depending on the day.",
+        "The hair dryer smelled of burning, and it had the power of [a sigh|a sleepy hamster]."
+      ],
+      "reservation": [
+        "A few hangers and a bottle of water wouldn't hurt."
+      ],
+      "concession": [
+        "There was a little chocolate on the pillow, and it was a nice moment."
+      ],
+      "pros": [
+        "lots of thoughtful little touches"
+      ],
+      "cons": ["missing basics"]
+    },
+    "beach": {
+      "kinds": ["seaside"],
+      "positive": [
+        {"text": "You walk out of the hotel [barefoot|in your swimsuit], and thirty seconds later you're in the water.", "about": ["time"]},
+        {"text": "We fell asleep to the sound of the waves, and nobody asked for a phone all weekend.", "about": ["time"]}
+      ],
+      "negative": [
+        "The \"private beach\" is a strip of gravel shared with [a pump|a family of angry geese].",
+        "To reach the sea, you have to cross a four-lane road and [a parking lot|your own limits]."
+      ],
+      "reservation": [
+        "The beach gets busy in the afternoon, so go early, it's magic."
+      ],
+      "concession": [
+        "The sea was lovely, and it's not theirs."
+      ],
+      "pros": ["your feet in the water"],
+      "cons": [
+        "a beach that's hard to reach"
+      ]
+    },
+    "outdoors": {
+      "kinds": ["mountain"],
+      "positive": [
+        {"text": "You put on your [skis|hiking boots] at the door, and you take them off by the fire.", "about": ["time"]},
+        "They told us about a trail that isn't on any map, and it was the best day of the trip."
+      ],
+      "negative": [
+        "They say that the slopes are \"nearby\", and we got to know the shuttle driver very well.",
+        "There's nowhere to dry your boots, so we slept with them, and with their smell."
+      ],
+      "reservation": [
+        "The road up is a bit of an adventure in winter, so bring chains."
+      ],
+      "concession": [
+        "The air is wonderful, and it's free."
+      ],
+      "pros": [
+        "the trails at your doorstep"
+      ],
+      "cons": [
+        "slopes far from the hotel"
+      ]
+    },
+    "hosts": {
+      "kinds": ["guesthouse"],
+      "positive": [
+        "The owners are [generous and funny|a delight], and we ended up in their kitchen, tasting last year's plum brandy.",
+        "They picked us up at the station, although we'd never asked, with a thermos of tea."
+      ],
+      "negative": [
+        "The owner came into our room to water a plant, twice, without knocking.",
+        "There are little notes everywhere telling you what not to do, and I counted [nineteen|twenty-three]."
+      ],
+      "reservation": [
+        "The owners like a chat, so don't plan to leave in a hurry."
+      ],
+      "concession": [
+        "The owner's dog was charming, and he has a real sense of hospitality."
+      ],
+      "pros": ["wonderful hosts"],
+      "cons": [
+        "hosts who watch your every move"
+      ]
+    },
+    "comparison": {
+      "positive": [
+        "I've stayed in places with more stars and a lot less heart.",
+        "We've tried [three|four] other hotels in the area, and we won't be trying a fifth."
+      ],
+      "negative": [
+        {"text": "The campsite down the road has better showers, and I went to check.", "about": ["bathroom"]},
+        "I've slept better on [a ferry|a friend's floor], and there was a breakfast."
+      ],
+      "reservation": [
+        {"text": "It isn't quite up to the hotels in the category above, but it isn't at their prices either.", "about": ["price"]}
+      ],
+      "concession": [
+        "I've seen worse, usually on business trips."
+      ],
+      "pros": [
+        "better than hotels twice the price"
+      ],
+      "cons": [
+        "better hotels on the same street"
+      ]
+    },
+    "memory": {
+      "positive": [
+        "It smells of [wax and clean laundry|wood and coffee], like the house where I spent my summers as a child.",
+        {"text": "On the last evening, nobody at our table wanted to be the first to stand up.", "about": ["time"]}
+      ],
+      "negative": [
+        "It reminded me of my [boarding school|army days], right down to the blanket."
+      ],
+      "reservation": [
+        {"text": "I may be a little biased, because this is where we got engaged.", "about": ["occasion", "before"]}
+      ],
+      "concession": [
+        "We did laugh a lot, mostly out of nerves, and that's a memory too."
+      ],
+      "pros": [
+        "a taste of childhood vacations"
+      ],
+      "cons": [
+        "the charm of a boarding school"
+      ]
+    }
+  }
+}

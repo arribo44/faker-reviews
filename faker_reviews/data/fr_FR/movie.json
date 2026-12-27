@@ -1,0 +1,693 @@
+{
+  "subjects": {
+    "thriller": {
+      "names": ["Contrechamp", "Dernier Témoin", "Sang-Froid", "Point Mort", "L'Alibi", "Hors Piste", "Angle Mort 47"],
+      "heads": ["L'Affaire", "Le Secret", "Le Témoin", "Les Disparus", "La Nuit", "Le Silence", "La Dernière Enquête"],
+      "complements": ["de Valserine", "du Quai Nord", "de la Rue Morel", "du Lac Gelé", "de Saint-Aubin", "du Vol 612", "de Port-Navire"]
+    },
+    "comedy": {
+      "names": ["Belle-Maman Débarque", "Tout Va Mal", "Les Voisins du Dessous", "Mariage et Conséquences", "On Avait Dit Midi", "Papa Fait Grève"],
+      "heads": ["Les Vacances", "Le Mariage", "La Famille", "Les Mésaventures", "Le Camping", "Les Cousins"],
+      "complements": ["de Bernard", "des Pinchon", "de Tante Odile", "du Dimanche", "des Boulard", "de Gigi"]
+    },
+    "drama": {
+      "names": ["Ce Qu'il Reste", "Les Heures Pâles", "Avant l'Hiver", "Nos Silences", "La Maison Vide", "Un Été de Trop"],
+      "heads": ["Les Enfants", "La Promesse", "Le Retour", "Les Lettres", "Le Poids", "La Lumière"],
+      "complements": ["de Marthe", "des Absents", "de l'Aube", "de Juillet", "de la Falaise", "d'Élise"]
+    },
+    "scifi": {
+      "names": ["Orbite 9", "Néon Pluie", "Dernière Colonie", "L'Écho d'Andara", "Gravité Nulle", "Exil Stellaire"],
+      "heads": ["Les Colons", "La Station", "Le Signal", "L'Exode", "Les Gardiens", "La Chute"],
+      "complements": ["de Kepra", "d'Oméga", "de Titanis", "du Secteur 7", "des Étoiles Mortes", "d'Héliora"]
+    },
+    "horror": {
+      "names": ["Ne Te Retourne Pas", "La Cave", "Minuit Moins Une", "Elle Est Là", "Le Treizième Invité", "Porte Close"],
+      "heads": ["La Maison", "Les Pleurs", "La Malédiction", "Le Pensionnat", "La Poupée", "L'Ombre"],
+      "complements": ["de Morneval", "de Sœur Agathe", "des Marais", "du Grenier", "de Bois-Noir", "de la Veuve"]
+    },
+    "animation": {
+      "names": ["Pépin le Hérisson", "Zouzou et la Lune", "Mission Noisette", "Le Petit Phare", "Plume", "Bao et les Nuages"],
+      "heads": ["Le Voyage", "La Forêt", "Les Aventures", "Le Royaume", "La Chanson", "L'Étoile"],
+      "complements": ["de Lila", "du Petit Ours", "des Lucioles", "de Timoté", "de la Souris Verte", "des Mille Couleurs"]
+    }
+  },
+  "titles": {
+    "5": [
+      "Un [grand film|très grand film]",
+      {"text": "Coup de cœur", "about": ["heart"]},
+      {"text": "[Chef-d'œuvre|Un chef-d'œuvre, tout simplement]", "about": ["masterpiece"]},
+      {"text": "À voir absolument", "about": ["advice"]},
+      "Magistral",
+      "Du très grand cinéma",
+      "Mon film de l'année",
+      {"text": "Quelle claque", "about": ["slap"]},
+      "Encore sous le choc",
+      "[Sublime|Bouleversant|Magnifique] de bout en bout",
+      {"text": "À voir et à revoir", "about": ["again"]},
+      "Rien à jeter",
+      "Une merveille",
+      {"text": "Le meilleur film que j'ai vu depuis longtemps", "about": ["years"]},
+      {"text": "Courez-y !", "about": ["advice"]},
+      "Inoubliable"
+    ],
+    "4": [
+      "[Très bon film|Vraiment très bon]",
+      {"text": "Une belle surprise", "about": ["surprise"]},
+      {"text": "Je recommande", "about": ["advice"]},
+      {"text": "[Un très bon moment|Un excellent moment]", "about": ["moment"]},
+      {"text": "Presque un sans-faute", "about": ["flawless"]},
+      "Solide et bien ficelé",
+      "Ça vaut [le détour|le coup]",
+      "Efficace",
+      "Une vraie réussite",
+      {"text": "Meilleur que prévu", "about": ["surprise"]},
+      {"text": "À découvrir", "about": ["advice"]},
+      "De belles qualités",
+      {"text": "On passe une bonne soirée", "about": ["moment"]}
+    ],
+    "3": [
+      {"text": "Mitigé", "about": ["split"]},
+      "[Pas mal, sans plus|Bien, sans plus]",
+      "Peut mieux faire",
+      "Inégal",
+      "Un film [correct|moyen]",
+      {"text": "Du bon et du moins bon", "about": ["split"]},
+      "Sympathique mais oubliable",
+      "Il manque quelque chose",
+      {"text": "Pour un dimanche pluvieux", "about": ["sunday"]},
+      "Moyen",
+      "Entre deux",
+      {"text": "Je reste sur ma faim", "about": ["hunger"]}
+    ],
+    "2": [
+      {"text": "[Déception|Grosse déception|Quelle déception]", "about": ["letdown"]},
+      "Beaucoup de bruit pour rien",
+      "Raté",
+      "Une occasion manquée",
+      "[Pas convaincant|Peu convaincant]",
+      {"text": "Je m'attendais à mieux", "about": ["letdown"]},
+      "Très moyen",
+      {"text": "Dommage", "about": ["pity"]},
+      {"text": "La bande-annonce était meilleure", "about": ["trailer"]},
+      "Surestimé",
+      "Sans intérêt, ou presque",
+      {"text": "On s'ennuie", "about": ["pace"]}
+    ],
+    "1": [
+      {"text": "[À fuir|Fuyez]", "about": ["flee"]},
+      "Un naufrage",
+      "[Navrant|Affligeant|Consternant]",
+      {"text": "Deux heures de perdues", "about": ["time"]},
+      "Quel ratage",
+      "Le pire film de l'année",
+      {"text": "Rendez-moi ma soirée", "about": ["time"]},
+      "Insupportable",
+      "Rien à sauver",
+      "Un calvaire",
+      {"text": "Mais pourquoi ?", "about": ["why"]},
+      "Zéro"
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "[Magnifique|Superbe|Splendide], je n'ai pas vu le temps passer.", "about": ["pace"]},
+      {"text": "J'y ai emmené ma sœur la semaine suivante, et elle a pleuré autant que moi.", "kinds": ["drama", "animation"]},
+      "Le genre de film qu'on conseille à tout le monde en sortant de la salle.",
+      "Il y a longtemps que je n'avais pas vibré comme ça au cinéma.",
+      "On en a parlé pendant tout le trajet du retour.",
+      "[Foncez|Allez-y|Courez-y], et n'en lisez pas trop avant.",
+      "Toute la salle a applaudi, et c'était mérité.",
+      "J'y repense [tous les jours|encore] depuis que je l'ai vu.",
+      "Même mon père, qui s'endort devant tout, est resté éveillé jusqu'au bout.",
+      "Voilà pourquoi j'aime le cinéma.",
+      {"text": "Trois générations dans le canapé, et tout le monde a adoré.", "kinds": ["animation", "comedy"]},
+      "Si vous ne devez voir qu'un film cette année, prenez celui-là.",
+      "{subject} entre directement dans mon top 10.",
+      "J'ai fait un détour à pied en rentrant, juste pour prolonger le film.",
+      "Un film qui donne envie d'appeler [ses parents|un vieil ami|quelqu'un qu'on aime].",
+      "Personne n'a bougé pendant [le générique|de longues minutes après la fin].",
+      "[Parfait|Impeccable|Irréprochable], du premier au dernier plan.",
+      "J'ai acheté [l'affiche|la bande originale] en rentrant.",
+      "On devrait le montrer dans toutes les écoles de cinéma.",
+      "Mon fils veut déjà y retourner, et moi aussi.",
+      "Le cinéma sert exactement à ça."
+    ],
+    "4": [
+      "Un très bon film, [à un ou deux détails près|malgré deux ou trois longueurs].",
+      "[Une belle découverte|Une très belle surprise], je le conseille volontiers.",
+      "Pas le film du siècle, mais [une excellente soirée|un vrai bon moment].",
+      "On ne s'ennuie pas une minute, et c'est déjà beaucoup.",
+      "Vu un peu par hasard, et je ne regrette pas.",
+      "Ça fait du bien de voir un film aussi [sincère|soigné|généreux].",
+      "Mieux que ce que laissait penser l'affiche.",
+      "Mes ados ont levé les yeux de leur téléphone, c'est dire.",
+      "Il lui manque un petit grain de folie pour être parfait.",
+      "Un film qui gagne à être connu.",
+      "Je le reverrai avec plaisir.",
+      "Un film [malin|élégant|chaleureux], qui ne prend personne pour un idiot.",
+      "On en ressort [avec le sourire|avec plein de questions], et c'est bon signe.",
+      "Une séance [improvisée|de dernière minute], et une vraie bonne pioche.",
+      "[Deux heures|Une soirée] bien remplies, rien à regretter.",
+      "Pas de temps mort, pas d'esbroufe, [du beau travail|juste un bon film].",
+      "Je l'ai conseillé à ma sœur, elle me l'a déjà [reproché puis pardonné|conseillé à son tour]."
+    ],
+    "3": [
+      "Ça se regarde, mais [ça s'oublie vite|on n'en garde pas grand-chose].",
+      "[Sympa pour un dimanche soir|Parfait pour un soir de pluie], pas plus.",
+      "Pas mauvais, pas marquant non plus.",
+      "Une bonne première moitié, puis plus grand-chose.",
+      "Mon conjoint a aimé, moi beaucoup moins.",
+      "On sent les bonnes intentions, moins le résultat.",
+      "Attendez qu'il passe à la télé.",
+      "J'ai souri deux fois et regardé l'heure trois fois.",
+      "Je l'ai vu hier et j'ai déjà oublié la moitié.",
+      "Regardable, à défaut d'être mémorable."
+    ],
+    "2": [
+      "[Tout était dans la bande-annonce|Les seules bonnes scènes sont dans la bande-annonce].",
+      "Je me suis surtout demandé quand ça allait finir.",
+      "Beaucoup de moyens pour [pas grand-chose|si peu d'idées].",
+      "J'ai regardé l'heure toutes les dix minutes.",
+      "Je n'ai pas compris l'engouement.",
+      "L'affiche est très réussie, c'est déjà ça.",
+      "Un film qui ne sait pas ce qu'il veut raconter.",
+      "Ma voisine de rang dormait, et je l'ai enviée.",
+      "On a connu ce réalisateur plus inspiré."
+    ],
+    "1": [
+      "La moitié de la salle est partie avant la fin.",
+      "J'aurais mieux fait de [rester chez moi|faire ma vaisselle|ranger mon garage].",
+      "Même gratuitement, c'est cher payé.",
+      "Je cherche encore une scène à sauver.",
+      "[Une heure et demie|Deux heures] de ma vie que je ne reverrai pas.",
+      "Une étoile parce que les sièges étaient confortables.",
+      "On a arrêté au bout de vingt minutes.",
+      "Comment un scénario pareil a-t-il pu être financé ?",
+      "Mon chien a quitté la pièce, et je le comprends."
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "J'y allais [sans rien en attendre|à reculons|par curiosité], et quelle [claque|surprise|leçon].", "about": ["slap", "surprise"]},
+      "{subject} est [splendide|formidable] du début à la fin.",
+      {"text": "Cela faisait [longtemps|des années] qu'un film ne m'avait pas fait [cet effet|autant d'effet].", "about": ["years"]},
+      {"text": "On ressort de la salle un peu sonné, et avec l'envie d'y retourner.", "about": ["venue", "again"]},
+      {"text": "J'ai vu {subject} deux fois en une semaine, et je pourrais recommencer demain.", "about": ["again"]},
+      "Il y a des films qu'on regarde, et d'autres qu'on n'oublie pas.",
+      {"text": "Dès la première scène, on sait qu'on tient [un grand film|quelque chose de rare].", "about": ["masterpiece"]},
+      {"text": "Je note rarement [cinq étoiles|aussi haut], mais là, c'est mérité.", "about": ["stars"]},
+      "Quel film !",
+      {"text": "C'est une amie qui a insisté pour qu'on y aille, et je lui dois un restaurant.", "about": ["venue"]},
+      "Je ne savais [rien|presque rien] du film avant de le voir, et je vous souhaite la même chance.",
+      "Tout le monde m'en parlait, et pour une fois, tout le monde avait raison.",
+      {"text": "{subject} réussit [un petit miracle|un vrai tour de force] : plaire à toute la famille sans prendre personne de haut.", "kinds": ["animation", "comedy"]},
+      {"text": "Vu en avant-première, dans une salle [comble|pleine] et complètement silencieuse.", "kinds": ["drama", "thriller", "horror", "scifi"], "about": ["venue"]},
+      {"text": "J'ai attendu quelques jours avant d'écrire cet avis, et l'émotion est toujours là.", "about": ["emotion"]},
+      "Voilà du cinéma comme je l'aime.",
+      {"text": "Vu un soir de semaine, en pensant m'endormir devant, et je n'ai pas quitté l'écran des yeux.", "about": ["pace"]},
+      {"text": "J'ai rarement entendu une salle [rire et se taire|retenir son souffle] à ce point.", "about": ["venue"]},
+      "Il faut parfois peu de choses pour faire un grand film, et {subject} le prouve.",
+      "Je pourrais en parler pendant [des heures|toute la soirée].",
+      "On croit savoir où l'on va, et le film nous emmène [ailleurs|bien plus loin].",
+      "Je n'avais lu aucune critique, et c'est tant mieux.",
+      "{subject} fait partie de ces films qui [grandissent|continuent de vivre] en vous après la séance.",
+      "Mon frère me tannait depuis des mois pour que je le voie, il avait raison.",
+      {"text": "Ça commence comme un petit film, et ça finit comme un grand.", "about": ["ending"]}
+    ],
+    "4": [
+      {"text": "[Une belle surprise|Une très bonne surprise], ce film.", "about": ["surprise"]},
+      "J'avais quelques doutes, vite [balayés|oubliés|dissipés].",
+      "{subject} ne révolutionne pas le genre, mais il le sert [très bien|avec talent].",
+      "On m'avait dit le plus grand bien du film, et c'est [justifié|mérité].",
+      {"text": "Vu en famille, et tout le monde y a trouvé son compte.", "kinds": ["comedy", "animation", "scifi"], "about": ["family"]},
+      "Il faut accepter de se laisser porter, et alors ça fonctionne [très bien|à merveille].",
+      "Je l'ai choisi un peu au hasard, et le hasard fait bien les choses.",
+      "{subject} tient [largement|toutes] ses promesses.",
+      "Un film [honnête et généreux|simple et sincère|bien plus fin qu'il n'en a l'air].",
+      "Je ne suis pas très client du genre, et pourtant j'ai marché.",
+      {"text": "Les vingt premières minutes sont un peu lentes, puis tout s'emballe.", "about": ["pace"]},
+      {"text": "Vu dans un petit cinéma de quartier, avec dix spectateurs, et c'est bien dommage pour les absents.", "about": ["venue"]},
+      "On comprend vite pourquoi le bouche-à-oreille est si bon.",
+      "Je l'avais raté à sa sortie, l'erreur est réparée.",
+      "{subject} est exactement le genre de film [qu'il me fallait ce soir-là|dont j'avais envie].",
+      "J'ai failli choisir un autre film, [heureusement que non|et j'aurais eu tort].",
+      "Il y a du [savoir-faire|cœur] là-dedans.",
+      {"text": "Pour un premier film, c'est [impressionnant|très prometteur].", "about": ["director"]},
+      "Le genre de film qu'on ne fait plus beaucoup.",
+      "Le sujet ne m'attirait pas, [le film m'a donné tort|et pourtant]."
+    ],
+    "3": [
+      {"text": "J'ai un avis [partagé|mitigé] sur {subject}.", "about": ["split"]},
+      {"text": "[Difficile|Pas facile] de donner une note à ce film.", "about": ["split"]},
+      {"text": "Le film commence [très bien|fort], puis perd un peu le fil.", "about": ["pace"]},
+      "Je voulais l'aimer [davantage|plus que ça].",
+      {"text": "{subject} a de vraies qualités, et presque autant de défauts.", "about": ["split"]},
+      {"text": "On passe un moment [correct|agréable], sans plus.", "about": ["moment"]},
+      "Avec un tel sujet, on pouvait espérer [mieux|un peu plus].",
+      "Je comprends qu'on puisse adorer, ça n'a pas été mon cas.",
+      "Ni [une purge|un ratage], ni une révélation.",
+      {"text": "Vu entre amis, et nous n'étions pas du tout d'accord en sortant.", "about": ["venue"]},
+      "La critique est très élogieuse, je le suis un peu moins.",
+      "Un film qui a le mérite d'essayer."
+    ],
+    "2": [
+      {"text": "J'attendais [beaucoup|énormément] de ce film, et [la déception est réelle|je tombe de haut].", "about": ["letdown"]},
+      {"text": "Sur le papier, {subject} avait tout pour plaire.", "about": ["paper"]},
+      {"text": "La bande-annonce était [prometteuse|alléchante], le film beaucoup moins.", "about": ["trailer"]},
+      "J'ai essayé de rentrer dedans, [sans succès|en vain].",
+      "Je n'ai pas compris [les éloges|l'enthousiasme de la presse].",
+      {"text": "[Quel dommage|Dommage] de gâcher un si beau sujet.", "about": ["pity"]},
+      "On sent que le film a été [monté à la va-vite|remanié dix fois].",
+      "{subject} accumule les bonnes intentions et les mauvaises décisions.",
+      {"text": "C'est long.", "about": ["pace"]},
+      {"text": "J'aimais beaucoup les précédents films du réalisateur, et c'est peut-être le problème.", "about": ["director"]},
+      {"text": "Il y avait un bon film à faire avec cette idée.", "about": ["paper"]}
+    ],
+    "1": [
+      {"text": "J'ai quitté la salle [avant la fin|au bout d'une heure].", "about": ["venue", "ending", "time"]},
+      {"text": "Par où commencer ?", "about": ["why"]},
+      "{subject} est [une catastrophe|un naufrage] du début à la fin.",
+      "Je suis bon public d'habitude, mais là, non.",
+      {"text": "On se demande [qui a validé ce film|comment ce film a pu sortir].", "about": ["why"]},
+      "Je n'avais pas vu un film aussi [mauvais|creux|pénible] depuis des années.",
+      "Si vous avez le choix, regardez un mur.",
+      {"text": "J'ai tenu jusqu'au bout, uniquement pour pouvoir écrire cet avis.", "about": ["time"]},
+      "Rien, absolument rien ne fonctionne.",
+      "C'est le premier film que je note aussi mal.",
+      "Mes amis m'en veulent encore de l'avoir proposé."
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "[Allez-y|Foncez|Courez-y] sans hésiter.", "about": ["advice"]},
+      {"text": "À voir sur le plus grand écran possible.", "about": ["visuals", "venue"]},
+      {"text": "Merci à toute l'équipe pour ce [moment|cadeau].", "about": ["moment"]},
+      "Je l'achèterai dès sa sortie en vidéo.",
+      "[Un futur classique|Un classique, déjà].",
+      {"text": "Je n'ai qu'une envie : le revoir.", "about": ["again"]},
+      {"text": "Cinq étoiles, et j'en mettrais six si je pouvais.", "about": ["stars"]},
+      "Il fera date, [c'est une certitude|j'en mets ma main à couper].",
+      {"text": "Emmenez-y [vos parents|vos amis|ceux que vous aimez], ils vous remercieront.", "kinds": ["comedy", "animation", "drama"], "about": ["family"]},
+      "Un film [rare|précieux], tout simplement.",
+      "[Bravo|Chapeau], et merci.",
+      "Il me faudra du temps pour voir autre chose.",
+      "Si les prix ont un sens, il les aura tous.",
+      {"text": "Je l'ai déjà recommandé à [tout le bureau|toute la famille|mes voisins].", "about": ["advice"]},
+      "Du cinéma comme [on en voit trop peu|on l'aime].",
+      {"text": "N'attendez pas qu'il quitte l'affiche.", "about": ["advice"]},
+      "On n'en sort pas [indemne|tout à fait pareil].",
+      "Je relirai cet avis dans dix ans, et je n'en changerai pas un mot.",
+      "[Un bijou|Une perle], je pèse mes mots.",
+      {"text": "Voilà, maintenant vous savez quoi faire ce week-end.", "about": ["advice"]}
+    ],
+    "4": [
+      {"text": "Je le conseille [volontiers|sans hésiter|les yeux fermés].", "about": ["advice"]},
+      {"text": "Au final, [une très bonne soirée|un vrai plaisir de spectateur].", "about": ["moment"]},
+      {"text": "À voir, [en salle si possible|de préférence entre amis].", "about": ["venue"]},
+      {"text": "Je suivrai [de près|avec attention] le prochain film du réalisateur.", "about": ["director"]},
+      {"text": "Quatre étoiles [largement méritées|sans hésitation].", "about": ["stars"]},
+      {"text": "Pas parfait, mais [très attachant|franchement réussi].", "about": ["flawless"]},
+      "On en redemande.",
+      "Un film qui mérite [son succès|plus de spectateurs].",
+      "De quoi réconcilier avec le genre.",
+      "Ces petits défauts n'enlèvent rien au plaisir.",
+      {"text": "Une [valeur sûre|jolie réussite] pour une soirée entre amis.", "about": ["moment"]},
+      {"text": "Je le conseille même à ceux que l'affiche ne tente pas.", "about": ["advice"]},
+      "Il a [largement|bien] mérité sa place en salle.",
+      "Du bon cinéma [populaire|d'artisan], au meilleur sens du terme.",
+      {"text": "[Rien de grave|Des broutilles], donc : allez-y.", "about": ["advice"]}
+    ],
+    "3": [
+      {"text": "À voir [à la télé|en streaming], sans se presser.", "about": ["venue"]},
+      "Un film [moyen|correct], en somme.",
+      "Les amateurs du genre [apprécieront|seront plus indulgents que moi].",
+      {"text": "[Dommage|C'est frustrant], il ne manquait pas grand-chose.", "about": ["pity"]},
+      "À vous de vous faire votre avis.",
+      {"text": "Je ne regrette pas ma soirée, mais je ne le reverrai pas.", "about": ["again", "time"]},
+      {"text": "Trois étoiles, et c'est [gentil|généreux].", "about": ["stars"]},
+      "Bref, ça passe.",
+      "Le prochain sera peut-être le bon."
+    ],
+    "2": [
+      {"text": "Vous pouvez [passer votre tour|vous en passer].", "about": ["flee"]},
+      "[Attendez|Autant attendre] sa diffusion à la télé.",
+      "Il y a [bien mieux|beaucoup mieux] à l'affiche en ce moment.",
+      {"text": "Deux étoiles pour [l'effort|les bonnes intentions].", "about": ["stars"]},
+      "Je ne le conseillerai [à personne|qu'aux inconditionnels].",
+      "[Vite vu, vite oublié|À oublier].",
+      {"text": "Le sujet méritait [mieux|un autre traitement].", "about": ["paper"]},
+      "Je passerai mon tour pour la suite, s'il y en a une."
+    ],
+    "1": [
+      {"text": "[Évitez|Fuyez|Passez votre chemin].", "about": ["flee"]},
+      "Gardez l'argent de la place pour [un bon restaurant|un livre|une glace].",
+      {"text": "[Ne perdez pas votre temps|Ne faites pas comme moi].", "about": ["time"]},
+      {"text": "Une étoile, faute de pouvoir mettre moins.", "about": ["stars"]},
+      {"text": "Le seul bon moment, c'est le générique de fin.", "about": ["ending"]},
+      "J'espère qu'il n'y aura pas de suite.",
+      "Je préfère en rire.",
+      "À ce niveau-là, c'est presque [un exploit|fascinant]."
+    ]
+  },
+  "contrasts": [
+    "En revanche,",
+    "Par contre,",
+    "Malheureusement,",
+    "À l'inverse,",
+    "Hélas,"
+  ],
+  "lists": {
+    "pros": [
+      "Les plus : {}.",
+      "Points forts : {}.",
+      "Ce que j'ai aimé : {}.",
+      "On retient : {}."
+    ],
+    "cons": [
+      "Les moins : {}.",
+      "Points faibles : {}.",
+      "Ce qui coince : {}.",
+      "Ce qui gêne : {}."
+    ]
+  },
+  "aspects": {
+    "story": {
+      "positive": [
+        "Le scénario est [d'une grande finesse|remarquablement construit|malin sans être prétentieux].",
+        "L'histoire [est simple, mais racontée avec une justesse rare|nous embarque dès les premières minutes].",
+        "Chaque scène a sa raison d'être.",
+        "Le film aborde des sujets [graves|difficiles] sans jamais faire la leçon.",
+        {"text": "Les rebondissements s'enchaînent sans jamais [paraître forcés|perdre le spectateur].", "kinds": ["thriller", "scifi", "horror"]},
+        {"text": "L'enquête est [passionnante|captivante] et les indices sont là, sous nos yeux.", "kinds": ["thriller"]},
+        {"text": "L'univers est [cohérent|crédible] et foisonne d'idées.", "kinds": ["scifi", "animation"]},
+        {"text": "L'histoire parle aux enfants sans jamais oublier les parents.", "kinds": ["animation"]},
+        {"text": "Les quiproquos s'enchaînent avec une mécanique d'horloger.", "kinds": ["comedy"]},
+        "Le film pose [une question simple|un vrai dilemme], et ne nous souffle jamais la réponse.",
+        "L'écriture est [d'une précision rare|pleine de surprises], sans un temps faible.",
+        "Il y a une vraie idée [par scène|toutes les cinq minutes]."
+      ],
+      "negative": [
+        "Le scénario [est cousu de fil blanc|tient sur un ticket de métro|prend l'eau de toutes parts].",
+        "L'histoire part dans tous les sens et n'arrive nulle part.",
+        "On a déjà vu [cette histoire|tout cela] cent fois, en mieux.",
+        "Les facilités de scénario sont [énormes|gênantes].",
+        {"text": "On devine le coupable [avant même le premier interrogatoire|au bout d'un quart d'heure].", "kinds": ["thriller"]},
+        {"text": "Les règles de l'univers changent selon les besoins de la scène.", "kinds": ["scifi"]},
+        {"text": "Les personnages prennent toujours la pire décision possible, comme d'habitude.", "kinds": ["horror"]},
+        {"text": "L'histoire est si convenue que même ma nièce de six ans devinait la suite.", "kinds": ["animation"]}
+      ],
+      "reservation": [
+        "Le scénario reste [assez classique|un peu prévisible], mais il est bien mené.",
+        "Une ou deux facilités de scénario m'ont fait tiquer.",
+        "Certaines intrigues secondaires n'apportent pas grand-chose."
+      ],
+      "concession": [
+        "L'idée de départ était pourtant [excellente|originale].",
+        "Le premier quart d'heure, au moins, est intrigant."
+      ],
+      "pros": [
+        "un scénario [malin|solide|bien ficelé]",
+        "une histoire [touchante|originale|prenante]"
+      ],
+      "cons": [
+        "un scénario [prévisible|bancal|paresseux]",
+        "une histoire [déjà vue|sans enjeu|confuse]"
+      ]
+    },
+    "acting": {
+      "positive": [
+        {"text": "Les acteurs sont [tous formidables|d'une justesse impressionnante|habités].", "except": ["animation"]},
+        {"text": "L'actrice principale [crève l'écran|porte le film sur ses épaules|est exceptionnelle].", "except": ["animation"]},
+        {"text": "Même les seconds rôles sont [soignés|savoureux|parfaits].", "except": ["animation"]},
+        {"text": "L'alchimie entre les deux acteurs principaux [saute aux yeux|est évidente].", "except": ["animation"]},
+        {"text": "Le méchant est [glaçant|fascinant], et il ne force jamais le trait.", "kinds": ["thriller", "scifi"]},
+        {"text": "Le duo principal a un sens du rythme comique [redoutable|incroyable].", "kinds": ["comedy"]},
+        {"text": "Les voix sont [parfaitement choisies|excellentes], ce qui change tout.", "kinds": ["animation"]}
+      ],
+      "negative": [
+        {"text": "Les acteurs [récitent leur texte|semblent s'ennuyer autant que nous].", "except": ["animation"]},
+        {"text": "L'acteur principal n'a que deux expressions, et l'une d'elles est la fatigue.", "except": ["animation"]},
+        {"text": "Tout le monde surjoue, [c'est épuisant|du premier au dernier rôle].", "except": ["animation"]},
+        {"text": "Aucune alchimie entre les acteurs principaux.", "except": ["animation"]},
+        {"text": "Le doublage est [catastrophique|à côté de la plaque].", "kinds": ["animation", "scifi", "horror"]}
+      ],
+      "reservation": [
+        {"text": "Un ou deux seconds rôles sont un peu [caricaturaux|sacrifiés].", "except": ["animation"]},
+        {"text": "L'un des acteurs m'a paru un peu en retrait.", "except": ["animation"]}
+      ],
+      "concession": [
+        {"text": "Les acteurs font ce qu'ils peuvent, [et ils ont du mérite|les pauvres].", "except": ["animation"]},
+        {"text": "Seule l'actrice principale s'en sort avec les honneurs.", "except": ["animation"]}
+      ],
+      "pros": [
+        {"text": "des acteurs [impeccables|formidables|très justes]", "except": ["animation"]},
+        {"text": "une actrice principale [magnétique|remarquable]", "except": ["animation"]}
+      ],
+      "cons": [
+        {"text": "des acteurs [peu crédibles|mal dirigés|absents]", "except": ["animation"]},
+        {"text": "un jeu [forcé|monotone]", "except": ["animation"]}
+      ]
+    },
+    "directing": {
+      "positive": [
+        "La mise en scène est [d'une élégance folle|inventive|précise et sans esbroufe].",
+        "Le réalisateur sait exactement où poser sa caméra.",
+        "Certains plans-séquences sont [à couper le souffle|bluffants].",
+        {"text": "La tension monte par petites touches, sans effets faciles.", "kinds": ["thriller", "horror"]},
+        {"text": "Tout est suggéré plutôt que montré, et c'est bien plus [effrayant|efficace].", "kinds": ["horror"]},
+        "La scène [du repas|de la gare|de l'escalier] est une petite leçon de mise en scène.",
+        "Le réalisateur fait confiance [aux silences|au spectateur], et ça change tout.",
+        "Tout est filmé [à hauteur d'homme|avec une tendresse infinie|au cordeau]."
+      ],
+      "negative": [
+        "La mise en scène est [plate|sans la moindre idée|digne d'un téléfilm].",
+        "La caméra bouge tellement qu'on finit par avoir mal au cœur.",
+        {"text": "Le montage est [haché|incompréhensible], surtout dans les scènes d'action.", "kinds": ["thriller", "scifi"]},
+        {"text": "La moindre frayeur est annoncée dix secondes à l'avance.", "kinds": ["horror"]},
+        {"text": "Les gags sont filmés sans aucun sens du rythme.", "kinds": ["comedy"]}
+      ],
+      "reservation": [
+        "La mise en scène est [un peu sage|parfois trop appuyée].",
+        "Quelques effets de style sont de trop."
+      ],
+      "concession": [
+        "Quelques plans sont [bien pensés|réussis], il faut le reconnaître."
+      ],
+      "pros": [
+        "une mise en scène [inspirée|élégante|maîtrisée]"
+      ],
+      "cons": [
+        "une mise en scène [paresseuse|brouillonne|sans relief]"
+      ]
+    },
+    "visuals": {
+      "positive": [
+        "L'image est [somptueuse|splendide|d'une beauté rare].",
+        "La photographie est [superbe|magnifique], chaque plan pourrait être un tableau.",
+        {"text": "Les décors et les costumes sont d'un soin [remarquable|incroyable].", "except": ["animation"]},
+        {"text": "Les effets spéciaux sont [bluffants|impressionnants] et toujours au service de l'histoire.", "kinds": ["scifi"]},
+        {"text": "L'animation est [d'une fluidité incroyable|un régal pour les yeux].", "kinds": ["animation"]},
+        {"text": "Les couleurs changent avec l'humeur du héros, une idée [magnifique|toute simple et géniale].", "kinds": ["animation"]},
+        "La lumière de certaines scènes est [inoubliable|à tomber].",
+        "On voudrait [mettre le film en pause|encadrer la moitié des plans] pour tout regarder.",
+        "Le travail sur les couleurs est [remarquable|d'une cohérence parfaite]."
+      ],
+      "negative": [
+        "L'image est [terne|grise|laide] du début à la fin.",
+        {"text": "Les décors sentent le carton-pâte.", "except": ["animation"]},
+        {"text": "Les effets spéciaux [piquent les yeux|semblent dater d'il y a vingt ans].", "kinds": ["scifi", "horror"]},
+        {"text": "L'animation est [saccadée|bas de gamme], surtout en arrière-plan.", "kinds": ["animation"]},
+        {"text": "La moitié du film se passe dans le noir, on ne distingue rien.", "kinds": ["thriller", "horror", "scifi"]}
+      ],
+      "reservation": [
+        {"text": "Quelques effets numériques se voient un peu trop.", "kinds": ["scifi", "horror"]},
+        "L'image est parfois un peu trop léchée."
+      ],
+      "concession": [
+        "Au moins, [c'est joli à regarder|les décors sont beaux]."
+      ],
+      "pros": [
+        "une image [superbe|soignée]",
+        "des décors [magnifiques|très soignés]"
+      ],
+      "cons": [
+        "une image [terne|sans âme]",
+        "des décors [pauvres|artificiels]"
+      ]
+    },
+    "music": {
+      "positive": [
+        "La musique est [splendide|envoûtante|bouleversante], je l'écoute en boucle depuis.",
+        "La bande originale accompagne le film [à la perfection|sans jamais l'écraser].",
+        {"text": "Le silence est utilisé comme rarement au cinéma.", "kinds": ["drama", "horror", "thriller"]},
+        {"text": "Les chansons restent en tête, [pour le plus grand malheur des parents|et on ne s'en plaint pas].", "kinds": ["animation"]},
+        "Le thème principal [vous poursuit|ne vous quitte plus] pendant des jours.",
+        "Le travail sur le son est [exceptionnel|d'une précision folle]."
+      ],
+      "negative": [
+        "La musique [souligne la moindre émotion au marqueur|couvre la moitié des dialogues|est omniprésente].",
+        "La bande originale semble [sortie d'une publicité|choisie au hasard].",
+        {"text": "Les violons démarrent dès que quelqu'un baisse les yeux.", "kinds": ["drama"]},
+        {"text": "Les chansons sont [interminables|sans intérêt], et il y en a beaucoup.", "kinds": ["animation"]}
+      ],
+      "reservation": [
+        "La musique est un peu [envahissante|trop présente] par moments."
+      ],
+      "concession": [
+        "La bande originale, elle, est [réussie|très belle].",
+        "Je garderai [la musique|une ou deux chansons du générique], c'est déjà ça."
+      ],
+      "pros": [
+        "une musique [envoûtante|superbe|très juste]"
+      ],
+      "cons": [
+        "une musique [envahissante|sans intérêt]"
+      ]
+    },
+    "pace": {
+      "positive": [
+        "Le rythme est [parfait|soutenu|impeccable], on ne regarde jamais l'heure.",
+        "Les deux heures passent [en un éclair|comme vingt minutes].",
+        {"text": "Le film prend son temps, et c'est ce qui fait [sa force|son charme].", "kinds": ["drama"]},
+        "Une heure et demie, pas une minute de trop : [quel bonheur|ça devient rare].",
+        "Pas une scène [en trop|à couper], c'est assez rare pour être dit."
+      ],
+      "negative": [
+        "C'est [interminable|beaucoup trop long|d'une lenteur éprouvante].",
+        "Avec [une demi-heure|quarante minutes] de moins, il y aurait eu un film.",
+        "Il ne se passe [rien|strictement rien] pendant la première heure.",
+        "Tout va trop vite, on n'a le temps de s'attacher à rien."
+      ],
+      "reservation": [
+        "Il y a [quelques longueurs|un petit creux] au milieu.",
+        "Un quart d'heure de moins n'aurait pas fait de mal."
+      ],
+      "concession": [
+        "Le film a la politesse d'être court."
+      ],
+      "pros": [
+        "un rythme [impeccable|sans temps mort|soutenu]"
+      ],
+      "cons": [
+        "des longueurs [interminables|à répétition]",
+        "un rythme [mou|en dents de scie]"
+      ]
+    },
+    "dialogue": {
+      "positive": [
+        "Les dialogues sont [ciselés|savoureux|d'un naturel confondant].",
+        "Certaines répliques [deviendront cultes|sont déjà cultes à la maison].",
+        {"text": "Les répliques fusent et font [presque toutes|toujours] mouche.", "kinds": ["comedy"]},
+        "Personne ne parle pour ne rien dire, et ça fait [un bien fou|toute la différence].",
+        {"text": "On rit, [et la réplique d'après vous serre la gorge|et on note des phrases au passage].", "kinds": ["comedy", "drama"]}
+      ],
+      "negative": [
+        "Les dialogues sonnent [faux|creux|comme une notice de montage].",
+        "Les personnages expliquent tout à voix haute, au cas où on n'aurait pas compris.",
+        {"text": "L'humour est [lourd|daté|au ras des pâquerettes].", "kinds": ["comedy"]}
+      ],
+      "reservation": [
+        "Quelques répliques sonnent un peu [faux|trop écrit]."
+      ],
+      "concession": [
+        "Deux ou trois répliques [font mouche|m'ont fait sourire]."
+      ],
+      "pros": [
+        "des dialogues [ciselés|savoureux|très naturels]"
+      ],
+      "cons": [
+        "des dialogues [creux|artificiels|embarrassants]"
+      ]
+    },
+    "emotion": {
+      "positive": [
+        {"text": "J'ai [pleuré|ri et pleuré] sans pouvoir m'arrêter.", "kinds": ["drama", "animation"]},
+        {"text": "L'émotion arrive [sans prévenir|par petites touches] et ne repart plus.", "kinds": ["drama", "animation"]},
+        {"text": "Toute la salle riait, [du premier au dernier rang|et personne ne se retenait].", "kinds": ["comedy"]},
+        {"text": "J'ai ri [aux larmes|du début à la fin], et ça fait un bien fou.", "kinds": ["comedy"]},
+        {"text": "J'ai dormi la lumière allumée, [et je n'ai pas honte|c'est le meilleur compliment].", "kinds": ["horror"]},
+        {"text": "J'ai serré l'accoudoir pendant [une heure|tout le film].", "kinds": ["thriller", "horror"]},
+        {"text": "On passe [du rire aux larmes|par toutes les émotions].", "kinds": ["drama", "comedy", "animation"]},
+        "Le film vous [serre le cœur|prend aux tripes] sans jamais tricher.",
+        "On sent la salle [respirer|retenir son souffle] avec les personnages."
+      ],
+      "negative": [
+        "Le film force [l'émotion|les larmes] à chaque scène, et on finit par ne plus rien ressentir.",
+        "Je n'ai [rien ressenti|pas ressenti la moindre émotion].",
+        {"text": "Je n'ai pas ri [une seule fois|une seconde], et la salle non plus.", "kinds": ["comedy"]},
+        {"text": "Pour un film d'horreur, on a surtout [envie de rire|sommeil].", "kinds": ["horror"]},
+        {"text": "La tension retombe [toutes les cinq minutes|dès que ça devient intéressant].", "kinds": ["thriller"]}
+      ],
+      "reservation": [
+        "J'aurais aimé [un peu plus d'émotion|que le film ose davantage].",
+        {"text": "Certains gags tombent un peu à plat.", "kinds": ["comedy"]}
+      ],
+      "concession": [
+        "Une scène, une seule, est vraiment [touchante|forte]."
+      ],
+      "pros": [
+        {"text": "de vrais moments d'émotion", "kinds": ["drama", "animation", "scifi"]},
+        {"text": "des fous rires garantis", "kinds": ["comedy"]},
+        {"text": "une tension [constante|insoutenable]", "kinds": ["thriller", "horror"]}
+      ],
+      "cons": [
+        "aucune émotion",
+        {"text": "des gags [éculés|lourds]", "kinds": ["comedy"]},
+        {"text": "zéro frisson", "kinds": ["horror", "thriller"]}
+      ]
+    },
+    "characters": {
+      "positive": [
+        "On s'attache [aux personnages|à tous les personnages] en quelques minutes.",
+        "Les personnages sont [complexes|nuancés], et personne n'est tout noir ou tout blanc.",
+        "Le héros est [maladroit, drôle et terriblement humain|loin des clichés habituels].",
+        "Chaque personnage, même le plus petit, a droit à [sa scène|un vrai moment].",
+        "On quitte les personnages [à regret|comme de vieux amis]."
+      ],
+      "negative": [
+        "Les personnages sont [des caricatures|taillés à la serpe|transparents].",
+        "Impossible de s'attacher à qui que ce soit.",
+        "Le héros est si [antipathique|fade] qu'on espère le voir perdre."
+      ],
+      "reservation": [
+        "Certains personnages auraient mérité [plus de place|quelques scènes de plus]."
+      ],
+      "concession": [
+        "Un des personnages secondaires est [assez drôle|attachant], hélas on le voit cinq minutes."
+      ],
+      "pros": [
+        "des personnages [attachants|nuancés|bien écrits]"
+      ],
+      "cons": [
+        "des personnages [caricaturaux|sans épaisseur|interchangeables]"
+      ]
+    },
+    "ending": {
+      "positive": [
+        "La fin est [bouleversante|parfaite|d'une intelligence rare].",
+        "Le dernier plan [me hante encore|vaut à lui seul le déplacement].",
+        {"text": "Le dénouement est [renversant|impossible à deviner].", "kinds": ["thriller", "scifi", "horror"]},
+        "Les dix dernières minutes sont [extraordinaires|à couper le souffle].",
+        "La dernière réplique est [parfaite|d'une simplicité désarmante]."
+      ],
+      "negative": [
+        "La fin est [bâclée|ridicule|expédiée en deux minutes].",
+        "Le film a au moins quatre fins, et aucune n'est bonne.",
+        "Tout ça pour une fin ouverte qui sert surtout à [vendre une suite|cacher le manque d'idées]."
+      ],
+      "reservation": [
+        "La fin est [un peu expédiée|un peu trop sage].",
+        "J'aurais préféré une fin [plus audacieuse|moins appuyée]."
+      ],
+      "concession": [
+        "La dernière scène rattrape un peu [le reste|l'ensemble]."
+      ],
+      "pros": [
+        "une fin [magnifique|inattendue|très forte]"
+      ],
+      "cons": [
+        "une fin [bâclée|décevante|ridicule]"
+      ]
+    }
+  }
+}

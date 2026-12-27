@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faker Reviews Playground</title>
+<style>
+  :root {
+    --bg: #f7f6f3; --panel: #ffffff; --text: #1f1d1a; --muted: #6a645b; --border: #ddd8cf;
+    --accent: #7a3e1d; --accent-text: #ffffff; --star: #b36b00;
+    --code-bg: #17140f; --code-text: #e8e1d4; --error: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14120f; --panel: #1c1a16; --text: #ece6db; --muted: #a39b8d; --border: #332f28;
+      --accent: #e0a27a; --accent-text: #1a120c; --star: #f0b04a;
+      --code-bg: #0e0c0a; --code-text: #e8e1d4; --error: #ff8a7a;
+    }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 24px 16px 40px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .head { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
+  .lang { display: flex; flex: none; }
+  .lang button { padding: 3px 10px; font-size: 13px; color: var(--muted); }
+  .lang button:first-child { border-radius: 6px 0 0 6px; }
+  .lang button:last-child { border-radius: 0 6px 6px 0; margin-left: -1px; }
+  .lang button[aria-pressed=true] { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  form.panel { border-top-left-radius: 0; }
+  #export-form { display: grid; gap: 14px; }
+  .tabs { display: flex; gap: 4px; margin-bottom: -1px; }
+  .tabs button { border-radius: 6px 6px 0 0; background: transparent; }
+  .tabs button[aria-selected=true] { background: var(--panel); border-bottom-color: var(--panel); font-weight: 600; }
+  .presets { gap: 6px; }
+  section h2 { font-size: 15px; margin: 18px 0 6px; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: end; }
+  label { display: grid; gap: 4px; font-weight: 600; font-size: 13px; }
+  select, input { font: inherit; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px;
+                  background: var(--bg); color: var(--text); min-width: 110px; max-width: 100%; }
+  input[type=number] { width: 110px; }
+  button { font: inherit; border-radius: 6px; padding: 7px 14px; cursor: pointer;
+           border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+  button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .status { color: var(--muted); font-size: 13px; margin: 0; }
+  .status.error { color: var(--error); }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; }
+  .bar .status { margin-left: auto; }
+  .bar button[aria-pressed=true] { background: var(--panel); border-color: var(--accent); font-weight: 600; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 14px; align-items: start; }
+  article { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  article .top { display: flex; justify-content: space-between; gap: 8px; color: var(--muted); font-size: 13px; }
+  .stars { color: var(--star); letter-spacing: 1px; font-size: 17px; }
+  .cards article h2 { font-size: 16px; margin: 2px 0 6px; }
+  article p { margin: 0 0 10px; white-space: pre-line; overflow-wrap: anywhere; }
+  article footer { color: var(--muted); font-size: 12.5px; }
+  pre { margin: 0; background: var(--code-bg); color: var(--code-text); border-radius: 10px; padding: 14px;
+        max-height: 70vh; overflow: auto; font: 12.5px/1.5 ui-monospace, Menlo, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <div class="head">
+    <h1>Faker Reviews Playground</h1>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr" lang="fr" title="Français" aria-label="Français">FR</button>
+      <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+    </div>
+  </div>
+  <p class="sub" data-text="intro"></p>
+
+  <div class="panel row" id="options">
+    <label><span data-text="locale"></span> <select id="locale"></select></label>
+    <label><span data-text="topic"></span> <select id="topic"></select></label>
+    <label><span data-text="genre"></span> <select id="genre"></select></label>
+    <label><span data-text="rating"></span> <select id="rating"></select></label>
+    <label><span data-text="length"></span> <select id="length"></select></label>
+    <label><span data-text="subject"></span> <input id="subject" type="text" data-placeholder="invented"></label>
+    <label><span data-text="seed"></span> <input id="seed" type="number" data-placeholder="drawn"></label>
+    <p class="status" data-text="hint"></p>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" id="tab-reviews" aria-controls="reviews" aria-selected="true" data-text="reviews"></button>
+    <button type="button" role="tab" id="tab-export" aria-controls="export" aria-selected="false" data-text="export"></button>
+  </div>
+
+  <section id="reviews" role="tabpanel" aria-labelledby="tab-reviews">
+    <form id="form" class="panel row">
+      <label><span data-text="count"></span> <input id="count" type="number" min="1" value="12" required></label>
+      <button class="primary" type="submit" data-text="generate"></button>
+      <button type="button" id="samples" data-text="samples"></button>
+    </form>
+    <div class="bar">
+      <button type="button" data-view="cards" aria-pressed="true" data-text="cards"></button>
+      <button type="button" data-view="json" aria-pressed="false">JSON</button>
+      <button type="button" data-view="csv" aria-pressed="false">CSV</button>
+      <button type="button" data-view="code" aria-pressed="false" data-text="code"></button>
+      <p class="status" id="status" aria-live="polite"></p>
+    </div>
+    <div class="cards" id="cards"></div>
+    <pre id="output" tabindex="0" hidden></pre>
+  </section>
+
+  <section id="export" role="tabpanel" aria-labelledby="tab-export" hidden>
+    <form id="export-form" class="panel">
+      <div class="row">
+        <label><span data-text="count"></span> <input id="export-count" type="number" min="1" value="1000" required></label>
+        <div class="row presets" id="presets" role="group" data-label="presets"></div>
+      </div>
+      <div class="row">
+        <label><span data-text="format"></span> <select id="format"></select></label>
+        <button type="submit" data-text="preview"></button>
+        <button class="primary" type="button" id="download" data-text="download"></button>
+      </div>
+      <p class="status" data-text="exportHint"></p>
+    </form>
+    <p class="status" id="export-status" aria-live="polite"></p>
+    <div id="export-result" hidden>
+      <h2 data-text="fileStart"></h2>
+      <pre id="export-head" tabindex="0"></pre>
+      <h2 data-text="sameCode"></h2>
+      <pre id="export-code" tabindex="0"></pre>
+    </div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const FIELDS = ["topic", "genre", "rating", "length", "subject", "seed", "locale"];
+const PRESETS = [1000, 5000, 50000, 100000, 500000];
+// Every text of the page; the names of the topics, genres... are in "labels", those of one review in "singular"
+const TEXTS = {
+  fr: {
+    numbers: "fr-FR",
+    intro: "Regarde le rendu des avis dans une maquette, ou exporte un jeu de données.",
+    locale: "Langue des avis", topic: "Thème", genre: "Genre", rating: "Note", length: "Longueur",
+    subject: "Nom (œuvre, lieu, vin…)", seed: "Graine", format: "Format", count: "Nombre d'avis",
+    any: "au hasard", invented: "inventé", drawn: "aléatoire",
+    hint: "Avec ton propre nom, choisis aussi un thème et un genre : les phrases seront plus variées.",
+    reviews: "Avis", export: "Export de données", generate: "Générer", samples: "50 exemples à relire",
+    cards: "Cartes", code: "Code Python", presets: "Nombres courants",
+    preview: "Aperçu et estimation", download: "Télécharger",
+    exportHint: "Les options ci-dessus s'appliquent. Dans un gros fichier, des phrases et des avis courts reviennent forcément. Excel affiche au plus 1 048 576 lignes.",
+    fileStart: "Début du fichier", sameCode: "Code Python équivalent",
+    stars: n => `${n} sur 5`, number: n => `n° ${n}`, verified: "achat vérifié", helpful: n => `utile : ${n}`,
+    summary: (n, average, repeated, seed) => `${n} avis · moyenne ${average}/5 · phrases répétées : ${repeated} % · graine ${seed}`,
+    error: message => `Erreur : ${message}`, offline: "le serveur ne répond pas",
+    instant: "quelques secondes au plus", seconds: n => `environ ${n} s`, minutes: n => `environ ${n} min`,
+    units: ["Ko", "Mo"],
+    estimate: (n, size, time, seed) => `${n} avis · ${size} · ${time} · graine ${seed}`,
+    estimated: text => `Estimation : ${text}`,
+    started: (name, text) => `Téléchargement de ${name} lancé (${text}). Suis-le, ou annule-le, dans les téléchargements du navigateur.`,
+    labels: { game: "jeux vidéo", movie: "films", book: "livres", restaurant: "restaurants",
+      wine: "vins", red: "rouge", white: "blanc", rose: "rosé", sparkling: "effervescent", sweet: "liquoreux",
+      whisky: "whiskies", peated: "tourbé", sherried: "fût de sherry", light: "léger", bourbon: "bourbon", blend: "blend",
+      hotel: "hôtels", city: "en ville", seaside: "bord de mer", mountain: "montagne", guesthouse: "maison d'hôtes", budget: "petit budget", luxury: "palace",
+      french: "français", italian: "italien", indian: "indien", japanese: "japonais", bistro: "bistrot", burger: "burgers", cafe: "café", bar: "bar",
+      thriller: "thriller", comedy: "comédie", drama: "drame", scifi: "science-fiction", animation: "animation",
+      crime: "policier", romance: "romance", fantasy: "fantasy", historical: "historique", literary: "littérature générale",
+      rpg: "jeu de rôle", action: "action", puzzle: "réflexion", management: "gestion", platformer: "plateforme", horror: "horreur",
+      csv: "CSV", json: "JSON", jsonl: "JSON Lines (un avis par ligne)",
+      short: "courte", medium: "moyenne", long: "longue", detailed: "détaillée" },
+    singular: { game: "jeu vidéo", movie: "film", book: "livre", restaurant: "restaurant", wine: "vin", whisky: "whisky", hotel: "hôtel" },
+  },
+  en: {
+    numbers: "en-US",
+    intro: "See how the reviews look in a mockup, or export a dataset.",
+    locale: "Review language", topic: "Topic", genre: "Genre", rating: "Rating", length: "Length",
+    subject: "Name (work, place, wine…)", seed: "Seed", format: "Format", count: "Number of reviews",
+    any: "any", invented: "invented", drawn: "random",
+    hint: "With your own name, pick a topic and a genre too: the sentences will be more varied.",
+    reviews: "Reviews", export: "Data export", generate: "Generate", samples: "50 samples to proofread",
+    cards: "Cards", code: "Python code", presets: "Common numbers",
+    preview: "Preview and estimate", download: "Download",
+    exportHint: "The options above apply. In a large file, some sentences and short reviews are bound to come back. Excel shows 1,048,576 rows at most.",
+    fileStart: "Start of the file", sameCode: "Equivalent Python code",
+    stars: n => `${n} out of 5`, number: n => `#${n}`, verified: "verified purchase", helpful: n => `helpful: ${n}`,
+    summary: (n, average, repeated, seed) => `${n} review${n > 1 ? "s" : ""} · average ${average}/5 · repeated sentences: ${repeated}% · seed ${seed}`,
+    error: message => `Error: ${message}`, offline: "the server is not responding",
+    instant: "a few seconds at most", seconds: n => `about ${n} s`, minutes: n => `about ${n} min`,
+    units: ["KB", "MB"],
+    estimate: (n, size, time, seed) => `${n} review${n === "1" ? "" : "s"} · ${size} · ${time} · seed ${seed}`,
+    estimated: text => `Estimate: ${text}`,
+    started: (name, text) => `Download of ${name} started (${text}). Follow or cancel it in your browser's downloads.`,
+    labels: { game: "video games", movie: "movies", book: "books", restaurant: "restaurants",
+      wine: "wines", red: "red", white: "white", rose: "rosé", sparkling: "sparkling", sweet: "sweet",
+      whisky: "whiskies", peated: "peated", sherried: "sherry cask", light: "light", bourbon: "bourbon", blend: "blend",
+      hotel: "hotels", city: "city", seaside: "seaside", mountain: "mountain", guesthouse: "guesthouse", budget: "budget", luxury: "luxury",
+      french: "French", italian: "Italian", indian: "Indian", japanese: "Japanese", bistro: "bistro", burger: "burgers", cafe: "café", bar: "bar",
+      thriller: "thriller", comedy: "comedy", drama: "drama", scifi: "science fiction", animation: "animation",
+      crime: "crime", romance: "romance", fantasy: "fantasy", historical: "historical", literary: "literary fiction",
+      rpg: "role-playing", action: "action", puzzle: "puzzle", management: "management", platformer: "platformer", horror: "horror",
+      csv: "CSV", json: "JSON", jsonl: "JSON Lines (one review per line)",
+      short: "short", medium: "medium", long: "long", detailed: "detailed" },
+    singular: { game: "video game", movie: "movie", book: "book", restaurant: "restaurant", wine: "wine", whisky: "whisky", hotel: "hotel" },
+  },
+};
+const messages = {};  // by element: how to write its status again in the other language
+let lang = savedLanguage(), t = TEXTS[lang];
+let options, result, view = "cards", request = 0, exportRequest = 0;
+
+function savedLanguage() {
+  let saved;
+  try { saved = localStorage.getItem("lang"); } catch (error) { /* storage refused */ }
+  return saved in TEXTS ? saved : navigator.language.startsWith("fr") ? "fr" : "en";
+}
+const numeral = (value, digits = 0) => value.toLocaleString(t.numbers, { maximumFractionDigits: digits });
+function translate() {
+  t = TEXTS[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-text]").forEach(node => { node.textContent = t[node.dataset.text]; });
+  document.querySelectorAll("[data-placeholder]").forEach(node => { node.placeholder = t[node.dataset.placeholder]; });
+  document.querySelectorAll("[data-label]").forEach(node => node.setAttribute("aria-label", t[node.dataset.label]));
+  document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+  $("presets").childNodes.forEach((button, index) => { button.textContent = numeral(PRESETS[index]); });
+  Object.keys(messages).forEach(write);
+  if (!options) return;
+  refill("format", options.formats);
+  refill("rating", options.ratings.map(String), t.any);
+  fillTopics();
+  show();
+}
+function fill(select, values, first) {
+  select.replaceChildren(...(first ? [new Option(first, "")] : []), ...values.map(v => new Option(t.labels[v] || (select.id === "rating" ? "★".repeat(v) : v), v)));
+}
+// Keeps the current choice when it is still offered
+function refill(id, values, first) {
+  const before = $(id).value;
+  fill($(id), values, first);
+  $(id).value = values.includes(before) ? before : "";
+}
+function fillTopics() {
+  refill("topic", Object.keys(options.locales[$("locale").value]), t.any);
+  fillDetails();
+}
+function fillDetails() {
+  const topics = options.locales[$("locale").value], topic = $("topic").value;
+  const chosen = topic ? [topics[topic]] : Object.values(topics);
+  const all = key => [...new Set(chosen.flatMap(details => details[key]))];
+  refill("genre", all("genres"), t.any);
+  refill("length", all("lengths"), t.any);
+}
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+function card(review, index) {
+  const node = document.createElement("article"), top = element("div", "", "top");
+  const stars = element("span", "★".repeat(review.rating) + "☆".repeat(5 - review.rating), "stars");
+  stars.setAttribute("role", "img");
+  stars.setAttribute("aria-label", t.stars(review.rating));
+  top.append(stars, element("span", t.number(index + 1)));
+  const date = new Date(review.date + "T12:00").toLocaleDateString(t.numbers, { dateStyle: "long" });
+  const details = [review.author, date];
+  if (review.verified) details.push(t.verified);
+  if (review.helpful_votes) details.push(t.helpful(review.helpful_votes));
+  node.append(top, element("div", `${review.subject} (${t.singular[review.topic] || review.topic})`, "status"), element("h2", review.title),
+    element("p", review.text), element("footer", details.join(" · ")));
+  return node;
+}
+function show() {
+  document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-pressed", b.dataset.view === view));
+  $("cards").hidden = view !== "cards";
+  $("output").hidden = view === "cards";
+  if (!result) return;
+  if (view === "cards") $("cards").replaceChildren(...result.reviews.map(card));
+  else $("output").textContent = result[view];
+}
+// "text" is a function, called again when the language changes
+function status(text, error, id = "status") {
+  messages[id] = { text, error };
+  write(id);
+}
+function write(id) {
+  $(id).textContent = messages[id].text();
+  $(id).classList.toggle("error", Boolean(messages[id].error));
+}
+const fields = more => ({ ...Object.fromEntries(FIELDS.map(id => [id, $(id).value])), ...more });
+async function post(path, body) {
+  const response = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const answer = await response.json();
+  if (!response.ok) throw new Error(answer.error);
+  return answer;
+}
+async function generate() {
+  const current = ++request;
+  try {
+    const answer = await post("/api/generate", fields({ count: $("count").value }));
+    if (current !== request) return;
+    result = answer;
+    status(() => t.summary(answer.reviews.length, numeral(answer.average, 1), answer.repeated, answer.seed));
+    show();
+  } catch (error) {
+    if (current === request) status(() => t.error(error.message), true);
+  }
+}
+function duration(seconds) {
+  if (seconds < 2) return t.instant;
+  return seconds < 90 ? t.seconds(Math.round(seconds)) : t.minutes(Math.round(seconds / 60));
+}
+function weight(bytes) {
+  const [value, unit] = bytes < 1e6 ? [bytes / 1e3, t.units[0]] : [bytes / 1e6, t.units[1]];
+  return `${numeral(value, value < 10 ? 1 : 0)} ${unit}`;
+}
+async function exportPreview(start) {
+  if (!$("export-form").reportValidity()) return;
+  const current = ++exportRequest, query = fields({ count: $("export-count").value, format: $("format").value });
+  try {
+    const answer = await post("/api/preview", query);
+    if (current !== exportRequest) return;
+    $("export-head").textContent = answer.head + (answer.count > 5 ? "…" : "");
+    $("export-code").textContent = answer.code;
+    $("export-result").hidden = false;
+    const estimate = () => t.estimate(numeral(answer.count), weight(answer.bytes), duration(answer.seconds), answer.seed);
+    if (!start) return status(() => t.estimated(estimate()), false, "export-status");
+    const link = document.createElement("a");
+    link.href = "/api/export?" + new URLSearchParams({ ...query, seed: answer.seed });
+    link.download = answer.name;
+    link.click();
+    status(() => t.started(answer.name, estimate()), false, "export-status");
+  } catch (error) {
+    if (current === exportRequest) status(() => t.error(error.message), true, "export-status");
+  }
+}
+function openTab(name) {
+  for (const id of ["reviews", "export"]) {
+    $(id).hidden = id !== name;
+    $("tab-" + id).setAttribute("aria-selected", id === name);
+  }
+}
+
+for (const id of ["reviews", "export"]) $("tab-" + id).addEventListener("click", () => openTab(id));
+for (const count of PRESETS) {
+  const button = element("button", "");
+  button.type = "button";
+  button.addEventListener("click", () => { $("export-count").value = count; });
+  $("presets").append(button);
+}
+document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => {
+  lang = b.dataset.lang;
+  try { localStorage.setItem("lang", lang); } catch (error) { /* only for this visit */ }
+  translate();
+}));
+$("export-form").addEventListener("submit", event => { event.preventDefault(); exportPreview(false); });
+$("download").addEventListener("click", () => exportPreview(true));
+$("form").addEventListener("submit", event => { event.preventDefault(); generate(); });
+$("locale").addEventListener("change", fillTopics);
+$("topic").addEventListener("change", fillDetails);
+$("samples").addEventListener("click", () => {
+  const detailed = $("length").value === "detailed";
+  const topic = $("topic").value || Object.keys(options.locales[$("locale").value])[0];
+  FIELDS.filter(id => id !== "locale").forEach(id => { $(id).value = ""; });
+  $("topic").value = topic;
+  fillDetails();
+  if (detailed) $("length").value = "detailed";
+  $("count").value = 50;
+  $("seed").value = 2026;
+  view = "cards";
+  generate();
+});
+document.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => { view = b.dataset.view; show(); }));
+
+(async () => {
+  translate();
+  try {
+    options = await (await fetch("/api/options")).json();
+  } catch (error) {
+    return status(() => t.error(t.offline), true);
+  }
+  fill($("locale"), Object.keys(options.locales));
+  $("locale").value = lang === "fr" ? "fr_FR" : "en_US";
+  $("format").replaceChildren(new Option("", options.formats[0]));  // translate() writes the others
+  $("export-count").max = options.max_export;
+  $("count").max = options.max_count;
+  translate();
+  generate();
+})();
+</script>
+</body>
+</html>

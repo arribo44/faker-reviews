@@ -1,0 +1,905 @@
+{
+  "subjects": {
+    "peated": {
+      "names": ["La Loutre Fumeuse", "Le Varech Noir", "Le Gardien du Phare", "Le Manteau du Passeur", "Corde et Braises", "Fenêtre sur Tempête", "La Barque Goudronnée", "Cheminée de Sel", "Marée de Nuit", "Lettres au Feu"],
+      "heads": ["Glen Morrach", "Ardnakeel", "Inverbrochan", "Port Skellan", "Loch Fennick", "Dunhaggart", "Isle of Sorrel", "Ben Corrach"],
+      "complements": ["10 Ans", "12 Ans", "16 Ans", "Très Tourbé", "Brut de Fût", "Fût Marin", "Peat Smoke Reserve", "Édition Tempête", "Small Batch", "Quarter Cask"]
+    },
+    "sherried": {
+      "names": ["Le Blaireau de Velours", "Charbon de Noël", "Le Voleur de Raisins", "Vieille Bibliothèque", "L'Heure Acajou", "L'Organiste Discret", "Figues et Cuir", "Le Fauteuil Rouge", "Verger d'Hiver", "Rue des Noyers"],
+      "heads": ["Glen Morrach", "Glenfarrow", "Strathmirren", "Auchterbrae", "Balnacroft", "Dunhaggart", "Craigellow", "Tullochmore"],
+      "complements": ["12 Ans Sherry Cask", "15 Ans Sherry Cask", "18 Ans Sherry Cask", "Finition Oloroso", "Finition Pedro Ximénez", "Double Sherry", "First Fill Sherry", "Dark Reserve", "Édition d'Hiver", "Single Sherry Butt"]
+    },
+    "light": {
+      "names": ["L'Alouette Matinale", "Matin d'Orge", "Miel sur la Fenêtre", "Le Canotier", "La Barrière du Pré", "Le Héron Poli", "Première Hirondelle", "L'Allée des Poiriers", "Pluie Douce", "La Bicyclette Jaune"],
+      "heads": ["Glenfarrow", "Strathmirren", "Lochan Ruie", "Balnacroft", "Craigellow", "Speywhistle", "Kinlarig", "Invermallow"],
+      "complements": ["10 Ans", "12 Ans", "14 Ans", "Founder's Choice", "Fût de Bourbon", "Édition Verger", "Cuvée de Printemps", "Single Malt", "Non Tourbé", "Small Batch"]
+    },
+    "bourbon": {
+      "names": ["The Lazy Rooster", "Porch Swing", "Cornbread & Thunder", "The Honest Mule", "Seven Fence Posts", "Rusty Harmonica", "Slow Creek", "The Preacher's Nephew", "Burnt Sugar Road", "Tin Roof Rain"],
+      "heads": ["Old Tobias", "Crooked Creek", "Copper Possum", "Colonel Hartwhistle", "Bluegrass Heron", "Three Barns", "Whistling Pete", "Harlan's Rest"],
+      "complements": ["Straight Bourbon", "Small Batch Bourbon", "Single Barrel", "Bottled in Bond", "Rye", "High Rye Bourbon", "Barrel Proof", "Wheated Bourbon", "8 Ans", "Double Oaked"]
+    },
+    "japanese": {
+      "names": ["Neige sur les Cèdres", "La Grue Silencieuse", "Brume de Montagne", "Lanterne de Papier", "Lune sur l'Orge", "Le Renard Patient", "Premier Givre", "Pluie de Prunes", "L'Heure des Bambous", "Eau Dormante"],
+      "heads": ["Kazemori", "Yukimori", "Tsukigawa", "Hoshizora", "Shirakumo", "Komorebi", "Akatonbo", "Mizunara Ridge"],
+      "complements": ["Single Malt", "12 Ans", "Fût de Mizunara", "Blended", "Distiller's Reserve", "Harmony Blend", "Édition d'Automne", "Finition Prune", "Pure Malt", "Édition Limitée"]
+    },
+    "blend": {
+      "names": [
+        "La Poignée de Main",
+        "Les Quatre Oncles",
+        "Le Capitaine Raisonnable",
+        "Le Vieux Postier",
+        "Le Deuxième Parapluie",
+        "Tweed et Chardon",
+        "Le Veilleur de Nuit",
+        "Table de Belote",
+        "Le Bon Voisin",
+        "Une Demi-Couronne"
+      ],
+      "heads": ["MacTavers & Son", "Old Balderdash", "Captain Whitcombe", "Duncan Pettigrew's", "Thistlewick", "The Brothers Muldoon", "Finnegan's Yard", "Lord Dunderby"],
+      "complements": ["Blended Scotch", "Blend 12 Ans", "Special Reserve", "Harbour Blend", "Smooth Blend", "Irish Blend", "Triple Distillation", "Réserve Familiale", "Golden Blend", "Club Edition"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Remarquable|Magnifique]",
+      "[Quelle merveille !|Quelle bouteille !]",
+      {"text": "Un feu de cheminée en bouteille", "kinds": ["peated"], "about": ["smoke"]},
+      {"text": "Noël dans un verre", "kinds": ["sherried"], "about": ["dried"]},
+      {"text": "La véranda et le rocking-chair", "kinds": ["bourbon"]},
+      {"text": "Du calme en bouteille", "kinds": ["japanese"]},
+      "Ma bouteille de l'année",
+      "Chaque goutte compte",
+      "Dangereusement bon",
+      {"text": "Celle-là, je la cache", "about": ["guests"]},
+      {"text": "[20/20|10/10]", "about": ["stars"]},
+      {"text": "Je cherche déjà la deuxième", "about": ["again"]},
+      "Silence, on déguste",
+      {"text": "Même ma femme s'y est mise", "about": ["guests"]},
+      "Un petit chef-d'œuvre"
+    ],
+    "4": [
+      "[Très bonne bouteille|Très bon whisky]",
+      {"text": "Excellent rapport qualité-prix", "about": ["price"]},
+      {"text": "Une belle surprise", "about": ["surprise"]},
+      {"text": "[Je recommande|À recommander]", "about": ["advice"]},
+      "Facile à aimer",
+      {"text": "Une valeur sûre de tous les jours", "about": ["occasion"]},
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]},
+      {"text": "Meilleur avec une goutte d'eau", "about": ["water"]},
+      {"text": "On y est presque", "about": ["flawless"]},
+      {"text": "J'en reprendrai", "about": ["again"]},
+      "Chaleureux et généreux",
+      {"text": "Parfait en fin de soirée", "about": ["occasion"]}
+    ],
+    "3": [
+      "[Correct, sans plus|Pas mal, sans plus]",
+      {"text": "Bien en cocktail", "about": ["mixing"]},
+      {"text": "Un peu jeune", "about": ["age"]},
+      "Doux, et c'est à peu près tout",
+      {"text": "Mitigé", "about": ["split"]},
+      "[Moyen|Dans la moyenne]",
+      {"text": "Beau nez, finale courte", "about": ["nose", "finish"]},
+      {"text": "Bel étui, whisky ordinaire", "about": ["box"]},
+      {"text": "[5/10|6/10, un bon jour]", "about": ["stars"]},
+      "Ni bon ni mauvais",
+      {"text": "J'en attendais plus", "about": ["expectation"]},
+      "Il lui faut du temps, ou alors à moi"
+    ],
+    "2": [
+      "[Décevant|Quelle déception]",
+      {"text": "Trop cher", "about": ["price"]},
+      {"text": "Tout dans l'étui", "about": ["box"]},
+      {"text": "Beaucoup d'alcool, peu de reste", "about": ["heat"]},
+      {"text": "[3/10|4/10, à regret]", "about": ["stars"]},
+      {"text": "Meilleur avec du cola, hélas", "about": ["mixing"]},
+      {"text": "Il ne fait pas son âge, et c'est un problème", "about": ["age"]},
+      {"text": "Beaucoup de bruit pour rien", "about": ["hype"]},
+      {"text": "Maigre", "about": ["body"]},
+      {"text": "Une fois suffit", "about": ["again"]}
+    ],
+    "1": [
+      "[Imbuvable|Affreux]",
+      {"text": "Du dissolvant", "about": ["heat", "taste"]},
+      {"text": "[À éviter|À fuir]", "about": ["advice"]},
+      {"text": "Ma gorge attend des excuses", "about": ["heat"]},
+      {"text": "[1/10|0/10 si je pouvais]", "about": ["stars"]},
+      {"text": "Même les glaçons ont renoncé", "about": ["mixing"]},
+      {"text": "De l'argent dans l'évier", "about": ["price"]},
+      {"text": "Plus jamais", "about": ["again"]},
+      {"text": "Mais qu'y avait-il dans ce fût ?", "about": ["wood"]},
+      "Très bien pour nettoyer les pinceaux"
+    ]
+  },
+  "shorts": {
+    "5": [
+      "[Superbe|Magnifique], du premier coup de nez au verre vide.",
+      "Un petit verre, un grand fauteuil, et rien d'autre.",
+      {"text": "[20/20|10/10], et je ne les distribue pas.", "about": ["stars"]},
+      "Un doigt au fond du verre, et la soirée entière y est passée.",
+      {"text": "De la fumée, du sel, et un peu de douceur pour se faire pardonner.", "kinds": ["peated"]},
+      {"text": "Raisins secs, écorce d'orange et une bûche dans la cheminée.", "kinds": ["sherried"]},
+      {"text": "Vanille, maïs chaud et rocking-chair.", "kinds": ["bourbon"]},
+      {"text": "Délicat comme une lanterne en papier.", "kinds": ["japanese"]},
+      "Est-ce normal de dire merci à une bouteille ?",
+      "Mon père a fermé les yeux et a dit « eh bien ». Venant de lui, c'est un discours.",
+      "Riche, chaleureux, jamais pressé.",
+      "Je l'avais acheté pour l'offrir, et finalement j'ai offert une écharpe."
+    ],
+    "4": [
+      "[Très bon|Vraiment bon], et [à un prix honnête|facile à trouver].",
+      "Rond, chaud, amical.",
+      {"text": "[8/10|Un bon 8 sur 10], un peu plus en bonne compagnie.", "about": ["stars"]},
+      "Une goutte d'eau, deux minutes de patience, et le voilà.",
+      "Pas le plus complexe, mais toujours bienvenu.",
+      "Je le servirais à un débutant comme à un connaisseur.",
+      "Une belle bouteille pour les soirées calmes.",
+      "Il a besoin de glaçons ? Non. Ça le dérange ? Non plus.",
+      "Une bonne surprise, trouvée au milieu du rayon.",
+      "Honnête, savoureux, et parti trop vite."
+    ],
+    "3": [
+      "Buvable, chaud, oublié.",
+      {"text": "[5/10|6/10] : pas de défaut, pas d'étincelle.", "about": ["stars"]},
+      "Bien avec un glaçon, un peu terne sans.",
+      "Un joli début, et puis quelqu'un éteint la lumière.",
+      "Correct pour le prix, pas plus.",
+      "Mon beau-frère l'adore, et ça veut dire quelque chose, je ne sais juste pas quoi.",
+      "Il ne fait pas de mal, et pas beaucoup de bien.",
+      "Je le garde pour les invités qui ne posent pas de questions.",
+      "En reprendre ? Si le rayon est vide, peut-être.",
+      "Plus poli qu'intéressant."
+    ],
+    "2": [
+      "Brûlant, maigre et pressé.",
+      {"text": "[3/10|4/10], surtout pour l'étui.", "about": ["stars"]},
+      "Il sentait meilleur qu'il n'était.",
+      "Beaucoup de feu pour très peu de goût.",
+      "Ils ont oublié le fût ?",
+      "J'en ai fait une sauce, et la sauce était correcte.",
+      "Pas affreux, juste vide.",
+      "Couleur caramel, goût caramel, et rien derrière.",
+      "L'histoire sur l'étui est meilleure que le contenu.",
+      "On lui a donné une deuxième chance, et c'était une de trop."
+    ],
+    "1": [
+      "Un goût de gomme brûlée.",
+      {"text": "[1/10|1/10], pour le bouchon, qui fait un joli bruit.", "about": ["stars"]},
+      "Rêche, amer et [hors de prix|fier de l'être].",
+      "J'en ai servi à un ami, et il m'a demandé ce qu'il avait fait de mal.",
+      "Directement dans l'évier, et l'évier est maintenant très propre.",
+      "Une gorgée, une quinte de toux, un long regard sur le ticket de caisse.",
+      "Est-ce du whisky ? D'après l'étui, oui.",
+      "J'ai connu des bains de bouche plus doux.",
+      "La bouteille fait désormais un excellent cale-porte."
+    ]
+  },
+  "openings": {
+    "5": [
+      "{subject} est ce que j'ai versé de mieux depuis très longtemps.",
+      {"text": "J'ai ouvert {subject} un soir de pluie, et j'ai oublié la pluie.", "about": ["occasion", "time"]},
+      {"text": "Vingt ans que je m'y intéresse, et {subject} a quand même réussi à me surprendre.", "about": ["expert"]},
+      {"text": "Mon frère m'en a servi un verre sans un mot, et il a juste attendu de voir ma tête.", "about": ["tip", "guests"]},
+      {"text": "Je fais attention à mes dépenses, et je n'ai jamais regretté celle-ci.", "about": ["price"]},
+      "Quelle bouteille !",
+      "Comment décrire quelque chose qui n'arrête pas de changer dans le verre ?",
+      {"text": "Je gardais {subject} pour ma retraite, et j'ai bien fait de ne pas attendre un an de plus.", "about": ["occasion"]},
+      {"text": "On a ouvert {subject} à [la naissance de ma fille|la fin des travaux de la maison], et je n'imagine pas de meilleur témoin.", "about": ["occasion"]},
+      {"text": "Je n'y connais pas grand-chose, mais je sais quand il faut se taire et profiter.", "about": ["expert"]},
+      {"text": "Je l'ai découvert dans une dégustation, parmi [huit|dix] autres, et c'est le seul nom que j'ai noté.", "about": ["comparison"]},
+      "À la première gorgée, j'ai posé mon livre.",
+      "Il y a des bouteilles pour épater la galerie, et celle-ci est pour soi."
+    ],
+    "4": [
+      "Une très bonne bouteille, et un nom que je retiendrai.",
+      {"text": "{subject} est une belle surprise.", "about": ["surprise"]},
+      {"text": "Je cherchais quelque chose pour les soirées calmes, et {subject} est exactement ça.", "about": ["occasion"]},
+      {"text": "Mon caviste m'avait conseillé {subject}, et mon caviste avait raison.", "about": ["tip"]},
+      "Le premier soir, j'hésitais, et au troisième, on était amis.",
+      "Ce n'est pas le plus complexe de mon placard, mais c'est celui que j'attrape le plus souvent.",
+      "Difficile de se tromper avec {subject}.",
+      {"text": "J'ai acheté {subject} en promotion, et je l'aurais payé plein tarif sans regret.", "about": ["price", "surprise"]},
+      {"text": "Vous cherchez une bouteille qui plaise à tous sans ennuyer personne ? En voilà une.", "about": ["guests"]},
+      {"text": "Je n'attendais pas grand-chose de cette bouteille, à tort.", "about": ["expectation"]},
+      {"text": "Un bon whisky, avec une ou deux petites choses qui le séparent des très grands.", "about": ["flawless"]},
+      "Je venais de choses beaucoup plus sucrées, et je n'y retournerai pas."
+    ],
+    "3": [
+      {"text": "Je ne sais pas trop quoi penser de cette bouteille.", "about": ["split"]},
+      "{subject} est correct, et je cherche encore un mot plus fort.",
+      "Il n'a aucun défaut, et c'est étrange de s'en plaindre.",
+      {"text": "Certains soirs je l'aime bien, d'autres soirs je me demande pourquoi.", "about": ["split"]},
+      {"text": "J'avais tellement lu sur {subject} que j'en attendais peut-être trop.", "about": ["expectation"]},
+      "Un verre agréable, qui manque un peu de caractère.",
+      "Il part bien, et il n'arrive jamais tout à fait.",
+      "C'est le genre de whisky qu'on boit en cherchant quoi regarder à la télé.",
+      {"text": "C'est moi, ou il est un peu timide ?", "about": ["split"]},
+      {"text": "On était trois autour de la bouteille : une personne a adoré, une autre non, et je suis la troisième.", "about": ["guests", "split"]},
+      "Pas mauvais du tout, mais je le sens déjà quitter ma mémoire."
+    ],
+    "2": [
+      "J'avais vraiment envie d'aimer {subject}.",
+      "{subject} est une déception, et je lui ai pourtant laissé plusieurs soirées.",
+      {"text": "On m'avait promis des merveilles, et j'aimerais dire deux mots à ces gens.", "about": ["hype"]},
+      {"text": "L'étui est beau, la bouteille est belle, et puis on l'ouvre.", "about": ["box"]},
+      {"text": "Je l'adorais avant, et je ne sais pas ce qu'ils ont changé.", "about": ["again"]},
+      "Il m'en faut peu pour passer un bon moment, et j'ai laissé la moitié du verre.",
+      "Le début est prometteur, et puis plus un bruit.",
+      "Ma bouteille avait un problème, ou c'est censé être comme ça ?",
+      {"text": "Je l'ai acheté à cause des avis, alors en voici un pour rééquilibrer.", "about": ["hype"]},
+      {"text": "Il y a quelque chose de bon là-dedans, très loin, sous l'alcool.", "about": ["heat"]}
+    ],
+    "1": [
+      "Quelle déception.",
+      {"text": "Des années que j'en goûte, et je n'ai jamais reposé un verre aussi vite.", "about": ["expert"]},
+      {"text": "{subject} retourne dans son étui, et l'étui part au grenier.", "about": ["box"]},
+      {"text": "Je mets rarement une seule étoile, mais {subject} a insisté.", "about": ["stars"]},
+      "Combien de temps ont-ils réfléchi avant de mettre ça en bouteille ?",
+      {"text": "On a ouvert {subject} pour [l'anniversaire de mon père|le réveillon], et on a fini la soirée à la tisane.", "about": ["occasion", "guests"]},
+      {"text": "On m'a offert cette bouteille, et je repasse toute notre amitié en revue.", "about": ["gift", "price", "delivery"]},
+      "Je trouve toujours quelque chose de gentil à dire, et là, je regarde cette page depuis un moment.",
+      "Je pensais que ça irait mieux à la deuxième gorgée, et je me trompais beaucoup.",
+      {"text": "J'ai payé {subject} une belle somme, et j'aimerais oublier laquelle.", "about": ["price"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "J'en ai acheté une deuxième, et personne ne sait où elle est.", "about": ["again"]},
+      {"text": "[20/20|10/10], et je vais prendre mon temps pour la finir.", "about": ["stars"]},
+      {"text": "Si vous la croisez, ne réfléchissez pas trop longtemps.", "about": ["advice"]},
+      {"text": "Versez-en un peu, asseyez-vous, et laissez le téléphone dans l'autre pièce.", "about": ["advice"]},
+      {"text": "Merci aux gens qui ont eu la patience d'attendre.", "about": ["age"]},
+      {"text": "C'est une bouteille pour les bonnes nouvelles, et pour les autres aussi.", "about": ["occasion"]},
+      "Un petit verre suffit, et je ne connais pas de plus beau compliment.",
+      {"text": "Je garde le fond de la bouteille pour quelqu'un qui le mérite.", "about": ["guests"]},
+      "Que demander de plus ? Un deuxième fauteuil, peut-être.",
+      "Elle a pris la meilleure place sur l'étagère, et elle ne la rendra pas."
+    ],
+    "4": [
+      {"text": "J'en rachèterai.", "about": ["again"]},
+      {"text": "[8/10|7/10], et je le vois bien monter.", "about": ["stars"]},
+      {"text": "[Je recommande|Je recommande volontiers].", "about": ["advice"]},
+      "Une bouteille à garder à portée de main.",
+      {"text": "Un peu plus de profondeur, et il serait parmi les meilleurs.", "about": ["flawless", "body"]},
+      {"text": "Est-ce que je l'offrirais ? C'est déjà fait, deux fois.", "about": ["gift"]},
+      {"text": "Prenez votre temps, il a des choses à dire.", "about": ["advice"]},
+      {"text": "Au final, un très bon achat.", "about": ["price"]},
+      "Il ne fera pas de vous un expert, mais il vous fera du bien."
+    ],
+    "3": [
+      "Je finirai la bouteille, sans hâte et sans regret.",
+      {"text": "Bien pour les invités, moins pour la contemplation.", "about": ["guests"]},
+      {"text": "[5/10|6/10], sans rancune.", "about": ["stars"]},
+      {"text": "En promotion, pourquoi pas.", "about": ["price", "advice"]},
+      {"text": "Goûtez-le dans un bar avant d'acheter une bouteille entière.", "about": ["advice"]},
+      "D'autres l'aimeront plus que moi, et je leur en sers un verre avec plaisir.",
+      {"text": "Il fait l'affaire un soir de froid.", "about": ["occasion"]},
+      {"text": "J'aimerais bien goûter une version plus âgée.", "about": ["age"]}
+    ],
+    "2": [
+      {"text": "Je n'en rachèterai pas.", "about": ["again"]},
+      {"text": "Il y a bien mieux au même prix.", "about": ["price", "comparison"]},
+      {"text": "[3/10|4/10], et c'est par gentillesse.", "about": ["stars"]},
+      {"text": "Le reste ira dans un gâteau.", "about": ["mixing"]},
+      "Dommage, parce que la distillerie sait faire mieux.",
+      {"text": "Goûtez avant d'acheter, c'est mon seul conseil.", "about": ["advice"]},
+      {"text": "J'espère que c'était juste un mauvais fût.", "about": ["wood"]},
+      {"text": "Je garde l'étui pour ranger mes vis.", "about": ["box"]}
+    ],
+    "1": [
+      {"text": "[À éviter|Fuyez].", "about": ["advice"]},
+      {"text": "Plus jamais.", "about": ["again"]},
+      {"text": "[1/10|2/10], et le point est pour le verre, qui est très joli.", "about": ["stars"]},
+      {"text": "Achetez plutôt un bon thé.", "about": ["advice"]},
+      {"text": "Rendez-moi mon argent, et ma soirée avec.", "about": ["price"]},
+      "La bouteille est encore pleine, si quelqu'un a une table à décaper.",
+      "J'ai fini mon verre d'eau avec grand plaisir.",
+      {"text": "La vie est courte, buvez autre chose.", "about": ["advice"]}
+    ]
+  },
+  "contrasts": [
+    "En revanche,",
+    "Par contre,",
+    "Malheureusement,",
+    "Hélas,"
+  ],
+  "lists": {
+    "pros": [
+      "Les plus : {}.",
+      "Points forts : {}.",
+      "Ce que j'ai aimé : {}.",
+      "J'ai apprécié : {}."
+    ],
+    "cons": [
+      "Les moins : {}.",
+      "Points faibles : {}.",
+      "Ce que j'ai moins aimé : {}.",
+      "À revoir : {}."
+    ]
+  },
+  "contexts": [
+    {"text": "Je m'en suis servi un verre [un dimanche soir|après une longue semaine|un soir où la pluie n'arrêtait pas], avec [un livre|un vieux disque|le chien endormi sur mes pieds].", "about": ["time", "occasion"]},
+    {"text": "On l'a ouvert [après le dîner|à la fin d'une longue partie de cartes|autour d'un feu de camp], avec [mon frère|un vieil ami|mon beau-père], qui [fait semblant de ne pas aimer ça|a un avis sur tout].", "about": ["time", "occasion", "guests"]},
+    {"text": "Je l'ai rapporté [d'un voyage en Écosse|d'une boutique d'aéroport|de vacances très venteuses], emballé dans [trois pulls|ma seule serviette propre].", "about": ["tip", "delivery"]},
+    {"text": "C'était un cadeau pour [mes quarante ans|mon départ à la retraite|mon permis de conduire, enfin obtenu], et il est resté [six mois|un an] sur l'étagère avant que j'ose l'ouvrir.", "about": ["gift", "occasion", "delivery", "price"]},
+    {"text": "Je l'ai goûté pour la première fois [dans un bar minuscule|lors d'une dégustation|chez mon voisin], et j'ai [écrit le nom sur ma main|pris l'étiquette en photo] pour ne pas l'oublier.", "about": ["tip"]},
+    {"text": "[Je débute|D'habitude, je bois plutôt du vin], alors [soyez indulgents|prenez tout ça avec des pincettes].", "about": ["expert"]},
+    {"text": "Je bois [un verre par semaine|un tout petit verre le samedi], donc une bouteille me fait [une saison|presque l'année].", "about": ["expert"]},
+    {"text": "Je l'ai goûté sur [trois|quatre] soirées, avec et sans eau, parce que [les premières impressions sont trompeuses|j'essaie d'être juste].", "about": ["water", "expert"]}
+  ],
+  "premises": [
+    {"text": "C'est un tourbé, né dans [une petite distillerie au bord de la mer|une île qui compte plus de moutons que d'habitants], et on le sent dès que [le bouchon saute|l'on entre dans la pièce].", "kinds": ["peated"], "about": ["nose"]},
+    {"text": "L'étui parle de [fumée, d'algues et de citron|feux de camp sur la plage|goudron et de miel de bruyère], donc on sait où on met les pieds.", "kinds": ["peated"], "about": ["box"]},
+    {"text": "Il a passé [douze|quinze] ans en fûts de sherry, et il en est sorti [couleur de vieux violon|sombre et brillant comme un marron].", "kinds": ["sherried"], "about": ["color", "age"]},
+    {"text": "L'étui promet [des fruits secs, des noix et des épices|des raisins et du chocolat noir|du gâteau aux figues et de l'orange], et j'adore ce genre de promesse.", "kinds": ["sherried"], "about": ["box"]},
+    {"text": "C'est un whisky léger, [pâle comme la paille|couleur de miel clair], sans aucune fumée, fait pour [les soirs de printemps|ceux qui aiment la douceur].", "kinds": ["light"], "about": ["color", "smoke"]},
+    {"text": "L'étiquette parle de [poire, de miel et d'herbe coupée|fleur de pommier et de vanille], et ça change de la tourbe.", "kinds": ["light"], "about": ["box", "smoke"]},
+    {"text": "C'est un américain, fait surtout de maïs, avec [une bonne poignée de seigle|un peu de blé], et il doit sa couleur à [du chêne neuf bien brûlé|un entrepôt en plein soleil].", "kinds": ["bourbon"], "about": ["wood", "color"]},
+    {"text": "Je l'ai bu [sec d'abord, puis avec un gros glaçon|sur la terrasse, dans un pot de confiture], comme l'aurait sûrement voulu l'oncle de quelqu'un.", "kinds": ["bourbon"], "about": ["water", "occasion"]},
+    {"text": "Il vient [d'une petite distillerie de montagne|d'une vallée où il neige cinq mois par an], et même [l'étiquette en papier|le bouchon] semble fait à la main.", "kinds": ["japanese"], "about": ["box"]},
+    {"text": "C'est un japonais, tout en [bois de santal, prune et malt doux|cèdre et fleurs blanches|calme et précision], d'après mon caviste.", "kinds": ["japanese"], "about": ["tip"]},
+    {"text": "C'est un blend, donc il y a là-dedans [du grain et du malt|une bonne vingtaine de fûts différents], et quelqu'un dont c'est le métier de [les faire s'entendre|faire les présentations].", "kinds": ["blend"]},
+    {"text": "C'est le genre de blend qu'on trouve [dans tous les bons bars|à toutes les fêtes de famille], et je n'y avais jamais vraiment [prêté attention|consacré une soirée].", "kinds": ["blend"], "about": ["occasion"]},
+    {"text": "Il est livré avec [un petit livret|une longue histoire] sur [l'eau|le fondateur|un alambic têtu], et j'ai tout lu pendant que le verre s'ouvrait.", "about": ["box"]},
+    {"text": "Je l'ai servi dans [un vrai verre à dégustation|un vieux gobelet de mon grand-père], à température, et je lui ai laissé [dix|quinze] minutes.", "about": ["water"]}
+  ],
+  "upturns": [
+    "Cela dit,",
+    "Tout de même,",
+    "En revanche,",
+    "Heureusement,"
+  ],
+  "aspects": {
+    "nose": {
+      "positive": [
+        "Le nez est [superbe|riche et accueillant], et j'ai failli oublier de boire.",
+        "Ça sent [le bois ciré, le miel et les vieux livres|le pain chaud et les fruits du verger].",
+        "Chaque fois que je revenais au verre, il y avait quelque chose de nouveau.",
+        {"text": "J'ai laissé le verre vide sur la table, et le lendemain matin, la pièce sentait encore merveilleusement bon.", "about": ["time"]}
+      ],
+      "negative": [
+        "Au nez, il n'y a que [de l'alcool|de la colle].",
+        "Ça sent [le carton mouillé|le couloir d'hôpital|le plastique chaud].",
+        "J'ai attendu une demi-heure que quelque chose sorte de ce verre, et je n'ai récolté qu'un mal de tête."
+      ],
+      "reservation": [
+        "Le nez est un peu fermé au début, laissez-lui dix minutes.",
+        "Il pique un peu le nez, n'y plongez pas trop vite."
+      ],
+      "concession": [
+        "Le nez est très agréable, et j'aurais pu m'arrêter là.",
+        "Il sent meilleur qu'il n'est, alors prenez votre temps sur cette partie."
+      ],
+      "pros": ["un nez superbe"],
+      "cons": ["un nez plein d'alcool"]
+    },
+    "smoke": {
+      "kinds": ["peated"],
+      "positive": [
+        "La fumée est [profonde et nette|douce, presque sucrée], comme un feu de plage au petit matin.",
+        "C'est fumé sans être brutal, et il se passe beaucoup de choses derrière le rideau.",
+        "Il y a un côté salé, presque marin, qui donne envie d'enfiler [un ciré|un gros pull] et d'aller voir les vagues."
+      ],
+      "negative": [
+        "Ça a un goût [de cendrier|de pneu brûlé], et pourtant j'aime la fumée.",
+        "Il y a tant de tourbe que tout le reste a étouffé.",
+        "On m'avait promis un feu de joie, et j'ai eu [une allumette mouillée|le souvenir d'une bougie]."
+      ],
+      "reservation": [
+        "La fumée est assez puissante, ne commencez pas par celui-là.",
+        {"text": "Il occupe la bouche un bon moment, gardez-le pour la fin de soirée.", "about": ["occasion"]}
+      ],
+      "concession": [
+        "La fumée cache une partie des défauts, c'est déjà ça.",
+        "Si vous aimez la tourbe par-dessus tout, vous y trouverez peut-être votre compte."
+      ],
+      "pros": ["une très belle fumée"],
+      "cons": [
+        "une fumée qui écrase tout"
+      ]
+    },
+    "dried": {
+      "kinds": ["sherried"],
+      "positive": [
+        "C'est plein de [raisins secs, de figues et d'écorce d'orange|dattes, de noix et de chocolat noir], comme un cake qui aurait fait de bonnes études.",
+        "Le sherry est là du début à la fin, riche et sombre, sans jamais coller."
+      ],
+      "negative": [
+        "Il y a tellement de sherry qu'on aurait pu le vendre comme tel.",
+        "Les fruits secs tournent à l'amer, comme des raisins oubliés au fond [d'un tiroir|d'un cartable]."
+      ],
+      "reservation": [
+        "Le sherry domine un peu, il faut aimer ce style."
+      ],
+      "concession": [
+        "Il y a de jolis raisins secs là-dedans, à condition de les attendre."
+      ],
+      "pros": ["de superbes fruits secs"],
+      "cons": [
+        "du sherry et rien d'autre"
+      ]
+    },
+    "fruit": {
+      "positive": [
+        "Il y a un très joli fruit, entre [la pomme au four et l'orange|la poire mûre et l'abricot].",
+        "C'est vif et fruité, comme [un verger en septembre|un pot de confiture maison], avec juste assez de mordant."
+      ],
+      "negative": [
+        "Le fruit est [artificiel|trop mûr], comme un bonbon retrouvé dans une poche de manteau.",
+        "On m'avait parlé de poires et de pommes, et j'ai dû me tromper de verger."
+      ],
+      "reservation": [
+        {"text": "J'aurais aimé un peu plus de fruit pour équilibrer le bois.", "about": ["wood"]}
+      ],
+      "concession": [
+        "Il y a une pointe de pomme que j'ai bien aimée."
+      ],
+      "pros": [
+        "de belles notes fruitées"
+      ],
+      "cons": ["aucun fruit"]
+    },
+    "sweet": {
+      "positive": [
+        "La douceur est [parfaitement dosée|souple et naturelle], toute en miel et en caramel.",
+        "Il a un côté [caramel au beurre|crème à la vanille|pain d'épices] qui fait sourire tout le monde, même les gens sérieux."
+      ],
+      "negative": [
+        "C'est si sucré qu'on pourrait en mettre sur [des crêpes|une glace].",
+        "Il y a un goût de faux caramel qui colle aux dents."
+      ],
+      "reservation": [
+        "Il est un peu sucré, un verre suffit largement."
+      ],
+      "concession": [
+        "C'est sucré, donc au moins, ça passe facilement."
+      ],
+      "pros": [
+        "une belle douceur de miel"
+      ],
+      "cons": ["une douceur écœurante"]
+    },
+    "spice": {
+      "positive": [
+        "Les épices arrivent tard, [la cannelle d'abord, le poivre ensuite|le gingembre, puis le girofle], et elles réchauffent de l'intérieur.",
+        "Il y a une petite pointe de poivre à la fin, qui relance l'intérêt."
+      ],
+      "negative": [
+        "Les épices couvrent tout, comme si quelqu'un avait laissé tomber [le moulin à poivre|l'étagère entière] dans le fût.",
+        "Ça pique plus que ça n'assaisonne."
+      ],
+      "reservation": [
+        {"text": "C'est un peu poivré sur la fin, mais l'eau le calme.", "about": ["water"]}
+      ],
+      "concession": [
+        "La pointe de gingembre, à la fin, m'a redonné un peu d'attention."
+      ],
+      "pros": [
+        "des épices chaudes et élégantes"
+      ],
+      "cons": ["des épices agressives"]
+    },
+    "grain": {
+      "kinds": ["bourbon"],
+      "positive": [
+        "On y trouve [du pain de maïs chaud, de la vanille et du sucre brûlé|du pop-corn au caramel, de la cerise et du chêne grillé], et tout ça s'emboîte à merveille.",
+        {"text": "Le seigle lui donne une colonne vertébrale, et il tient très bien tête à un gros glaçon.", "about": ["mixing"]}
+      ],
+      "negative": [
+        "Ça a un goût de [maïs cru|céréales oubliées dans le lait], avec une ou deux échardes."
+      ],
+      "reservation": [
+        "Le côté brûlé est un peu bruyant le premier soir, et il se calme quand la bouteille est ouverte depuis une semaine."
+      ],
+      "concession": [
+        "Il y a une note de pop-corn plutôt agréable, et j'aime le pop-corn."
+      ],
+      "pros": [
+        "de la vanille et du maïs chaud"
+      ],
+      "cons": ["un goût de grain cru"]
+    },
+    "delicacy": {
+      "kinds": ["japanese"],
+      "positive": [
+        "Tout est à sa place, calme et précis, comme une pièce qu'on vient de ranger.",
+        "Il y a une touche de [bois de santal|encens|fleur de prunier] que je n'avais jamais rencontrée, et j'y reviens sans cesse."
+      ],
+      "negative": [
+        "C'est si délicat que j'ai vérifié si j'en avais vraiment versé."
+      ],
+      "reservation": [
+        "Il est très subtil, ne le servez pas après un dîner épicé."
+      ],
+      "concession": [
+        "C'est élégant, je le reconnais, comme une très belle pièce vide."
+      ],
+      "pros": ["une délicatesse rare"],
+      "cons": [
+        "une délicatesse proche de l'absence"
+      ]
+    },
+    "blending": {
+      "kinds": ["blend"],
+      "positive": [
+        "L'assemblage est très réussi, et on ne voit pas les coutures.",
+        "C'est doux et facile sans être ennuyeux, et c'est plus difficile à faire qu'on ne le croit."
+      ],
+      "negative": [
+        "Le grain dépasse de partout, comme la paille d'un vieux matelas."
+      ],
+      "reservation": [
+        "C'est plus un bon compagnon qu'une forte personnalité."
+      ],
+      "concession": [
+        {"text": "Il se mélange bien, et je crois que c'est sa vraie vocation.", "about": ["mixing"]}
+      ],
+      "pros": ["une harmonie parfaite"],
+      "cons": ["un assemblage maladroit"]
+    },
+    "wood": {
+      "positive": [
+        "Le bois est [très bien dosé|chaleureux et discret], et il porte tout le reste.",
+        {"text": "On goûte les années de fût, [le vieux meuble et la vanille|le cèdre et le tabac], sans une seule écharde.", "about": ["age"]}
+      ],
+      "negative": [
+        "Ça a un goût de [sciure|planche mouillée], et de pas grand-chose d'autre.",
+        "Le bois a tout mangé, et j'avais l'impression de lécher [une armoire|une palissade]."
+      ],
+      "reservation": [
+        "Le chêne est un poil trop présent pour moi, mais d'autres vont adorer."
+      ],
+      "concession": [
+        "Le bois est assez agréable, comme l'odeur d'une bibliothèque neuve."
+      ],
+      "pros": [
+        "un boisé très bien intégré"
+      ],
+      "cons": ["beaucoup trop de bois"]
+    },
+    "finish": {
+      "positive": [
+        "La finale est [interminable|longue et chaude], et je la sentais encore en me brossant les dents.",
+        "Il s'efface si lentement que je repoussais toujours la gorgée suivante.",
+        "Il finit sur une note de [chocolat noir|caramel salé|thé froid], et je jurerais qu'il fait un clin d'œil."
+      ],
+      "negative": [
+        "La finale est [courte|amère|inexistante].",
+        "Il disparaît si vite que j'ai regardé mon verre pour vérifier que j'en avais bu.",
+        "Il laisse un goût de [caoutchouc brûlé|vieilles pièces], et il est très fidèle."
+      ],
+      "reservation": [
+        "La finale est un peu courte à mon goût.",
+        {"text": "Il assèche un peu la bouche à la fin, gardez de l'eau à côté.", "about": ["water"]}
+      ],
+      "concession": [
+        "La finale est nette, et il ne s'incruste pas.",
+        "C'est vite terminé, et j'ai fini par y voir une qualité."
+      ],
+      "pros": ["une finale très longue"],
+      "cons": [
+        "une finale qui s'évapore"
+      ]
+    },
+    "body": {
+      "positive": [
+        "Il est [huileux|crémeux|velouté] en bouche, et il tapisse tout avec de bonnes manières.",
+        "Il a une vraie matière, on aurait presque envie de mâcher."
+      ],
+      "negative": [
+        "C'est [maigre|aqueux], comme si les glaçons avaient déjà fondu.",
+        "Il n'y a rien au milieu : un bonjour, un au revoir, et un grand trou entre les deux."
+      ],
+      "reservation": [
+        {"text": "Il est un peu léger en bouche, n'ajoutez pas trop d'eau.", "about": ["water"]}
+      ],
+      "concession": [
+        "La texture est agréable, et on aurait aimé que le reste suive."
+      ],
+      "pros": [
+        "une superbe texture crémeuse"
+      ],
+      "cons": ["une texture aqueuse"]
+    },
+    "heat": {
+      "positive": [
+        "Il est fort, et pourtant il ne brûle jamais, il [rayonne|s'installe].",
+        "On ne devinerait jamais son degré, alors servez avec prudence."
+      ],
+      "negative": [
+        "Ça brûle des lèvres [à la ceinture|aux lacets].",
+        "Je n'ai senti que l'alcool, et je lui ai laissé [trois|quatre] chances.",
+        "J'avais les larmes aux yeux avant même la première gorgée."
+      ],
+      "reservation": [
+        {"text": "Il chauffe un peu quand on le boit sec, et quelques gouttes d'eau règlent la question.", "about": ["water"]},
+        "Il mord un peu à la première gorgée, et ensuite il se tient bien."
+      ],
+      "concession": [
+        {"text": "Il réchauffe, et le chauffage était en panne.", "about": ["occasion"]},
+        "Il ne brûle pas, et je lui en sais gré."
+      ],
+      "pros": [
+        "une douceur impressionnante"
+      ],
+      "cons": ["une brûlure féroce"]
+    },
+    "water": {
+      "positive": [
+        "Avec quelques gouttes d'eau, il s'ouvre comme [un parapluie|une fleur en accéléré], et on a droit à un deuxième whisky gratuit.",
+        {"text": "Il est aussi bon sec qu'avec un peu d'eau, donc pas de dispute à table.", "about": ["guests"]}
+      ],
+      "negative": [
+        "Je l'ai goûté sec, avec de l'eau, puis avec un glaçon, et j'ai réussi à ne pas l'aimer trois fois.",
+        "Une goutte d'eau, et tout s'est effondré."
+      ],
+      "reservation": [
+        "Il lui faut un trait d'eau pour se détendre, ne soyez pas trop fiers."
+      ],
+      "concession": [
+        "Avec beaucoup d'eau, il devient inoffensif.",
+        "Un gros glaçon aide, surtout parce qu'il cache le goût."
+      ],
+      "pros": [
+        "un whisky qui s'ouvre à merveille"
+      ],
+      "cons": [
+        "un whisky qui s'effondre avec l'eau"
+      ]
+    },
+    "balance": {
+      "positive": [
+        "Tout se tient, et rien ne [crie|passe devant les autres].",
+        {"text": "Il est complexe sans être compliqué, et je l'ai aimé sans dictionnaire.", "about": ["expert"]}
+      ],
+      "negative": [
+        "Ça part dans tous les sens, comme [un sac de billes renversé|quatre personnes qui indiquent le chemin].",
+        "Rien, là-dedans, ne s'entend avec rien."
+      ],
+      "reservation": [
+        "Il est plus charmant que profond, mais la plupart des soirs, ça me suffit."
+      ],
+      "concession": [
+        "Ce n'est pas désagréable, c'est juste très silencieux."
+      ],
+      "pros": [
+        "un équilibre remarquable"
+      ],
+      "cons": [
+        "un manque total d'équilibre"
+      ]
+    },
+    "price": {
+      "positive": [
+        "À ce prix-là, il fait honte à des bouteilles [deux|trois] fois plus chères.",
+        "Il n'est pas donné, mais réparti sur toutes ces soirées, il coûte moins cher que le cinéma."
+      ],
+      "negative": [
+        "À ce prix-là, je m'attendais à [entendre de la musique|voir mes ancêtres], et j'ai eu une petite toux.",
+        "On paie l'étui, le nom et le ruban.",
+        "Il coûte le prix d'un week-end, et un week-end, au moins, laisse des souvenirs."
+      ],
+      "reservation": [
+        "Il est un peu cher pour ce que c'est, attendez une promotion.",
+        {"text": "Son prix a pas mal grimpé, mais il les vaut encore.", "about": ["again"]}
+      ],
+      "concession": [
+        "Il n'est pas cher, et j'essaie d'être juste.",
+        "Pour le prix, difficile de lui en vouloir vraiment."
+      ],
+      "pros": [
+        "un excellent rapport qualité-prix"
+      ],
+      "cons": ["un prix absurde"]
+    },
+    "age": {
+      "positive": [
+        "Il porte très bien ses années, sans jamais paraître fatigué.",
+        "Il ne dit pas son âge, et franchement, il n'en a pas besoin."
+      ],
+      "negative": [
+        "Il a un goût [beaucoup trop jeune|de bouteille remplie dans la panique].",
+        "Il y a un gros chiffre sur l'étiquette, et j'aimerais voir son acte de naissance."
+      ],
+      "reservation": [
+        "Il est un peu jeune, avec l'énergie qui va avec."
+      ],
+      "concession": [
+        "On sent qu'il pourrait être bon un jour, et je rappellerai peut-être dans dix ans."
+      ],
+      "pros": ["une belle maturité"],
+      "cons": ["un whisky trop jeune"]
+    },
+    "color": {
+      "positive": [
+        "La couleur est [magnifique|d'un ambre très pur], et j'ai passé un moment à faire tourner le verre devant la lampe.",
+        "Il laisse de longues larmes sur le verre, et je les ai regardées comme on regarde la télé."
+      ],
+      "negative": [
+        "La couleur est si parfaite que je soupçonne un petit coup de pouce."
+      ],
+      "reservation": [
+        "Il est plus pâle que prévu, mais ça ne dit rien du goût."
+      ],
+      "concession": [
+        "Il a une très belle couleur, donc près d'un feu, il fait de l'effet."
+      ],
+      "pros": [
+        "une superbe couleur ambrée"
+      ],
+      "cons": [
+        "une couleur trop belle pour être honnête"
+      ]
+    },
+    "box": {
+      "positive": [
+        "La bouteille est [magnifique|lourde et sobre], et elle fait très bel effet sur l'étagère.",
+        {"text": "Même le bouchon est un plaisir, avec ce petit bruit qui annonce la fin de la journée.", "about": ["time"]}
+      ],
+      "negative": [
+        "L'étui est plus grand que [mon grille-pain|mon premier appartement], et c'est lui qui a les meilleures répliques.",
+        "Le bouchon s'est cassé à la deuxième utilisation, et la bouteille porte maintenant celui d'un bordeaux."
+      ],
+      "reservation": [
+        {"text": "L'emballage en fait un peu trop, mais ça fait un beau cadeau.", "about": ["gift"]}
+      ],
+      "concession": [
+        "L'étui est magnifique, et il abrite désormais mes [spaghettis|aiguilles à tricoter].",
+        "La bouteille fera une jolie lampe, tout n'est pas perdu."
+      ],
+      "pros": [
+        "une bouteille magnifique"
+      ],
+      "cons": ["un emballage ridicule"]
+    },
+    "guests": {
+      "positive": [
+        "J'en ai servi à des gens qui « ne boivent pas de ça », et ils ont demandé le nom.",
+        "Mon beau-père s'est tu, a regardé la bouteille, et m'a enfin tendu la main."
+      ],
+      "negative": [
+        "Mes invités ont reposé leur verre très doucement, et se sont mis à parler de la météo.",
+        "J'en ai servi à [trois|quatre] amis, et j'ai retrouvé tous les verres derrière le rideau."
+      ],
+      "reservation": [
+        "Il a divisé la table, mais ceux qui l'ont aimé l'ont vraiment aimé."
+      ],
+      "concession": [
+        "Mon voisin l'a apprécié, et la bouteille est maintenant chez lui."
+      ],
+      "pros": [
+        "un succès auprès des amis"
+      ],
+      "cons": [
+        "des invités qui passent au thé"
+      ]
+    },
+    "mixing": {
+      "positive": [
+        "Il paraît que c'est du gâchis en cocktail, et c'était un gâchis merveilleux.",
+        {"text": "Il est si bon sec que j'ai caché [le cola|la limonade] avant l'arrivée de mes cousins.", "about": ["guests"]}
+      ],
+      "negative": [
+        "Même noyé dans [le cola|la limonade], il a réussi à se faire remarquer.",
+        "Je l'ai essayé en cocktail, et il a gâché le citron, le sucre et l'ambiance."
+      ],
+      "reservation": [
+        "Il se perd un peu en cocktail, gardez-le pour la dégustation."
+      ],
+      "concession": [
+        "Il est assez bon en grog, surtout avec un rhume et le nez bouché.",
+        "En cocktail, on le remarque à peine, et ça arrange tout le monde."
+      ],
+      "pros": ["parfait en dégustation"],
+      "cons": [
+        "bon seulement en cocktail"
+      ]
+    },
+    "food": {
+      "positive": [
+        "Avec un carré de chocolat noir, c'est [un dessert à lui seul|presque de la triche].",
+        "Je l'ai essayé avec [un fromage bien fort|une tranche de cake|du saumon fumé], et ces deux-là sont repartis ensemble."
+      ],
+      "negative": [
+        "J'ai essayé de le sauver avec du chocolat, et j'ai fini par mettre le chocolat à l'abri."
+      ],
+      "reservation": [
+        "Il est meilleur après le repas que pendant, sauf si vous aimez les défis."
+      ],
+      "concession": [
+        "Avec un gros morceau de fromage, on le remarque à peine."
+      ],
+      "pros": [
+        "un accord superbe avec le chocolat noir"
+      ],
+      "cons": [
+        "un whisky qui gâche le dessert"
+      ]
+    },
+    "comparison": {
+      "positive": [
+        "Je l'ai mis à côté d'une bouteille célèbre deux fois plus chère, et c'est lui que je resservais.",
+        "Il me rappelle ceux d'autrefois, quand personne n'en parlait encore."
+      ],
+      "negative": [
+        "Il y a une bouteille de supermarché qui fait tout ça en mieux, et sans poème sur l'étiquette.",
+        "J'ai goûté toute la gamme, et c'est celui qu'ils auraient dû garder pour eux."
+      ],
+      "reservation": [
+        "Il n'est pas tout à fait au niveau de son grand frère, mais on le trouve bien plus facilement."
+      ],
+      "concession": [
+        "J'ai connu pire, en général dans des minibars d'hôtel."
+      ],
+      "pros": [
+        "meilleur que bien des noms célèbres"
+      ],
+      "cons": [
+        "de meilleures bouteilles juste en dessous"
+      ]
+    },
+    "memory": {
+      "positive": [
+        "À la première gorgée, me voilà de retour dans [le bureau de mon grand-père|un pub, après une randonnée sous la pluie].",
+        "Il a un goût de [cabane en rondins|train de nuit|tempête vue de l'intérieur], et je sais que ce n'est pas un goût."
+      ],
+      "negative": [
+        "Il m'a rappelé le sirop de mon enfance, sans la partie où l'on guérit."
+      ],
+      "reservation": [
+        {"text": "Je l'aime sans doute davantage à cause des gens avec qui je l'ai partagé, et ça me va.", "about": ["guests"]}
+      ],
+      "concession": [
+        "Il m'a rappelé le garage de mon grand-père, et j'adorais ce garage."
+      ],
+      "pros": [
+        "un goût de longues soirées"
+      ],
+      "cons": [
+        "un goût d'armoire à pharmacie"
+      ]
+    },
+    "delivery": {
+      "positive": [
+        "Il est arrivé [en deux jours|dès le lendemain matin], emballé comme un vase ancien.",
+        "Le colis était si bien protégé qu'il m'a fallu dix minutes pour atteindre la bouteille."
+      ],
+      "negative": [
+        "La bouteille a fui en route, et la camionnette du facteur sentait très bon.",
+        {"text": "Il est arrivé sans son étui, et avec un bouchon qui avait beaucoup vécu.", "about": ["box"]}
+      ],
+      "reservation": [
+        "La livraison a pris un peu plus de temps qu'annoncé, mais rien n'était cassé."
+      ],
+      "concession": [
+        "La livraison était rapide, et je ne savais pas encore ce qui m'attendait."
+      ],
+      "pros": ["un colis très soigné"],
+      "cons": [
+        "une bouteille qui a fui en route"
+      ]
+    },
+    "taste": {
+      "positive": [
+        "C'est [délicieux|un vrai régal], et je laisse les grands mots aux autres.",
+        "J'ai bu à toutes petites gorgées pour le faire durer, et je n'ai jamais eu autant de patience."
+      ],
+      "negative": [
+        "C'est [amer|rêche] du début à la fin.",
+        {"text": "J'ai cherché une par une les notes annoncées sur l'étiquette, et j'ai trouvé « bois » et « regret ».", "about": ["box"]}
+      ],
+      "reservation": [
+        "Il ne cache pas beaucoup de surprises, mais ce qu'il fait, il le fait bien."
+      ],
+      "concession": [
+        "C'est buvable, et certains soirs, ça suffit."
+      ],
+      "pros": [
+        "un goût qu'on n'oublie pas"
+      ],
+      "cons": ["un goût rêche"]
+    }
+  }
+}

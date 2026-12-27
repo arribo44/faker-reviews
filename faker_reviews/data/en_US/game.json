@@ -1,0 +1,1218 @@
+{
+  "subjects": {
+    "rpg": {
+      "names": ["Eldermoor", "Valdrakar", "Black Sanctuary", "Orvalis", "Myrhaven", "Thornwake"],
+      "heads": ["Ashes", "Crown", "The Oath", "Heirs", "Legend", "Twilight", "Chronicles"],
+      "complements": ["of Orval", "of Mistvale", "of the Seven Kingdoms", "of the Last King", "of Ysmar", "of Kaelis"]
+    },
+    "action": {
+      "names": ["Scrapyard", "Free Zone", "Backfire", "Blackridge", "Zero Impact", "Hard Landing"],
+      "heads": ["Operation", "Protocol", "Sector", "Commando", "Strike Team"],
+      "complements": ["Vulture", "Stormfront", "Midnight", "Cobalt", "Kestrel", "Omega 9"]
+    },
+    "puzzle": {
+      "names": ["Cogs & Gears", "Light & Shade", "Greyscale", "Tessela", "Click", "One Tile Left"],
+      "heads": ["The Cube", "The Box", "The Maze", "The Clock", "The Mirrors"],
+      "complements": ["of Glass", "of Riddles", "of Mr. Owl", "Without End", "of Amber"]
+    },
+    "management": {
+      "names": ["Tiny Station", "My Little Colony", "Green Megacity", "Brewery & Sons", "Islets", "Bakery Street"],
+      "heads": ["The Village", "The Valley", "The Trading Post", "The Farm", "The Harbor"],
+      "complements": ["of Willows", "at World's End", "of Saltport", "of Four Winds", "of Maplebrook"]
+    },
+    "platformer": {
+      "names": ["Pippo & Moon", "Super Hazelnut", "Bounceback", "Flea Jump", "Kiko Kaboom"],
+      "heads": ["The Odyssey", "The Adventures", "The Great Escape", "The Journey", "The Quest"],
+      "complements": ["of Pixoo", "of the Blue Fox", "of Tommy Thumbs", "of Marabelle", "of the Little Robot"]
+    },
+    "horror": {
+      "names": ["Room 113", "Don't Answer", "Under the Floorboards", "Grimshade", "Nightlight"],
+      "heads": ["The Manor", "The Asylum", "The Night", "The Whispers", "The Silence"],
+      "complements": ["of Ravenhurst", "of the Missing", "of Saint Agony", "of Black Lake", "of Crowley Bay"]
+    }
+  },
+  "titles": {
+    "5": [
+      "An absolute gem",
+      "My game of the year",
+      {"text": "Just buy it", "about": ["advice"]},
+      {"text": "[A masterpiece|An instant classic]", "about": ["masterpiece"]},
+      "Nothing to complain about",
+      "[Blown away|Completely hooked]",
+      "[Wow|Wow, just wow]",
+      {"text": "Must play", "about": ["advice"]},
+      "[Brilliant|Fantastic|Superb]",
+      {"text": "Worth every penny", "about": ["price"]},
+      "Can't put it down",
+      {"text": "Exactly what I was hoping for", "about": ["expectation"]},
+      {"text": "Deserves all five stars", "about": ["stars"]},
+      "I'm in love",
+      {"text": "Best thing I've played in years", "about": ["years"]},
+      "How is this so good?",
+      "Send help, I can't stop",
+      {"text": "[10/10|10/10, no notes]", "about": ["stars"]},
+      "My couch and I are very happy",
+      "Great game",
+      "Love it",
+      "[Awesome|Awesome game]",
+      "So much fun",
+      {"text": "The kids love it", "about": ["kids"], "except": ["horror"]},
+      {"text": "Perfect gift", "about": ["gift", "origin"]},
+      {"text": "Best co-op in ages", "about": ["multiplayer"]},
+      {"text": "Even better with friends", "about": ["multiplayer"]},
+      "[Excellent|Amazing]"
+    ],
+    "4": [
+      "[Really good|Really, really good]",
+      {"text": "A pleasant surprise", "about": ["surprise"]},
+      {"text": "So close to perfect", "about": ["flawless"]},
+      "[Had a great time|Great fun]",
+      "Solid",
+      {"text": "Recommended", "about": ["advice"]},
+      "Lots to love, little to complain about",
+      "[Very good game|Great little game]",
+      {"text": "Better than I expected", "about": ["surprise"]},
+      "Well worth a look",
+      "Good stuff",
+      {"text": "Almost there", "about": ["flawless"]},
+      {"text": "[8/10|A very happy 8/10]", "about": ["stars"]},
+      "One more round? One more round",
+      {"text": "Rough edges, big heart", "about": ["flawless"]},
+      "Good game",
+      "[Fun|Good fun]",
+      "Very nice",
+      "I like it",
+      {"text": "Great with friends, good alone", "about": ["multiplayer"]},
+      {"text": "A hit with my son", "about": ["kids"], "except": ["horror"]},
+      {"text": "Good, once it's installed", "about": ["online"]},
+      "Nice find"
+    ],
+    "3": [
+      {"text": "Mixed feelings", "about": ["split"]},
+      "[Fine, I guess|It's fine]",
+      "Could have been better",
+      {"text": "A bit of a mixed bag", "about": ["split"]},
+      "[Average|Decent]",
+      "Wasted potential",
+      "Fun, but forgettable",
+      {"text": "Wait for a sale", "about": ["price"]},
+      "Neither good nor bad",
+      "Something is missing",
+      "Okay for a weekend",
+      {"text": "[5/10|6/10, for now]", "about": ["stars"]},
+      {"text": "Fun? Yes. Finished? Not quite", "about": ["technical"]},
+      {"text": "Great on Saturday, boring by Sunday", "about": ["duration"]},
+      "[OK|Just OK]",
+      "Not bad",
+      {"text": "Good game, bad servers", "about": ["online"]},
+      {"text": "My son likes it, I don't", "about": ["kids"], "except": ["horror"]},
+      {"text": "Alright with friends", "about": ["multiplayer"]},
+      "Expected more",
+      {"text": "Three stars", "about": ["stars"]}
+    ],
+    "2": [
+      {"text": "[Disappointing|Pretty disappointing]", "about": ["letdown"]},
+      {"text": "Expected better", "about": ["letdown"]},
+      "Not for me",
+      "All promise, no payoff",
+      {"text": "What a shame", "about": ["pity"]},
+      {"text": "Not at full price", "about": ["price"]},
+      "A missed opportunity",
+      "Too many problems",
+      "Meh",
+      {"text": "Good idea, poor execution", "about": ["idea"]},
+      {"text": "Released too early", "about": ["technical"]},
+      {"text": "[3/10|4/10, sadly]", "about": ["stars"]},
+      "Who asked for this?",
+      "Pretty box, empty box",
+      "Not great",
+      "[Boring|Kind of boring]",
+      {"text": "Nobody to play with", "about": ["multiplayer"]},
+      {"text": "Half the game is sold separately", "about": ["extras", "price"]},
+      {"text": "Didn't hold my son's attention", "about": ["kids"], "except": ["horror"]},
+      {"text": "Not worth the download", "about": ["online", "format"]},
+      {"text": "Used, and it shows", "about": ["delivery", "format"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid at all costs]", "about": ["flee"]},
+      {"text": "Refunded", "about": ["refund"]},
+      "[A disaster|A total mess]",
+      {"text": "Nothing works", "about": ["technical"]},
+      {"text": "[Stay away|Run away]", "about": ["flee"]},
+      "What a waste",
+      "Do not buy",
+      "Worst purchase of the year",
+      "Embarrassing",
+      {"text": "Uninstalled the same night", "about": ["duration", "story"]},
+      {"text": "[Unplayable|Unfinished]", "about": ["technical"]},
+      {"text": "[1/10|0/10 if I could]", "about": ["stars"]},
+      {"text": "Did anyone play this before selling it?", "about": ["technical"]},
+      "My cat plays better games",
+      "[Terrible|Horrible]",
+      "[Junk|Garbage]",
+      {"text": "Wouldn't even install", "about": ["online", "technical"]},
+      {"text": "Servers are dead", "about": ["online"]},
+      {"text": "Still waiting for my refund", "about": ["refund", "service"]},
+      {"text": "Scratched disc", "about": ["delivery", "format"]},
+      "Don't waste your money",
+      {"text": "Can't even log in", "about": ["online"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      "I have no notes. [Fantastic|Superb|Brilliant].",
+      "Loved every single minute of it.",
+      "My backlog can wait, I'm starting a second run.",
+      "Got it for my brother, and now the whole family fights over the controller.",
+      "I took [a day|two days] off work for this and regret nothing.",
+      "My friends are tired of hearing about it, so I'm writing it here.",
+      "{subject} reminded me why I play video games.",
+      "Bought it on a whim, best decision I made all year.",
+      "Even better than the reviews said.",
+      "Bought it twice: one for me, one as a gift.",
+      {"text": "My daughter and I play it every night before dinner.", "except": ["horror"]},
+      "You can tell it was made with love.",
+      "Still smiling after [fifty|eighty] hours.",
+      "Go in blind. [Trust me|You'll thank me].",
+      "Every dollar was well spent.",
+      "It's three in the morning and I regret nothing.",
+      "Did I eat today? No. Did I beat the last level? YES.",
+      {"text": "[10/10|Ten out of ten], would lose sleep again.", "about": ["stars"]},
+      "I bought a second controller for this, and then a third (long story).",
+      "Great game.",
+      "Love it, love it, love it.",
+      {"text": "Fun for the whole family.", "except": ["horror"]},
+      {"text": "My [son|grandson|nephew] won't put it down.", "except": ["horror"]},
+      {"text": "Bought it for my [son|daughter], and now I need a second copy.", "except": ["horror"]},
+      "Everything I wanted. Thanks!",
+      "Great price, fast shipping, great game.",
+      "Came quickly, works perfectly, and I haven't slept since.",
+      "We play online every Friday, and nobody has missed one yet.",
+      "Super fun, super easy to learn.",
+      "[Awesome|Amazing] game. That's it, that's the review.",
+      "Me and three friends, one couch, zero regrets.",
+      {"text": "Christmas present for the kids. Total success.", "except": ["horror"]}
+    ],
+    "4": [
+      "Very good game, just [a couple of rough edges|a few small flaws].",
+      "Not groundbreaking, but [really well made|so much fun].",
+      "Spent some great evenings with this one.",
+      "It's one small step away from five stars.",
+      "A safe bet if you like the genre.",
+      "No regrets at all.",
+      "Surprisingly good, especially for a game nobody talks about.",
+      "[Excellent|Perfect] way to unwind after work.",
+      {"text": "My son loved it, and I ended up stealing the controller.", "except": ["horror"]},
+      "Picked it up on sale, and it was worth full price.",
+      "Doesn't look like much, but you keep coming back.",
+      "Simple, polished and [very satisfying|seriously addictive].",
+      "Is it original? Not really. Is it fun? You bet.",
+      {"text": "[8/10|A solid 8], and my thumbs hurt.", "about": ["stars"]},
+      "Good game, does what it says.",
+      "Fun. Would play again.",
+      "Nice little game for the price.",
+      "Bought it used, and it plays like new.",
+      {"text": "My [son|daughter] gives it five stars, I give it four.", "except": ["horror"]},
+      "Good alone, great with a friend.",
+      "Took forever to install, but it was worth the wait.",
+      {"text": "Pretty good. The kids agree, for once.", "except": ["horror"]},
+      "Works fine, looks good, no complaints.",
+      {"text": "Good fun, short matches, nice people.", "kinds": ["action", "platformer"]}
+    ],
+    "3": [
+      "Fun for a few evenings, then you move on.",
+      "Not bad, but I expected more.",
+      "Decent, if you can get it on sale.",
+      "Good ideas that never quite go anywhere.",
+      "I didn't love it, I didn't hate it, and that's sort of the problem.",
+      "Fine while you wait for something better.",
+      "An average game that could have been a great one.",
+      "I finished it, but I couldn't tell you what happened.",
+      "You have fun for an hour, then you start checking the clock.",
+      "It's missing [a soul|a spark].",
+      "Good game? Bad game? It's a game, that much I can confirm.",
+      {"text": "[5/10|6/10]: fun with friends, long without them.", "about": ["stars"]},
+      "It's OK.",
+      "Not bad, not great.",
+      "Good game, terrible servers.",
+      {"text": "My kids like it more than I do.", "except": ["horror"]},
+      "Good for a rainy afternoon.",
+      "It does the job.",
+      "The game is fine, the disc was a bit scratched.",
+      "Fun with friends, dull alone.",
+      "OK for the price, I guess."
+    ],
+    "2": [
+      "The trailer was a lot better than the game.",
+      "I gave it every chance to win me over.",
+      "Good idea, [not so good|clumsy] execution.",
+      "It needed another six months in the oven.",
+      "I kept playing out of stubbornness, never a good sign.",
+      "I spent more time in the settings than in the game.",
+      "It's been gathering dust for [two weeks|a month].",
+      "Even on sale, [I'd think twice|I'd hesitate].",
+      "Lots of marketing for [not a lot of game|very little].",
+      "Do you like loading screens? Then this one's for you.",
+      {"text": "[3/10|4/10], and I like this genre, so that's saying something.", "about": ["stars"]},
+      "Boring.",
+      "Not what I expected.",
+      {"text": "My [son|daughter] played it once.", "except": ["horror"]},
+      "Too many add-ons, not enough game.",
+      "Nobody online, ever.",
+      "I got bored, then my friends got bored.",
+      "More updates than gameplay.",
+      "The case was cracked, and the game isn't much better."
+    ],
+    "1": [
+      "Uninstalled after an hour.",
+      "Save your money.",
+      "One star because zero isn't an option.",
+      "Asked for a refund the same evening.",
+      "Nothing works, from the main menu to the credits.",
+      "How can anyone sell a game in this state?",
+      "[One hour|Twenty minutes] of play, three crashes.",
+      "My toaster is more fun.",
+      "The only button that works properly is \"Quit\".",
+      "Feels like a demo that someone forgot on a server.",
+      "I gave it as a gift, and I've since apologized.",
+      "Is there a version of this that works?",
+      {"text": "[1/10|1/10], and the point is for the uninstall button.", "about": ["stars"]},
+      "Doesn't work.",
+      "Total waste of money.",
+      "Won't install. Won't refund. Won't buy again.",
+      "The disc arrived in two pieces.",
+      {"text": "My son cried, and not in a good way.", "except": ["horror"]},
+      "Can't connect, can't play, can't get my money back.",
+      "I paid for a login screen.",
+      "Wrong game in the box. I'm not even joking."
+    ]
+  },
+  "openings": {
+    "5": [
+      "I started {subject} one evening just to try it, and I was still playing at 3 a.m.",
+      {"text": "It's been years since a game hit me like this.", "about": ["years"]},
+      {"text": "I wasn't expecting anything special, and it [knocked me flat|floored me].", "about": ["expectation"]},
+      {"text": "I never write reviews, but this one deserves it.", "about": ["stars"]},
+      {"text": "{subject} is easily my favorite game in a very long time.", "about": ["years"]},
+      {"text": "A friend told me to get it, and that friend was right.", "about": ["origin"]},
+      "What can I say, everything just works.",
+      "I've rarely seen a game this polished.",
+      "From the very first minutes, you know you're holding something special.",
+      "I've been playing for [twenty|thirty] years, and {subject} is in my top [five|ten].",
+      {"text": "I planned to play for an hour, and there went my weekend.", "about": ["duration"]},
+      "Some games you play, some games [you remember|stay with you].",
+      {"text": "I stumbled on {subject} [by accident|during a sale], and what a find.", "about": ["surprise", "origin"]},
+      "Everyone is talking about it, and for once the hype is justified.",
+      {"text": "Let's keep this simple: buy it.", "about": ["advice"]},
+      "{subject} is proof that a small studio can [do great things|outdo the big ones].",
+      "You can feel the passion [in every detail|at every turn].",
+      {"text": "I just finished it, and I miss it already.", "about": ["duration"]},
+      {"text": "My kids started it, and I'm the one who finished it.", "except": ["horror"], "about": ["kids"]},
+      "I don't get excited easily, but [here we are|hats off].",
+      "Remember when games made you forget what time it was? This one hid my clock.",
+      {"text": "Although I'd sworn not to buy anything until I'd finished my backlog, {subject} was worth breaking the promise.", "about": ["origin"]},
+      "I should be writing this review with a clear head, but it's two in the morning and I just want to go back in!",
+      {"text": "I've played {subject} on the couch, on the train and, I'm sorry to say, in one very dull meeting.", "about": ["place"]},
+      "My partner asked me to \"come to bed soon\" three nights ago, and that tells you most of what you need to know.",
+      {"text": "I bought {subject} for my [son|daughter|nephew], and I've had to buy a second controller.", "except": ["horror"], "about": ["kids", "origin", "gift"]},
+      {"text": "{subject} has become our Friday night ritual, with [pizza|snacks] and a lot of shouting.", "about": ["multiplayer"]},
+      "What a great game!",
+      "I love this game, and I'm not going to be subtle about it.",
+      {"text": "Christmas morning, one box, and nobody saw the kids until dinner.", "except": ["horror"], "about": ["kids", "gift", "origin"]}
+    ],
+    "4": [
+      {"text": "{subject} is a [lovely|very welcome] surprise.", "about": ["surprise"]},
+      "I hesitated for weeks, and I'm glad I finally gave in.",
+      {"text": "It took me a while to settle in, and then there was no stopping me.", "about": ["duration"]},
+      "{subject} doesn't reinvent the genre, but it does it very well.",
+      {"text": "I bought it more or less at random and had a great time.", "about": ["surprise", "origin"]},
+      "This game deserves a lot more attention.",
+      "I'd read mixed reviews, and mine is clearly positive.",
+      {"text": "It starts slowly, but stick with it.", "about": ["duration"]},
+      {"text": "I wanted something to play over the holidays, and this was the right choice.", "about": ["origin"]},
+      "I'm not usually into this genre, and I [was hooked right away|got into it fast].",
+      "A [modest|humble] game, but [full of good ideas|made with real care].",
+      {"text": "I'd left it sitting in my library, and that was a mistake.", "about": ["origin", "format"]},
+      "It isn't trying to show off, and that's just fine.",
+      {"text": "You sit down for ten minutes and get up two hours later.", "about": ["duration"]},
+      {"text": "{subject} was recommended to me, and the advice was good.", "about": ["origin"]},
+      {"text": "Is there anything better than a game you knew nothing about and can't stop playing?", "about": ["surprise"]},
+      "While {subject} isn't the prettiest or the longest game of the year, it's the one I keep opening after dinner.",
+      {"text": "I almost asked for my money back after the first hour (the opening is clumsy), and I'm glad I was too lazy to do it.", "about": ["duration", "origin"]},
+      "I'm terrible at this kind of game, truly terrible, and I still had a wonderful time.",
+      "Good game, and I'll tell you why.",
+      {"text": "We picked up {subject} to play as a family, and it was a good call.", "except": ["horror"], "about": ["kids", "multiplayer", "origin"]},
+      {"text": "I found a used copy of {subject}, and I've had a really good time with it.", "about": ["origin", "format", "delivery", "surprise"]},
+      "{subject} is just plain fun.",
+      {"text": "Once everything was downloaded (make yourself a sandwich), I had a great evening.", "about": ["online", "format"]}
+    ],
+    "3": [
+      {"text": "I'm torn about {subject}.", "about": ["split"]},
+      "It's not all bad, far from it.",
+      "I really wanted to like this more.",
+      {"text": "This one is hard to rate, it keeps swinging between good and not so good.", "about": ["split"]},
+      {"text": "{subject} starts strong, then runs out of steam.", "about": ["duration"]},
+      "After everything I'd heard, I'm left a little underwhelmed.",
+      "It's an honest game, but nothing more.",
+      {"text": "There are some genuinely good ideas in here.", "about": ["idea"]},
+      {"text": "There are two games in {subject}: a good one, and another one.", "about": ["split"]},
+      {"text": "I enjoyed the first few hours, the rest not so much.", "about": ["duration"]},
+      "Nothing to be ashamed of, nothing to remember.",
+      {"text": "With a bit more time, the studio had something here.", "about": ["idea"]},
+      {"text": "My opinion changes depending on the day.", "about": ["split"]},
+      {"text": "Can you like a game and be annoyed with it at the same time?", "about": ["split"]},
+      {"text": "Although I've put a fair number of hours into {subject}, I couldn't tell you whether I was having fun for all of them.", "about": ["duration"]},
+      {"text": "On good days {subject} is a small marvel, and on bad days I wonder why I bother.", "about": ["split"]},
+      {"text": "I wanted to give it four stars after the first evening, and two after the second, so here we are.", "about": ["split"]},
+      "It's fine, really, it's fine.",
+      {"text": "{subject} is fun with other people and a bit sad without them.", "about": ["multiplayer", "split"]},
+      {"text": "My [son|daughter] wanted {subject}, and one of us is happy.", "except": ["horror"], "about": ["kids", "origin", "gift"]},
+      {"text": "I like the game, and I don't like everything around it: the accounts, the updates, the pop-ups.", "about": ["online", "split"]}
+    ],
+    "2": [
+      {"text": "I expected a lot from this game, probably too much.", "about": ["letdown"]},
+      "The trailer had me dreaming, and the game woke me up.",
+      "I gave it several evenings before giving up.",
+      {"text": "On paper, it had everything I like.", "about": ["idea"]},
+      "I don't get the hype around this one.",
+      {"text": "What a shame to waste such a good idea.", "about": ["pity", "idea"]},
+      {"text": "{subject} came out way too early.", "about": ["technical"]},
+      {"text": "The first few minutes look great, the rest doesn't follow.", "about": ["duration"]},
+      "I tried giving it a second chance, [no luck|and I shouldn't have].",
+      {"text": "The screenshots are [gorgeous|beautiful], the game less so.", "about": ["graphics"]},
+      {"text": "{subject} feels like [a rough draft|a sketch] of a good game.", "about": ["idea"]},
+      "Lots of ambition, very little budget.",
+      {"text": "I should have waited for [the reviews|a sale].", "about": ["origin"]},
+      "Where did the game from the trailer go?",
+      {"text": "I've been waiting for {subject} since it was announced, and I think I enjoyed the waiting more.", "about": ["expectation"]},
+      {"text": "Although the idea is great, playing it feels like helping someone move a couch up a spiral staircase.", "about": ["idea"]},
+      "I really hate to do this, because you can tell that somebody, somewhere, cared about this game.",
+      {"text": "I bought {subject} to play with friends, and we've already gone back to our old game.", "about": ["multiplayer", "origin"]},
+      "{subject} is boring, and I tried hard to find a kinder word.",
+      "It isn't broken, it's just not much fun.",
+      {"text": "I gave {subject} to my [nephew|son], and he was very polite about it.", "except": ["horror"], "about": ["kids", "gift", "origin"]}
+    ],
+    "1": [
+      {"text": "I didn't last two hours.", "about": ["duration", "story"]},
+      "I've rarely regretted a purchase this much.",
+      "{subject} is a huge disappointment.",
+      {"text": "I wonder if anyone tested this game before release.", "about": ["technical"]},
+      "Where do I even start?",
+      {"text": "I wanted to believe, then I asked for a refund.", "about": ["refund", "origin"]},
+      "I feel ripped off, and I don't use those words lightly.",
+      "I rarely write negative reviews, but people need to be warned.",
+      "[Everything|Literally everything] needs to be redone.",
+      "I'm a patient person, but there are limits.",
+      "{subject} did make me laugh, just not on purpose.",
+      "We've hit rock bottom.",
+      "Is this a joke? I checked the date, and it wasn't April.",
+      "I've played unfinished demos with more to offer than {subject}.",
+      "Although I tend to forgive small studios almost anything, there has to be a game in there to forgive.",
+      "I installed it, I played it, I apologized to my computer.",
+      {"text": "It took me an entire evening to install {subject}, and that was the good part.", "about": ["online", "technical"]},
+      {"text": "Don't buy this for your kids, unless you're angry with them.", "except": ["horror"], "about": ["kids", "flee"]},
+      "I paid for {subject}, and I got a lesson.",
+      {"text": "It doesn't work, and nobody at the store seems surprised.", "about": ["technical", "service", "refund"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "If you're still hesitating, don't.", "about": ["advice"]},
+      "A big thank you to the developers.",
+      {"text": "I'd recommend it to anyone, even people who barely play.", "about": ["advice"]},
+      "Bring on the sequel!",
+      "It'll take me a while to get over this one.",
+      {"text": "Already a classic in my book.", "about": ["masterpiece"]},
+      "I'd pay good money to forget it and discover it all over again.",
+      {"text": "Five stars, no hesitation whatsoever.", "about": ["stars"]},
+      "[Bravo|Well done] to the whole team, this is beautiful work.",
+      {"text": "[Buy it|Get it|Play it], seriously.", "about": ["advice"]},
+      {"text": "I've already recommended it to [all my friends|half my coworkers].", "about": ["advice"]},
+      {"text": "And to think it costs [less than a dinner out|the same as two movie tickets].", "about": ["price"]},
+      "Anyway, I'm going back to playing.",
+      "The studio has [a fan for life|a loyal customer].",
+      "Don't watch any videos, just discover it for yourself.",
+      "One of those games everyone should play at least once.",
+      {"text": "10/10, and I'm only stopping here because my break is over.", "about": ["stars"]},
+      {"text": "Do you own something that can run it? Then you know what to do!", "about": ["advice"]},
+      {"text": "If you buy one game this season, make it this one, and thank me later.", "about": ["advice"]},
+      "I've uninstalled everything else to make room for it, and I'd do it again.",
+      {"text": "Great game, great price, go.", "about": ["price", "advice"]},
+      {"text": "If you have friends, get it, and if you don't, this is how you make some.", "about": ["multiplayer", "advice"]},
+      {"text": "The kids are already asking for the next one.", "except": ["horror"], "about": ["kids"]},
+      {"text": "Five stars from me, and six from my [son|daughter].", "except": ["horror"], "about": ["stars", "kids"]},
+      {"text": "I'd give it as a gift without thinking twice.", "about": ["gift", "origin"]},
+      {"text": "Now, if you'll excuse me, my team is waiting.", "about": ["multiplayer"]}
+    ],
+    "4": [
+      {"text": "I'd happily recommend it.", "about": ["advice"]},
+      "All in all, the fun wins by a mile.",
+      {"text": "One small patch away from perfect.", "about": ["flawless"]},
+      {"text": "If you like the genre, go for it.", "about": ["advice"]},
+      "I'll be keeping an eye on this studio.",
+      {"text": "Four well-earned stars.", "about": ["stars"]},
+      "Nothing that gets in the way of a great time.",
+      {"text": "In short, I'd buy it again.", "about": ["origin"]},
+      "The small flaws are easy to forgive.",
+      {"text": "Plenty here for [a few good evenings|a great weekend].", "about": ["duration"]},
+      "It deserves [a chance|more love].",
+      {"text": "With a slightly bolder sequel, we'd be at five stars.", "about": ["stars"]},
+      {"text": "[8/10|7/10], with an extra point waiting for the next update.", "about": ["stars", "technical"]},
+      {"text": "Is it worth your evenings? Without a doubt.", "about": ["advice"]},
+      {"text": "If you can forgive a few clumsy moments, you'll be rewarded many times over.", "about": ["flawless"]},
+      {"text": "A good buy, plain and simple.", "about": ["price"]},
+      {"text": "It makes a very good present.", "about": ["gift", "origin"]},
+      {"text": "Get a friend to buy it too, and you're set for the winter.", "about": ["multiplayer", "advice"]},
+      {"text": "My kids would say five stars, and they're probably right.", "except": ["horror"], "about": ["kids", "stars"]},
+      "Good game, period."
+    ],
+    "3": [
+      {"text": "Worth trying, but not at full price.", "about": ["price"]},
+      {"text": "Wait for a sale and you'll have a decent time.", "about": ["price"]},
+      "Fans of the genre will enjoy it, everyone else can skip it.",
+      {"text": "A shame, it wasn't far off.", "about": ["pity"]},
+      "Hopefully the next one gets it right.",
+      "So, it's up to you.",
+      "I don't regret it, but I won't be going back.",
+      "An average game, all things considered.",
+      {"text": "Three stars, [and that's fair|no more, no less].", "about": ["stars"]},
+      "I've seen [worse|much worse], I've seen better.",
+      "Try the demo first, if there is one.",
+      {"text": "[5/10|6/10], and I'll come back to it if they keep working on it.", "about": ["stars", "technical"]},
+      {"text": "If you have friends who already play it, join them, and otherwise take your time.", "about": ["advice"]},
+      {"text": "Do I regret buying it? No. Will I still have it installed next month? Also no.", "about": ["origin"]},
+      "It's OK, and sometimes OK is enough.",
+      {"text": "Buy it used, and you won't feel bad about it.", "about": ["price", "advice", "delivery"]},
+      {"text": "Fun with friends, so bring some.", "about": ["multiplayer", "advice"]},
+      {"text": "The kids will like it, and you'll like the quiet.", "except": ["horror"], "about": ["kids"]}
+    ],
+    "2": [
+      {"text": "I can't recommend it, except on a deep discount.", "about": ["price"]},
+      {"text": "There are much better games for the same money.", "about": ["price"]},
+      {"text": "Maybe a patch will fix things, but I won't be waiting.", "about": ["technical"]},
+      "Uninstalled without regret.",
+      {"text": "A shame, the idea deserved better.", "about": ["pity", "idea"]},
+      "I'll sit the sequel out.",
+      "For die-hard fans of the genre only, and even then.",
+      "My advice: [wait|skip it].",
+      {"text": "Two stars for [the effort|good intentions].", "about": ["stars"]},
+      "I've already [forgotten it|moved on].",
+      {"text": "[3/10|4/10], and it hurts me to type that.", "about": ["stars"]},
+      {"text": "If you were on the fence, stay there, the view is better.", "about": ["advice"]},
+      {"text": "Maybe in a year, with ten updates and a big apology.", "about": ["technical"]},
+      {"text": "I'll give it to somebody with more patience.", "about": ["gift"]},
+      {"text": "My [son|daughter] has gone back to drawing, which is something.", "except": ["horror"], "about": ["kids"]},
+      {"text": "Rent it, borrow it, watch someone else play it.", "about": ["advice"]},
+      {"text": "I'd wait for the edition that comes with the whole game in it.", "about": ["extras", "price"]}
+    ],
+    "1": [
+      "Save your money.",
+      {"text": "I asked for a refund.", "about": ["refund", "origin"]},
+      "Don't make the same mistake I did.",
+      "At this point, it's an insult to players.",
+      "I won't buy anything from this studio again.",
+      "Look elsewhere.",
+      {"text": "I wouldn't recommend it even for free.", "about": ["price"]},
+      "Good games aren't that rare, so don't [waste|spend] your evenings on this one.",
+      {"text": "Deleted [from my library|without looking back].", "about": ["format"]},
+      {"text": "One star, and that's [generous|being nice].", "about": ["stars"]},
+      {"text": "[1/10|2/10], and I'm keeping the soundtrack out of spite.", "about": ["stars", "sound"]},
+      {"text": "If it's in your cart, take it out, close the tab and go outside.", "about": ["flee", "format"]},
+      "Can you review a game with a sigh? Consider it done.",
+      {"text": "If you see it in a bargain bin, leave it there.", "about": ["price", "flee"]},
+      {"text": "Buy your kids a ball.", "except": ["horror"], "about": ["kids", "advice"]},
+      {"text": "I want my money back, and my evening too.", "about": ["refund"]},
+      {"text": "The box is nice, and I've started keeping screws in it.", "about": ["format", "delivery"]}
+    ]
+  },
+  "contrasts": [
+    "On the other hand,",
+    "However,",
+    "Unfortunately,",
+    "Sadly,",
+    "That said,"
+  ],
+  "lists": {
+    "pros": [
+      "Pros: {}.",
+      "The good: {}.",
+      "What I liked: {}.",
+      "What works: {}."
+    ],
+    "cons": [
+      "Cons: {}.",
+      "The bad: {}.",
+      "What I didn't like: {}.",
+      "What doesn't work: {}."
+    ]
+  },
+  "aspects": {
+    "gameplay": {
+      "positive": [
+        "You pick it up in minutes, and you get better without even noticing.",
+        "The controls are [tight|precise] and responsive.",
+        "Every new mechanic shows up at just the right time.",
+        "You understand it all in five minutes, and you're still finding subtleties [ten|twenty] hours later.",
+        "The game keeps [reinventing itself|surprising you], which is impressive.",
+        "It never tells you what to do, it just makes you want to [experiment|try things].",
+        "It's simple on the surface and [surprisingly deep|much richer than it looks].",
+        {"text": "Combat is [fast|sharp], readable and incredibly satisfying.", "kinds": ["rpg", "action"]},
+        {"text": "The skill system gives you real freedom to build your character.", "kinds": ["rpg"]},
+        {"text": "Every weapon has its own personality, and trying them all is a joy.", "kinds": ["action"]},
+        {"text": "The puzzles are clever, and the answer always seems obvious once you've found it.", "kinds": ["puzzle"]},
+        {"text": "Each puzzle brings [a new idea|its own little moment of triumph].", "kinds": ["puzzle"]},
+        {"text": "Watching your little world grow and run itself is pure joy.", "kinds": ["management"]},
+        {"text": "You tell yourself \"five more minutes\", then spend two hours optimizing your stockpiles.", "kinds": ["management"]},
+        {"text": "Your choices have real consequences.", "kinds": ["rpg", "management"]},
+        {"text": "The jumping is [pixel-perfect|spot on].", "kinds": ["platformer"]},
+        {"text": "Your character is [a joy to control|incredibly nimble].", "kinds": ["platformer"]},
+        {"text": "Having to hide, with no way to fight back, makes every hallway terrifying.", "kinds": ["horror"]},
+        "Although the controls come down to [three|four] buttons, I was still finding new ways to combine them at the very end.",
+        "You know that moment when your hands know what to do before you do? It happens [all the time|every evening] here.",
+        "Every time I thought I'd figured the game out, it [moved the furniture|politely proved me wrong]."
+      ],
+      "negative": [
+        "The controls are stiff and you're fighting them the whole time.",
+        "It's the same three actions on repeat, and nothing new ever turns up.",
+        "The good ideas from the beginning never go anywhere.",
+        "Nothing is [balanced|tuned], you can tell it wasn't tested enough.",
+        "The controls respond [with a delay|about half the time].",
+        {"text": "Combat comes down to mashing the same button.", "kinds": ["rpg", "action"]},
+        {"text": "Enemies run straight at you with no strategy whatsoever.", "kinds": ["action"]},
+        {"text": "The puzzles get old fast, and half of them you solve by accident.", "kinds": ["puzzle"]},
+        {"text": "After the first hour, all you do is wait for bars to fill up.", "kinds": ["management"]},
+        {"text": "The jumps feel imprecise, which is a problem in a platformer.", "kinds": ["platformer"]},
+        {"text": "You spend your time looking for keys in drawers.", "kinds": ["horror"]},
+        "Why do I have to hold a button for three seconds to [open a drawer|pick up a spoon]?",
+        "Although there are dozens of things to unlock, I used [the same two|the first one] from beginning to end, because nothing else is worth the trouble.",
+        "It feels like [steering a shopping cart|wearing oven mitts], and no amount of practice made it better."
+      ],
+      "reservation": [
+        "Some mechanics could have been explained better.",
+        "The last third gets a little repetitive.",
+        "The camera acts up now and then, but you get used to it.",
+        "It takes a good hour to [get the hang of it|tame the controls].",
+        {"text": "The inventory is a bit [fiddly|small].", "kinds": ["rpg", "horror"]},
+        "While the basics are excellent, a few of the later ideas feel [half finished|thrown in at the last minute]."
+      ],
+      "concession": [
+        "It does feel good to play, I'll give it that.",
+        "One or two gameplay ideas do stand out.",
+        "When everything works, you catch a glimpse of [the game it could have been|something good].",
+        "There's one mechanic that's really clever, and I kept wishing that the whole game had been built around it."
+      ],
+      "pros": [
+        "[smooth|intuitive] controls",
+        "[clever|well-designed] mechanics",
+        {"text": "[punchy|satisfying] combat", "kinds": ["rpg", "action"]},
+        {"text": "[ingenious|well-paced] puzzles", "kinds": ["puzzle"]}
+      ],
+      "cons": [
+        "[stiff|imprecise] controls",
+        "[repetitive|poorly explained] mechanics"
+      ]
+    },
+    "story": {
+      "kinds": ["rpg", "action", "horror"],
+      "positive": [
+        "The story kept me on edge until the very last scene.",
+        "The characters are lovable and beautifully written.",
+        "The dialogue rings true, which is rare enough to mention.",
+        "The ending took my breath away.",
+        "The world is rich, and you want to explore every corner of it.",
+        "The villain is [fascinating|unforgettable], you almost end up on their side.",
+        {"text": "Even the side quests have something to say.", "kinds": ["rpg"]},
+        {"text": "The unease builds slowly, without leaning on cheap jump scares.", "kinds": ["horror"]},
+        "I went in for the action, and I ended up reading every single [letter|diary|note] I found lying around.",
+        "There's a conversation by [a campfire|a broken elevator], halfway through, that I still think about when I can't sleep."
+      ],
+      "negative": [
+        "The plot would fit on a napkin.",
+        "You can guess the ending after half an hour.",
+        "The characters have no depth, and I couldn't name a single one.",
+        "The dialogue is so flat that I ended up skipping all of it.",
+        "The cutscenes are [endless|impossible to skip].",
+        "The story makes [no sense|very little sense], and the game is very proud of it.",
+        {"text": "The side quests are all about bringing ten wolf pelts to a stranger.", "kinds": ["rpg"]},
+        {"text": "The story piles up clichés, from the doll that turns its head to the mad doctor.", "kinds": ["horror"]},
+        "Who are these people, and why are they always shouting?",
+        "Although there are hours of dialogue, I'd struggle to tell you what anybody wanted, apart from [revenge|a glowing rock]."
+      ],
+      "reservation": [
+        "Only the ending felt a little rushed.",
+        "The story is fairly standard, but that's no big deal.",
+        "Some of the supporting characters deserved more time.",
+        {"text": "There's a lot of reading if you want to follow everything.", "kinds": ["rpg"]},
+        "The story gets a little tangled toward the end, although I was having too much fun to mind."
+      ],
+      "concession": [
+        "The world does have charm, though.",
+        "The plot had a good starting point.",
+        "The opening scene is excellent, and it's a shame that whoever wrote it seems to have gone home afterwards."
+      ],
+      "pros": [
+        "a [gripping|well-written] story",
+        "[memorable|lovable] characters"
+      ],
+      "cons": [
+        "a [rushed|predictable] story",
+        "[flat|endless] dialogue"
+      ]
+    },
+    "graphics": {
+      "positive": [
+        "It's gorgeous, to the point where I kept stopping to take screenshots.",
+        "The art direction has real personality.",
+        "The environments are packed with details.",
+        "The animations are [superb|a delight].",
+        "The lighting is [stunning|impressive].",
+        "Any screen could end up [as a wallpaper|framed on a wall].",
+        "You'd recognize this game anywhere from its [color palette|art style].",
+        {"text": "The clean style is elegant and always easy to read.", "kinds": ["puzzle", "management"]},
+        {"text": "The colors are splendid, and every level has its own mood.", "kinds": ["platformer"]},
+        {"text": "I often dropped everything just to [look at the scenery|enjoy the view].", "kinds": ["rpg", "action", "platformer"]},
+        "I have a folder of [two hundred|eighty] screenshots, and I don't usually take pictures of my own vacations.",
+        "It isn't the most realistic game out there, and that's a blessing, because it looks like [a picture book|a painting that someone left out in the rain]."
+      ],
+      "negative": [
+        "It looks like something from fifteen years ago.",
+        "The environments are empty and all look the same.",
+        "The animations are stiff, almost comical.",
+        "The whole thing is badly lacking in personality.",
+        "The textures are so blurry I thought my settings were wrong.",
+        "It's [ugly|drab], there's no other word for it.",
+        {"text": "It's so dark that I spent a whole chapter facing a wall, and that's not what I call scary.", "kinds": ["horror"]},
+        "Everything is [brown|gray], including, somehow, [the grass|the sky].",
+        "Although the trailer looked stunning, my version seems to have been [drawn from memory|left out in the sun]."
+      ],
+      "reservation": [
+        "Some textures look a little dated if you get close.",
+        "Some environments are reused a bit too often.",
+        {"text": "The faces are a little [stiff|behind the rest].", "kinds": ["rpg", "action", "horror"]},
+        "The characters' hair has a life of its own (it's distracting), but the landscapes make up for it."
+      ],
+      "concession": [
+        "It's pretty, at least.",
+        "Some of the environments are still worth a look.",
+        "The art direction had [potential|a real identity].",
+        "I'll give it this: the [water|snow|sunsets] can be lovely, when the rest of the screen lets you look."
+      ],
+      "pros": [
+        "[gorgeous|lovely] environments",
+        "a [strong|distinctive] visual style"
+      ],
+      "cons": [
+        "[dated|soulless] graphics"
+      ]
+    },
+    "sound": {
+      "positive": [
+        "The soundtrack is superb, I even listen to it at work.",
+        "The music fits every moment perfectly.",
+        "Play with headphones, the sound design is incredible.",
+        "I can't get the main theme out of my head.",
+        "I sometimes start the game just to [hear the menu music|soak in the atmosphere].",
+        "The music shifts with what's happening on screen, and it's [beautifully done|very subtle].",
+        {"text": "The voice acting is excellent.", "kinds": ["rpg", "action", "horror"]},
+        {"text": "Every creaking door made me jump.", "kinds": ["horror"]},
+        "My neighbors now know the main theme by heart, and [one of them hums it in the elevator|I'm not even sorry].",
+        {"text": "The silence between two sounds is what gets you, and I ended up [playing with one ear uncovered|turning on a second lamp].", "kinds": ["horror"]}
+      ],
+      "negative": [
+        "The music loops and quickly becomes unbearable.",
+        "I ended up turning the sound off.",
+        "The sound effects seem to come from a free library.",
+        "Half the sounds [are missing|play too late].",
+        {"text": "The voice actors read their lines without any conviction.", "kinds": ["rpg", "action", "horror"]},
+        {"text": "Is there only one song? By the fourth hour I was hearing it [in the shower|in my sleep].", "about": ["duration"]},
+        "Every footstep sounds like someone [dropping a wet towel|eating chips]."
+      ],
+      "reservation": [
+        "The music is a little too discreet for my taste.",
+        "The default volume of the sound effects is all wrong.",
+        "Two or three more tracks wouldn't have hurt.",
+        "The music is great, although it cuts off a bit abruptly when you change areas."
+      ],
+      "concession": [
+        "Luckily, the music makes up for some of it.",
+        "I do have fond memories of the soundtrack.",
+        "The [rain|menu music] is very relaxing, and I may have left it running while I cooked."
+      ],
+      "pros": [
+        "a [superb|haunting|memorable] soundtrack"
+      ],
+      "cons": [
+        "[repetitive|annoying] music"
+      ]
+    },
+    "duration": {
+      "positive": [
+        "There's a ton of content and I never got bored.",
+        "There's enough in there to fill weeks of evenings.",
+        "The pacing is perfect, without a single dull moment.",
+        "[Ten minutes or three hours|A coffee break or a whole evening], it always works.",
+        "After [thirty|forty] hours, I'm still discovering things.",
+        {"text": "The credits had barely finished when I started again to see everything.", "kinds": ["rpg", "action", "platformer", "horror"]},
+        {"text": "It's short, but there isn't a minute too many.", "kinds": ["puzzle", "platformer", "horror"]},
+        "I'm at [sixty|seventy] hours, there's a whole corner of the map I haven't touched, and I'm in no hurry.",
+        "It ends exactly when it should, and I can't tell you how rare that is."
+      ],
+      "negative": [
+        "You've seen everything in a weekend.",
+        "There's really not much content.",
+        "The game drags on and pads itself out.",
+        "After a few hours, boredom sets in.",
+        "I saw the end of it in [four|five] hours, and I wasn't rushing.",
+        "The second half [shamelessly|entirely] recycles the first.",
+        {"text": "The constant backtracking is only there to make the game longer.", "kinds": ["rpg", "horror", "action"]},
+        "How do you make a game that's both too short and too long? Take six good hours, and stretch them to [twenty|thirty].",
+        "After the credits I had one question: where's the rest of it?"
+      ],
+      "reservation": [
+        "I'd have happily stayed a few more hours.",
+        "The middle of the game sags a little.",
+        "The last section could have been [shorter|a bit tighter].",
+        "I'd have cut one or two of the errands in the second half, although I did them all anyway."
+      ],
+      "concession": [
+        "At least there's no shortage of content.",
+        "It's a fairly long game, so if you do enjoy it, you'll have plenty to chew on."
+      ],
+      "pros": [
+        "[plenty of content|lots to do]"
+      ],
+      "cons": ["a lot of filler", "[recycled|thin] content"]
+    },
+    "difficulty": {
+      "positive": [
+        "The difficulty is spot on, demanding but never unfair.",
+        "You learn from every mistake and always want another try.",
+        "The difficulty settings mean there's something for everyone.",
+        "The game welcomes beginners without [boring|frustrating] anyone else.",
+        {"text": "Some bosses gave me a hard time, and it feels so good when they go down.", "kinds": ["rpg", "action", "platformer"]},
+        {"text": "I racked my brain without ever getting stuck.", "kinds": ["puzzle"]},
+        {"text": "I lost [fifty|a hundred] times, always with a smile.", "kinds": ["action", "platformer", "rpg"]},
+        "I failed the same section [eleven|fourteen] times in a row, and when I finally got through I stood up and cheered (the dog left the room).",
+        "It never explains that you've become better at it, you just notice one evening that the hard part [isn't hard anymore|has turned into the fun part]."
+      ],
+      "negative": [
+        "The difficulty is all over the place, a joke one minute and impossible the next.",
+        "The game confuses difficult with unfair.",
+        "It's far too easy, you can play it without thinking.",
+        "I set the difficulty to the minimum, and [it was still a chore|it was still unfair].",
+        {"text": "Save points are so badly placed that you replay the same section ten times.", "kinds": ["action", "platformer", "horror"]},
+        {"text": "One mistake early on, and your game is ruined an hour later.", "kinds": ["management"]},
+        "Did a human being ever finish level [seven|nine]? I'd like to shake their hand.",
+        "Although I don't mind a challenge, I do mind losing [half an hour|twenty minutes] of progress to a badly placed crate."
+      ],
+      "reservation": [
+        "One or two difficulty spikes made me grumble.",
+        "Veterans will probably find it a little easy.",
+        "The beginning is a bit [rough|intimidating] for a newcomer.",
+        "There's one sudden jump in difficulty near the middle that had me [muttering|bargaining] at the screen."
+      ],
+      "concession": [
+        "The difficulty is fairly well tuned, that's something.",
+        "There are at least [several difficulty levels|some easier settings].",
+        "At least you can skip the worst sections, and I wasn't too proud to do it."
+      ],
+      "pros": [
+        "[well-balanced|fair] difficulty"
+      ],
+      "cons": [
+        "[unbalanced|unfair] difficulty"
+      ]
+    },
+    "technical": {
+      "positive": [
+        "Technically, it's flawless: not a single bug to report.",
+        "It runs smoothly, even on my old machine.",
+        "Loading times are practically nonexistent.",
+        {"text": "[Zero|Not one] crash in forty hours, and that deserves a mention.", "about": ["duration"]},
+        "The game is very well optimized.",
+        "I've tried it on three different machines, and it ran better on my old laptop than [my own operating system does|most websites do]."
+      ],
+      "negative": [
+        "There are bugs everywhere, and I lost my save twice.",
+        "The game crashes constantly.",
+        "It stutters as soon as anything happens on screen.",
+        "The loading times are endless.",
+        "Even after three patches, it's still unplayable at times.",
+        "I fell through the floor [twice|three times] in one evening.",
+        "You have to restart the game [every hour|after every loading screen].",
+        "My character got stuck [in a door|halfway up a ladder|inside a horse], and we stayed like that until I pulled the plug.",
+        "Although there's already been a large update, all it did for me was [change the language to Portuguese|delete my settings]."
+      ],
+      "reservation": [
+        "I ran into a few small bugs, nothing serious.",
+        "It slows down now and then, but nothing dramatic.",
+        "Loading takes a little long.",
+        "I did have one crash, on the first evening, and [none since|it never came back]."
+      ],
+      "concession": [
+        "Technically, I can't fault it.",
+        "It runs well, [that's a fact|even on a small machine].",
+        "It has never crashed on me, and at this point I'll take whatever I can get."
+      ],
+      "pros": [
+        "[flawless|solid] performance"
+      ],
+      "cons": [
+        "[constant|countless] bugs",
+        "frequent slowdowns"
+      ]
+    },
+    "interface": {
+      "positive": [
+        "The menus are clear and you find everything right away.",
+        "The tutorial covers the basics without holding your hand for hours.",
+        "The interface does its job and then disappears.",
+        "You can tell every menu was [tested|designed] by people who actually play.",
+        "There are [plenty of|very complete] accessibility options, and that deserves praise.",
+        "I never had to look anything up, and I'm the kind of person who gets lost in [a toaster manual|a parking garage]."
+      ],
+      "negative": [
+        "The menus are a nightmare, it takes five clicks to do anything.",
+        "Nothing is explained, you're on your own.",
+        "The text is tiny and full of typos.",
+        "The tutorial never ends and treats you like an idiot.",
+        "You can't remap the keys, [which is baffling|of all things].",
+        "The map looks like [a plate of spaghetti|a tax form], and opening it covers the thing you were trying to find.",
+        "How many currencies does one game need? I counted [five|six], and I still don't know what the [purple|blue] one is for."
+      ],
+      "reservation": [
+        "The menus could use a little tidying up.",
+        "I spotted a few typos in the text.",
+        {"text": "The map could be [clearer|more practical].", "kinds": ["rpg", "action", "horror", "management"]},
+        "The text could be a little bigger, although that might just be my eyes."
+      ],
+      "concession": [
+        "The menus are clear, so there's that.",
+        "The options menu is very thorough, and I should know, since I spent [an entire evening|a good hour] in it."
+      ],
+      "pros": [
+        "[clear|well-designed] menus"
+      ],
+      "cons": [
+        "[confusing|cluttered] menus"
+      ]
+    },
+    "price": {
+      "positive": [
+        "At this price, it's a steal.",
+        "You can't beat the value for money.",
+        "You [really|definitely] get your money's worth.",
+        "I've paid more for a [sandwich|parking ticket] that lasted ten minutes, and this has kept me busy for a month."
+      ],
+      "negative": [
+        "At this price, it's a bit of a joke.",
+        "There are in-app purchases on every single screen.",
+        "A [third|quarter] of the content is sold separately.",
+        "For that money I could have had [a very nice dinner|dinner for two], and dinner doesn't need updates.",
+        "You pay full price, and then it asks you, very politely, to buy [the hats|the other half]."
+      ],
+      "reservation": [
+        "It's maybe a little pricey at launch.",
+        "Wait for a small discount if you're on a budget.",
+        "It's not cheap, although I stopped thinking about it after the [second|third] evening."
+      ],
+      "concession": [
+        {"text": "I got it on sale, thankfully.", "about": ["origin"]},
+        {"text": "I only paid [half price|a few dollars] for it, so I'm less angry than I could be.", "about": ["origin"]}
+      ],
+      "pros": [
+        "a [fair|very reasonable] price"
+      ],
+      "cons": [
+        "an [excessive|unreasonable] price"
+      ]
+    },
+    "atmosphere": {
+      "positive": [
+        "Some evenings I didn't make any progress at all, I just wandered around, and those were some of the best ones.",
+        {"text": "There's a warmth to it that's hard to explain, as if the game were genuinely pleased to see you.", "kinds": ["puzzle", "management", "platformer", "rpg"]},
+        {"text": "I had to pause it, turn on the lights and [make some tea|check the front door], and then I went back for more.", "kinds": ["horror"]}
+      ],
+      "negative": [
+        "It has all the atmosphere of [a dentist's waiting room|an empty parking lot], and about as much to do."
+      ],
+      "reservation": [
+        "The mood takes a while to settle in, but once it does, you won't want to leave."
+      ],
+      "concession": [
+        "There are moments, usually when nothing is happening, when you can almost feel something."
+      ],
+      "pros": [
+        "an atmosphere you can sink into"
+      ],
+      "cons": [
+        "no atmosphere to speak of"
+      ]
+    },
+    "comparison": {
+      "positive": [
+        "If you know the classics of the genre, you'll recognize a few tricks, and you'll be surprised by [how much is new|how many are done better here].",
+        "It does with a tiny team what the giants of the industry have been [promising|failing to do] for ten years."
+      ],
+      "negative": [
+        "It borrows from [three or four|half a dozen] better games, and mostly it made me want to go and play those."
+      ],
+      "reservation": [
+        "It wears its influences on its sleeve, although it has enough ideas of its own to get away with it."
+      ],
+      "concession": [
+        "It's still more fun than most of the free games on my phone, for whatever that's worth."
+      ],
+      "pros": ["a new spin on the genre"],
+      "cons": [
+        "ideas borrowed from better games"
+      ]
+    },
+    "memory": {
+      "positive": [
+        "It took me right back to [Saturday mornings on the carpet|my cousin's basement|the summer I was twelve], with a bowl of cereal and nowhere to be.",
+        "It feels like the games I grew up with, or rather like the way I remember them, which is much kinder."
+      ],
+      "negative": [
+        "It's aimed at people who miss the old days, and all it did was remind me why we [stopped making games that way|threw those consoles out]."
+      ],
+      "reservation": [
+        "I may be giving it an extra point for nostalgia, and I'm at peace with that."
+      ],
+      "concession": [
+        "It does have an old-fashioned charm, like [a board game with missing pieces|a toy from a cereal box]."
+      ],
+      "pros": [],
+      "cons": []
+    },
+    "expectation": {
+      "positive": [
+        {"text": "I bought it to fill a [quiet weekend|gap between two bigger games], and the bigger games are still waiting.", "about": ["origin"]},
+        {"text": "I had it down as a game for kids, and I've since had to [apologize to my kids|take it away from them so that I could play].", "except": ["horror"], "about": ["kids"]}
+      ],
+      "negative": [
+        "They promised us a living world, and what I got was [four chickens and a windmill|a man who walks into a wall]."
+      ],
+      "reservation": [
+        "It isn't quite the revolution that people had announced, although I'd be happy with a few more like it."
+      ],
+      "concession": [
+        "I was ready to hate it, and I only dislike it, so I suppose that counts as progress."
+      ],
+      "pros": [
+        "much more than the trailer lets on"
+      ],
+      "cons": [
+        "a long list of broken promises"
+      ]
+    },
+    "multiplayer": {
+      "positive": [
+        "We play it every weekend, [three on the couch and one on the floor|two against two], and the neighbors have started to complain.",
+        "Playing with a friend changes everything, and half the fun is [blaming each other|arguing about whose fault it was].",
+        {"text": "You find a match in [ten|twenty] seconds, and people are surprisingly polite.", "about": ["online"]},
+        "My brother lives [two time zones|six hours] away, and this is how we talk now.",
+        "You can play on the same screen, side by side, like in the good old days."
+      ],
+      "negative": [
+        "Online, you wait [ten|fifteen] minutes for a match, and then it's always the same three people.",
+        {"text": "I got matched against players who've clearly been at it for years, and I spent my evening looking at the respawn screen.", "kinds": ["action", "platformer"]},
+        "The co-op mode is an afterthought, and the second player mostly [holds the door|carries the bags].",
+        "Somebody's [little brother|roommate] screamed into his microphone for a whole hour, and there's no mute button.",
+        {"text": "Two friends, one couch: that was the whole plan, and the game doesn't allow it.", "about": ["origin"]}
+      ],
+      "reservation": [
+        "It isn't nearly as good on your own, so round up a friend first.",
+        "The online mode is a bit quiet on weekdays.",
+        "You need a second controller, and it took us a while to stop fighting over the good one."
+      ],
+      "concession": [
+        "With friends it's almost good, but with friends I also enjoy [waiting in line|folding laundry].",
+        "The co-op mode did give us one very good evening."
+      ],
+      "pros": ["great fun with friends", "a very good co-op mode"],
+      "cons": ["an empty online mode"]
+    },
+    "kids": {
+      "kinds": ["rpg", "puzzle", "management", "platformer"],
+      "positive": [
+        "My [six|eight]-year-old figured it out before I did, and now gives me advice in a very patient voice.",
+        {"text": "I bought it for my [son|granddaughter], and we've played it together every Sunday since.", "about": ["origin", "gift"]},
+        "There's nothing in it I'd have to explain at dinner, and that's harder to find than you'd think.",
+        "The kids play it without fighting, and I'd have paid double for that."
+      ],
+      "negative": [
+        "My [son|daughter] lost interest after [twenty minutes|one afternoon], and went back to [the cardboard box|an old favorite].",
+        "It says that it's for ages seven and up, and my [eight|nine]-year-old was in tears by the second level.",
+        "There's so much text that I had to sit there and read it all out loud, with voices."
+      ],
+      "reservation": [
+        "The youngest ones will need help with the menus.",
+        {"text": "It's a bit much for a [five|six]-year-old, so plan on being called to the rescue.", "about": ["difficulty"]}
+      ],
+      "concession": [
+        "My [nephew|daughter] likes it, and has been known to like [glue|cold peas].",
+        "It did keep the kids quiet for one long car ride."
+      ],
+      "pros": [
+        "a big hit with the kids",
+        "easy enough for the whole family"
+      ],
+      "cons": [
+        "too complicated for younger kids"
+      ]
+    },
+    "delivery": {
+      "positive": [
+        {"text": "It came [two days early|the next morning], well wrapped, and it worked on the first try.", "about": ["format"]},
+        {"text": "I bought it used, and apart from a [sticker on the case|coffee ring on the manual], you'd never know.", "about": ["format", "origin"]},
+        {"text": "The case, the manual, the map: everything was there, and it smelled brand new.", "about": ["format"]}
+      ],
+      "negative": [
+        {"text": "The disc was scratched, and I've never seen what comes after the [second|third] level.", "about": ["format", "technical"]},
+        {"text": "They called it \"like new\", and there was somebody else's [name on the box|save file on it].", "about": ["format"]},
+        {"text": "It showed up [eight|ten] days late, in a torn envelope, with a footprint on it.", "about": ["format"]},
+        {"text": "There was no manual in the box, no map, nothing but a disc and a flyer.", "about": ["format"]}
+      ],
+      "reservation": [
+        {"text": "The case had a crack in it, but the disc was spotless.", "about": ["format"]},
+        {"text": "It took its time to arrive, so don't order it the week before a birthday.", "about": ["format", "gift"]}
+      ],
+      "concession": [
+        {"text": "It did arrive on time and in one piece, unlike the plot.", "about": ["format", "story"]},
+        {"text": "The box looks great on the shelf.", "about": ["format"]}
+      ],
+      "pros": [
+        "fast delivery",
+        "a used copy in great shape"
+      ],
+      "cons": ["a scratched disc", "a box in bad shape"]
+    },
+    "online": {
+      "positive": [
+        "It was installed in ten minutes, without an account, a launcher or a newsletter.",
+        "You can play it offline, on a train, in a basement, wherever you like."
+      ],
+      "negative": [
+        "It wants a connection even when you play alone, and my connection goes down every time it [rains|snows].",
+        "The servers were down the [first weekend|evening I'd set aside for it], and all I saw of the game was the logo.",
+        "I had to create [two|three] accounts and confirm my date of birth twice before I saw a title screen.",
+        {"text": "I put the disc in, and it asked me to download [forty|sixty] gigabytes, so what's on the disc?", "about": ["format", "delivery"]},
+        "It installs its own launcher, which installs its own updates, and somewhere in there I'm told there's a game."
+      ],
+      "reservation": [
+        "The first download is enormous, so start it before you go to bed.",
+        "You need an account to play, which is annoying for five minutes, and then you can forget about it."
+      ],
+      "concession": [
+        "The installation went smoothly, and I should have stopped there.",
+        {"text": "The servers do work, mostly because nobody's on them.", "about": ["multiplayer"]}
+      ],
+      "pros": ["a painless installation", "playable offline"],
+      "cons": [
+        "servers that are always down",
+        "an account required for everything"
+      ]
+    },
+    "extras": {
+      "positive": [
+        {"text": "The updates are free, and there's real stuff in them: [new levels|new characters], not just hats.", "about": ["price"]},
+        {"text": "There's no season pass, no loot box, no store: you buy a game, and you get a game.", "about": ["price"]},
+        {"text": "I bought the expansion as soon as the credits rolled, and I never do that.", "about": ["duration"]}
+      ],
+      "negative": [
+        {"text": "The best [character|level] is in an add-on, and the add-on costs half as much as the game.", "about": ["price"]},
+        {"text": "There's a store in the main menu, one in the pause menu, and one that pops up when you lose.", "about": ["price"]},
+        {"text": "The ending is sold separately, and I wish that I were joking.", "about": ["price", "story"]}
+      ],
+      "reservation": [
+        {"text": "The expansion is a little short for what it costs.", "about": ["price"]},
+        {"text": "There are a lot of paid extras, but you can ignore every one of them.", "about": ["price"]}
+      ],
+      "concession": [
+        {"text": "The free update did fix two or three things.", "about": ["technical"]}
+      ],
+      "pros": [
+        "free updates with real content"
+      ],
+      "cons": ["too many paid add-ons"]
+    },
+    "service": {
+      "positive": [
+        {"text": "I had a problem with my code, and support answered in [an hour|one evening], with a real name at the bottom.", "about": ["refund"]},
+        "The developers answer questions themselves, and they even thanked me for [reporting a typo|a drawing my daughter sent]."
+      ],
+      "negative": [
+        {"text": "I asked for a refund, and they told me that I'd played [eleven|six] minutes too long.", "about": ["refund"]},
+        {"text": "I sent it back [three|two] weeks ago, and I've heard more from my old school than from them.", "about": ["refund", "format"]},
+        {"text": "Support sent me the same copied answer [three|four] times, and suggested that I turn it off and on again.", "about": ["refund"]}
+      ],
+      "reservation": [
+        {"text": "Support takes a few days to answer, but they do answer.", "about": ["refund"]}
+      ],
+      "concession": [
+        {"text": "I did get my money back, quickly, so I suppose they're used to it.", "about": ["refund", "price"]}
+      ],
+      "pros": ["friendly support"],
+      "cons": [
+        "support that never answers"
+      ]
+    },
+    "fun": {
+      "positive": [
+        "It's fun, and I know that sounds simple, but try to remember the last time a game was just fun.",
+        "I laughed out loud [twice|several times], alone, in my living room.",
+        "I tell everybody I play it for the challenge, but really I play it because it makes me happy."
+      ],
+      "negative": [
+        "It's boring, politely and thoroughly boring, from the first level to the last.",
+        "I kept waiting for the fun to start, and then the credits rolled.",
+        {"text": "I caught myself [checking my email|reading the back of the box] in the middle of a fight.", "kinds": ["rpg", "action"]}
+      ],
+      "reservation": [
+        "The first hour is a bit dull, so give it a second one."
+      ],
+      "concession": [
+        "I had fun for about [an hour|forty minutes], and I remember it well."
+      ],
+      "pros": ["simply fun"],
+      "cons": ["not much fun"]
+    }
+  },
+  "contexts": [
+    {"text": "I played it [on the couch|at my desk|in bed], mostly [between nine and midnight|on weekends|after the kids' bedtime].", "about": ["place"]},
+    {"text": "For the record, I'm playing on [an old laptop|a five-year-old machine|a borrowed console], with [a controller that has seen better days|a very loud fan|a screen that's far too small].", "about": ["setup"]},
+    {"text": "I got it for [my birthday|the holidays], along with [a pair of socks|a houseplant|a book about bread], and guess which one I opened first.", "about": ["gift", "origin"]},
+    {"text": "My [nephew|daughter|roommate|coworker] plays it too, and we [compare notes over breakfast|have stopped speaking since I overtook him in chapter three|share exactly one brain cell between us].", "about": ["place"]},
+    {"text": "I had [a week off|a broken ankle|a very bad cold], [no plans at all|a mountain of snacks] and a brand-new game, so the conditions were ideal.", "about": ["place"]},
+    {"text": "I'm [over forty|a parent of three|a night nurse], and I get maybe [four|five] hours of playing time a week, so I choose carefully.", "about": ["place", "duration"]},
+    {"text": "I started it on [normal|easy], moved up to hard out of pride, and [moved back down very quickly|regretted it within minutes].", "about": ["difficulty"]},
+    {"text": "I'd been stuck on the same [two games|racing game] since [last spring|the beginning of the year], and I needed something new.", "about": ["place"]},
+    {"text": "It was a present for my [son|daughter|two nephews], and I was only going to [check that it worked|help with the first level].", "except": ["horror"], "about": ["origin", "gift", "kids", "place"]},
+    {"text": "There are [three|four] of us, we've been friends since [high school|our first jobs], and we play together every [Thursday|Sunday] night.", "about": ["multiplayer", "place"]},
+    {"text": "I found it [at a yard sale|in a secondhand store], for [five|eight] dollars, between [a waffle iron and a board game|two dance games].", "about": ["origin", "price", "format", "delivery", "surprise"]}
+  ],
+  "premises": [
+    "I won't spoil the setup, because [the first ten minutes are a lovely surprise|you should discover it with the controller in your hands].",
+    "The idea fits in one sentence, and [you'll understand it before the title screen fades|it's enough to keep the whole thing going].",
+    "You start with [almost nothing|a broken tool and a bad map], and [little by little it all opens up|the rest is up to you].",
+    {"text": "You play [a disgraced knight|the last apprentice of a dead wizard|a grave digger with a gift], sent to [collect a debt from a god|bury a king who won't stay dead|find out why the bells have stopped].", "kinds": ["rpg"]},
+    {"text": "Four [exiles|strangers] share [a cart|a curse|a stolen map], and [each of them is lying about something|only one of them can hold a sword].", "kinds": ["rpg"]},
+    {"text": "You're [a pilot without a plane|an agent who should have retired|the only guard still awake], dropped into [a flooded base|a city under curfew|a train that won't stop], with [one magazine|a radio that lies|a very bad plan].", "kinds": ["action"]},
+    {"text": "Someone has [stolen a satellite|taken over the harbor|sold the wrong briefcase], and you have [one night|six hours] to [get it back|make a lot of noise].", "kinds": ["action"]},
+    {"text": "Each room holds [a machine with one missing part|a door that only listens to music|a clock running backward], and [the solution is always in plain sight|you're alone with it for as long as it takes].", "kinds": ["puzzle"]},
+    {"text": "You move [mirrors|tiles|beams of light] around until [the picture makes sense|the door opens], while [an old inventor|a talking owl] pretends not to be watching.", "kinds": ["puzzle"]},
+    {"text": "You inherit [a bankrupt train station|a muddy field|half an island] and [three stubborn employees|a goat|a loan you'll never pay back], and you try to make it work.", "kinds": ["management"]},
+    {"text": "You run [a tiny port|a brewery|a mountain village], where everyone has [an opinion|a grudge], and [winter is always closer than you think|the ferry is always late].", "kinds": ["management"]},
+    {"text": "You're [a hazelnut with a cape|a very small robot|a fox in borrowed boots], and [someone has stolen the moon|the way home goes straight up|the floor can't be trusted].", "kinds": ["platformer"]},
+    {"text": "It's [forty|sixty] levels of [floating islands|angry vegetables|disappearing bridges], with [a rude parrot|a snail on a skateboard] showing you the way.", "kinds": ["platformer"]},
+    {"text": "You're [a night porter|a piano tuner|a social worker] sent to [a closed hotel|a house at the end of a flooded road], and [the previous one never came back|there's a light on upstairs].", "kinds": ["horror"]},
+    {"text": "You have [a flashlight|an old camera|a box of matches], [two batteries|eleven shots|one unlocked door], and [something that knows your name|a voice on the intercom].", "kinds": ["horror"]}
+  ],
+  "upturns": [
+    "That said,",
+    "Still,",
+    "On the other hand,",
+    "To be fair,"
+  ]
+}

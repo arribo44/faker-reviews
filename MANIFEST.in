@@ -1,0 +1,6 @@
+# The source distribution can run the test suite and regenerate the samples
+include CHANGELOG.md
+graft examples
+graft playground
+graft tools
+global-exclude __pycache__ *.py[cod]
