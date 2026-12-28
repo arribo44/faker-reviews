@@ -18,6 +18,8 @@ Review = dict[str, Any]
 # Like on a real site: mostly happy customers, and more 1s than 2s
 RATING_WEIGHTS = {1: 9, 2: 6, 3: 12, 4: 28, 5: 45}
 LENGTH_WEIGHTS = {"short": 25, "medium": 55, "long": 20}
+# Written by a manager about a colleague: a full name, and neither purchase nor votes
+MANAGER_TOPICS = {"employee"}
 # Attempts at a new text: before giving up in reviews(), before repeating one in iter_reviews()
 MAX_ATTEMPTS = 50
 SOFT_ATTEMPTS = 5
@@ -184,6 +186,18 @@ class ReviewProvider(BaseProvider):
         """``review()`` of computer software."""
         return self.review(topic="software", **options)
 
+    def airline_review(self, **options: Any) -> Review:
+        """``review()`` of an airline."""
+        return self.review(topic="airline", **options)
+
+    def course_review(self, **options: Any) -> Review:
+        """``review()`` of an online course."""
+        return self.review(topic="course", **options)
+
+    def employee_review(self, **options: Any) -> Review:
+        """``review()`` of an employee, written by a manager."""
+        return self.review(topic="employee", **options)
+
     def book_review(self, **options: Any) -> Review:
         """``review()`` of a book."""
         return self.review(topic="book", **options)
@@ -291,22 +305,26 @@ class ReviewProvider(BaseProvider):
                 if strict:
                     raise ValueError(f"Not enough different texts for {n} reviews with these options")
             texts.add(hash(text))
+            by_manager = chosen in MANAGER_TOPICS
             yield {
                 "topic": chosen,
                 "subject": name,
                 "rating": stars,
                 "title": title,
                 "text": text,
-                "author": self._author(),
+                "author": self._full_name() if by_manager else self._author(),
                 "date": self._date(),
-                "verified": random.random() < 0.8,
+                "verified": not by_manager and random.random() < 0.8,
                 # Most reviews get no or few votes, a few get many
-                "helpful_votes": int(random.paretovariate(0.9)) - 1 if random.random() < 0.6 else 0,
+                "helpful_votes": 0 if by_manager or random.random() >= 0.6 else int(random.paretovariate(0.9)) - 1,
             }
 
     def _date(self) -> str:
         """A day of the last two years. Not Faker's: on Windows, it would shift the texts of a same seed."""
         return (date.today() - timedelta(days=int(self.generator.random.random() * 730))).isoformat()
+
+    def _full_name(self) -> str:
+        return f"{self.generator.first_name()} {self.generator.last_name()}"
 
     def _author(self) -> str:
         """A pseudonym, or a first name and an initial."""

@@ -1,0 +1,513 @@
+{
+  "subjects": {
+    "sales": {
+      "names": [
+        "Camille Latournure",
+        "Bastien Poignefranche",
+        "Inès Vandemoulin",
+        "Sacha Belledevise",
+        "Karim Toutelaine",
+        "Odile Grandcompte"
+      ],
+      "heads": ["Camille", "Bastien", "Inès", "Sacha", "Karim", "Odile", "Thibault", "Leïla"],
+      "complements": [
+        "Latournure",
+        "Poignefranche",
+        "Vandemoulin",
+        "Belledevise",
+        "Toutelaine",
+        "Grandcompte",
+        "Beauparler",
+        "Marchandeau-Lys"
+      ]
+    },
+    "developer": {
+      "names": [
+        "Noé Pointvirgule",
+        "Yasmine Bouclier",
+        "Malo Deparenthèse",
+        "Agathe Compilon",
+        "Dimitri Sansbogue",
+        "Lou Terminal-Roche"
+      ],
+      "heads": ["Noé", "Yasmine", "Malo", "Agathe", "Dimitri", "Lou", "Nour", "Edgar"],
+      "complements": ["Pointvirgule", "Bouclier", "Deparenthèse", "Compilon", "Sansbogue", "Terminal-Roche", "Branchefort", "Octave-Lebit"]
+    },
+    "support": {
+      "names": [
+        "Dominique Patiençal",
+        "Mehdi Bonsecours",
+        "Rosalie Doucevoix",
+        "Alix Combiné",
+        "Firmin Labonnécoute",
+        "Aïcha Rappelle-Dubois"
+      ],
+      "heads": ["Dominique", "Mehdi", "Rosalie", "Alix", "Firmin", "Aïcha", "Solène", "Jules"],
+      "complements": ["Patiençal", "Bonsecours", "Doucevoix", "Combiné", "Labonnécoute", "Rappelle-Dubois", "Merciaud", "Toutouïe"]
+    },
+    "accounting": {
+      "names": [
+        "Bernadette Justecompte",
+        "Ulysse Virgulard",
+        "Fatou Bilandier",
+        "Claude Troisdécimales",
+        "Éloi Tirelirot",
+        "Margaux Solde-Dupré"
+      ],
+      "heads": ["Bernadette", "Ulysse", "Fatou", "Claude", "Éloi", "Margaux", "Hugo", "Samira"],
+      "complements": ["Justecompte", "Virgulard", "Bilandier", "Troisdécimales", "Tirelirot", "Solde-Dupré", "Centimard", "Lafacture"]
+    },
+    "logistics": {
+      "names": [
+        "Marius Palettier",
+        "Élodie Cartonnel",
+        "Andrea Deboncolis",
+        "Youssef Transpalette",
+        "Gwenaëlle Hangard",
+        "Charlie Tournequai"
+      ],
+      "heads": ["Marius", "Élodie", "Andrea", "Youssef", "Gwenaëlle", "Charlie", "Raoul", "Nadia"],
+      "complements": ["Palettier", "Cartonnel", "Deboncolis", "Hangard", "Tournequai", "Lachargeur", "Rampillon", "Bonrangement"]
+    },
+    "marketing": {
+      "names": [
+        "Capucine Sloganier",
+        "Théo Beaulogo",
+        "Maëlle Bellecampagne",
+        "Morgan Affichard",
+        "Rayan Bonnaccroche",
+        "Eugénie Tendancieu"
+      ],
+      "heads": ["Capucine", "Théo", "Maëlle", "Morgan", "Rayan", "Eugénie", "Oscar", "Lina"],
+      "complements": ["Sloganier", "Beaulogo", "Bellecampagne", "Affichard", "Bonnaccroche", "Tendancieu", "Lavitrine", "Motjuste"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Une année remarquable|Une année exemplaire]",
+      {"text": "[Très au-dessus des attentes|Bien au-dessus des attentes]", "about": ["goals"]},
+      {"text": "Un pilier de l'équipe", "about": ["team"]},
+      {"text": "Objectifs dépassés, bonne humeur comprise", "about": ["goals", "attitude"]},
+      {"text": "À promouvoir sans attendre", "about": ["potential"]},
+      "Une référence pour le service",
+      {"text": "[Résultats excellents|Des résultats excellents]", "about": ["goals"]},
+      {"text": "Un vrai talent, et de la méthode", "about": ["organization"]},
+      {"text": "L'équipe a gagné un point d'appui", "about": ["reliability"]},
+      "Rien à corriger, beaucoup à copier"
+    ],
+    "4": [
+      "[Très bon travail|Un très bon travail]",
+      "[Très bonne année|Une très bonne année]",
+      {"text": "Au-dessus des attentes", "about": ["goals"]},
+      "Du sérieux, et de l'élan",
+      {"text": "Une progression nette", "about": ["learning"]},
+      {"text": "Une valeur sûre", "about": ["reliability"]},
+      "Très bon niveau, un détail à régler",
+      {"text": "Place à des dossiers plus lourds", "about": ["potential"]},
+      "Une année solide, une marge connue"
+    ],
+    "3": [
+      {"text": "[Conforme aux attentes|Globalement conforme aux attentes]", "about": ["goals"]},
+      "[Bilan correct|Un bilan correct]",
+      "Du bon, et du moins bon",
+      "Un travail honnête",
+      {"text": "Résultats inégaux", "about": ["goals"]},
+      {"text": "Du potentiel à réveiller", "about": ["potential"]},
+      "Année en demi-teinte",
+      "Peut mieux faire, et le sait"
+    ],
+    "2": [
+      {"text": "[En dessous des attentes|Un peu en dessous des attentes]", "about": ["goals"]},
+      "[Bilan décevant|Un bilan décevant]",
+      {"text": "Des progrès attendus", "about": ["learning"]},
+      {"text": "Trop d'oublis", "about": ["quality"]},
+      {"text": "Des délais trop souvent dépassés", "about": ["deadlines"]},
+      "Un trimestre difficile",
+      {"text": "À suivre de près", "about": ["autonomy"]},
+      {"text": "L'effort se voit, le résultat moins", "about": ["goals"]}
+    ],
+    "1": [
+      "[Insuffisant|Très insuffisant]",
+      "[Bilan très insuffisant|Un bilan très insuffisant]",
+      {"text": "Objectifs non atteints", "about": ["goals"]},
+      {"text": "Un plan de redressement s'impose", "about": ["plan"]},
+      {"text": "La confiance est à reconstruire", "about": ["reliability"]},
+      {"text": "Rien n'a été livré à temps", "about": ["deadlines"]},
+      "Une situation qui ne peut pas durer",
+      {"text": "Le poste ne convient pas", "about": ["potential"]},
+      {"text": "Aucun progrès depuis le dernier entretien", "about": ["learning"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Objectifs dépassés, dossiers propres, et une équipe qui travaille mieux autour.", "about": ["goals", "team"]},
+      {"text": "Quand un dossier brûle, tout le monde pense à la même personne.", "about": ["reliability"]},
+      {"text": "{subject} a formé trois collègues cette année, sans qu'on le lui demande.", "about": ["mentoring"]},
+      {"text": "Je n'ai relu aucun de ses rapports deux fois, et j'aime relire.", "about": ["quality"]},
+      {"text": "{subject} trouve la solution pendant que nous cherchons encore la salle de réunion.", "about": ["initiative"]},
+      {"text": "Les clients demandent {subject} par son nom, et patientent s'il le faut.", "about": ["customers"]},
+      {"text": "Une année sans retard, sans drame et sans tableau rouge.", "about": ["deadlines"]},
+      {"text": "J'aimerais avoir trois {subject} dans l'équipe, et je n'ai qu'un budget.", "about": ["team"]},
+      {"text": "Son compte rendu tient en une page, et il n'y manque rien.", "about": ["communication"]},
+      {"text": "{subject} est en mesure de prendre ma place, et je l'écris en toute sérénité.", "about": ["potential"]}
+    ],
+    "4": [
+      {"text": "Un très bon travail, rendu à l'heure, avec parfois une pièce jointe oubliée.", "about": ["deadlines"]},
+      {"text": "{subject} dépasse ses objectifs, et pourrait le dire un peu plus fort.", "about": ["goals", "communication"]},
+      {"text": "Une année solide, et des réunions encore un peu longues.", "about": ["meetings"]},
+      {"text": "L'équipe compte sur {subject}, et elle a raison.", "about": ["team"]},
+      {"text": "Très bon niveau technique, et une aversion connue pour les tableaux de suivi.", "about": ["knowledge", "organization"]},
+      {"text": "De belles initiatives, dont une ou deux méritaient un courriel avant.", "about": ["initiative"]},
+      {"text": "{subject} progresse vite, et prend maintenant les dossiers que l'on se repassait.", "about": ["learning"]},
+      "Un travail fiable, à qui il manque seulement un peu d'audace."
+    ],
+    "3": [
+      {"text": "Le travail est fait, rarement avant, rarement mieux que prévu.", "about": ["deadlines"]},
+      "De très bonnes semaines, et d'autres dont je cherche encore la trace.",
+      {"text": "{subject} remplit sa fiche de poste, sans jamais dépasser dans la marge.", "about": ["initiative"]},
+      {"text": "Les objectifs sont atteints à moitié, et la moitié est bien faite.", "about": ["goals"]},
+      {"text": "Un bon esprit d'équipe, et un agenda qui demande de l'aide.", "about": ["team", "organization"]},
+      {"text": "Les compétences sont là, et la régularité prend son temps.", "about": ["reliability"]},
+      "Rien d'inquiétant, rien de marquant, et un entretien plutôt court.",
+      {"text": "{subject} sait faire, et attend un peu trop qu'on le lui rappelle.", "about": ["autonomy"]}
+    ],
+    "2": [
+      {"text": "Le même rapport m'est revenu trois fois, avec trois erreurs différentes.", "about": ["quality"]},
+      {"text": "Les échéances semblent être, pour {subject}, une forme de conversation.", "about": ["deadlines"]},
+      {"text": "{subject} commence beaucoup de choses, et j'en ai compté peu à la fin.", "about": ["organization"]},
+      {"text": "Il faut souvent demander où en est le dossier, et souvent chercher le dossier.", "about": ["autonomy"]},
+      {"text": "Le dernier entretien fixait quatre priorités, et une seule a bougé.", "about": ["goals"]},
+      {"text": "Les clients rappellent, et ce n'est pas pour remercier.", "about": ["customers"]},
+      {"text": "L'équipe compense, et commence à le dire.", "about": ["team"]},
+      {"text": "Beaucoup de réunions, peu de décisions, aucun compte rendu.", "about": ["meetings"]}
+    ],
+    "1": [
+      {"text": "Aucun des objectifs de l'année n'est atteint, et l'un d'eux n'a pas été ouvert.", "about": ["goals"]},
+      {"text": "Trois relances par dossier, et parfois plus de dossier.", "about": ["reliability"]},
+      {"text": "Le projet a pris six mois de retard, et la première alerte vient du client.", "about": ["deadlines", "communication"]},
+      {"text": "Les consignes ont été répétées, écrites, puis affichées.", "about": ["communication"]},
+      {"text": "Le travail rendu a dû être refait en entier par l'équipe.", "about": ["quality", "team"]},
+      {"text": "Quatre points de suivi prévus, quatre absences sans prévenir.", "about": ["meetings"]},
+      {"text": "La formation proposée en mars n'a jamais été commencée.", "about": ["learning"]},
+      {"text": "Nous avons perdu deux clients, et une bonne partie de leur courrier.", "about": ["customers"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "{subject} a passé l'année à rendre simples des dossiers qui ne l'étaient pas.", "about": ["quality"]},
+      {"text": "{subject} a dépassé tous ses objectifs, puis a demandé la suite.", "about": ["goals"]},
+      {"text": "Je travaille avec {subject} depuis [un an|deux ans], et je n'ai pas encore eu besoin d'une relance.", "about": ["reliability"]},
+      {"text": "{subject} fait partie des personnes qui améliorent une réunion en y entrant.", "about": ["meetings"]},
+      "Cette évaluation est la plus facile de l'année, et je remercie {subject} pour le temps gagné.",
+      {"text": "Depuis l'arrivée de notre collègue, l'équipe rit davantage et livre plus tôt.", "about": ["team"]},
+      {"text": "{subject} voit les problèmes avant nous, et arrive avec deux solutions.", "about": ["initiative"]},
+      {"text": "On m'a proposé d'échanger {subject} contre deux personnes d'un autre service, et j'ai refusé.", "about": ["team"]},
+      {"text": "{subject} a repris un projet que nous pensions enterrer, et le client nous a écrit pour nous féliciter.", "about": ["customers"]},
+      {"text": "{subject} a signé [quatorze|vingt] contrats cette année, et aucun client ne s'est senti pressé.", "about": ["goals"], "kinds": ["sales"]},
+      {"text": "{subject} relit notre code, et les mises en production du vendredi ne font plus peur.", "about": ["quality"], "kinds": ["developer"]},
+      {"text": "{subject} a clôturé les comptes avec deux jours d'avance, une première depuis dix ans.", "about": ["deadlines"], "kinds": ["accounting"]},
+      {"text": "{subject} a réorganisé l'entrepôt en un mois, et l'on retrouve enfin les rayons.", "about": ["organization"], "kinds": ["logistics"]}
+    ],
+    "4": [
+      {"text": "{subject} a fait une très bonne année, avec une fin plus forte que le début.", "about": ["learning"]},
+      {"text": "{subject} livre un travail sérieux, et il reste un ou deux réglages à faire.", "about": ["quality"]},
+      {"text": "Trois mots résument l'année pour {subject} : méthode, vitesse, discrétion.", "about": ["reliability"]},
+      {"text": "{subject} a pris de l'assurance, et cela se voit dans les dossiers.", "about": ["learning"]},
+      {"text": "{subject} tient très bien son poste, et regarde déjà le suivant.", "about": ["potential"]},
+      {"text": "{subject} reçoit des sujets de plus en plus complexes, et je dors aussi bien.", "about": ["reliability"]},
+      {"text": "{subject} apporte beaucoup au service, parfois sans nous prévenir.", "about": ["communication"]},
+      {"text": "Très bon bilan pour {subject}, qui a tenu ses engagements presque partout.", "about": ["goals"]}
+    ],
+    "3": [
+      {"text": "{subject} fait son travail, et je sais qu'il y a mieux en réserve.", "about": ["potential"]},
+      "L'année a eu deux saisons pour {subject}, et la première était la bonne.",
+      {"text": "{subject} atteint une partie de ses objectifs, avec une régularité encore à trouver.", "about": ["goals", "reliability"]},
+      "Le bilan est équilibré, ce qui est une façon polie de dire partagé.",
+      {"text": "{subject} a les compétences du poste, et les utilise un jour sur deux.", "about": ["knowledge"]},
+      {"text": "{subject} avance bien avec un cadre précis, et un peu moins sans lui.", "about": ["autonomy"]},
+      "Je n'ai rien de grave contre {subject}, et peu de choses à encadrer au mur."
+    ],
+    "2": [
+      {"text": "{subject} n'a pas tenu le rythme convenu en début d'année.", "about": ["deadlines"]},
+      {"text": "{subject} a de la bonne volonté, et elle n'arrive pas encore jusqu'aux dossiers.", "about": ["quality"]},
+      {"text": "Nous avions fixé un cap avec {subject}, et je cherche encore la boussole.", "about": ["goals"]},
+      "Le premier semestre appelait un sursaut, et je l'attends toujours.",
+      {"text": "{subject} demande beaucoup de suivi pour un poste qui en demande peu.", "about": ["autonomy"]},
+      {"text": "{subject} travaille dans son coin, et le reste de l'équipe découvre les surprises.", "about": ["team", "communication"]},
+      {"text": "Les mêmes remarques figuraient déjà dans l'évaluation précédente.", "about": ["learning"]}
+    ],
+    "1": [
+      {"text": "{subject} n'a atteint aucun des objectifs fixés ensemble.", "about": ["goals"]},
+      {"text": "Malgré [trois|quatre] points de suivi, rien n'a changé pour {subject}.", "about": ["plan"]},
+      {"text": "{subject} a laissé des dossiers sans réponse pendant des semaines.", "about": ["reliability"]},
+      "J'écris rarement une évaluation aussi sévère, et j'ai pris une semaine pour la relire.",
+      {"text": "{subject} ne remplit pas aujourd'hui les exigences de son poste.", "about": ["knowledge"]},
+      {"text": "Cette année, le travail a surtout consisté à réparer ce qu'avait livré {subject}.", "about": ["quality"]},
+      {"text": "Les engagements pris en janvier par {subject} sont restés en janvier.", "about": ["deadlines"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Je propose une augmentation, et je ne suis pas d'humeur à négocier.", "about": ["raise"]},
+      {"text": "Je recommande une promotion dès cette année.", "about": ["potential"]},
+      "Merci pour cette année, sincèrement.",
+      "Mon seul objectif pour l'an prochain est de garder cette personne chez nous.",
+      {"text": "Il ne me reste qu'à trouver des défis à la hauteur.", "about": ["potential"]},
+      "Continuez ainsi, et pensez à prendre vos congés.",
+      {"text": "Une prime me paraît être le minimum.", "about": ["raise"]},
+      {"text": "Toute l'équipe aurait pu signer cette évaluation.", "about": ["team"]}
+    ],
+    "4": [
+      {"text": "Je suis favorable à une augmentation.", "about": ["raise"]},
+      {"text": "Encore un peu d'aisance à l'oral, et la suite s'écrira vite.", "about": ["communication"]},
+      {"text": "Prochaine étape : piloter un projet de bout en bout.", "about": ["potential"]},
+      "Une très bonne année, à confirmer sans pression.",
+      "Je renouvelle toute ma confiance.",
+      {"text": "Un poste plus large se prépare, et nous en reparlerons au printemps.", "about": ["potential"]},
+      "Le cap est bon, gardons-le."
+    ],
+    "3": [
+      {"text": "Nous ferons le point dans trois mois.", "about": ["plan"]},
+      {"text": "Un accompagnement léger devrait suffire.", "about": ["plan"]},
+      {"text": "J'attends plus de régularité l'an prochain.", "about": ["reliability"]},
+      "Le poste convient, et l'envie doit suivre.",
+      {"text": "Deux objectifs clairs valent mieux que six oubliés.", "about": ["goals"]},
+      {"text": "La marge de progression est réelle, et le calendrier aussi.", "about": ["learning"]},
+      "À nous deux de rendre le prochain bilan plus intéressant."
+    ],
+    "2": [
+      {"text": "Un plan d'action commence la semaine prochaine.", "about": ["plan"]},
+      {"text": "Je reste disponible, à condition que l'on me sollicite.", "about": ["communication"]},
+      {"text": "Une formation est prévue, et je compte sur sa présence.", "about": ["learning"]},
+      "Les six prochains mois seront décisifs.",
+      {"text": "Pas d'augmentation cette année.", "about": ["raise"]},
+      "Je crois encore à un redressement, et j'aimerais des preuves.",
+      "Nous repartons de la base, calmement."
+    ],
+    "1": [
+      {"text": "Un entretien est fixé avec les ressources humaines.", "about": ["plan"]},
+      {"text": "Je ne peux pas valider la période d'essai.", "about": ["trial"]},
+      {"text": "Un changement de poste me paraît préférable pour tout le monde.", "about": ["potential"]},
+      {"text": "Sans changement rapide, nous devrons nous séparer.", "about": ["plan"]},
+      {"text": "La confiance ne se décrète pas, et elle n'y est plus.", "about": ["reliability"]},
+      "Ma porte reste ouverte, mais pas indéfiniment.",
+      "Je regrette d'avoir à l'écrire."
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Toutefois,", "Côté progrès à faire,"],
+  "lists": {
+    "pros": ["Points forts : {}.", "À saluer : {}.", "Les réussites : {}.", "Ce que j'apprécie : {}."],
+    "cons": [
+      "Axes de progrès : {}.",
+      "Points à travailler : {}.",
+      "Les difficultés : {}.",
+      "Ce qui doit changer : {}."
+    ]
+  },
+  "contexts": [
+    {"text": "Cette évaluation couvre [l'année écoulée|les six derniers mois|le dernier trimestre], avec [deux projets importants|une réorganisation au milieu|un démarrage assez calme].", "about": ["place"]},
+    {"text": "J'encadre {subject} depuis [un an|dix-huit mois|trois ans], dans une équipe de [cinq|huit|douze] personnes.", "about": ["place", "team"]},
+    {"text": "Nous nous sommes vus [tous les mois|toutes les deux semaines|chaque trimestre] pour faire le point, [en personne|à distance|autour d'un café].", "about": ["place", "meetings"]},
+    {"text": "{subject} a rejoint le service [au printemps|en septembre|juste avant l'été], après [une première expérience ailleurs|plusieurs années dans un autre service].", "about": ["place"]},
+    {"text": "L'année a été [chargée|agitée|plutôt calme] pour tout le service, avec [un départ non remplacé|un nouveau logiciel|un déménagement de bureaux].", "about": ["place"]},
+    {"text": "J'ai recueilli l'avis de [deux|trois|quatre] collègues avant d'écrire, et [ils se rejoignent|ils complètent le mien].", "about": ["place", "team"]}
+  ],
+  "premises": [
+    {"text": "Trois objectifs étaient fixés : [tenir les délais|réduire les erreurs|partager l'information], [documenter le travail|gagner en autonomie|accueillir un nouveau collègue] et terminer le projet en cours.", "about": ["goals"]},
+    {"text": "Ses missions vont [du suivi quotidien|du traitement des demandes|de la préparation des dossiers] à [la présentation des résultats|la relation avec les autres services|la formation des arrivants].", "about": ["scope"]},
+    {"text": "Le poste demande [de la rigueur|de la réactivité|de la patience], [un bon relationnel|le goût du détail|le sens des priorités] et une certaine résistance aux réunions.", "about": ["scope", "meetings"]},
+    {"text": "Le portefeuille compte [quarante|soixante|cent] clients, dont [deux très exigeants|un grand compte|plusieurs historiques].", "about": ["customers", "scope"], "kinds": ["sales", "support"]},
+    {"text": "L'équipe livre une version [toutes les deux semaines|chaque mois], et chacun relit [le code d'un collègue|au moins une demande par jour].", "about": ["scope", "quality"], "kinds": ["developer"]}
+  ],
+  "upturns": ["Cela dit,", "Malgré tout,", "Côté positif,", "Il faut aussi le dire :"],
+  "aspects": {
+    "goals": {
+      "positive": [
+        "Les objectifs ont été atteints dès l'automne, et le dernier trimestre a servi à prendre de l'avance."
+      ],
+      "negative": [
+        "Sur quatre objectifs, un seul est atteint, et c'est celui que nous avions fixé pour se mettre en jambes."
+      ],
+      "reservation": [
+        "Un objectif sur cinq reste ouvert, pour des raisons qui ne tiennent pas toutes à son travail."
+      ],
+      "concession": [
+        "Un des objectifs a été dépassé, et j'aurais préféré que ce soit l'un des trois prioritaires."
+      ],
+      "pros": ["des objectifs dépassés"],
+      "cons": ["des objectifs manqués"]
+    },
+    "deadlines": {
+      "positive": ["Les délais sont tenus, et quand ils ne peuvent pas l'être, je le sais une semaine avant."],
+      "negative": ["Les délais glissent sans un mot, et je découvre le retard le jour de la livraison."],
+      "reservation": ["Un ou deux dossiers sont arrivés de justesse, complets et avec des excuses."],
+      "concession": ["Les dossiers arrivent tard, et ils arrivent presque tous."],
+      "pros": ["des délais respectés"],
+      "cons": ["des retards fréquents"]
+    },
+    "quality": {
+      "positive": [
+        "Ses dossiers sont précis, bien présentés, et servent aujourd'hui de modèle aux autres services."
+      ],
+      "negative": [
+        "Les dossiers comportent des erreurs qu'une simple relecture aurait évitées, page de garde comprise."
+      ],
+      "reservation": ["Il reste quelques coquilles dans les documents longs, et le fond est toujours juste."],
+      "concession": ["La présentation est très soignée, et les chiffres gagneraient à l'être aussi."],
+      "pros": ["un travail précis"],
+      "cons": ["des erreurs d'inattention"]
+    },
+    "team": {
+      "positive": [
+        "L'ambiance du service lui doit beaucoup, et les collègues viennent demander conseil sans prendre rendez-vous."
+      ],
+      "negative": [
+        "Le travail avec les collègues est tendu, et plusieurs d'entre eux préfèrent désormais passer par moi."
+      ],
+      "reservation": ["L'esprit d'équipe est bon, et il reste à associer les autres un peu plus tôt."],
+      "concession": ["L'entente avec les collègues est excellente, surtout près de la machine à café."],
+      "pros": ["un excellent esprit d'équipe"],
+      "cons": ["une collaboration difficile"]
+    },
+    "communication": {
+      "positive": ["Ses messages sont courts, clairs, et l'on sait en les fermant ce qu'il faut faire."],
+      "negative": [
+        "L'information circule mal, et j'apprends l'essentiel par la bande, souvent un vendredi soir."
+      ],
+      "reservation": ["La communication est claire à l'écrit, et encore un peu timide en réunion."],
+      "concession": ["Les courriels sont nombreux et très polis, même quand ils ne contiennent pas la réponse."],
+      "pros": ["une communication claire"],
+      "cons": ["une information mal partagée"]
+    },
+    "initiative": {
+      "positive": [
+        "Trois de ses idées ont été adoptées cette année, et l'une d'elles nous fait gagner une matinée par semaine."
+      ],
+      "negative": ["Rien n'avance sans consigne, et une consigne ne suffit pas toujours."],
+      "reservation": [
+        "Les idées sont bonnes, et il faudrait les proposer sans attendre qu'on fasse le tour de la table."
+      ],
+      "concession": ["Les idées ne manquent pas, et j'attends avec intérêt qu'une d'elles soit menée au bout."],
+      "pros": ["un vrai sens de l'initiative"],
+      "cons": ["peu d'initiatives"]
+    },
+    "learning": {
+      "positive": [
+        "Un nouveau logiciel est arrivé en mars, et dès avril c'est à cette personne que l'on posait les questions."
+      ],
+      "negative": ["La formation suivie au printemps n'a pas encore changé les habitudes, ni les résultats."],
+      "reservation": ["L'apprentissage du nouvel outil a pris du temps, et il est maintenant solide."],
+      "concession": ["La volonté d'apprendre est réelle, et je propose de commencer par les bases."],
+      "pros": ["une progression rapide"],
+      "cons": ["des progrès trop lents"]
+    },
+    "autonomy": {
+      "positive": ["Je confie un sujet le lundi, et je n'en entends parler que lorsqu'il est réglé."],
+      "negative": ["Chaque étape demande une validation, et la validation demande souvent une seconde réunion."],
+      "reservation": ["L'autonomie est là sur les sujets connus, et elle vient peu à peu sur les autres."],
+      "concession": ["L'indépendance est grande, au point que je ne sais pas toujours sur quoi elle porte."],
+      "pros": ["une grande autonomie"],
+      "cons": ["un besoin constant de suivi"]
+    },
+    "reliability": {
+      "positive": ["Ce qui est promis est fait, et ce qui ne peut pas être fait n'est pas promis."],
+      "negative": ["Les engagements varient d'une semaine à l'autre, et l'équipe a cessé de s'y appuyer."],
+      "reservation": ["La régularité a flanché un peu en été, et elle est revenue avec la rentrée."],
+      "concession": ["Certaines semaines sont excellentes, et j'aimerais pouvoir les prévoir."],
+      "pros": ["une fiabilité totale"],
+      "cons": ["un manque de régularité"]
+    },
+    "organization": {
+      "positive": [
+        "Son classement est si clair que nous avons retrouvé un contrat de la décennie passée en deux minutes."
+      ],
+      "negative": [
+        "Les priorités changent selon le dernier message reçu, et le plus urgent attend en bas de la pile."
+      ],
+      "reservation": ["L'organisation est personnelle, et un remplaçant aurait besoin d'une carte."],
+      "concession": ["Le bureau est parfaitement rangé, et les dossiers le seront peut-être un jour."],
+      "pros": ["une organisation exemplaire"],
+      "cons": ["des priorités confuses"]
+    },
+    "customers": {
+      "positive": ["Les clients citent son nom dans leurs messages, et ce sont des messages que l'on garde."],
+      "negative": ["Deux clients ont demandé un autre interlocuteur, et je n'ai pas su quoi leur opposer."],
+      "reservation": ["Le contact avec les clients est bon, et gagnerait à être un peu plus fréquent."],
+      "concession": ["Les clients apprécient sa gentillesse, et attendent toujours leur devis."],
+      "pros": ["des clients satisfaits"],
+      "cons": ["des clients mécontents"]
+    },
+    "knowledge": {
+      "positive": [
+        "La maîtrise du métier est complète, et les questions difficiles finissent toutes sur son bureau."
+      ],
+      "negative": [
+        "Les bases du métier restent fragiles, et cela se voit dès que le dossier sort de l'ordinaire."
+      ],
+      "reservation": ["La technique est très bonne, et le vocabulaire mériterait d'être traduit pour les autres."],
+      "concession": ["Les connaissances théoriques sont solides, et la pratique les attend."],
+      "pros": ["une vraie maîtrise du métier"],
+      "cons": ["des bases à consolider"]
+    },
+    "meetings": {
+      "positive": ["Ses réunions commencent à l'heure, finissent avant, et une décision en sort à chaque fois."],
+      "negative": [
+        "Les réunions se passent sans prise de parole, et les désaccords arrivent ensuite par courriel."
+      ],
+      "reservation": ["Les présentations sont un peu longues, et la dernière diapositive est toujours la bonne."],
+      "concession": ["La présence en réunion est irréprochable, et silencieuse."],
+      "pros": ["des réunions utiles"],
+      "cons": ["une absence de préparation"]
+    },
+    "attitude": {
+      "positive": ["La bonne humeur tient même en fin de trimestre, ce que je n'avais observé chez personne."],
+      "negative": ["Les remarques sont reçues comme des attaques, et la conversation s'arrête là."],
+      "reservation": ["Un peu de découragement au milieu de l'année, vite dissipé après une discussion franche."],
+      "concession": [
+        "Les remarques sont toujours acceptées avec le sourire, et rangées au même endroit que les précédentes."
+      ],
+      "pros": ["un excellent état d'esprit"],
+      "cons": ["un accueil froid des remarques"]
+    },
+    "pressure": {
+      "positive": [
+        "Un client nous a lâché une urgence la veille d'un pont, et le calme de son bureau a gagné tout l'étage."
+      ],
+      "negative": ["Dès que la charge augmente, les réponses s'espacent et les erreurs se rapprochent."],
+      "reservation": ["Les périodes chargées restent un peu délicates, et l'aide est maintenant demandée à temps."],
+      "concession": ["Le calme est total sous la pression, et j'aurais aimé un peu d'inquiétude."],
+      "pros": ["un grand calme sous pression"],
+      "cons": ["une charge mal gérée"]
+    },
+    "mentoring": {
+      "positive": ["Deux nouveaux ont appris le métier à ses côtés, et ils parlent déjà comme des anciens."],
+      "negative": ["Le savoir reste dans sa tête, et nous l'avons mesuré pendant ses congés."],
+      "reservation": ["Le partage du savoir est généreux, et il faudrait maintenant l'écrire quelque part."],
+      "concession": ["Les nouveaux ont été très bien accueillis, puis un peu oubliés."],
+      "pros": ["un vrai talent pour transmettre"],
+      "cons": ["un savoir peu partagé"]
+    },
+    "meticulous": {
+      "kinds": ["accounting", "logistics", "developer"],
+      "positive": [
+        "Un écart minuscule dormait dans nos tableaux depuis deux ans, et c'est à son œil que nous devons sa découverte."
+      ],
+      "negative": ["Les contrôles prévus ne sont pas faits, et l'inventaire garde ses mystères."],
+      "reservation": ["Les vérifications sont parfaites, et parfois plus longues que la tâche elle-même."],
+      "concession": ["Les contrôles sont faits avec soin, sur les dossiers déjà contrôlés."],
+      "pros": ["un sens du détail remarquable"],
+      "cons": ["des contrôles oubliés"]
+    },
+    "creativity": {
+      "kinds": ["marketing", "developer", "sales"],
+      "positive": [
+        "Sa dernière proposition a fait lever les yeux de tous les écrans, et le client l'a retenue sans retouche."
+      ],
+      "negative": ["Les propositions se ressemblent d'un trimestre à l'autre, jusqu'à la couleur du fond."],
+      "reservation": ["Les idées partent dans tous les sens, et la bonne se trouve toujours parmi elles."],
+      "concession": ["La créativité est débordante, et le budget l'est aussi devenu."],
+      "pros": ["une belle créativité"],
+      "cons": ["des propositions répétitives"]
+    }
+  }
+}

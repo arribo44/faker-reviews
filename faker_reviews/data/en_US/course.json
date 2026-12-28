@@ -1,0 +1,567 @@
+{
+  "subjects": {
+    "coding": {
+      "names": [
+        "Code Without Tears",
+        "My First Bug",
+        "Loops & Loopholes",
+        "Programming in Slippers",
+        "Curly Braces for All",
+        "A Website by Sunday"
+      ],
+      "heads": [
+        "Programming",
+        "Web Development",
+        "Algorithms",
+        "Coding",
+        "Databases",
+        "The Command Line",
+        "Software Testing",
+        "Making a Game"
+      ],
+      "complements": [
+        "Made Gentle",
+        "Step by Step",
+        "from Scratch",
+        "for the Easily Distracted",
+        "in Thirty Evenings",
+        "Without Jargon",
+        "the Hands-On Way",
+        "Level 2"
+      ]
+    },
+    "datascience": {
+      "names": [
+        "The Average and the Bear",
+        "Do You Speak Spreadsheet?",
+        "Numbers in the Rain",
+        "Machine Learning in Flip-Flops",
+        "Correlation, My Love",
+        "Charts That Don't Lie"
+      ],
+      "heads": [
+        "Statistics",
+        "Data Analysis",
+        "Machine Learning",
+        "Probability",
+        "Spreadsheets",
+        "Data Visualization",
+        "Artificial Intelligence",
+        "Forecasting"
+      ],
+      "complements": [
+        "Made Gentle",
+        "Step by Step",
+        "from Scratch",
+        "for the Curious",
+        "Without Formulas",
+        "the Hands-On Way",
+        "in Ten Weeks",
+        "Level 2"
+      ]
+    },
+    "entrepreneurship": {
+      "names": [
+        "A Company in the Garage",
+        "Negotiating Without Blushing",
+        "Meetings, an Owner's Manual",
+        "The Tamed Budget",
+        "Selling to Your In-Laws",
+        "Accidental Project Manager"
+      ],
+      "heads": [
+        "Project Management",
+        "Negotiation",
+        "Marketing",
+        "Accounting",
+        "Public Speaking",
+        "Leadership",
+        "Sales",
+        "Starting a Business"
+      ],
+      "complements": [
+        "Made Gentle",
+        "Step by Step",
+        "from Scratch",
+        "for Shy People",
+        "in Eight Weeks",
+        "Without a Tie",
+        "the Hands-On Way",
+        "Level 2"
+      ]
+    },
+    "language": {
+      "names": [
+        "Spanish at Breakfast",
+        "Railway Station Japanese",
+        "Italian with Both Hands",
+        "Subjunctive & Co.",
+        "Basement French",
+        "Thirty Words a Day"
+      ],
+      "heads": ["French", "Spanish", "Italian", "Japanese", "German", "Portuguese", "Chinese", "Arabic"],
+      "complements": [
+        "Made Gentle",
+        "Step by Step",
+        "from Scratch",
+        "for Travelers",
+        "in Thirty Evenings",
+        "Without Grammar Tears",
+        "Through Conversation",
+        "Level 2"
+      ]
+    },
+    "arts": {
+      "names": [
+        "Watercolor & Other Leaks",
+        "Sunday Guitar",
+        "Draw Me a Hand",
+        "Photographing Your Cat",
+        "The Novel in the Drawer",
+        "Three Chords Will Do"
+      ],
+      "heads": ["Watercolor", "Photography", "Drawing", "Guitar", "Piano", "Creative Writing", "Graphic Design", "Video Editing"],
+      "complements": [
+        "Made Gentle",
+        "Step by Step",
+        "from Scratch",
+        "for the Impatient",
+        "in Thirty Evenings",
+        "No Talent Required",
+        "the Hands-On Way",
+        "Level 2"
+      ]
+    },
+    "wellness": {
+      "names": [
+        "Breathing, a Complete Course",
+        "Sleep Explained to Insomniacs",
+        "Yoga for Stiff People",
+        "Cooking Beyond Pasta",
+        "Meditating on the Subway",
+        "Happiness in Six Modules"
+      ],
+      "heads": ["Meditation", "Yoga", "Nutrition", "Better Sleep", "Breathing", "Cooking", "Stress Management", "Learning to Learn"],
+      "complements": [
+        "Made Gentle",
+        "Step by Step",
+        "from Scratch",
+        "for Busy People",
+        "in Twenty Mornings",
+        "Without Incense",
+        "the Hands-On Way",
+        "Level 2"
+      ]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Excellent|An excellent course]",
+      {"text": "[Fascinating|Simply fascinating]", "about": ["engaging"]},
+      {"text": "At last, I get it", "about": ["clarity"]},
+      {"text": "[Five stars|Five stars and a certificate]", "about": ["stars"]},
+      {"text": "The teacher I wish I'd had", "about": ["teacher"]},
+      {"text": "[Take this course|Take it with both eyes open]", "about": ["advice"]},
+      {"text": "Clear from start to finish", "about": ["clarity"]},
+      "Finished, and already missing it",
+      {"text": "Useful the very next day", "about": ["useful"]},
+      "A real success"
+    ],
+    "4": [
+      "[Very good course|A very good course]",
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Very good, a bit fast", "about": ["pace"]},
+      "Nearly perfect",
+      {"text": "Good content, average sound", "about": ["sound"]},
+      "A nice surprise",
+      {"text": "Clear and useful", "about": ["clarity", "useful"]},
+      {"text": "Something concrete, finally", "about": ["useful"]},
+      {"text": "A good base to build on", "about": ["level"]}
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Rather average]",
+      {"text": "Fine for a first look", "about": ["level"]},
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "Good start, rushed ending", "about": ["structure"]},
+      {"text": "Interesting in places", "about": ["engaging"]},
+      "Neither top nor bottom of the class",
+      {"text": "Too short for its title", "about": ["duration"]}
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      "Left me hungry",
+      {"text": "Too much theory", "about": ["useful"]},
+      {"text": "Exercises about something else", "about": ["exercises"]},
+      {"text": "Beginners, beware", "about": ["level"]},
+      {"text": "A slideshow, read aloud", "about": ["teacher"]},
+      {"text": "A course gathering dust", "about": ["updates"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "[1/10|1/10, and I'm a generous grader]", "about": ["stars"]},
+      "Lost time",
+      "Learned nothing",
+      {"text": "One long commercial", "about": ["price"]},
+      {"text": "Inaudible", "about": ["sound"]},
+      {"text": "Dropped out in module two", "about": ["motivation"]},
+      {"text": "Refund my evening", "about": ["price"]},
+      {"text": "Nothingness, in twelve videos", "about": ["videos"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "In ten minutes I grasped what school had hidden from me for ten years.", "about": ["clarity"]},
+      {"text": "The teacher even answers the questions I was too shy to ask.", "about": ["teacher"]},
+      {"text": "I followed it on the train, and missed my stop twice.", "about": ["engaging"]},
+      {"text": "The exercises are so well made that my husband joined in.", "about": ["exercises"]},
+      "I finished the last module with a small pang of sadness.",
+      {"text": "A free course that beats a good many expensive ones.", "about": ["price"]},
+      {"text": "By the following day I was using it at the office, looking casual.", "about": ["useful"]},
+      {"text": "Short videos, long ideas.", "about": ["videos"]},
+      {"text": "The certificate is on the refrigerator, between two crayon drawings.", "about": ["certificate"]},
+      {"text": "At sixty-eight I'm turning in homework, and I adore it.", "about": ["motivation"]}
+    ],
+    "4": [
+      {"text": "Very good course, with a microphone that should have taken one too.", "about": ["sound"]},
+      {"text": "Clear, thorough, and slightly too quick for my handwriting.", "about": ["clarity", "pace"]},
+      {"text": "One star off for the last module, written on the last day.", "about": ["stars", "structure"]},
+      {"text": "I learned plenty, despite quizzes that are a little too kind.", "about": ["exercises"]},
+      {"text": "The content is excellent, and the platform does what it can.", "about": ["platform"]},
+      {"text": "It lacks two or three examples, and nothing else.", "about": ["useful"]},
+      {"text": "A passionate teacher, who can be difficult to stop.", "about": ["teacher"]},
+      {"text": "Good pace, good spirits, and subtitles full of poetry.", "about": ["pace", "sound"]}
+    ],
+    "3": [
+      {"text": "The first three weeks are very good, and the following ones exist.", "about": ["structure"]},
+      {"text": "Good for discovering, a bit short for knowing.", "about": ["level"]},
+      "I learned things, a fair share of them elsewhere.",
+      {"text": "The teacher is interesting, and the slides are less so.", "about": ["teacher"]},
+      {"text": "Decent videos, and a forum where you can hear yourself breathe.", "about": ["videos", "forum"]},
+      {"text": "An honest course, which I followed while ironing.", "about": ["engaging"]},
+      {"text": "The title promised mastery, and I received an introduction.", "about": ["level"]},
+      {"text": "The quiz wants the date of an anecdote, and nothing on the subject.", "about": ["exercises"]}
+    ],
+    "2": [
+      {"text": "The teacher reads the slides, and I read them faster.", "about": ["teacher"]},
+      {"text": "The beginner level assumes a decade of practice.", "about": ["level"]},
+      {"text": "The answer key has mistakes in it, as I established over a long hour.", "about": ["exercises"]},
+      {"text": "Twelve videos to say what fits on a postcard.", "about": ["videos"]},
+      {"text": "The screenshots show a program that no longer exists.", "about": ["updates"]},
+      {"text": "My assignment was graded by somebody who never opened it.", "about": ["grading"]},
+      {"text": "The forum holds one question, asked by hundreds, answered by none.", "about": ["forum"]},
+      {"text": "You go from addition to a doctorate between two videos.", "about": ["pace"]}
+    ],
+    "1": [
+      {"text": "The introduction introduces the next video, which sells another course.", "about": ["price"]},
+      {"text": "The sound was recorded at the bottom of a swimming pool.", "about": ["sound"]},
+      {"text": "I quit in the second module, and the second module had quit before me.", "about": ["motivation"]},
+      {"text": "A free encyclopedia says more, and spares you the mood music.", "about": ["comparison"]},
+      {"text": "The quiz rejects the right answer, then congratulates me on the wrong one.", "about": ["exercises"]},
+      {"text": "All of it is read, badly read, and already read elsewhere.", "about": ["teacher"]},
+      {"text": "The certificate costs extra, and it's the only part that works.", "about": ["certificate"]},
+      "Three weeks of lessons, and I know precisely what I knew before."
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I began {subject} [out of curiosity|to change careers|on a rainy evening], and finished it before dinner became an issue.", "about": ["motivation"]},
+      {"text": "{subject} explains more in a week than my textbooks did in three years.", "about": ["clarity"]},
+      {"text": "I was sure this subject was beyond me, and {subject} proved me wrong.", "about": ["clarity"]},
+      {"text": "{subject} is the first online course I've finished, out of the [seven|nine|twelve] I've begun.", "about": ["motivation"]},
+      {"text": "With {subject} you learn without checking the clock, and dinner burns.", "about": ["engaging"]},
+      {"text": "{subject} respects people's time, which changes the whole picture.", "about": ["pace"]},
+      {"text": "I took {subject} with my daughter, and she got the better grade.", "about": ["grading"]},
+      "{subject} delivers on each promise of its welcome page.",
+      {"text": "I teach for a living, and {subject} made me rethink two or three of my habits.", "about": ["teacher"]},
+      {"text": "{subject} had me write a small program, and it's still running.", "about": ["useful"], "kinds": ["coding"]},
+      {"text": "{subject} made peace between me and numbers, who hadn't asked for it.", "about": ["clarity"], "kinds": ["datascience"]},
+      {"text": "Thanks to this course I ordered a coffee abroad, and a coffee is indeed what came.", "about": ["useful"], "kinds": ["language"]},
+      {"text": "{subject} got an old sketchbook out of my drawer, and now it's full.", "about": ["useful"], "kinds": ["arts"]}
+    ],
+    "4": [
+      {"text": "{subject} is a very good course that speeds up a little in the curves.", "about": ["pace"]},
+      {"text": "{subject} covers the essentials, clearly and with some chalk on its fingers.", "about": ["clarity"]},
+      {"text": "Very happy with the content, a little less with the platform.", "about": ["platform"]},
+      {"text": "{subject} asks for work, and pays it back.", "about": ["exercises"]},
+      {"text": "I followed {subject} over [four|six] weeks, and never found them long.", "about": ["duration"]},
+      {"text": "{subject} lays good foundations, and leaves you curious about the sequel.", "about": ["level"]},
+      {"text": "A good course, carried by a teacher in love with the subject.", "about": ["teacher"]},
+      "{subject} was well worth the evenings I gave it."
+    ],
+    "3": [
+      {"text": "{subject} starts very strong, and then remembers that it has to end.", "about": ["structure"]},
+      {"text": "{subject} suits newcomers, and soon tires all the others.", "about": ["level"]},
+      "There's a good course inside {subject}, surrounded by an average one.",
+      {"text": "I followed {subject} to the end, out of curiosity and then out of politeness.", "about": ["motivation"]},
+      "{subject} does what it says, and not a line more.",
+      {"text": "The ideas in {subject} are good, and the exercises are somewhere else.", "about": ["exercises"]},
+      {"text": "{subject} would have made an excellent article.", "about": ["duration"]}
+    ],
+    "2": [
+      {"text": "{subject} claims to be for beginners, and starts in the middle of a sentence.", "about": ["level"]},
+      {"text": "I had high hopes, and {subject} mostly taught me to skip forward.", "about": ["videos"]},
+      {"text": "{subject} must have been a good course, back when it was filmed.", "about": ["updates"]},
+      {"text": "{subject} piles up concepts without ever saying what they're for.", "about": ["useful"]},
+      {"text": "The subject is thrilling, and {subject} manages to hide it.", "about": ["engaging"]},
+      {"text": "{subject} leaves you alone precisely when you need a hand.", "about": ["forum"]},
+      "I made it to the end, and {subject} never quite did."
+    ],
+    "1": [
+      {"text": "{subject} is a slideshow that once met a microphone.", "about": ["teacher"]},
+      {"text": "I asked for a refund of {subject}, and then of my evening.", "about": ["price"]},
+      "{subject} taught me nothing, except to read reviews beforehand.",
+      {"text": "You look for the course in {subject}, and you find links to other courses.", "about": ["price"]},
+      {"text": "{subject} contains more errors than exercises, and there are a lot of exercises.", "about": ["exercises"]},
+      {"text": "The first module of {subject} is empty, and it's the best one.", "about": ["structure"]},
+      {"text": "{subject} is aimed at people who already know it all, and have time to spare.", "about": ["level"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Recommended, along with a brand-new notebook.", "about": ["advice"]},
+      {"text": "Five stars, and a bonus point.", "about": ["stars"]},
+      {"text": "I'm eagerly awaiting the sequel.", "about": ["next"]},
+      {"text": "Thank you to the teacher, who will never know my name.", "about": ["teacher"]},
+      "Put it in every curious pair of hands.",
+      "I had lost the urge to learn, and it came back.",
+      {"text": "At this price, ignorance has run out of excuses.", "about": ["price"]},
+      {"text": "I'm going to take it again, purely for pleasure.", "about": ["again"]}
+    ],
+    "4": [
+      {"text": "Recommended, with one finger on the pause button.", "about": ["advice", "pace"]},
+      {"text": "Four stars, and some encouragement.", "about": ["stars"]},
+      {"text": "I'm signing up for the next level.", "about": ["next"]},
+      {"text": "A solid course, to be rounded out with some practice.", "about": ["useful"]},
+      "Enough to go further, and the will to do it.",
+      {"text": "A little more care in the editing, and it's perfect.", "about": ["videos"]},
+      "I'm keeping my notes, which is a good sign."
+    ],
+    "3": [
+      {"text": "For a first approach, why not.", "about": ["advice"]},
+      {"text": "Three stars, a passing grade, just like school.", "about": ["stars"]},
+      {"text": "Take it if it's free.", "about": ["price"]},
+      {"text": "I'll be continuing elsewhere.", "about": ["next"]},
+      "Fine, as long as you don't stop there.",
+      "There are things to learn in it, if you dig a little.",
+      "Adequate, as my old teacher would have written."
+    ],
+    "2": [
+      {"text": "Look for another course on the same subject.", "about": ["advice"]},
+      {"text": "Two stars, one of them for attendance.", "about": ["stars"]},
+      {"text": "A good book will do better.", "about": ["comparison"]},
+      "The ingredients were there.",
+      "To be redone, in the homework sense of the word.",
+      {"text": "Save your money for something else.", "about": ["price"]},
+      "A shame, because I'd bought a lovely notebook."
+    ],
+    "1": [
+      {"text": "Move along, and keep your evening.", "about": ["advice"]},
+      {"text": "One star, for showing up.", "about": ["stars"]},
+      {"text": "The library is free, and it's heated.", "about": ["comparison"]},
+      {"text": "I request a refund, in three copies.", "about": ["price"]},
+      "Zero out of twenty, paper returned.",
+      "I remember none of it, and that may be for the best.",
+      {"text": "Don't enroll for the certificate, because even the frame costs too much.", "about": ["certificate"]}
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "Sadly,", "Then again,", "In the regrets department,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothered me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "I took this course [at night|on my commute|on Sunday mornings], [after work|with headphones and coffee|once the kids were asleep].", "about": ["place"]},
+    {"text": "I was starting [from zero|with a few basics|with old high school memories], and [a little apprehension|a lot of curiosity].", "about": ["place", "level"]},
+    {"text": "I picked it [for my job|out of plain curiosity|on a colleague's advice], from among [ten or so others|three courses with the same title].", "about": ["place", "comparison"]},
+    {"text": "It's my [first|third|tenth] online course, and [I've finished half of them|I have standards|I know what I'm like].", "about": ["place"]},
+    {"text": "I left school [fifteen|twenty|thirty] years ago, and [my notebooks have yellowed|going back feels peculiar].", "about": ["place"]},
+    {"text": "I gave it [three|four|five] hours a week, [with a notebook|on an old computer|on my tablet].", "about": ["place", "duration"]}
+  ],
+  "premises": [
+    {"text": "The course lasts [four|six|eight] weeks, with [ten-minute videos|short readings|one exercise per lesson] and [a quiz closing each module|a final project].", "about": ["duration", "format"]},
+    {"text": "It has [five|seven|ten] modules, from [the history of the subject|a few definitions|very simple examples] up to [a personal project|a final exam].", "about": ["format", "structure"]},
+    {"text": "You move forward [at your own speed|week by week], and the certificate requires [passing all the quizzes|handing in a project|a small payment].", "about": ["format", "certificate"]},
+    {"text": "Each lesson mixes [a video|a demonstration|an anecdote], [a downloadable summary|a few slides] and some questions.", "about": ["format", "videos"]},
+    {"text": "You install [a single tool|two programs] at the start, and then build [a small project|a web page|a very simple game].", "about": ["format", "useful"], "kinds": ["coding"]},
+    {"text": "Each lesson revolves around [a dialogue|ten words|a situation], with [recordings|repetition|a little grammar].", "about": ["format", "sound"], "kinds": ["language"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "teacher": {
+      "positive": [
+        "The teacher explains calmly, smiles at the right moment, and never once says that it's obvious."
+      ],
+      "negative": ["The teacher recites the script like the leaflet in a box of pills, side effects included."],
+      "reservation": ["The teacher wanders off now and then, and the detours are often the best part."],
+      "concession": ["The teacher knows the subject very well, and keeps it private."],
+      "pros": ["a captivating teacher"],
+      "cons": ["a monotonous teacher"]
+    },
+    "clarity": {
+      "positive": ["The hard notions are cut into small bites, and I only had to rewind twice."],
+      "negative": ["The explanations assume you've already understood, which takes away some of their charm."],
+      "reservation": ["One passage stays murky in the middle, and the next module sheds light on it."],
+      "concession": ["The definitions are very exact, and I'd have liked to know of what."],
+      "pros": ["crystal-clear explanations"],
+      "cons": ["confusing explanations"]
+    },
+    "pace": {
+      "positive": ["The pace is right, with pauses exactly where my brain was asking for them."],
+      "negative": ["The first twenty minutes discuss the outline, and the last five contain the lesson."],
+      "reservation": ["The pace picks up in the second half, and the pause button earns its keep."],
+      "concession": ["The course is slow, which allowed me to knit a scarf."],
+      "pros": ["a well-judged pace"],
+      "cons": ["a badly set pace"]
+    },
+    "videos": {
+      "positive": ["The videos are short and polished, and each one answers a single question."],
+      "negative": ["The videos last an hour, ten minutes of which go to finding the right window."],
+      "reservation": ["The videos have a homemade side, which ends up being charming."],
+      "concession": ["The set of the videos is superb, and I had time to study it."],
+      "pros": ["well-edited videos"],
+      "cons": ["endless videos"]
+    },
+    "sound": {
+      "positive": ["The sound is crisp and the voice is steady, so I could follow while cooking."],
+      "negative": ["The sound changes with each lesson, and the teacher's neighbor owns a drill."],
+      "reservation": ["The microphone hisses a little, and you forget it two lessons in."],
+      "concession": ["The sound is bad, but the subtitles are wildly imaginative."],
+      "pros": ["very clear sound"],
+      "cons": ["mediocre sound"]
+    },
+    "exercises": {
+      "positive": ["The exercises force you to think, and I celebrated the last one like a goal in a final."],
+      "negative": [
+        "The exercises cover points that never came up, and the answer key doesn't sound sure either."
+      ],
+      "reservation": ["The quizzes are on the easy side, and they do help things stick."],
+      "concession": ["There are lots of exercises, and I enjoyed the one that worked."],
+      "pros": ["well-chosen exercises"],
+      "cons": ["sloppy exercises"]
+    },
+    "grading": {
+      "positive": ["The corrections are detailed, and my mistakes taught me more than my successes."],
+      "negative": ["Homework is graded by fellow students, and mine received a thumb as its only comment."],
+      "reservation": ["Grading between students is uneven, and it lets you read some lovely papers."],
+      "concession": ["I got an excellent grade, for a file I'd sent by accident."],
+      "pros": ["helpful corrections"],
+      "cons": ["random grading"]
+    },
+    "certificate": {
+      "positive": [
+        "The certificate went down well in an interview, and the recruiter was taking the same course."
+      ],
+      "negative": ["The certificate appears after payment, with a typo in my name."],
+      "reservation": ["The certificate isn't official in any way, and it's a pleasure all the same."],
+      "concession": ["The certificate is very pretty, and it fooled my mother."],
+      "pros": ["a certificate people notice"],
+      "cons": ["a worthless certificate"]
+    },
+    "price": {
+      "positive": ["For the cost of a lunch, I learned a skill that I use every week."],
+      "negative": ["The course is on permanent sale, and still expensive once you've taken it."],
+      "reservation": ["The price stings a little, and the sales come around often."],
+      "concession": ["The course was free, and I see the logic."],
+      "pros": ["a very decent price"],
+      "cons": ["an unjustified price"]
+    },
+    "level": {
+      "positive": [
+        "It truly starts at the beginning, and takes you much further than planned without showing you the slope."
+      ],
+      "negative": [
+        "The level jumps from lesson to lesson, and I left my morale between the third and the fourth."
+      ],
+      "reservation": ["A few basics are preferable, and an evening of reading will supply them."],
+      "concession": ["It's far too simple, and my self-esteem has made great progress."],
+      "pros": ["an accurate level"],
+      "cons": ["a misleading level"]
+    },
+    "useful": {
+      "positive": ["The examples come from real life, and I put one into practice on Monday morning."],
+      "negative": ["It all stays theoretical, and I'm still waiting for the first concrete case."],
+      "reservation": ["It could use a longer example at the end, and the forum has a few."],
+      "concession": ["I've yet to find a use for it, but I'm brilliant about it at dinner."],
+      "pros": ["concrete examples"],
+      "cons": ["no practical application"]
+    },
+    "forum": {
+      "positive": ["The forum is lively, and a stranger got me unstuck at midnight with a drawing."],
+      "negative": [
+        "The forum has three hundred questions, and the teacher's latest post is wishing us a distant new year."
+      ],
+      "reservation": ["The staff reply in two or three days, and the students reply before that."],
+      "concession": ["Nobody answers on the forum, and after a while it feels like being among friends."],
+      "pros": ["people who really help"],
+      "cons": ["an abandoned forum"]
+    },
+    "updates": {
+      "positive": ["The course was updated this summer, and the additions are properly marked."],
+      "negative": ["Half of the links go nowhere, and the other half go to a shoe store."],
+      "reservation": ["Two or three screenshots show their age, and you can find your way all the same."],
+      "concession": ["The content is old, and the teacher's haircut is back in fashion."],
+      "pros": ["up-to-date content"],
+      "cons": ["outdated content"]
+    },
+    "platform": {
+      "positive": ["The platform remembers the exact spot where I fell asleep."],
+      "negative": ["The platform logged me out in the middle of the exam, and wished me luck."],
+      "reservation": ["The app stumbles a little on the move, and a computer remains the safer choice."],
+      "concession": ["The platform sends reminders, more reminders, and one that made me laugh."],
+      "pros": ["a pleasant platform"],
+      "cons": ["a temperamental platform"]
+    },
+    "structure": {
+      "positive": ["Each module leans on the previous one, and at the end it all clicks shut like a drawer."],
+      "negative": [
+        "The order of the lessons seems to have been drawn from a hat, and the first is number four."
+      ],
+      "reservation": ["The last module is lighter than the others, and the rest is very well built."],
+      "concession": ["The outline is magnificent, and it's the part I reread the most."],
+      "pros": ["a logical progression"],
+      "cons": ["a disjointed outline"]
+    },
+    "duration": {
+      "positive": ["The advertised duration is the true one, which I had never witnessed before."],
+      "negative": ["They announce two hours a week, and forget to say which week."],
+      "reservation": ["Allow a bit more time than announced, especially if you take notes."],
+      "concession": ["The course is very short, and I appreciated the gesture."],
+      "pros": ["a reasonable length"],
+      "cons": ["a lot of padding"]
+    },
+    "engaging": {
+      "positive": ["There's humor, there are true stories, and I caught myself looking forward to Tuesdays."],
+      "negative": ["I watched the third lesson twice, having slept through it once."],
+      "reservation": ["One module in six is a bit dry, and the anecdotes return right after."],
+      "concession": ["I was thoroughly bored, in a very studious atmosphere."],
+      "pros": ["a tone full of humor"],
+      "cons": ["a sleep-inducing tone"]
+    },
+    "motivation": {
+      "positive": ["I made it to the end without forcing myself, and my gym memberships can't say as much."],
+      "negative": ["I lost the thread in the second week, and it was never found."],
+      "reservation": ["It takes some discipline, and a reminder on your phone will do the trick."],
+      "concession": ["I dropped out, but in a very organized fashion."],
+      "pros": ["a real desire to continue"],
+      "cons": ["a strong urge to quit"]
+    },
+    "comparison": {
+      "positive": ["I compared it with two better-known courses, and this is the one I kept."],
+      "negative": ["Free videos say the same thing, with a cat as a bonus."],
+      "reservation": ["Other courses go further, and they also begin a lot higher."],
+      "concession": ["It's better than the evening class in my town, which has closed."],
+      "pros": ["better than famous courses"],
+      "cons": ["worse than free videos"]
+    },
+    "resources": {
+      "positive": ["The downloadable sheets are perfect, and I taped one above my desk."],
+      "negative": ["The promised documents lead to an empty page, in a rather soothing gray."],
+      "reservation": ["The sheets are only a few lines long, and the essentials are in them."],
+      "concession": ["The documents are numerous, and the third one opens."],
+      "pros": ["very good handouts"],
+      "cons": ["missing documents"]
+    }
+  }
+}

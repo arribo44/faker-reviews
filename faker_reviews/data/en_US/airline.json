@@ -1,0 +1,507 @@
+{
+  "subjects": {
+    "lowcost": {
+      "names": ["Cheapskyte", "Peanut Jet", "Zip & Zoom Air", "Pennywing", "Elbows Airlines", "Hopsack Air"],
+      "heads": ["Pennywing", "Zipadee", "Thriftjet", "Hopsack", "Peanutair", "Nickelwing", "Budgie", "Lemonjet"],
+      "complements": ["Express", "Go", "Direct", "Air", "Plus", "Lines", "City", "Saver"]
+    },
+    "national": {
+      "names": [
+        "Royal Sylvania Airlines",
+        "Air Bellegrand",
+        "Montrevel Airways",
+        "National Ostrevian",
+        "Caldovian Airlines",
+        "Air Norland & Isles"
+      ],
+      "heads": ["Royal", "Air", "National", "United Realms of", "Grand", "First", "Imperial", "Continental"],
+      "complements": ["Sylvania", "Bellegrand", "Ostrevia", "Caldovia", "Norland", "Valdoria", "Montrevel", "Marabella", "Tramontane", "Southmarch"]
+    },
+    "regional": {
+      "names": [
+        "Two Propellers Air",
+        "Prairie Hopper",
+        "Creekside Aviation",
+        "Three Valleys Air",
+        "The Island Mailplane",
+        "Barnstorm & Daughters"
+      ],
+      "heads": ["Creekside", "Prairie", "Three Valleys", "Cedar Gap", "Foothill", "Mudflat", "Pinecone", "Inlet"],
+      "complements": ["Air", "Hopper", "Aviation", "Shuttle", "Airways", "Link", "Commuter", "Wings"]
+    },
+    "longhaul": {
+      "names": [
+        "Transcumulus",
+        "Meridia Airways",
+        "Twelve Time Zones",
+        "Longitudia",
+        "Farther Still Airlines",
+        "Intercloudinental"
+      ],
+      "heads": ["Transcumulus", "Meridia", "Longitudia", "Stratolane", "Equinoxia", "Antipodia", "Midnight Pacific", "Farlight"],
+      "complements": ["Airways", "Airlines", "International", "Intercontinental", "World", "Air", "Global", "Longway"]
+    },
+    "leisure": {
+      "names": [
+        "Flip-Flop Air",
+        "Coconut Charter",
+        "Sunny Zephyr",
+        "Palm & Parasol Airlines",
+        "Snorkel Air",
+        "The Holiday Goose"
+      ],
+      "heads": ["Coconut", "Zephyr", "Parasol", "Lagoonair", "Snorkel", "Sandbar", "Pineapple", "Siesta"],
+      "complements": ["Charter", "Holidays", "Air", "Vacations", "Airlines", "Getaways", "Sun", "Escapes"]
+    },
+    "premium": {
+      "names": ["Velvet Aviation", "Highness Airways", "House of Cirrus", "Sapphire & Sky", "Ambassador's Wing", "Opaline Air"],
+      "heads": ["Velvet", "Cirrus", "Sapphire", "Platinor", "Majesta", "Opaline", "Belvedere", "Highness"],
+      "complements": ["Airways", "Privilege", "First", "Prestige", "Aviation", "Signature", "Salon", "Airlines"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Flawless|A flawless flight]",
+      "[Excellent|Excellent airline]",
+      {"text": "On time, then slightly early", "about": ["delay"]},
+      "[No complaints|No complaints at any altitude]",
+      {"text": "[Five stars|Five stars, seen up close]", "about": ["stars"]},
+      {"text": "A crew worth its weight in gold", "about": ["crew"]},
+      {"text": "Even the meal was good", "about": ["food"]},
+      {"text": "I wanted to go around again", "about": ["again"]},
+      {"text": "My suitcase beat me there", "about": ["baggage"]},
+      "Smooth from curb to carousel"
+    ],
+    "4": [
+      "[Very good flight|A very good flight]",
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Good airline, small coffee", "about": ["food"]},
+      "Nearly perfect",
+      {"text": "Good fare, good flight", "about": ["price"]},
+      "A nice surprise",
+      {"text": "Pleasant, a bit snug", "about": ["seat"]},
+      {"text": "Charming crew", "about": ["crew"]},
+      {"text": "Would book again", "about": ["again"]}
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Rather average]",
+      "We got there, which is something",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "You get what you pay for", "about": ["price"]},
+      "Good going out, less so coming back",
+      "A flight like any other",
+      {"text": "Fine in the air, lost on the ground", "about": ["checkin"]}
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Long, so very long", "about": ["delay"]},
+      {"text": "A fee for everything", "about": ["fees"]},
+      {"text": "My knees remember it well", "about": ["seat"]},
+      "Nobody knew a thing",
+      {"text": "A very tired plane", "about": ["plane"]},
+      {"text": "My suitcase saw the world", "about": ["baggage"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid at all costs]", "about": ["advice"]},
+      {"text": "[1/10|1/10, taxes included]", "about": ["stars"]},
+      {"text": "Next time, the train", "about": ["comparison"]},
+      {"text": "Flight canceled, passengers forgotten", "about": ["cancel"]},
+      {"text": "Lost bag, lost patience", "about": ["baggage"]},
+      {"text": "A nightmare in three layovers", "about": ["connection"]},
+      {"text": "Impossible to reach", "about": ["service"]},
+      {"text": "Refund not found", "about": ["refund"]},
+      "What an ordeal"
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Left on time, landed early, and my neighbor never snored.", "about": ["delay"]},
+      {"text": "The crew was still smiling at touchdown, and so was I.", "about": ["crew"]},
+      {"text": "My suitcase was sitting by the carousel like a good dog.", "about": ["baggage"]},
+      {"text": "I enjoyed a meal at thirty-five thousand feet, and I choose my words carefully.", "about": ["food"]},
+      {"text": "The ride was so calm that I forgot to be scared.", "about": ["pilot"]},
+      {"text": "The price I saw was the price I paid, and I checked three times.", "about": ["price"]},
+      {"text": "My knees traveled with the rest of me, at last.", "about": ["seat"]},
+      {"text": "Ten minutes from taxi to departure lounge, by my watch.", "about": ["checkin"]},
+      {"text": "The little one got crayons, and the whole cabin got peace.", "about": ["family"]},
+      {"text": "Somebody called me back within the hour, with a solution and a human voice.", "about": ["service"]}
+    ],
+    "4": [
+      {"text": "Very good flight, with a coffee that was only loosely a coffee.", "about": ["food"]},
+      {"text": "All was well, except for the armrest, disputed to the end.", "about": ["seat"]},
+      {"text": "Twenty minutes behind, with apologies in three languages.", "about": ["delay"]},
+      {"text": "Good value, provided you pack like a monk.", "about": ["price", "baggage"]},
+      {"text": "Adorable crew, slightly elderly movies.", "about": ["crew", "entertainment"]},
+      {"text": "One star off for the boarding, which was improvised.", "about": ["stars", "boarding"]},
+      {"text": "A clean, quiet, slightly chilly plane.", "about": ["clean", "temperature"]},
+      "Nothing to report, which is all I ask of an airplane."
+    ],
+    "3": [
+      "They moved me from one dot to another, and had promised nothing else.",
+      {"text": "The outbound was perfect, and the return reminded me that trains exist.", "about": ["comparison"]},
+      {"text": "One sandwich, one smile, one hour behind.", "about": ["food", "crew", "delay"]},
+      {"text": "Cheap to buy, and a bit less so with every click.", "about": ["price", "fees"]},
+      {"text": "Good crew, old plane, and the average works itself out.", "about": ["crew", "plane"]},
+      {"text": "The seat would suit a smaller person very nicely.", "about": ["seat"]},
+      "Not good enough for a story, not bad enough for a letter.",
+      {"text": "It all went smoothly, apart from the parts on the ground.", "about": ["checkin"]}
+    ],
+    "2": [
+      {"text": "Three hours in a waiting area, and an announcement that there was no announcement.", "about": ["delay"]},
+      {"text": "My carry-on grew by an inch between the two flights.", "about": ["fees", "baggage"]},
+      {"text": "Tape was holding up the tray table, and coffee was holding up me.", "about": ["plane"]},
+      {"text": "The cart ran dry at row fourteen, and I was in fifteen.", "about": ["food"]},
+      {"text": "They switched our gate four times, for the exercise.", "about": ["boarding"]},
+      {"text": "I paid to choose a seat, and they chose me another.", "about": ["seat", "fees"]},
+      {"text": "The flight attendant sighed before I had asked.", "about": ["crew"]},
+      {"text": "The screen offered a single film, minus the sound.", "about": ["entertainment"]}
+    ],
+    "1": [
+      {"text": "Canceled by text message, at an hour when even roosters sleep.", "about": ["cancel"]},
+      {"text": "My suitcase has been on vacation for nine days, and it doesn't write.", "about": ["baggage"]},
+      {"text": "Forty minutes of hold music, and then no music.", "about": ["service"]},
+      {"text": "They offer me a voucher for the very airline I'm fleeing.", "about": ["refund"]},
+      {"text": "The plane was full, as I learned while waving at it.", "about": ["boarding"]},
+      {"text": "Missed connection, a night on three chairs, and one of the chairs was missing.", "about": ["connection"]},
+      {"text": "I had to pay for a printout of a page I already had.", "about": ["fees", "checkin"]},
+      {"text": "The seat wouldn't recline, unlike my spirits.", "about": ["seat"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I flew {subject} for [a long weekend|a work trip|a wedding], and the journey was one of the highlights.", "about": ["place"]},
+      {"text": "{subject} is the first airline to make me like an airport.", "about": ["checkin"]},
+      {"text": "I fly [twice a month|and have for thirty years], and {subject} just went to the top of my list.", "about": ["comparison"]},
+      {"text": "{subject} got us out on time in the middle of a storm, and I still don't know how.", "about": ["delay"]},
+      {"text": "I'm terrified of flying, and {subject} nearly cured me.", "about": ["pilot"]},
+      {"text": "With {subject}, the trip begins at the door, rather than at the baggage carousel.", "about": ["crew"]},
+      "{subject} simply does what the others put in their commercials.",
+      {"text": "Friends had praised this airline, and they'd been far too modest.", "about": ["comparison"]},
+      {"text": "I flew {subject} with three children, and nobody cried, myself included.", "about": ["family"]},
+      {"text": "With {subject}, I paid the price of a tank of gas, and was looking at the sea two hours later.", "about": ["price"], "kinds": ["lowcost", "leisure"]},
+      {"text": "Eleven hours with {subject}, and I'd have happily stayed for a twelfth.", "about": ["sleep"], "kinds": ["longhaul", "premium"]},
+      {"text": "{subject} lands on a runway the size of a napkin, as gently as a seamstress.", "about": ["pilot"], "kinds": ["regional"]}
+    ],
+    "4": [
+      {"text": "{subject} is a good airline that deserves a better sandwich.", "about": ["food"]},
+      "I've flown {subject} [four|six] times this year, and most of the surprises were good ones.",
+      {"text": "{subject} keeps nearly all its promises, and apologizes for the rest.", "about": ["service"]},
+      {"text": "A pleasant flight, after a check-in that wasn't.", "about": ["checkin"]},
+      {"text": "For the fare, {subject} does things very nicely.", "about": ["price"]},
+      {"text": "{subject} is better than its reputation, and its website is worse.", "about": ["app"]},
+      {"text": "A good experience overall, with a slightly lazy departure.", "about": ["delay"]},
+      {"text": "{subject} pampers its passengers, and overlooks their knees.", "about": ["seat"]}
+    ],
+    "3": [
+      "{subject} takes off, lands and returns the bags, without ever trying to dazzle.",
+      "With {subject}, it depends on the day, the plane and the mood of the cart.",
+      {"text": "I picked {subject} for the schedule, and then the schedule moved.", "about": ["delay"]},
+      {"text": "{subject} is excellent in the air, and far less certain on the ground.", "about": ["checkin"]},
+      "I wasn't expecting much, and {subject} honored my expectations.",
+      {"text": "The fare was gentle, and the rest matched the fare.", "about": ["price"]},
+      {"text": "{subject} has the crew of a great airline, in a plane from a yard sale.", "about": ["crew", "plane"]}
+    ],
+    "2": [
+      {"text": "{subject} taught me all the things a person can do in a terminal in five hours.", "about": ["delay"]},
+      {"text": "With {subject}, the ticket cost next to nothing, and the extras cost three tickets.", "about": ["fees"]},
+      {"text": "{subject} communicates constantly, chiefly about its special offers.", "about": ["service"]},
+      {"text": "I gave this airline a second chance, and it was mislaid along with my suitcase.", "about": ["baggage"]},
+      {"text": "With {subject}, you take off late and start hoping early.", "about": ["delay"]},
+      {"text": "{subject} must have measured its seats using dolls.", "about": ["seat"]},
+      "Nothing dramatic with {subject}, only a long parade of small annoyances."
+    ],
+    "1": [
+      {"text": "{subject} canceled my flight, then the replacement flight, then my trust.", "about": ["cancel"]},
+      {"text": "I was meant to spend a week in the sun with {subject}, and spent two days of it at a counter.", "about": ["checkin"]},
+      {"text": "{subject} lost my suitcase on the way out, and my complaint on the way home.", "about": ["baggage"]},
+      {"text": "I'm writing this from the airport, where {subject} has more or less given me a residence.", "about": ["delay"]},
+      {"text": "{subject} answers neither the phone, nor messages, nor for its actions.", "about": ["service"]},
+      {"text": "My refund from {subject} is coming soon, and has been since spring.", "about": ["refund"]},
+      {"text": "I've known bad flights, and {subject} has made them all look charming.", "about": ["comparison"]},
+      "{subject} manages to ruin a trip one careful step at a time."
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Recommended, window or aisle.", "about": ["advice"]},
+      {"text": "Five stars, and they looked very near from up there.", "about": ["stars"]},
+      {"text": "My next flight is already booked.", "about": ["again"]},
+      {"text": "Thank you to the crew, from the front row to the last.", "about": ["crew"]},
+      "Let nobody change a thing.",
+      "For once, I was in no hurry to arrive.",
+      {"text": "With fares like these, I'll be discovering cousins everywhere.", "about": ["price"]},
+      {"text": "If only trains would copy them.", "about": ["comparison"]}
+    ],
+    "4": [
+      {"text": "Recommended, with a sandwich in your bag.", "about": ["advice", "food"]},
+      {"text": "Four stars, and the fifth is on a connecting flight.", "about": ["stars"]},
+      {"text": "I'd fly with them again without a second thought.", "about": ["again"]},
+      {"text": "A little effort on the ground, and it's perfect.", "about": ["checkin"]},
+      {"text": "It's still very good for the money.", "about": ["price"]},
+      "Enough to make you want to leave again.",
+      "A serious airline, with two or three creases to iron out."
+    ],
+    "3": [
+      {"text": "Take it if the schedule suits you.", "about": ["advice"]},
+      {"text": "Three stars, one per hour of travel.", "about": ["stars"]},
+      "For a short hop, that'll do.",
+      {"text": "I'll compare next time, with no hard feelings.", "about": ["comparison"]},
+      {"text": "On sale, why not.", "about": ["price"]},
+      {"text": "I might fly them again, with a thick book.", "about": ["again"]},
+      "You arrive, and you forget."
+    ],
+    "2": [
+      {"text": "Look elsewhere before you click.", "about": ["advice"]},
+      {"text": "Two stars, for the two pilots.", "about": ["stars", "pilot"]},
+      {"text": "The cheapest ticket ends up being the expensive one.", "about": ["price"]},
+      {"text": "Next time, I'm driving.", "about": ["comparison"]},
+      "There is some good in this airline, and it must be on a layover.",
+      {"text": "I'll only fly with them again by mistake.", "about": ["again"]},
+      "A pity, because the plane was a lovely color."
+    ],
+    "1": [
+      {"text": "Run, on foot if necessary.", "about": ["advice"]},
+      {"text": "One star, because the plane did eventually land.", "about": ["stars"]},
+      {"text": "Never again, not even for free.", "about": ["again"]},
+      {"text": "My case has a twelve-digit number, and no readers.", "about": ["service"]},
+      {"text": "I'd have been quicker on a bicycle.", "about": ["comparison"]},
+      {"text": "Give me back my money, and my week.", "about": ["refund"]},
+      "I have very fond memories of the parking lot.",
+      {"text": "I still have a baggage tag, and a great deal of anger.", "about": ["baggage"]}
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "Sadly,", "Then again,", "In the turbulence department,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothered me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "The trip was [for work|a family affair|my sister's idea], and we left [on a Friday night|at the height of school vacation|at dawn on a Monday].", "about": ["place"]},
+    {"text": "I was on my [first|third|tenth] trip with them, and [I had my habits|I had no opinion|I had been warned].", "about": ["place", "again"]},
+    {"text": "I had booked [two months ahead|the day before|during a sale], [in economy|with one checked bag|at the most basic fare].", "about": ["place", "price"]},
+    {"text": "I fly [once a year|every month|as little as possible], and always [by the window|on the aisle|with a fat novel].", "about": ["place"]},
+    {"text": "It was a round trip of [four|ten|fifteen] days, with [a suitcase each|one backpack|far too much luggage].", "about": ["place", "baggage"]},
+    {"text": "There were [two|four|six] of us, including [a baby|a grandmother of eighty|a friend who hates flying].", "about": ["place", "family"]}
+  ],
+  "premises": [
+    {"text": "The flight left [at seven in the morning|in the early afternoon|late at night], and the plane was [full|half empty|almost new].", "about": ["schedule"]},
+    {"text": "The ticket included [a bag under the seat|a carry-on|a checked suitcase], and [a drink|a snack|a smile] on board.", "about": ["price", "food"]},
+    {"text": "The cabin has [three seats on each side|about thirty rows|two aisles], and I had [the middle|a window|a spot near the wing].", "about": ["seat"]},
+    {"text": "You check in [on the app|at a kiosk|at the counter], [the day before|two hours ahead|right up to the last minute].", "about": ["checkin", "app"]},
+    {"text": "It's a propeller plane with [forty|fifty] seats or so, where [you climb in at the back|the pilot greets each passenger].", "about": ["plane"], "kinds": ["regional"]},
+    {"text": "The trip takes [nine|eleven|thirteen] hours, with [two meals|dinner and breakfast], and [a blanket|a pocket-sized pillow].", "about": ["food", "sleep"], "kinds": ["longhaul"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "delay": {
+      "positive": [
+        "We took off at the very minute printed on the ticket, and landed early enough to wait for our own ride."
+      ],
+      "negative": ["The delay went from thirty minutes to five hours, in small slices, so as not to upset us."],
+      "reservation": ["Departure slid by half an hour, and the pilots won nearly all of it back."],
+      "concession": ["The plane left late, although in the right direction."],
+      "pros": ["true punctuality"],
+      "cons": ["one delay after another"]
+    },
+    "crew": {
+      "positive": ["The crew remembered my son's name, and saluted him like a captain on the way out."],
+      "negative": ["The crew discussed their schedules above my head, and my glass of water wasn't on them."],
+      "reservation": ["The crew was running all over, and stayed friendly the whole way."],
+      "concession": ["One flight attendant was wonderful, and she was wonderful for the entire cabin."],
+      "pros": ["a thoughtful crew"],
+      "cons": ["an invisible crew"]
+    },
+    "seat": {
+      "positive": ["The seat is comfortable, and I crossed my legs without apologizing to anybody."],
+      "negative": ["The legroom would suit a flamingo, as long as it was asleep."],
+      "reservation": ["The seat is a little firm, and you make peace with it before the clouds."],
+      "concession": ["The seat was narrow, which is how I came to know my neighbor."],
+      "pros": ["room for your legs"],
+      "cons": ["cramped seats"]
+    },
+    "food": {
+      "positive": ["The meal was hot and fragrant, and I heard somebody ask for the recipe."],
+      "negative": ["The choice was pasta or more pasta, and by row twenty there was no choice."],
+      "reservation": ["The meal is simple, and the bread roll improves if you warm it in your hands."],
+      "concession": ["The meal was tiny, and given the taste, that was thoughtful."],
+      "pros": ["a surprisingly good meal"],
+      "cons": ["an inedible meal"]
+    },
+    "entertainment": {
+      "positive": [
+        "The screen responds well, the film selection is wide, and I missed an ending because we had arrived."
+      ],
+      "negative": ["The screen froze on the map, and I watched a small airplane for the entire trip."],
+      "reservation": ["The choice of films is modest, and lasts one direction."],
+      "concession": ["The films were on the old side, and I got to revisit my youth."],
+      "pros": ["a good choice of films"],
+      "cons": ["a broken screen"]
+    },
+    "wifi": {
+      "positive": ["The onboard internet truly works, and I sent a picture of the clouds to the whole family."],
+      "negative": ["The onboard internet is paid in advance, and quits at the first message."],
+      "reservation": ["The onboard internet is slow, and the sky has other amusements."],
+      "concession": ["With no internet on board, I finished a book I'd begun in summer."],
+      "pros": ["internet that works"],
+      "cons": ["overpriced internet"]
+    },
+    "checkin": {
+      "positive": ["Check-in took three minutes, including the bag tag and a joke."],
+      "negative": ["A single counter was open for three flights, and it closed for lunch."],
+      "reservation": ["The check-in line looks alarming, and moves faster than it looks."],
+      "concession": ["The check-in line was long, and the mood in it was rather fraternal."],
+      "pros": ["quick check-in"],
+      "cons": ["an endless line"]
+    },
+    "boarding": {
+      "positive": ["Boarding went row by row, as quietly as in a library."],
+      "negative": ["Priority boarding was for all of us, except those who had paid for it."],
+      "reservation": ["Boarding could use some order, and we all found our seats in the end."],
+      "concession": ["They kept us standing in a bus, with a splendid view of the plane."],
+      "pros": ["well-organized boarding"],
+      "cons": ["chaotic boarding"]
+    },
+    "baggage": {
+      "positive": ["The suitcases were already going around when we got there, intact and well groomed."],
+      "negative": ["My suitcase came back short of one wheel, and I was asked to prove that it once had four."],
+      "reservation": ["The bags took a good half hour to appear, in good order and in good shape."],
+      "concession": ["My suitcase was a day late, and rode home in a taxi."],
+      "pros": ["bags delivered quickly"],
+      "cons": ["a damaged suitcase"]
+    },
+    "fees": {
+      "positive": ["No surcharge popped up along the way, and I kept the screenshot as a souvenir."],
+      "negative": ["You pay for the bag, the seat and the glass of water, and I held my breath to save money."],
+      "reservation": ["The extras pile up quickly, and all it takes is to read before clicking."],
+      "concession": ["The surcharges are many, but beautifully presented."],
+      "pros": ["no hidden fees"],
+      "cons": ["surcharges on everything"]
+    },
+    "price": {
+      "positive": ["My ticket cost less than the taxi, and the taxi didn't drive as straight."],
+      "negative": ["For that fare, I expected at least a window with something behind it."],
+      "reservation": ["Fares climb quickly around the holidays, and stay honest the rest of the year."],
+      "concession": ["It was cheap, and I gradually understood why."],
+      "pros": ["a very fair price"],
+      "cons": ["an excessive fare"]
+    },
+    "service": {
+      "positive": ["Customer service changed my ticket in one call, and never once transferred me."],
+      "negative": ["Customer service passed me along to four people, who each opened by asking for my number."],
+      "reservation": ["Customer service takes two days to reply, and the reply settles it all."],
+      "concession": ["Customer service was very polite, from the first refusal to the last."],
+      "pros": ["effective customer service"],
+      "cons": ["unreachable customer service"]
+    },
+    "refund": {
+      "positive": ["The refund arrived within a week, with no form, no reminder and no lawyer."],
+      "negative": ["To get a refund you need a form, which can only be requested by means of another form."],
+      "reservation": ["The refund took a month, and was correct to the cent."],
+      "concession": ["They gave me a discount coupon, valid chiefly on Tuesdays."],
+      "pros": ["a refund without a debate"],
+      "cons": ["a refused refund"]
+    },
+    "clean": {
+      "positive": ["The cabin was spotless, down to the seat pocket, where I dared to put my hand."],
+      "negative": ["The tray table kept a sticky memory of the previous passenger, and of the one before."],
+      "reservation": ["There were a few crumbs on the floor, and the rest was gleaming."],
+      "concession": ["The carpet had lived a full life, and the windows were clean."],
+      "pros": ["a very clean cabin"],
+      "cons": ["a dirty cabin"]
+    },
+    "plane": {
+      "positive": ["The plane smelled new, and its engines made less noise than my refrigerator."],
+      "negative": ["The plane still had ashtrays, and I'm not certain they were decorative."],
+      "reservation": ["The plane isn't young anymore, and it's well looked after."],
+      "concession": ["The plane was old, and you could tell it had experience."],
+      "pros": ["a recent plane"],
+      "cons": ["a worn-out plane"]
+    },
+    "connection": {
+      "positive": ["The connection was tight, and a person with a sign was waiting at the door to guide us."],
+      "negative": [
+        "My connecting flight left before my eyes, with my suitcase on board and me behind the glass."
+      ],
+      "reservation": ["The connection leaves little time, just enough with sensible shoes."],
+      "concession": ["I missed my connection, and discovered a very good airport soup."],
+      "pros": ["a well-managed connection"],
+      "cons": ["an impossible connection"]
+    },
+    "app": {
+      "positive": [
+        "The app announces it all, from gate changes to the carousel number, and always ahead of the screens."
+      ],
+      "negative": ["The app showed a punctual flight, and the plane was still sitting in another country."],
+      "reservation": ["The app often wants you to log in again, and is otherwise clear."],
+      "concession": ["The website is very slow, which leaves time to reconsider the destination."],
+      "pros": ["a well-designed app"],
+      "cons": ["a website that crashes"]
+    },
+    "pilot": {
+      "positive": ["The captain announced every bump before it came, and set us down as if on a cushion."],
+      "negative": ["The landing drew some applause, most of it from relief."],
+      "reservation": ["The flight was a little bumpy, and the captain found the right words."],
+      "concession": ["The captain's announcements were inaudible, but the voice was reassuring."],
+      "pros": ["a soft landing"],
+      "cons": ["no news from the cockpit"]
+    },
+    "family": {
+      "positive": [
+        "With a baby in tow, we were waved to the front, and a flight attendant warmed the bottle unprompted."
+      ],
+      "negative": ["They scattered us to the four corners of the cabin, my six-year-old included."],
+      "reservation": ["Not much is planned for children, and the crew improvises very well."],
+      "concession": ["My children adored the bus on the runway, and it's the only part they mention."],
+      "pros": ["perfect with children"],
+      "cons": ["a family split across the cabin"]
+    },
+    "temperature": {
+      "positive": ["The cabin was pleasantly warm, and my scarf stayed in the bag for once."],
+      "negative": ["It was so cold that I wore both my sweaters, and my laptop sleeve."],
+      "reservation": ["It's a little cool toward the back, so hold on to your jacket."],
+      "concession": ["The cabin was glacial, and at least the orange juice stayed fresh."],
+      "pros": ["a pleasant temperature"],
+      "cons": ["a freezing cabin"]
+    },
+    "cancel": {
+      "positive": [
+        {"text": "Snow canceled our flight, and an hour later we had a hotel, a dinner and a new departure time.", "about": ["delay"]}
+      ],
+      "negative": [
+        {"text": "The flight was canceled without a reason, and the counter emptied faster than the waiting room.", "about": ["delay"]}
+      ],
+      "reservation": [
+        {"text": "The schedule changed once before departure, with decent notice.", "about": ["delay"]}
+      ],
+      "concession": [
+        {"text": "The flight was indeed canceled, but with remarkable courtesy.", "about": ["delay"]}
+      ],
+      "pros": [
+        {"text": "a cancellation handled well", "about": ["delay"]}
+      ],
+      "cons": [
+        {"text": "a flight canceled without warning", "about": ["delay"]}
+      ]
+    },
+    "sleep": {
+      "kinds": ["longhaul", "premium"],
+      "positive": ["The seat turns into a proper bed, and somebody had to wake me for breakfast."],
+      "negative": ["The lights came back on every hour, and I ended up counting other people's sheep."],
+      "reservation": ["You sleep in installments, which is already a lot at that altitude."],
+      "concession": ["I didn't sleep a wink, and I saw two sunrises."],
+      "pros": ["a real night of sleep"],
+      "cons": ["a sleepless night"]
+    },
+    "lounge": {
+      "kinds": ["premium", "national"],
+      "positive": ["The lounge is calm and well stocked, and I nearly missed the plane out of greed."],
+      "negative": ["The lounge was fuller than the waiting room, and had fewer olives."],
+      "reservation": ["The lounge is a bit small, and the cheese makes up for it."],
+      "concession": ["The lounge had handsome armchairs, each with an occupant."],
+      "pros": ["a very pleasant lounge"],
+      "cons": ["a crowded lounge"]
+    }
+  }
+}

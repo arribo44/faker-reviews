@@ -1,0 +1,539 @@
+{
+  "subjects": {
+    "lowcost": {
+      "names": ["Volpascher", "Ptit'Jet", "Zinc & Go", "Décollavite", "Airéco Plume", "Sautemouton Air"],
+      "heads": ["Volpascher", "Zinzinjet", "Éconovol", "Filair", "Minijet", "Pucevol", "Hopladair", "Citronjet"],
+      "complements": ["Express", "Go", "Europe", "Plus", "Direct", "Smart", "City", "Lignes"]
+    },
+    "national": {
+      "names": [
+        "Air Bellegrande",
+        "Royal Sylvanie Airlines",
+        "Montrevel Airways",
+        "Air Valdorie",
+        "Compagnie Nationale d'Ostrevie",
+        "Lignes Aériennes Borduriennes"
+      ],
+      "heads": ["Air", "Royal", "Lignes Aériennes", "Compagnie", "Nationale", "Union", "Première", "Grande"],
+      "complements": [
+        "Valdorie",
+        "Bellegrande",
+        "Ostrevie",
+        "Sylvanie",
+        "Montrevel",
+        "Caldovie",
+        "Lutécia-Sud",
+        "Marabelle",
+        "Norlande",
+        "Tramontagne"
+      ]
+    },
+    "regional": {
+      "names": [
+        "Air Bocage",
+        "Les Ailes du Causse",
+        "Hélice & Fils",
+        "Petit Large Aviation",
+        "Air Trois Vallées",
+        "Le Courrier des Îles"
+      ],
+      "heads": ["Air", "Ailes", "Régio", "Hélices", "Aéro", "Vol", "Liaison", "Navette"],
+      "complements": [
+        "Bocage",
+        "du Causse",
+        "des Îlots",
+        "Garrigue",
+        "Pontbrun",
+        "du Marais",
+        "Trois Vallées",
+        "Corniche",
+        "du Ponant Bleu",
+        "Clairval"
+      ]
+    },
+    "longhaul": {
+      "names": ["Transcumulus", "Méridia Airways", "Douze Fuseaux", "Horizon Septentrion", "Grand Méridien", "Intercontinuage"],
+      "heads": ["Transcumulus", "Méridia", "Longitudia", "Océania-Nord", "Stratolane", "Équinoxia", "Pacifique-Nuit", "Antipodia"],
+      "complements": ["Airways", "Airlines", "International", "Lignes", "Intercontinental", "World", "Air", "Longue Route"]
+    },
+    "leisure": {
+      "names": ["Palmier Voyages Air", "Tongs & Nuages", "Sunny Zéphyr", "Air Hamac", "Coco Charter", "Soleil d'Aile"],
+      "heads": ["Palmier", "Zéphyr", "Parasol", "Coco", "Lagunair", "Farniente", "Cigale", "Solarium"],
+      "complements": ["Charter", "Vacances", "Air", "Voyages", "Holidays", "Évasion", "Airlines", "Soleil"]
+    },
+    "premium": {
+      "names": ["Altesse Airways", "Velours Aviation", "Maison Cirrus", "Orfèvre du Ciel", "Saphir & Nuées", "Ambassade Air"],
+      "heads": ["Altesse", "Cirrus", "Saphir", "Velours", "Platinor", "Majesta", "Opaline", "Belvédère"],
+      "complements": ["Airways", "Privilège", "Première", "Prestige", "Aviation", "Signature", "Salon", "Airlines"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Impeccable|Un vol impeccable]",
+      "[Excellent|Excellente compagnie]",
+      {"text": "À l'heure, et même un peu avant", "about": ["delay"]},
+      "[Rien à redire|Rien à redire, tout là-haut]",
+      {"text": "[Cinq étoiles|Cinq étoiles, vues de près]", "about": ["stars"]},
+      {"text": "Un équipage en or", "about": ["crew"]},
+      {"text": "Même le repas était bon", "about": ["food"]},
+      {"text": "Je voulais refaire un tour", "about": ["again"]},
+      {"text": "Ma valise est arrivée avant moi", "about": ["baggage"]},
+      "Du décollage au tapis, sans un pli"
+    ],
+    "4": [
+      "[Très bon vol|Un très bon vol]",
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]},
+      {"text": "Bonne compagnie, petit café", "about": ["food"]},
+      "Presque parfait",
+      {"text": "Bon prix, bon vol", "about": ["price"]},
+      "Une bonne surprise",
+      {"text": "Agréable, un peu serré", "about": ["seat"]},
+      {"text": "Équipage charmant", "about": ["crew"]},
+      {"text": "Je reprendrai la même", "about": ["again"]}
+    ],
+    "3": [
+      "[Correct|Correct, sans plus]",
+      "[Moyen|Plutôt moyen]",
+      "On est arrivé, c'est déjà ça",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "On en a pour son argent", "about": ["price"]},
+      "Bien à l'aller, moins au retour",
+      "Un vol comme un autre",
+      {"text": "Bien en l'air, confus au sol", "about": ["checkin"]}
+    ],
+    "2": [
+      "[Décevant|Assez décevant]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Long, très long", "about": ["delay"]},
+      {"text": "Des suppléments pour tout", "about": ["fees"]},
+      {"text": "Mes genoux s'en souviennent", "about": ["seat"]},
+      "Personne ne savait rien",
+      {"text": "Un avion fatigué", "about": ["plane"]},
+      {"text": "Ma valise a vu du pays", "about": ["baggage"]}
+    ],
+    "1": [
+      {"text": "[À éviter|À éviter absolument]", "about": ["advice"]},
+      {"text": "[1/10|1/10, taxes comprises]", "about": ["stars"]},
+      {"text": "La prochaine fois, le train", "about": ["comparison"]},
+      {"text": "Vol annulé, voyageurs oubliés", "about": ["cancel"]},
+      {"text": "Bagage perdu, patience aussi", "about": ["baggage"]},
+      {"text": "Un cauchemar en trois escales", "about": ["connection"]},
+      {"text": "Injoignables", "about": ["service"]},
+      {"text": "Remboursement introuvable", "about": ["refund"]},
+      "Quelle galère"
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Parti à l'heure, arrivé en avance, et mon voisin n'a pas ronflé.", "about": ["delay"]},
+      {"text": "L'équipage souriait encore à l'atterrissage, et moi aussi.", "about": ["crew"]},
+      {"text": "Ma valise m'attendait sur le tapis, comme un bon chien.", "about": ["baggage"]},
+      {"text": "J'ai mangé avec plaisir à dix mille mètres, et je pèse mes mots.", "about": ["food"]},
+      {"text": "Un vol si calme que j'ai oublié d'avoir peur.", "about": ["pilot"]},
+      {"text": "Le prix affiché était le prix payé, et j'ai relu trois fois.", "about": ["price"]},
+      {"text": "Mes genoux ont voyagé avec le reste de mon corps, enfin.", "about": ["seat"]},
+      {"text": "Dix minutes entre le taxi et la salle d'embarquement, montre en main.", "about": ["checkin"]},
+      {"text": "Le petit dernier a reçu des crayons, et tout l'avion a eu la paix.", "about": ["family"]},
+      {"text": "On m'a rappelé dans l'heure, avec une solution et une voix humaine.", "about": ["service"]}
+    ],
+    "4": [
+      {"text": "Très bon vol, avec un café qui n'en est pas tout à fait un.", "about": ["food"]},
+      {"text": "Tout était bien, sauf l'accoudoir, disputé jusqu'au bout.", "about": ["seat"]},
+      {"text": "Vingt minutes de retard, et des excuses en trois langues.", "about": ["delay"]},
+      {"text": "Bon rapport qualité-prix, si l'on voyage léger.", "about": ["price", "baggage"]},
+      {"text": "Équipage adorable, choix de films un peu ancien.", "about": ["crew", "entertainment"]},
+      {"text": "J'enlève une étoile pour l'embarquement, inventé sur place.", "about": ["stars", "boarding"]},
+      {"text": "Un avion propre, silencieux, et un peu frais.", "about": ["clean", "temperature"]},
+      "Rien à signaler, et c'est tout ce que je demande à un vol."
+    ],
+    "3": [
+      "On m'a fait passer d'un point à un autre, et on ne m'avait rien promis de plus.",
+      {"text": "L'aller était parfait, et le retour m'a rappelé l'existence du train.", "about": ["comparison"]},
+      {"text": "Un sandwich, un sourire, une heure de retard.", "about": ["food", "crew", "delay"]},
+      {"text": "Pas cher à l'achat, un peu plus à chaque clic.", "about": ["price", "fees"]},
+      {"text": "Bon équipage, vieil avion, et la moyenne se fait toute seule.", "about": ["crew", "plane"]},
+      {"text": "Le siège convient très bien à quelqu'un de plus petit.", "about": ["seat"]},
+      "Ni assez bien pour le raconter, ni assez mal pour écrire au siège.",
+      {"text": "Tout s'est bien passé, sauf ce qui se passait au sol.", "about": ["checkin"]}
+    ],
+    "2": [
+      {"text": "Trois heures en salle d'attente, et une annonce pour dire qu'il n'y a pas d'annonce.", "about": ["delay"]},
+      {"text": "Mon bagage cabine a grandi de deux centimètres entre l'aller et le retour.", "about": ["fees", "baggage"]},
+      {"text": "La tablette tenait avec du ruban adhésif, et moi avec un café.", "about": ["plane"]},
+      {"text": "Le chariot s'est arrêté au rang quatorze, et j'étais au quinze.", "about": ["food"]},
+      {"text": "On nous a changé de porte quatre fois, pour le sport.", "about": ["boarding"]},
+      {"text": "J'ai payé pour choisir mon siège, et on en a choisi un autre.", "about": ["seat", "fees"]},
+      {"text": "Le steward a soupiré avant ma question.", "about": ["crew"]},
+      {"text": "L'écran proposait un seul film, et sans le son.", "about": ["entertainment"]}
+    ],
+    "1": [
+      {"text": "Vol annulé par message, à une heure où même les coqs dorment.", "about": ["cancel"]},
+      {"text": "Ma valise est en vacances depuis neuf jours, et elle n'écrit pas.", "about": ["baggage"]},
+      {"text": "Quarante minutes de musique d'attente, puis plus de musique.", "about": ["service"]},
+      {"text": "On me propose un bon d'achat pour une compagnie que je fuis.", "about": ["refund"]},
+      {"text": "L'avion était complet, et je l'ai appris en agitant la main.", "about": ["boarding"]},
+      {"text": "Correspondance ratée, nuit sur trois chaises, et une chaise manquait.", "about": ["connection"]},
+      {"text": "Il m'a fallu payer pour imprimer un papier que j'avais déjà.", "about": ["fees", "checkin"]},
+      {"text": "Le siège ne s'inclinait pas, contrairement à mon moral.", "about": ["seat"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "J'ai pris {subject} [pour un long week-end|pour le travail|pour un mariage], et le trajet a été un des bons moments du séjour.", "about": ["place"]},
+      {"text": "{subject} est la première compagnie à me rendre l'aéroport sympathique.", "about": ["checkin"]},
+      {"text": "Je vole [deux fois par mois|depuis trente ans], et {subject} vient de passer en tête de ma liste.", "about": ["comparison"]},
+      {"text": "{subject} nous a fait partir à l'heure un jour de tempête, et je ne sais toujours pas comment.", "about": ["delay"]},
+      {"text": "J'ai une peur bleue de l'avion, et {subject} l'a presque fait pâlir.", "about": ["pilot"]},
+      {"text": "Avec {subject}, le voyage commence à la porte, et pas au tapis à bagages.", "about": ["crew"]},
+      "{subject} fait simplement ce que les autres écrivent dans leurs publicités.",
+      {"text": "On m'avait dit du bien de cette compagnie, et on avait été trop discret.", "about": ["comparison"]},
+      {"text": "J'ai voyagé chez {subject} avec trois enfants, et personne n'a pleuré, moi compris.", "about": ["family"]},
+      {"text": "Avec {subject}, j'ai payé le prix d'un plein d'essence, et j'ai vu la mer deux heures plus tard.", "about": ["price"], "kinds": ["lowcost", "leisure"]},
+      {"text": "Onze heures de vol avec {subject}, et j'aurais bien fait la douzième.", "about": ["sleep"], "kinds": ["longhaul", "premium"]},
+      {"text": "{subject} se pose sur une piste grande comme un mouchoir, avec une douceur de couturière.", "about": ["pilot"], "kinds": ["regional"]}
+    ],
+    "4": [
+      {"text": "{subject} est une bonne compagnie, qui gagnerait à faire de meilleurs sandwichs.", "about": ["food"]},
+      "J'ai voyagé [quatre fois|six fois] avec {subject} cette année, et trois quarts des surprises étaient bonnes.",
+      {"text": "{subject} tient presque toutes ses promesses, et s'excuse pour les autres.", "about": ["service"]},
+      {"text": "Un vol agréable, après un enregistrement qui l'était moins.", "about": ["checkin"]},
+      {"text": "Pour ce tarif, {subject} fait très bien les choses.", "about": ["price"]},
+      {"text": "{subject} mérite mieux que sa réputation, et son site mérite pire.", "about": ["app"]},
+      {"text": "Bonne expérience dans l'ensemble, avec un départ un peu paresseux.", "about": ["delay"]},
+      {"text": "{subject} soigne ses passagers, un peu moins leurs genoux.", "about": ["seat"]}
+    ],
+    "3": [
+      "{subject} vole, atterrit et rend les bagages, sans jamais chercher à éblouir.",
+      "Avec {subject}, tout dépend du jour, de l'avion et de l'humeur du chariot.",
+      {"text": "J'ai pris {subject} parce que l'horaire m'arrangeait, et l'horaire a changé.", "about": ["delay"]},
+      {"text": "{subject} est très bien en l'air, et beaucoup plus hésitante au sol.", "about": ["checkin"]},
+      "Je n'attendais pas grand-chose, et {subject} a respecté mes attentes.",
+      {"text": "Le prix était doux, et le reste était au prix.", "about": ["price"]},
+      {"text": "{subject} a un équipage de grande compagnie, dans un avion de petite brocante.", "about": ["crew", "plane"]}
+    ],
+    "2": [
+      {"text": "{subject} m'a appris tout ce qu'on peut faire en cinq heures dans un aérogare.", "about": ["delay"]},
+      {"text": "Le billet {subject} coûtait trois fois rien, et le reste m'a coûté trois fois le billet.", "about": ["fees"]},
+      {"text": "{subject} communique beaucoup, surtout sur ses offres.", "about": ["service"]},
+      {"text": "J'ai voulu donner une seconde chance à cette compagnie, et elle l'a égarée avec ma valise.", "about": ["baggage"]},
+      {"text": "Avec {subject}, on décolle tard et on espère tôt.", "about": ["delay"]},
+      {"text": "{subject} a dû mesurer ses sièges avec des mannequins d'enfant.", "about": ["seat"]},
+      "Rien de dramatique avec {subject}, seulement une longue suite de petites contrariétés."
+    ],
+    "1": [
+      {"text": "{subject} a annulé mon vol, puis mon vol de remplacement, puis ma confiance.", "about": ["cancel"]},
+      {"text": "Je devais passer une semaine au soleil avec {subject}, et j'en ai passé deux jours au comptoir.", "about": ["checkin"]},
+      {"text": "{subject} a perdu ma valise à l'aller, et ma réclamation au retour.", "about": ["baggage"]},
+      {"text": "J'écris cet avis depuis l'aéroport, où {subject} m'offre une sorte de résidence.", "about": ["delay"]},
+      {"text": "{subject} ne répond ni au téléphone, ni aux messages, ni de ses actes.", "about": ["service"]},
+      {"text": "Mon remboursement par {subject} est annoncé pour bientôt, depuis le printemps.", "about": ["refund"]},
+      {"text": "J'ai connu de mauvais vols, et {subject} vient de les rendre charmants.", "about": ["comparison"]},
+      "{subject} réussit à rater un voyage étape par étape."
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Je recommande, hublot ou couloir.", "about": ["advice"]},
+      {"text": "Cinq étoiles, et elles semblaient toutes proches.", "about": ["stars"]},
+      {"text": "J'ai déjà réservé le prochain vol.", "about": ["again"]},
+      {"text": "Merci à l'équipage, du premier au dernier rang.", "about": ["crew"]},
+      "Que personne ne change rien.",
+      "Pour une fois, je n'avais pas hâte d'arriver.",
+      {"text": "À ce tarif, je vais me découvrir des cousins partout.", "about": ["price"]},
+      {"text": "Si seulement les trains pouvaient les copier.", "about": ["comparison"]}
+    ],
+    "4": [
+      {"text": "Je recommande, avec un sandwich dans le sac.", "about": ["advice", "food"]},
+      {"text": "Quatre étoiles, et la cinquième est en correspondance.", "about": ["stars"]},
+      {"text": "Je repartirai avec eux sans hésiter.", "about": ["again"]},
+      {"text": "Un petit effort au sol, et c'est parfait.", "about": ["checkin"]},
+      {"text": "Le rapport qualité-prix reste très bon.", "about": ["price"]},
+      "De quoi donner envie de repartir.",
+      "Une compagnie sérieuse, avec deux ou trois plis à repasser."
+    ],
+    "3": [
+      {"text": "À prendre si l'horaire vous convient.", "about": ["advice"]},
+      {"text": "Trois étoiles, une par heure de trajet.", "about": ["stars"]},
+      "Pour un vol court, cela suffit.",
+      {"text": "Je comparerai la prochaine fois, sans rancune.", "about": ["comparison"]},
+      {"text": "En promotion, pourquoi pas.", "about": ["price"]},
+      {"text": "Je les reprendrai peut-être, avec un bon livre.", "about": ["again"]},
+      "On arrive, et on oublie."
+    ],
+    "2": [
+      {"text": "Regardez ailleurs avant de cliquer.", "about": ["advice"]},
+      {"text": "Deux étoiles, pour les deux pilotes.", "about": ["stars", "pilot"]},
+      {"text": "Le moins cher finit par coûter cher.", "about": ["price"]},
+      {"text": "La prochaine fois, je prendrai la route.", "about": ["comparison"]},
+      "Il y a du bon dans cette compagnie, et il doit être en correspondance.",
+      {"text": "Je ne repartirai avec eux que par erreur.", "about": ["again"]},
+      "Dommage, l'avion avait une jolie couleur."
+    ],
+    "1": [
+      {"text": "Fuyez, à pied s'il le faut.", "about": ["advice"]},
+      {"text": "Une étoile, parce que l'avion a fini par se poser.", "about": ["stars"]},
+      {"text": "Plus jamais, même gratuitement.", "about": ["again"]},
+      {"text": "Mon dossier porte un numéro à douze chiffres, et personne ne le lit.", "about": ["service"]},
+      {"text": "À vélo, j'arrivais avant.", "about": ["comparison"]},
+      {"text": "Rendez-moi mon argent, et ma semaine.", "about": ["refund"]},
+      "Je garde un très bon souvenir du parking.",
+      {"text": "Il me reste une étiquette de bagage, et beaucoup de colère.", "about": ["baggage"]}
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Hélas,", "Côté turbulences,"],
+  "lists": {
+    "pros": ["Les plus : {}.", "Points forts : {}.", "Ce que j'ai aimé : {}.", "À retenir : {}."],
+    "cons": ["Les moins : {}.", "Points faibles : {}.", "Ce qui m'a gêné : {}.", "Ce que j'ai moins aimé : {}."]
+  },
+  "contexts": [
+    {"text": "Je voyageais [pour le travail|en famille|avec ma sœur], [un vendredi soir|en pleines vacances scolaires|un lundi à l'aube].", "about": ["place"]},
+    {"text": "C'était mon [premier|troisième|dixième] vol avec cette compagnie, et [j'avais mes habitudes|je n'avais pas d'avis|on m'avait mis en garde].", "about": ["place", "again"]},
+    {"text": "J'avais réservé [deux mois à l'avance|la veille|pendant une promotion], [en classe économique|avec un bagage en soute|au tarif le plus simple].", "about": ["place", "price"]},
+    {"text": "Je prends l'avion [une fois par an|tous les mois|le moins possible], et toujours [côté hublot|côté couloir|avec un gros roman].", "about": ["place"]},
+    {"text": "C'était un aller-retour de [quatre|dix|quinze] jours, avec [une valise chacun|un sac à dos|beaucoup trop de bagages].", "about": ["place", "baggage"]},
+    {"text": "Nous étions [deux|quatre|six], dont [un bébé|une grand-mère de quatre-vingts ans|un ami qui déteste voler].", "about": ["place", "family"]}
+  ],
+  "premises": [
+    {"text": "Le vol partait [à sept heures du matin|en début d'après-midi|tard le soir], et l'avion était [plein|à moitié vide|presque neuf].", "about": ["schedule"]},
+    {"text": "Le billet comprenait [un sac sous le siège|un bagage cabine|une valise en soute], et [une boisson|une collation|un sourire] en vol.", "about": ["price", "food"]},
+    {"text": "La cabine compte [trois sièges de chaque côté|une trentaine de rangs|deux couloirs], et j'avais [le milieu|un hublot|une place près de l'aile].", "about": ["seat"]},
+    {"text": "L'enregistrement se fait [sur l'application|à une borne|au comptoir], [la veille|deux heures avant le départ|jusqu'au dernier moment].", "about": ["checkin", "app"]},
+    {"text": "C'est un avion à hélices d'une [quarantaine|cinquantaine] de places, où [on monte par l'arrière|le pilote salue tout le monde].", "about": ["plane"], "kinds": ["regional"]},
+    {"text": "Le trajet dure [neuf|onze|treize] heures, avec [deux repas|un repas et un petit déjeuner], et [une couverture|un oreiller de poche].", "about": ["food", "sleep"], "kinds": ["longhaul"]}
+  ],
+  "upturns": ["Cela dit,", "Malgré tout,", "Côté positif,", "Heureusement,"],
+  "aspects": {
+    "delay": {
+      "positive": [
+        "Nous avons décollé à la minute prévue, et atterri assez tôt pour attendre ceux qui venaient nous chercher."
+      ],
+      "negative": [
+        "Le retard est passé de trente minutes à cinq heures, par petites tranches, pour ne pas nous brusquer."
+      ],
+      "reservation": ["Le départ a glissé d'une demi-heure, rattrapée presque entièrement en vol."],
+      "concession": ["L'avion est parti en retard, mais dans la bonne direction."],
+      "pros": ["une vraie ponctualité"],
+      "cons": ["des retards à répétition"]
+    },
+    "crew": {
+      "positive": ["L'équipage a retenu le prénom de mon fils, et l'a salué comme un commandant à la sortie."],
+      "negative": [
+        "L'équipage discutait de son planning au-dessus de ma tête, et ma demande d'eau n'y figurait pas."
+      ],
+      "reservation": ["L'équipage courait un peu partout, sans jamais cesser d'être aimable."],
+      "concession": ["Une hôtesse a été formidable, et elle l'était pour toute la cabine."],
+      "pros": ["un équipage attentionné"],
+      "cons": ["un équipage absent"]
+    },
+    "seat": {
+      "positive": [
+        "Le siège est confortable, et j'ai pu croiser les jambes sans présenter mes excuses à personne."
+      ],
+      "negative": ["L'espace pour les jambes conviendrait à un flamant rose, et à condition qu'il dorme."],
+      "reservation": ["Le siège est un peu ferme, et on s'y fait avant les nuages."],
+      "concession": ["Le siège était étroit, ce qui m'a permis de connaître mon voisin."],
+      "pros": ["de la place pour les jambes"],
+      "cons": ["des sièges trop serrés"]
+    },
+    "food": {
+      "positive": ["Le repas était chaud, parfumé, et j'ai entendu quelqu'un demander la recette."],
+      "negative": [
+        "Il y avait le choix entre des pâtes et plus de pâtes, et au rang vingt il n'y avait plus le choix."
+      ],
+      "reservation": ["Le repas est simple, et le petit pain mérite d'être réchauffé dans les mains."],
+      "concession": ["Le repas était minuscule, et vu son goût, c'était une attention."],
+      "pros": ["un repas étonnamment bon"],
+      "cons": ["un repas immangeable"]
+    },
+    "entertainment": {
+      "positive": [
+        "L'écran répond bien, le choix de films est large, et j'ai raté la fin parce que nous étions déjà arrivés."
+      ],
+      "negative": [
+        "L'écran est resté bloqué sur la carte, et j'ai regardé un petit avion pendant tout le trajet."
+      ],
+      "reservation": ["Le choix de films est modeste, et suffisant pour un aller."],
+      "concession": ["Les films dataient un peu, et j'ai revu ma jeunesse."],
+      "pros": ["un bon choix de films"],
+      "cons": ["un écran en panne"]
+    },
+    "wifi": {
+      "positive": [
+        "La connexion à bord marche vraiment, et j'ai envoyé une photo des nuages à toute la famille."
+      ],
+      "negative": ["La connexion à bord se paie d'avance, et s'arrête au premier message."],
+      "reservation": ["La connexion à bord est lente, et le ciel offre d'autres distractions."],
+      "concession": ["Sans connexion à bord, j'ai fini un livre commencé en été."],
+      "pros": ["une connexion qui fonctionne"],
+      "cons": ["une connexion hors de prix"]
+    },
+    "checkin": {
+      "positive": ["L'enregistrement a pris trois minutes, étiquette et plaisanterie comprises."],
+      "negative": ["Un seul comptoir était ouvert pour trois vols, et il a fermé pour le déjeuner."],
+      "reservation": ["La file d'enregistrement impressionne, et elle avance plus vite qu'elle n'en a l'air."],
+      "concession": ["Au comptoir, la file était longue, et l'ambiance plutôt solidaire."],
+      "pros": ["un enregistrement rapide"],
+      "cons": ["une file interminable"]
+    },
+    "boarding": {
+      "positive": ["L'embarquement s'est fait rang par rang, dans un calme de bibliothèque."],
+      "negative": ["L'embarquement prioritaire concernait tout le monde, sauf ceux qui l'avaient payé."],
+      "reservation": ["L'embarquement manque un peu d'ordre, et chacun finit par trouver son siège."],
+      "concession": ["On nous a fait attendre debout dans un bus, avec une très belle vue sur l'avion."],
+      "pros": ["un embarquement bien organisé"],
+      "cons": ["un embarquement chaotique"]
+    },
+    "baggage": {
+      "positive": [
+        "Les valises tournaient déjà sur le tapis quand nous sommes arrivés, entières et bien coiffées."
+      ],
+      "negative": [
+        "Ma valise est revenue avec une roue en moins, et l'on m'a demandé de prouver qu'elle en avait quatre."
+      ],
+      "reservation": ["Les bagages ont mis une bonne demi-heure à sortir, dans l'ordre et en bon état."],
+      "concession": ["Ma valise a eu un jour de retard, et elle est rentrée à la maison en taxi."],
+      "pros": ["des bagages livrés rapidement"],
+      "cons": ["une valise abîmée"]
+    },
+    "fees": {
+      "positive": ["Aucun supplément n'est apparu en route, et j'ai gardé la capture d'écran comme souvenir."],
+      "negative": ["On paie pour le sac, le siège et le verre d'eau, et j'ai retenu mon souffle par économie."],
+      "reservation": ["Les options s'ajoutent un peu vite, et il suffit de lire avant de cliquer."],
+      "concession": ["Les suppléments sont nombreux, mais très bien présentés."],
+      "pros": ["aucun frais caché"],
+      "cons": ["des suppléments partout"]
+    },
+    "price": {
+      "positive": ["Le billet m'a coûté moins cher que le taxi, et le taxi roulait moins droit."],
+      "negative": ["À ce prix, j'attendais au moins un hublot qui donne sur quelque chose."],
+      "reservation": ["Le tarif monte vite aux vacances, et reste honnête le reste de l'année."],
+      "concession": ["Ce n'était pas cher, et j'ai fini par comprendre pourquoi."],
+      "pros": ["un tarif très honnête"],
+      "cons": ["un prix excessif"]
+    },
+    "service": {
+      "positive": ["Le service client a changé mon billet en un appel, sans me transférer à personne."],
+      "negative": [
+        "Le service client m'a passé quatre personnes, qui ont toutes commencé par me demander mon numéro."
+      ],
+      "reservation": ["Le service client met deux jours à répondre, et la réponse règle tout."],
+      "concession": ["Le service client a été très poli, du premier refus au dernier."],
+      "pros": ["un service client efficace"],
+      "cons": ["un service client introuvable"]
+    },
+    "refund": {
+      "positive": ["Le remboursement est arrivé en une semaine, sans formulaire, sans relance et sans avocat."],
+      "negative": ["Pour être remboursé, il faut un formulaire que seul un autre formulaire permet d'obtenir."],
+      "reservation": ["Le remboursement a pris un mois, et il était exact au centime."],
+      "concession": ["On m'a offert un bon de réduction, valable surtout le mardi."],
+      "pros": ["un remboursement sans discussion"],
+      "cons": ["un remboursement refusé"]
+    },
+    "clean": {
+      "positive": ["La cabine était impeccable, jusque dans la pochette du siège, où j'ai osé mettre la main."],
+      "negative": ["La tablette gardait un souvenir collant du passager précédent, et du précédent encore."],
+      "reservation": ["Il restait quelques miettes au sol, et le reste brillait."],
+      "concession": ["La moquette avait vécu, et les hublots étaient propres."],
+      "pros": ["une cabine très propre"],
+      "cons": ["une cabine sale"]
+    },
+    "plane": {
+      "positive": ["L'avion sentait le neuf, et les moteurs faisaient moins de bruit que mon réfrigérateur."],
+      "negative": ["L'avion avait encore des cendriers, et je ne suis pas sûr qu'ils étaient décoratifs."],
+      "reservation": ["L'avion n'est plus tout jeune, et il est bien entretenu."],
+      "concession": ["L'avion était ancien, et l'on voyait qu'il avait de l'expérience."],
+      "pros": ["un avion récent"],
+      "cons": ["un avion à bout de souffle"]
+    },
+    "connection": {
+      "positive": ["La correspondance était serrée, et quelqu'un nous attendait à la porte pour nous guider."],
+      "negative": [
+        "Ma correspondance est partie sous mes yeux, avec ma valise à bord et moi derrière la vitre."
+      ],
+      "reservation": ["La correspondance laisse peu de temps, juste assez avec de bonnes chaussures."],
+      "concession": ["J'ai raté ma correspondance, et découvert une très bonne soupe à l'aéroport."],
+      "pros": ["une correspondance bien gérée"],
+      "cons": ["une correspondance impossible"]
+    },
+    "app": {
+      "positive": [
+        "L'application prévient de tout, du changement de porte au numéro du tapis, et toujours avant les écrans."
+      ],
+      "negative": [
+        "L'application affichait un vol à l'heure, et l'avion n'avait pas encore quitté l'autre pays."
+      ],
+      "reservation": ["L'application demande de se reconnecter souvent, et pour le reste elle est claire."],
+      "concession": ["Le site est très lent, ce qui laisse le temps de réfléchir à la destination."],
+      "pros": ["une application bien pensée"],
+      "cons": ["un site qui plante"]
+    },
+    "pilot": {
+      "positive": [
+        "Le commandant a annoncé chaque secousse avant qu'elle n'arrive, et s'est posé comme sur un coussin."
+      ],
+      "negative": ["L'atterrissage a fait applaudir quelques passagers, surtout de soulagement."],
+      "reservation": ["Le vol a un peu secoué, et le commandant a trouvé les mots."],
+      "concession": ["Les annonces du commandant étaient inaudibles, mais sa voix était rassurante."],
+      "pros": ["un atterrissage en douceur"],
+      "cons": ["aucune information du cockpit"]
+    },
+    "family": {
+      "positive": [
+        "Avec un bébé, on nous a fait passer devant, et une hôtesse a réchauffé le biberon sans qu'on le demande."
+      ],
+      "negative": ["On nous a dispersés aux quatre coins de la cabine, mon fils de six ans compris."],
+      "reservation": ["Peu de choses sont prévues pour les enfants, et l'équipage improvise très bien."],
+      "concession": ["Mes enfants ont adoré le bus de la piste, et c'est le seul moment dont ils parlent."],
+      "pros": ["parfait avec des enfants"],
+      "cons": ["une famille séparée en cabine"]
+    },
+    "temperature": {
+      "positive": ["Il faisait bon dans la cabine, et pour une fois mon écharpe est restée dans le sac."],
+      "negative": ["Il faisait si froid que j'ai porté mes deux pulls, et l'étui de mon ordinateur."],
+      "reservation": ["Il fait un peu frais à l'arrière, alors gardez votre veste."],
+      "concession": ["La cabine était glaciale, et au moins le jus d'orange est resté frais."],
+      "pros": ["une température agréable"],
+      "cons": ["une cabine glaciale"]
+    },
+    "cancel": {
+      "positive": [
+        {"text": "Notre vol a été annulé pour la neige, et une heure plus tard nous avions un hôtel, un dîner et un nouvel horaire.", "about": ["delay"]}
+      ],
+      "negative": [
+        {"text": "Le vol a été annulé sans explication, et le comptoir s'est vidé plus vite que la salle.", "about": ["delay"]}
+      ],
+      "reservation": [
+        {"text": "L'horaire a changé une fois avant le départ, avec un préavis correct.", "about": ["delay"]}
+      ],
+      "concession": [
+        {"text": "Le vol a bien été annulé, mais avec une politesse remarquable.", "about": ["delay"]}
+      ],
+      "pros": [
+        {"text": "une annulation bien gérée", "about": ["delay"]}
+      ],
+      "cons": [
+        {"text": "un vol annulé sans prévenir", "about": ["delay"]}
+      ]
+    },
+    "sleep": {
+      "kinds": ["longhaul", "premium"],
+      "positive": ["Le siège se transforme en vrai lit, et il a fallu me réveiller pour le petit déjeuner."],
+      "negative": [
+        "Les lumières se sont rallumées toutes les heures, et j'ai fini par compter les moutons des autres."
+      ],
+      "reservation": ["On dort par épisodes, et c'est déjà beaucoup à cette altitude."],
+      "concession": ["Je n'ai pas fermé l'œil, et j'ai vu deux levers de soleil."],
+      "pros": ["une vraie nuit de sommeil"],
+      "cons": ["une nuit blanche"]
+    },
+    "lounge": {
+      "kinds": ["premium", "national"],
+      "positive": ["Le salon est calme, bien garni, et j'ai failli rater l'avion par gourmandise."],
+      "negative": ["Le salon était plus plein que la salle d'attente, avec des olives en moins."],
+      "reservation": ["Le salon est un peu petit, et le fromage le fait oublier."],
+      "concession": ["Le salon avait de beaux fauteuils, tous occupés."],
+      "pros": ["un salon très agréable"],
+      "cons": ["un salon bondé"]
+    }
+  }
+}

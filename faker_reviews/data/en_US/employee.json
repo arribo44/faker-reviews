@@ -1,0 +1,472 @@
+{
+  "subjects": {
+    "sales": {
+      "names": [
+        "Winston Handshake",
+        "Priya Goldenquote",
+        "Marcus Smoothtalk",
+        "Delia Quarterly",
+        "Omar Dealwright",
+        "Jo Pitchforth"
+      ],
+      "heads": ["Winston", "Priya", "Marcus", "Delia", "Omar", "Jo", "Beatriz", "Trevor"],
+      "complements": ["Handshake", "Goldenquote", "Quarterly", "Dealwright", "Pitchforth", "Closewell", "Hargle", "Commissioner-Bell"]
+    },
+    "developer": {
+      "names": [
+        "Ada Semicolon",
+        "Ravi Mergewell",
+        "Quentin Nullpointer",
+        "Mei Branchley",
+        "Tobias Refactor",
+        "Sam Stackhouse-Byte"
+      ],
+      "heads": ["Ada", "Ravi", "Quentin", "Mei", "Tobias", "Sam", "Ingrid", "Malik"],
+      "complements": ["Semicolon", "Mergewell", "Branchley", "Nullpointer", "Stackhouse-Byte", "Loopington", "Kernelly", "Bugsworth"]
+    },
+    "support": {
+      "names": ["Patience Holdline", "Diego Goodear", "Alex Callback", "Fern Soothington", "Kwame Ticketts", "Robin Kindword"],
+      "heads": ["Patience", "Diego", "Alex", "Fern", "Kwame", "Robin", "Louisa", "Hector"],
+      "complements": ["Holdline", "Goodear", "Callback", "Soothington", "Ticketts", "Kindword", "Ringwald-Moss", "Helpmore"]
+    },
+    "accounting": {
+      "names": [
+        "Prudence Balancey",
+        "Ledger Thompkins",
+        "Yuki Decimal",
+        "Morris Auditson",
+        "Casey Pennyworthy",
+        "Zora Threecolumns"
+      ],
+      "heads": ["Prudence", "Yuki", "Morris", "Casey", "Zora", "Edmund", "Leila", "Franklin"],
+      "complements": ["Balancey", "Thompkins", "Decimal", "Auditson", "Pennyworthy", "Threecolumns", "Reconciler", "Tallyman"]
+    },
+    "logistics": {
+      "names": [
+        "Hank Forklifton",
+        "Rosa Palletier",
+        "Dexter Crateman",
+        "Billie Loadingdock",
+        "Anton Bubblewrap",
+        "Nadine Shelfridge"
+      ],
+      "heads": ["Hank", "Rosa", "Dexter", "Billie", "Anton", "Nadine", "Curtis", "Amina"],
+      "complements": ["Forklifton", "Palletier", "Crateman", "Loadingdock", "Shelfridge", "Boxwell", "Conveyor", "Truckee"]
+    },
+    "marketing": {
+      "names": [
+        "Penelope Tagline",
+        "Jasper Brandywise",
+        "Lola Billboard",
+        "Chris Hashtagg",
+        "Theodora Buzzworthy",
+        "Kai Slogansmith"
+      ],
+      "heads": ["Penelope", "Jasper", "Lola", "Chris", "Theodora", "Kai", "Monique", "Felix"],
+      "complements": ["Tagline", "Brandywise", "Billboard", "Buzzworthy", "Slogansmith", "Hashtagg", "Launchberry", "Catchphrase"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[A remarkable year|An outstanding year]",
+      {"text": "[Far above expectations|Well above expectations]", "about": ["goals"]},
+      {"text": "A pillar of the team", "about": ["team"]},
+      {"text": "Goals exceeded, good mood included", "about": ["goals", "attitude"]},
+      {"text": "Promote without delay", "about": ["potential"]},
+      "A benchmark for the department",
+      {"text": "[Excellent results|Truly excellent results]", "about": ["goals"]},
+      {"text": "Real talent, and a method to go with it", "about": ["organization"]},
+      {"text": "The team has gained an anchor", "about": ["reliability"]},
+      "Nothing to correct, plenty to copy"
+    ],
+    "4": [
+      "[Very good work|Some very good work]",
+      "[A very good year|A really good year]",
+      {"text": "Above expectations", "about": ["goals"]},
+      "Steady, with momentum",
+      {"text": "Clear progress", "about": ["learning"]},
+      {"text": "A safe pair of hands", "about": ["reliability"]},
+      "Very good level, one detail to fix",
+      {"text": "Ready for heavier projects", "about": ["potential"]},
+      "A solid year, with a known margin"
+    ],
+    "3": [
+      {"text": "[Meets expectations|Broadly meets expectations]", "about": ["goals"]},
+      "[A decent review|A fairly decent review]",
+      "Some good, some less good",
+      "Honest work",
+      {"text": "Uneven results", "about": ["goals"]},
+      {"text": "Potential waiting to be woken", "about": ["potential"]},
+      "A mixed year",
+      "Could do better, and knows it"
+    ],
+    "2": [
+      {"text": "[Below expectations|Slightly below expectations]", "about": ["goals"]},
+      "[A disappointing review|A rather disappointing review]",
+      {"text": "Progress needed", "about": ["learning"]},
+      {"text": "Too many oversights", "about": ["quality"]},
+      {"text": "Deadlines missed too often", "about": ["deadlines"]},
+      "A difficult quarter",
+      {"text": "Needs close follow-up", "about": ["autonomy"]},
+      {"text": "The effort shows, the results less so", "about": ["goals"]}
+    ],
+    "1": [
+      "[Unsatisfactory|Highly unsatisfactory]",
+      "[Well below the standard|Far below the standard]",
+      {"text": "Goals not met", "about": ["goals"]},
+      {"text": "An improvement plan is required", "about": ["plan"]},
+      {"text": "Trust has to be rebuilt", "about": ["reliability"]},
+      {"text": "Nothing delivered on schedule", "about": ["deadlines"]},
+      "This situation cannot go on",
+      {"text": "The wrong position", "about": ["potential"]},
+      {"text": "No progress since the last review", "about": ["learning"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Goals exceeded, files in order, and a team that works better for it.", "about": ["goals", "team"]},
+      {"text": "When a file catches fire, {subject} is the name we all think of.", "about": ["reliability"]},
+      {"text": "{subject} trained three colleagues this year, unprompted.", "about": ["mentoring"]},
+      {"text": "I never read one of their reports twice, and I do enjoy rereading.", "about": ["quality"]},
+      {"text": "{subject} finds the solution while the rest of us are finding the meeting room.", "about": ["initiative"]},
+      {"text": "Clients ask for {subject} by name, and wait if they must.", "about": ["customers"]},
+      {"text": "A year without a late file, a drama or a red spreadsheet.", "about": ["deadlines"]},
+      {"text": "I'd like three of {subject}, and I have a budget for one.", "about": ["team"]},
+      {"text": "Their summaries fit on one page, with nothing missing.", "about": ["communication"]},
+      {"text": "{subject} could take over my job, and I write that with complete serenity.", "about": ["potential"]}
+    ],
+    "4": [
+      {"text": "Very good work, handed in on time, with an occasional forgotten attachment.", "about": ["deadlines"]},
+      {"text": "{subject} exceeds the targets, and could say so a little louder.", "about": ["goals", "communication"]},
+      {"text": "A solid year, with meetings that still run a bit long.", "about": ["meetings"]},
+      {"text": "The team counts on {subject}, and rightly so.", "about": ["team"]},
+      {"text": "Very good technical level, and a well-known dislike of tracking sheets.", "about": ["knowledge", "organization"]},
+      {"text": "Fine initiatives, one or two of which deserved an email beforehand.", "about": ["initiative"]},
+      {"text": "{subject} is progressing fast, and now takes the files we used to pass around.", "about": ["learning"]},
+      "Dependable work, short only of a little daring."
+    ],
+    "3": [
+      {"text": "The work gets done, rarely early, and rarely better than planned.", "about": ["deadlines"]},
+      "Some very good weeks, and others I'm still trying to trace.",
+      {"text": "{subject} fills the job description, and never colors outside it.", "about": ["initiative"]},
+      {"text": "Half of the goals were met, and that half was done well.", "about": ["goals"]},
+      {"text": "Good team spirit, and a calendar that's crying for help.", "about": ["team", "organization"]},
+      {"text": "The skills are there, and consistency is taking its time.", "about": ["reliability"]},
+      "Nothing worrying, nothing striking, and a rather short meeting.",
+      {"text": "{subject} knows how, and waits a little too long to be reminded.", "about": ["autonomy"]}
+    ],
+    "2": [
+      {"text": "The same report came back to me three times, with three different mistakes.", "about": ["quality"]},
+      {"text": "{subject} seems to treat a due date as an opening offer.", "about": ["deadlines"]},
+      {"text": "{subject} starts many things, and I've counted few at the finish line.", "about": ["organization"]},
+      {"text": "I often have to ask how the file is going, and then where the file is.", "about": ["autonomy"]},
+      {"text": "The last review set four priorities, and a single one has moved.", "about": ["goals"]},
+      {"text": "Clients do call back, and it isn't to say thanks.", "about": ["customers"]},
+      {"text": "The team is compensating, and has begun to mention it.", "about": ["team"]},
+      {"text": "Many meetings, few decisions, zero minutes.", "about": ["meetings"]}
+    ],
+    "1": [
+      {"text": "None of this year's goals was met, and one of them was never opened.", "about": ["goals"]},
+      {"text": "Three reminders per file, and sometimes no more file.", "about": ["reliability"]},
+      {"text": "The project slipped by six months, and the first warning came from the client.", "about": ["deadlines", "communication"]},
+      {"text": "The instructions were repeated, then written down, then pinned to the wall.", "about": ["communication"]},
+      {"text": "The team had to redo the delivered work from top to bottom.", "about": ["quality", "team"]},
+      {"text": "Four follow-ups planned, four no-shows without a word.", "about": ["meetings"]},
+      {"text": "The training offered in March was never started.", "about": ["learning"]},
+      {"text": "We lost two clients, along with much of their mail.", "about": ["customers"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "{subject} spent the year making complicated files look simple.", "about": ["quality"]},
+      {"text": "{subject} exceeded every target, and then asked what was next.", "about": ["goals"]},
+      {"text": "I've worked with {subject} for [one year|two years], and have yet to send a reminder.", "about": ["reliability"]},
+      {"text": "{subject} is one of those people who improve a meeting by walking in.", "about": ["meetings"]},
+      "This is the easiest review I'll write this year, and I thank {subject} for the time saved.",
+      {"text": "Since our colleague joined, the team laughs more and delivers sooner.", "about": ["team"]},
+      {"text": "{subject} spots problems before the rest of us, and shows up with two solutions.", "about": ["initiative"]},
+      {"text": "I was offered two people from another department in exchange for {subject}, and I declined.", "about": ["team"]},
+      {"text": "{subject} took over a project we were about to bury, and the client wrote to congratulate us.", "about": ["customers"]},
+      {"text": "{subject} signed [fourteen|twenty] contracts this year, and not one client felt rushed.", "about": ["goals"], "kinds": ["sales"]},
+      {"text": "Since {subject} began reviewing our code, Friday releases have stopped being scary.", "about": ["quality"], "kinds": ["developer"]},
+      {"text": "{subject} closed the books two days early, a first in ten years.", "about": ["deadlines"], "kinds": ["accounting"]},
+      {"text": "{subject} reorganized the warehouse in a month, and we can finally see the aisles.", "about": ["organization"], "kinds": ["logistics"]}
+    ],
+    "4": [
+      {"text": "{subject} had a very good year, with an ending stronger than its beginning.", "about": ["learning"]},
+      {"text": "{subject} delivers serious work, with a couple of adjustments left to make.", "about": ["quality"]},
+      {"text": "Three words sum up the year {subject} had: reliable, quick, discreet.", "about": ["reliability"]},
+      {"text": "{subject} has gained confidence, and the files show it.", "about": ["learning"]},
+      {"text": "{subject} handles the position very well, and is already eyeing the next one.", "about": ["potential"]},
+      {"text": "I hand {subject} harder and harder subjects, and I sleep just as well.", "about": ["reliability"]},
+      {"text": "{subject} brings a lot to the department, sometimes without telling us.", "about": ["communication"]},
+      {"text": "A very good review for {subject}, who kept nearly every commitment.", "about": ["goals"]}
+    ],
+    "3": [
+      {"text": "{subject} does the job, and I know there's better in reserve.", "about": ["potential"]},
+      "The year had two seasons for {subject}, and the first was the good one.",
+      {"text": "{subject} meets some of the goals, with a consistency still to be found.", "about": ["goals", "reliability"]},
+      "The picture is balanced, which is a polite word for divided.",
+      {"text": "{subject} has the skills for the position, and uses them every other day.", "about": ["knowledge"]},
+      {"text": "{subject} moves well inside a precise framework, and a bit less well outside it.", "about": ["autonomy"]},
+      "I have nothing serious to hold against {subject}, and little to frame on the wall."
+    ],
+    "2": [
+      {"text": "{subject} did not keep the pace we agreed on in January.", "about": ["deadlines"]},
+      {"text": "{subject} has plenty of goodwill, and it has yet to reach the files.", "about": ["quality"]},
+      {"text": "We had set a course with {subject}, and I'm still searching for the compass.", "about": ["goals"]},
+      "The first half of the year called for a jolt, and I'm still waiting for it.",
+      {"text": "{subject} needs a lot of supervision, for a job that needs very little.", "about": ["autonomy"]},
+      {"text": "{subject} works alone in a corner, and the others discover the surprises.", "about": ["team", "communication"]},
+      {"text": "The same remarks were already in the previous review.", "about": ["learning"]}
+    ],
+    "1": [
+      {"text": "{subject} met none of the goals we had set together.", "about": ["goals"]},
+      {"text": "After [three|four] follow-up meetings, nothing has changed for {subject}.", "about": ["plan"]},
+      {"text": "{subject} left files unanswered for weeks at a time.", "about": ["reliability"]},
+      "I seldom write a review this severe, and I took a week to reread it.",
+      {"text": "{subject} does not currently meet the requirements of the position.", "about": ["knowledge"]},
+      {"text": "This year, the work mostly consisted of repairing what {subject} delivered.", "about": ["quality"]},
+      {"text": "The commitments {subject} made in January have stayed in January.", "about": ["deadlines"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "I'm proposing a raise, and I'm in no mood to negotiate.", "about": ["raise"]},
+      {"text": "I recommend a promotion this very year.", "about": ["potential"]},
+      "Thank you for this year, sincerely.",
+      "My one goal for next year is to keep this person here.",
+      {"text": "All that's left is to find challenges of the right size.", "about": ["potential"]},
+      "Carry on like this, and do remember to use your vacation days.",
+      {"text": "A bonus strikes me as the bare minimum.", "about": ["raise"]},
+      {"text": "The whole team could have signed this review.", "about": ["team"]}
+    ],
+    "4": [
+      {"text": "I'm in favor of a raise.", "about": ["raise"]},
+      {"text": "A little more ease in public, and the rest will follow quickly.", "about": ["communication"]},
+      {"text": "Next step: running a project from end to end.", "about": ["potential"]},
+      "A very good year, to be confirmed without pressure.",
+      "My confidence is fully renewed.",
+      {"text": "A wider role is taking shape, and we'll discuss it in the spring.", "about": ["potential"]},
+      "The heading is good, so let's hold it."
+    ],
+    "3": [
+      {"text": "We'll take stock in three months.", "about": ["plan"]},
+      {"text": "Some light coaching should be enough.", "about": ["plan"]},
+      {"text": "I expect more consistency next year.", "about": ["reliability"]},
+      "The position fits, and the desire has to follow.",
+      {"text": "Two clear goals are worth more than six forgotten ones.", "about": ["goals"]},
+      {"text": "The room for improvement is real, and so is the calendar.", "about": ["learning"]},
+      "It's up to the two of us to make the next review more interesting."
+    ],
+    "2": [
+      {"text": "An action plan begins next week.", "about": ["plan"]},
+      {"text": "I remain available, provided that somebody asks.", "about": ["communication"]},
+      {"text": "A training course is booked, and I'm counting on their attendance.", "about": ["learning"]},
+      "The next six months will be decisive.",
+      {"text": "No raise this year.", "about": ["raise"]},
+      "I still believe in a recovery, and I'd welcome some evidence.",
+      "We're going back to basics, calmly."
+    ],
+    "1": [
+      {"text": "A meeting is scheduled with human resources.", "about": ["plan"]},
+      {"text": "I can't sign off on the trial period.", "about": ["trial"]},
+      {"text": "A change of position seems preferable for all concerned.", "about": ["potential"]},
+      {"text": "Without rapid change, we will have to part ways.", "about": ["plan"]},
+      {"text": "Trust can't be decreed, and it's gone.", "about": ["reliability"]},
+      "My door stays open, though not forever.",
+      "I regret having to write this."
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "However,", "Then again,", "In the room-for-improvement department,"],
+  "lists": {
+    "pros": ["Strengths: {}.", "Worth praising: {}.", "Successes: {}.", "What I appreciate: {}."],
+    "cons": ["Areas for improvement: {}.", "To work on: {}.", "Difficulties: {}.", "What has to change: {}."]
+  },
+  "contexts": [
+    {"text": "This review covers [the past year|the last six months|the last quarter], with [two major projects|a reorganization in the middle|a fairly quiet start].", "about": ["place"]},
+    {"text": "I have managed {subject} for [a year|eighteen months|three years], in a team of [five|eight|twelve].", "about": ["place", "team"]},
+    {"text": "We sat down [every month|every other week|once a quarter] to take stock, [in person|remotely|over coffee].", "about": ["place", "meetings"]},
+    {"text": "{subject} joined the department [in the spring|in September|just before summer], after [a first job elsewhere|several years in another team].", "about": ["place"]},
+    {"text": "The year was [busy|turbulent|rather quiet] for the whole department, with [a departure we never replaced|new software|an office move].", "about": ["place"]},
+    {"text": "I gathered the views of [two|three|four] colleagues before writing, and [they agree with one another|they complete mine].", "about": ["place", "team"]}
+  ],
+  "premises": [
+    {"text": "Three goals had been set: [meeting deadlines|reducing errors|sharing information], [documenting the work|gaining autonomy|welcoming a new colleague] and finishing the current project.", "about": ["goals"]},
+    {"text": "Their duties range from [daily follow-up|processing requests|preparing files] to [presenting results|liaising with other departments|training newcomers].", "about": ["scope"]},
+    {"text": "The position calls for [rigor|responsiveness|patience], [people skills|an eye for detail|a sense of priorities] and some resistance to meetings.", "about": ["scope", "meetings"]},
+    {"text": "The portfolio holds [forty|sixty|a hundred] clients, including [two very demanding ones|one major account|several from the early days].", "about": ["customers", "scope"], "kinds": ["sales", "support"]},
+    {"text": "The team ships a version [every two weeks|every month], and each member reviews [a colleague's code|at least one request a day].", "about": ["scope", "quality"], "kinds": ["developer"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "In fairness,"],
+  "aspects": {
+    "goals": {
+      "positive": ["The goals were met by the fall, and the last quarter was spent getting ahead."],
+      "negative": ["Out of four goals, only one was met, and it was the one we had set as a warm-up."],
+      "reservation": ["One goal out of five is still open, for reasons not entirely within their control."],
+      "concession": ["One goal was exceeded, and I'd have preferred it to be one of the three priorities."],
+      "pros": ["goals exceeded"],
+      "cons": ["missed goals"]
+    },
+    "deadlines": {
+      "positive": ["Deadlines are met, and when they can't be, I hear about it a week ahead."],
+      "negative": ["Deadlines slip by without a word, and I find out on delivery day."],
+      "reservation": ["One or two files came in at the last minute, complete and with an apology."],
+      "concession": ["The files arrive late, and nearly all of them do arrive."],
+      "pros": ["deadlines respected"],
+      "cons": ["frequent delays"]
+    },
+    "quality": {
+      "positive": [
+        "Their files are precise and well presented, and other departments now use them as a template."
+      ],
+      "negative": [
+        "The files contain mistakes that a single proofreading would have caught, cover page included."
+      ],
+      "reservation": ["A few typos survive in the longer documents, and the substance is always right."],
+      "concession": ["The layout is immaculate, and the figures would benefit from the same care."],
+      "pros": ["precise work"],
+      "cons": ["careless mistakes"]
+    },
+    "team": {
+      "positive": [
+        "The mood of the department owes them a lot, and colleagues drop by for advice without an appointment."
+      ],
+      "negative": ["Relations with colleagues are tense, and several of them would now rather go through me."],
+      "reservation": ["Team spirit is good, and the others could be brought in a little sooner."],
+      "concession": ["They get along beautifully with colleagues, especially near the coffee machine."],
+      "pros": ["excellent team spirit"],
+      "cons": ["difficult collaboration"]
+    },
+    "communication": {
+      "positive": ["Their messages are short and clear, and by the last line you know what to do."],
+      "negative": [
+        "Information travels badly, and I learn the essentials by accident, often on a Friday night."
+      ],
+      "reservation": ["Their writing is clear, and their voice is still a bit shy in meetings."],
+      "concession": ["Their emails are numerous and very polite, even when the answer isn't in them."],
+      "pros": ["clear communication"],
+      "cons": ["poorly shared information"]
+    },
+    "initiative": {
+      "positive": [
+        "Three of their ideas were adopted this year, and one of them saves us a morning every week."
+      ],
+      "negative": ["Nothing moves without an instruction, and an instruction isn't always enough."],
+      "reservation": ["The ideas are good, and shouldn't have to wait until we go around the table."],
+      "concession": ["There is no shortage of ideas, and I look forward to seeing one of them completed."],
+      "pros": ["a real sense of initiative"],
+      "cons": ["little initiative"]
+    },
+    "learning": {
+      "positive": ["New software arrived in March, and by April they were the person answering our questions."],
+      "negative": ["The spring training has yet to change either the habits or the results."],
+      "reservation": ["The new tool took some time to learn, and the knowledge is now solid."],
+      "concession": ["The will to learn is genuine, and I suggest beginning with the basics."],
+      "pros": ["rapid progress"],
+      "cons": ["slow progress"]
+    },
+    "autonomy": {
+      "positive": ["I hand over a subject on Monday, and the next thing I hear is that it's settled."],
+      "negative": ["Each step requires an approval, and the approval tends to require a second meeting."],
+      "reservation": ["They are autonomous on familiar subjects, and getting there on the others."],
+      "concession": ["They are very independent, to the point that I can't always say about what."],
+      "pros": ["great autonomy"],
+      "cons": ["a constant need for supervision"]
+    },
+    "reliability": {
+      "positive": ["What is promised gets done, and what can't be done isn't promised."],
+      "negative": ["Commitments vary from week to week, and the team has stopped leaning on them."],
+      "reservation": ["Consistency wavered a little over the summer, and came back with the fall."],
+      "concession": ["Some weeks are excellent, and I'd love to be able to predict them."],
+      "pros": ["total reliability"],
+      "cons": ["a lack of consistency"]
+    },
+    "organization": {
+      "positive": [
+        "Their filing is so clear that we dug up a contract from the previous decade in two minutes."
+      ],
+      "negative": [
+        "Priorities follow the latest message received, and the urgent work waits at the bottom of the pile."
+      ],
+      "reservation": ["Their system is a personal one, and a replacement would need a map."],
+      "concession": ["The desk is perfectly tidy, and the files may be one day."],
+      "pros": ["exemplary organization"],
+      "cons": ["confused priorities"]
+    },
+    "customers": {
+      "positive": ["Clients mention them by name in their messages, and those are messages we keep."],
+      "negative": ["Two clients asked for a different contact, and I had no argument to offer them."],
+      "reservation": ["The rapport with clients is good, and could do with being more frequent."],
+      "concession": ["Clients appreciate their kindness, and are still waiting for a quote."],
+      "pros": ["satisfied clients"],
+      "cons": ["unhappy clients"]
+    },
+    "knowledge": {
+      "positive": ["Their command of the trade is complete, and the hard questions all end up on their desk."],
+      "negative": ["The fundamentals remain fragile, which shows whenever a file is out of the ordinary."],
+      "reservation": [
+        "The technical side is very strong, and the vocabulary could use a translation for the rest of us."
+      ],
+      "concession": ["The theory is solid, and the practice is waiting for it."],
+      "pros": ["a true command of the trade"],
+      "cons": ["fundamentals to reinforce"]
+    },
+    "meetings": {
+      "positive": ["Their meetings start on time, end early, and produce a decision each time."],
+      "negative": ["Meetings go by without a contribution from them, and the objections come later by email."],
+      "reservation": ["Their presentations run a little long, and the last slide is always the right one."],
+      "concession": ["Their attendance at meetings is irreproachable, and silent."],
+      "pros": ["useful meetings"],
+      "cons": ["a lack of preparation"]
+    },
+    "attitude": {
+      "positive": ["Their good mood survives even the end of a quarter, which I hadn't observed in anyone."],
+      "negative": ["Remarks are taken as attacks, and the conversation stops there."],
+      "reservation": ["There was some discouragement in midyear, soon cleared up by a frank discussion."],
+      "concession": ["Remarks are always accepted with a smile, and filed in the same place as the earlier ones."],
+      "pros": ["an excellent frame of mind"],
+      "cons": ["a chilly response to feedback"]
+    },
+    "pressure": {
+      "positive": [
+        "A client dropped an emergency on us right before a long weekend, and the calm at their desk spread across the floor."
+      ],
+      "negative": ["As soon as the workload rises, replies become rarer and mistakes become more frequent."],
+      "reservation": ["Busy periods remain a little delicate, and help is now requested in time."],
+      "concession": ["They're perfectly calm under pressure, and I'd have liked a touch of concern."],
+      "pros": ["great calm under pressure"],
+      "cons": ["a poorly managed workload"]
+    },
+    "mentoring": {
+      "positive": ["Two newcomers learned the trade alongside them, and already talk like veterans."],
+      "negative": ["The knowledge stays in their head, as we found out during their vacation."],
+      "reservation": ["They share what they know generously, and it's time to write it down somewhere."],
+      "concession": ["The newcomers were warmly welcomed, and then slightly forgotten."],
+      "pros": ["a real gift for passing on knowledge"],
+      "cons": ["knowledge kept to themselves"]
+    },
+    "meticulous": {
+      "kinds": ["accounting", "logistics", "developer"],
+      "positive": [
+        "A tiny discrepancy had been sleeping in our spreadsheets for two years, and we owe its discovery to their eye."
+      ],
+      "negative": ["The planned checks aren't carried out, and the inventory keeps its mysteries."],
+      "reservation": ["The checks are flawless, and occasionally longer than the task itself."],
+      "concession": ["The checks are carried out carefully, on files that had been checked already."],
+      "pros": ["a remarkable eye for detail"],
+      "cons": ["forgotten checks"]
+    },
+    "creativity": {
+      "kinds": ["marketing", "developer", "sales"],
+      "positive": [
+        "Their latest proposal made us all look up from our screens, and the client took it without a single edit."
+      ],
+      "negative": ["The proposals look alike from quarter to quarter, right down to the background color."],
+      "reservation": ["Their ideas run in all directions, and the right one is always among them."],
+      "concession": ["Their creativity is overflowing, and so is the budget now."],
+      "pros": ["lovely creativity"],
+      "cons": ["repetitive proposals"]
+    }
+  }
+}

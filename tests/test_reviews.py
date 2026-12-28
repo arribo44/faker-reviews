@@ -27,12 +27,15 @@ def fake(shared_fake):
 
 TOPICS = {
     locale: [
+        "airline",
         "app",
         "beauty",
         "book",
         "car",
         "clothing",
+        "course",
         "electronics",
+        "employee",
         "furniture",
         "game",
         "grocery",
@@ -84,6 +87,13 @@ def test_every_combination_can_be_written(fake, rating, length, topic, genre):
         assert not set("{}[]|") & set(review["text"] + review["title"])
         breaks = review["text"].count("\n\n")
         assert breaks >= 2 if length == "detailed" else breaks == (1 if length == "long" else 0)
+
+
+def test_employees_are_reviewed_by_their_manager(fake):
+    """Not by a customer: a full name, no purchase, no votes."""
+    for review in fake.reviews(50, topic="employee"):
+        assert len(review["author"].split()) >= 2 and not review["author"].endswith(".")
+        assert review["verified"] is False and review["helpful_votes"] == 0
 
 
 def test_a_method_by_topic(fake):
