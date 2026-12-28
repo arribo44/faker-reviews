@@ -6,7 +6,7 @@
 
 The man downstairs has stopped banging on the ceiling, or else he's banging in time. Everything fits, nothing wobbles, and you can tell that somebody checked before closing the box.
 
-*colelisa, 2025-08-14, helpful votes: 0*
+*colelisa, 2025-08-15, helpful votes: 0*
 
 ## 2. Grumbler Overdrive Pedal ★☆☆☆☆
 
@@ -14,245 +14,243 @@ The man downstairs has stopped banging on the ceiling, or else he's banging in t
 
 Grumbler Overdrive Pedal pulls off a rare feat, which is to do nothing, badly. I compared it with a children's model, and the child kept the children's model.
 
-*ldavis, 2025-11-18, helpful votes: 5*
+*ldavis, 2025-11-19, helpful votes: 5*
 
 ## 3. Overvolt Bass Amp 40 ★★★★★
 
 **Exactly what I needed**
 
-What a lovely surprise! I tried four others before this one, and I now know my post office very well. The sound is round and it has some bite, and I didn't know that the two could live together.
+Overvolt Bass Amp 40 goes far beyond what I was hoping for at this price. My grandson got it going for me, and then he wanted one just like it. There's one small detail that nobody mentions, and after a week it makes all the difference.
 
-I play it quietly in the evening, and my neighbor asked me for the name of the tune. My one regret is that I didn't do this sooner.
+I forget that it's in my bag, and then my bag reminds me. I talk about this purchase too much.
 
-*Stephen H., 2025-02-17, helpful votes: 1*
+*David H., 2025-08-23, helpful votes: 0*
 
-## 4. Longhaul Strap ★★★☆☆
-
-**Decent**
-
-Longhaul Strap is like the weather in March, and you have to catch the right day. My kids have adopted it, and I have to ask permission to get it back.
-
-What I liked: really sturdy, on a par with pricier models. Sour notes: unreliable on stage, a misleading color. I'm keeping it, because sending it back takes effort.
-
-*gonzalesjennifer, 2025-01-24, helpful votes: 0*
-
-## 5. Mothwing Amp 20 ★★★★★
-
-**My neighbors know all about it**
-
-Mothwing Amp 20 has restored my faith in online shopping. It's even prettier than in the photo, and I keep it where guests can see it.
-
-Pros: a warm sound, a very gentle price, easy to get started with. If you're still hesitating, go back and read the beginning.
-
-*Stephanie B., 2025-09-20, helpful votes: 1*
-
-## 6. Harmonel Compact 49 ★★★★★
-
-**Beats my old one, which cost more**
-
-I took it out of its box for a quick test, and it has never been back. You can play very softly or bang with your fists, and it understands the difference.
-
-On the plus side: a beautiful finish, neighbor-approved, perfect for beginners. Five stars, and I counted them twice.
-
-*Brett R., 2026-04-14, helpful votes: 1*
-
-## 7. Aubrey Concert 3 ★★★★★
-
-**Love it**
-
-It's light, you can carry it with one hand, and it has my back's vote. They don't make many like this at the price.
-
-*Chad R., 2026-08-07, helpful votes: 1*
-
-## 8. Foldflat Care Kit ★★★★★
+## 4. Overvolt Studio Monitor ★★★★★
 
 **Way better than I expected**
 
-Three people told me to get Foldflat Care Kit, and I owe all three of them a coffee. I took it to a show in a noisy bar, and it coped better than the singer did. I can attach it with one hand and hold my coffee in the other, and that's the true meaning of comfort.
+I opened the box at six in the evening, and forgot about dinner. Strong points: a daily pleasure, neighbor-approved, easy to get started with.
 
-Folded up, it fits in the front pocket of a gig bag, and it stays there without making a bulge. It's mine, I'm not lending it, and I feel fine about that.
+*xowens, 2025-05-04, helpful votes: 13*
 
-*gregg77, 2024-12-28, helpful votes: 0*
+## 5. Brancourt Complete Outfit ★★★★★
 
-## 9. Tick Metronome ★★★★★
+**Beats my old one, which cost more**
 
-**Small thing, big help**
+People often ask me where it's from, and I put on a mysterious face. Five stars, and I counted them twice.
 
-I compared models for two months, and Tick Metronome was worth the homework. They sent me a message to ask if everything was all right, and everything was.
+*Mitchell L., 2025-04-12, helpful votes: 0*
 
-On the plus side: at ease in rehearsal, careful workmanship, a very handy size. I wish it a long life, and the same to me.
+## 6. Corwell Dreadnought D3 ★★★☆☆
 
-*angela93, 2025-11-07, helpful votes: 0*
+**Good, once it's been set up**
 
-## 10. Marlune Travel ★★★☆☆
+I pick it up for five minutes, and an hour later the pasta has dissolved. I paid about as much as for a good dinner out, and I use it every day. However, customer service sent me the same sentence three times, more politely each time.
 
-**It'll do for now**
+*Thomas A., 2025-10-18, helpful votes: 0*
 
-I went looking for a flaw with an actual magnifying glass, and all I found was my own fingerprints. Sadly, the instructions were translated by somebody who had fallen out with both languages, and the drawings don't help. Try it before you buy, if you can.
+## 7. Pianelle Arranger ★★★★☆
 
-*smithmichelle, 2025-03-07, helpful votes: 0*
+**A pleasant surprise**
 
-## 11. Oveanna Tenor ★★☆☆☆
+It's heavy where it should be and solid all over, and you trust it as soon as you pick it up.
 
-**I expected better**
+*Brett R., 2026-04-15, helpful votes: 1*
 
-It gave up in the middle of the second song, in front of thirty people and my mother-in-law. Customer service sent me the same sentence three times, more politely each time. The neck is straight, and I'd like that to be on record.
+## 8. Aubrey Concert 3 ★★★★★
 
-*parksmichelle, 2025-08-17, helpful votes: 25*
+**Love it**
 
-## 12. Larkmoor Folk 40 ★★★★☆
+I take it everywhere, on trains, on vacation, and once to the dentist. They don't make many like this at the price.
 
-**Good value**
+*Chad R., 2026-08-08, helpful votes: 1*
 
-I had a silly question, the seller answered within the hour, and they didn't laugh. I wasn't expecting much, and I ended up writing to the seller to apologize. The neck feels a bit wide at first, and then your hand gets the idea.
-
-*Daniel M., 2026-10-02, helpful votes: 2*
-
-## 13. Osterhal Bass B4 ★★★★☆
-
-**The real thing**
-
-After two days the strings had settled down, and I haven't touched the pegs since. I pick it up for five minutes, and an hour later the pasta has dissolved. Delivery took a week longer than promised, and all is forgiven.
-
-*hilltimothy, 2026-06-18, helpful votes: 0*
-
-## 14. Pianelle Studio 76 ★★★★★
-
-**Can't put it down**
-
-The sound is warm and full, and it fills the room without moving the furniture. I paid about as much as for a good dinner out, and I use it every day. At rehearsal everybody wanted a go, and I had to get it back at the door.
-
-*Rebecca R., 2025-01-14, helpful votes: 6*
-
-## 15. Coopersmith Rock 22 ★★★★☆
-
-**Recommended**
-
-It's serious work, with one or two savings that you spot in the end. A small part was missing, and they sent it the next day with a handwritten note. It's perfect at home, and a little short of breath on a big stage.
-
-*Danielle M., 2026-03-30, helpful votes: 3*
-
-## 16. Orsone Five-Piece ★★★★★
-
-**The ideal companion**
-
-Pros: solid materials, it makes you want to play, a daily pleasure. Go for it, and say hello to your neighbors.
-
-*Eileen L., 2025-03-11, helpful votes: 0*
-
-## 17. Tambrook Rock 22 ★★★★★
-
-**A terrific first instrument**
-
-I ran a blind test against a model that costs three times more, and my family picked this one. People often ask me where it's from, and I put on a mysterious face. The rebound is lively, the sticks come back up by themselves, and my wrists have written to thank me.
-
-*Zachary K., 2025-09-14, helpful votes: 0*
-
-## 18. Sirelle Compact 49 ★★☆☆☆
-
-**Disappointing**
-
-Sirelle Compact 49 is doing its best, and it's a little sad to watch. My old one was fifteen years old with a crack in it, and I was relieved to get it out again. The instructions are funny, though not on purpose. I'm going to pretend that we never met.
-
-*John H., 2025-05-11, helpful votes: 0*
-
-## 19. Serpentine Capo ★★★☆☆
-
-**I hoped for a bit more**
-
-It does its job, and every other day it does it gladly. In five seconds it solved a problem that I'd been working around for five years. However, it takes up as much room as a toaster, and at least the toaster makes toast. It's average, with good days.
-
-*clewis, 2025-07-03, helpful votes: 0*
-
-## 20. Brancourt Electric ★★★☆☆
-
-**5/10**
-
-Brancourt Electric is fine as a stopgap, as long as you don't ask it for more. Ordered on Monday, delivered on Wednesday, and tried out on Wednesday, one minute later. That said, it's stored behind the door, and the door closes better than it plays. If somebody gives you one, say thank you.
-
-*Mark O., 2026-10-19, helpful votes: 2*
-
-## 21. Larsenne M1 Mic ★★★★★
-
-**Excellent purchase**
-
-There are only a few knobs, they're in the right place, and each one really changes something. I take it everywhere, on trains, on vacation, and once to the dentist. That was money well parked.
-
-*todddaisy, 2025-09-01, helpful votes: 4*
-
-## 22. Garland B-Flat Trumpet ★★★★★
+## 9. Foldflat Care Kit ★★★★★
 
 **Perfect**
 
-The box was intact, so were the contents, and the delivery driver asked if I was taking lessons.
+I've owned five others, and this one sent them all to the closet. It's tiny, it goes anywhere, and I've already found it in three different jackets. My youngest tested it in his own way, with a toy truck, and nothing moved.
 
-*janicemiller, 2026-02-26, helpful votes: 0*
+I had a silly question, the seller answered within the hour, and they didn't laugh. It's mine, I'm not lending it, and I feel fine about that.
 
-## 23. Brasswick Clarinet ★★★★★
+*gregg77, 2024-12-29, helpful votes: 0*
 
-**Can't argue at this price**
+## 10. Tick Metronome ★★★★★
 
-It came in two days, packed so well that unwrapping it took longer than learning to use it. The instructions fit on one page, they're clear, and I didn't need them. After two years of daily use it has one small scratch, and the scratch is my fault.
+**Unbeatable for the money**
 
-*Mary J., 2026-01-04, helpful votes: 0*
+I'm stingy with five stars, but I can't see what to take off. It's even prettier than in the photo, and I keep it where guests can see it.
 
-## 24. Bundleby Gig Bag ★★★★☆
+On the plus side: easy to carry, careful workmanship, a very handy size. I wish it a long life, and the same to me.
 
-**A nice surprise**
+*angela93, 2025-11-08, helpful votes: 0*
 
-My youngest tested it in his own way, with a toy truck, and nothing moved. The next model up is slightly better, for twice the money. A safe bet, with no frills.
+## 11. Marlune Travel ★★★☆☆
 
-*Terri L., 2026-01-04, helpful votes: 0*
+**I hoped for a bit more**
 
-## 25. Vaubrun B-Flat Trumpet ★★★★★
+I went looking for a flaw with an actual magnifying glass, and all I found was my own fingerprints. Sadly, the instructions were translated by somebody who had fallen out with both languages, and the drawings don't help. I'm keeping it, because sending it back takes effort.
 
-**A solid 10**
+*smithmichelle, 2025-03-08, helpful votes: 0*
 
-Vaubrun B-Flat Trumpet is one of those purchases I'd make again with my eyes shut. My son was supposed to practice for ten minutes a day, and now I'm the one waiting for a turn.
+## 12. Oveanna Tenor ★★☆☆☆
 
-What I liked: no smell out of the box, an easy response, a very responsive seller. It's on my desk as I write, and it's looking at me.
+**I expected better**
 
-*Janet H., 2026-09-13, helpful votes: 0*
+At rehearsal the whole band stopped to look at it, and it wasn't out of admiration. I have to pay for the return, and it costs nearly as much as the mistake did. The neck is straight, and I'd like that to be on record.
 
-## 26. Morvane Red Electric ★★★★★
+*parksmichelle, 2025-08-18, helpful votes: 25*
 
-**My fingers say thank you**
+## 13. Larkmoor Folk 40 ★★★★☆
 
-You can find pricier ones and more famous ones, and I haven't found a better one.
+**Good value**
 
-*Karen F., 2026-02-28, helpful votes: 0*
+They sent me a message to ask if everything was all right, and everything was. Twenty minutes every evening, and my workdays have become shorter by the same amount. The neck feels a bit wide at first, and then your hand gets the idea.
 
-## 27. Tillet Oboe ★★★★★
+*Daniel M., 2026-10-03, helpful votes: 2*
 
-**A lovely brassy voice**
+## 14. Osterhal Bass B4 ★★★★☆
 
-At this price, I'm still looking for the catch.
+**Great for beginners**
 
-*davisbrenda, 2025-07-31, helpful votes: 3*
+It arrived so well set up that the man at the repair shop had nothing to sell me. I sent back a much better-known model to keep this one, and you're the first people I've told. One corner of the box had taken a knock, and the contents never noticed.
 
-## 28. Racket Jazz 18 ★★★★★
+*hilltimothy, 2026-06-19, helpful votes: 0*
 
-**The living room is shaking**
+## 15. Pianelle Studio 76 ★★★★★
 
-I moved the couch to make room for it, and nobody misses the couch.
+**10/10**
 
-*dgriffith, 2025-04-11, helpful votes: 0*
+The sound is warm and full, and it fills the room without moving the furniture. I worked out the cost per hour of use, and we're down to a few cents. At rehearsal everybody wanted a go, and I had to get it back at the door.
 
-## 29. Clack Capo ★★★★★
+*Rebecca R., 2025-01-15, helpful votes: 6*
 
-**Simply perfect**
+## 16. Coopersmith Rock 22 ★★★★☆
 
-There's one in every room now.
+**Plenty of punch**
 
-*daniellelopez, 2025-02-03, helpful votes: 50*
+Coopersmith Rock 22 has two small faults, and I've already forgiven both. The bass drum has a belly, the snare has opinions, and between the two of them you can fix the world. One or two details were finished in a hurry, but you have to go looking for them.
 
-## 30. Vaubrun Alto Sax ★★★★☆
+*Mary P., 2025-05-27, helpful votes: 0*
+
+## 17. Claverton 88-Key ★★★★☆
+
+**The real thing**
+
+It's serious work, with one or two savings that you spot in the end. It's ideal to start on, because it encourages you instead of punishing you. The color is superb, and my living room looks as if it's been taking lessons.
+
+The tone has some character to it, and it's forgiving on tired evenings. You discover its little quirks over time, and end up liking them. Nothing serious on the bad side, and plenty on the good one.
+
+*franciscarter, 2025-11-28, helpful votes: 0*
+
+## 18. Brisdale Left-Handed ★★★★☆
+
+**8/10**
+
+I ran a blind test against a model that costs three times more, and my family picked this one. It came in two days, packed so well that unwrapping it took longer than learning to use it. The paint is flaking a little in one corner, and it gives it a past.
+
+*Zachary K., 2025-09-15, helpful votes: 0*
+
+## 19. Sirelle Compact 49 ★★☆☆☆
+
+**Disappointing**
+
+Sirelle Compact 49 is doing its best, and it's a little sad to watch. I dug out a three-dollar model from a yard sale, and it wins on every count. The instructions are funny, though not on purpose. I'm going to pretend that we never met.
+
+*John H., 2025-05-12, helpful votes: 0*
+
+## 20. Serpentine Capo ★★★☆☆
+
+**It'll do for now**
+
+On the plus side: a very responsive seller, a good grip. Sour notes: far too little padding, unpleasant surprises. It's average, with good days.
+
+*qpaul, 2025-07-09, helpful votes: 0*
+
+## 21. Tick Metronome ★★★★★
+
+**The ideal companion**
+
+A small part was missing, and they sent it the next day with a handwritten note.
+
+*Reginald D., 2026-05-02, helpful votes: 4*
+
+## 22. Calabow Five-Piece ★★★★★
+
+**Excellent purchase**
+
+You can find pricier ones and more famous ones, and I haven't found a better one. I moved the couch to make room for it, and nobody misses the couch. If you're still hesitating, go back and read the beginning.
+
+*todddaisy, 2025-09-02, helpful votes: 4*
+
+## 23. Garland B-Flat Trumpet ★★★★★
+
+**My neighbors know all about it**
+
+It has fallen off a stage, I took it harder than it did, and it still works.
+
+*janicemiller, 2026-02-27, helpful votes: 0*
+
+## 24. Brasswick Clarinet ★★★★★
+
+**Can't put it down**
+
+The instructions fit on one page, they're clear, and I didn't need them. It's light, you can carry it with one hand, and it has my back's vote. The box was intact, so were the contents, and the delivery driver asked if I was taking lessons.
+
+*Mary J., 2026-01-05, helpful votes: 0*
+
+## 25. Bundleby Gig Bag ★★★★☆
 
 **Nearly perfect**
 
-At this price I was expecting a toy, and what came was a proper working partner. The highest notes take a little practice and some goodwill. Nothing serious on the bad side, and plenty on the good one.
+It's all so logical that the instructions are now a bookmark. My kids like it a little too much, so plan on a high shelf. The faults take a minute to list, and the good points take a month.
 
-*galvanelizabeth, 2026-05-03, helpful votes: 0*
+*Terri L., 2026-01-05, helpful votes: 0*
+
+## 26. Vaubrun B-Flat Trumpet ★★★★★
+
+**A terrific first instrument**
+
+I was looking for something simple that works, and here it is. I thought I'd use it once a month, and I'm using it at breakfast.
+
+What I liked: no smell out of the box, solid materials, a beautiful finish. All that's missing now is the orchestra.
+
+*jessicaanderson, 2025-05-12, helpful votes: 2*
+
+## 27. Sorbelin Clarinet ★★★☆☆
+
+**Not bad, not great**
+
+Everything falls right under the fingers, and you can jump an octave without warning the neighborhood. That said, I paid for the photo, and they threw in the object for free. It's here, it more or less works, and we manage.
+
+*pamela17, 2025-08-19, helpful votes: 0*
+
+## 28. Fallbrook Acoustic-Electric ★★★★☆
+
+**Recommended**
+
+I've been using it for six months, and so far the news is good. The strings are low, nothing buzzes, and you can play right away without a fight. I play it quietly in the evening, and my neighbor asked me for the name of the tune.
+
+The neck is slim and nicely sanded, and difficult chords have become merely annoying. The seller takes a while to answer, but the answers are good. I'm giving it a good grade, and it did the work.
+
+*dgriffith, 2025-04-12, helpful votes: 0*
+
+## 29. Clack Capo ★★★★★
+
+**Small thing, big help**
+
+I forget that it's there, and that's the highest praise I have.
+
+*daniellelopez, 2025-02-04, helpful votes: 50*
+
+## 30. Vaubrun Alto Sax ★★★★☆
+
+**Plays without a fight**
+
+It answers to the lightest breath, and long notes really do stay long. I can't tell yet whether it'll last ten years, but it made it through the winter. I'd buy it again, with a tiny bit of grumbling.
+
+*galvanelizabeth, 2026-05-04, helpful votes: 0*
 
 ## 31. Tripodal Cable 10 ft ★★★★☆
 
@@ -260,164 +258,166 @@ At this price I was expecting a toy, and what came was a proper working partner.
 
 It holds, it folds, and it stays out of the way.
 
-*iaustin, 2026-12-11, helpful votes: 0*
+*iaustin, 2026-12-12, helpful votes: 0*
 
 ## 32. Pianelle 88-Key ★★★★★
 
 **Feels like a real piano**
 
-I started at fifty, and I was playing an actual song three weeks later. I sent back a much better-known model to keep this one, and you're the first people I've told. It went on a four-date tour in a packed trunk, and it was the first one out, without a scratch.
+My sister, who never compliments anything, asked me for the link. I started at fifty, and I was playing an actual song three weeks later. After two years of daily use it has one small scratch, and the scratch is my fault.
 
-*Ricardo P., 2025-04-17, helpful votes: 1*
+*Ricardo P., 2025-04-18, helpful votes: 1*
 
 ## 33. Coopersmith Jazz 18 ★★★★☆
 
-**A strong 8/10**
+**Does the job very well**
 
 It cracks, it bounces, and it beats therapy.
 
-*Kenneth V., 2026-05-12, helpful votes: 0*
+*Kenneth V., 2026-05-13, helpful votes: 0*
 
 ## 34. Tintori Violin 1/2 ★★★★★
 
-**It practically sings by itself**
+**My fingers say thank you**
 
-It stays in tune from one day to the next, and the rest of the band could learn from it. My grandson got it going for me, and then he wanted one just like it.
+At this price I was expecting a toy, and what came was a proper working partner. I've played every day since it came, whereas the old one was mostly a coat rack.
 
-The finish belongs on a much more expensive model, even in the places where nobody looks. If mine disappeared, I'd get the same one the next day.
+You can feel the top vibrating in your shoulder, and you finally understand why violinists close their eyes. Thank you to whoever made this, because the care shows.
 
-*aliciabarr, 2026-10-27, helpful votes: 0*
+*aliciabarr, 2026-10-28, helpful votes: 0*
 
 ## 35. Tilowan Bamboo ★★★★★
 
 **Sunshine in a box**
 
-I'm stingy with five stars, but I can't see what to take off. The neck is slim and nicely sanded, and difficult chords have become merely annoying. The tone has some character to it, and it's forgiving on tired evenings.
+It's Thursday, it's raining, and Tilowan Bamboo has just rescued my evening. Every note is clear, including the ones I hadn't planned. It stays in tune from one day to the next, and the rest of the band could learn from it.
 
-I worked out the cost per hour of use, and we're down to a few cents. Thank you to whoever made this, because the care shows.
+After an hour of playing I still have ten fingers, and they're all in a good mood. It's on my desk as I write, and it's looking at me.
 
-*ruizjordan, 2025-03-21, helpful votes: 2*
+*ruizjordan, 2025-03-22, helpful votes: 2*
 
 ## 36. Crookhook Capo ★★★★☆
 
-**Does the job very well**
+**Simple and handy**
 
-It isn't a luxury item, it's an item that gets used, which is much better. It's tiny, it goes anywhere, and I've already found it in three different jackets. There's a knack to it, so allow for two or three tries.
+I bought it as a stopgap, and it kept the job. In five seconds it solved a problem that I'd been working around for five years. It's a little stiff for the first few days, and then it relaxes.
 
-*williamrogers, 2026-06-07, helpful votes: 0*
+*williamrogers, 2026-06-08, helpful votes: 0*
 
 ## 37. Oveanna Baritone ★★★★★
 
-**A terrific first instrument**
+**Beats my old one, which cost more**
 
-It has fallen off a table, I took it harder than it did, and it still works. I've played every day since it came, whereas the old one was mostly a coat rack. The strings are low, nothing buzzes, and you can play right away without a fight.
+My kids have adopted it, and I have to ask permission to get it back. The finish belongs on a much more expensive model, even in the places where nobody looks. The sound is round and it has some bite, and I didn't know that the two could live together.
 
-*Christopher W., 2025-09-24, helpful votes: 22*
+*qsoto, 2025-11-10, helpful votes: 3*
 
-## 38. Tamberlin Acoustic-Electric ★★★★☆
+## 38. Tillet Soprano ★★★★★
 
-**One small setup and away you go**
+**A lovely brassy voice**
 
-There's one small detail that nobody mentions, and after a week it makes all the difference.
+I compared models for weeks, and Tillet Soprano was worth the homework. My son was supposed to practice for ten minutes a day, and now I'm the one waiting for a turn. It went on a four-date tour in a packed trunk, and it was the first one out, without a scratch.
 
-*Matthew D., 2025-07-24, helpful votes: 1*
+The mouthpiece that comes with it is surprisingly good, and I didn't rush out to buy another. That was money well parked.
 
-## 39. Tripodal Stand ★☆☆☆☆
+*Wayne B., 2026-10-07, helpful votes: 0*
 
-**Just awful**
+## 39. Pianelle 88-Key ★★★★☆
 
-Cons: far behind the competition, an awkward grip, unpleasant surprises. Lesson learned.
+**Nice touch**
 
-*scott16, 2025-01-31, helpful votes: 21*
+My computer recognized it at once, which is more than some of my cousins do. It's pretty powerful for an apartment, so stay on good terms with the building. Four stars, with the fifth one just around the corner.
+
+*Scott J., 2026-03-22, helpful votes: 0*
 
 ## 40. Vaubrun Concert 3 ★★★★☆
 
-**Great for beginners**
+**Pretty tone**
 
-Every note is clear, including the ones I hadn't planned. The instructions are rather vague, and one short video takes care of that. The faults take a minute to list, and the good points take a month.
+Ordered on Monday, delivered on Wednesday, and tried out on Wednesday, one minute later. The instructions are rather vague, and one short video takes care of that. Enough to keep you playing for a long while before you want a bigger one.
 
-*Elizabeth M., 2026-10-14, helpful votes: 0*
+*Elizabeth M., 2026-10-15, helpful votes: 0*
 
 ## 41. Orsone Jazz 18 ★★★★★
 
-**The ideal companion**
+**The living room is shaking**
 
-I've come back to music after fifteen years, and the only thing I regret is the years. It's all so logical that the instructions are now a bookmark.
+Orsone Jazz 18 is one of those purchases I'd make again with my eyes shut. Putting it together took an hour and a single argument, and everything was in its place.
 
-*Elizabeth M., 2025-01-06, helpful votes: 0*
+*Elizabeth M., 2025-01-07, helpful votes: 0*
 
 ## 42. Quillard Electric S1 ★★★★★
 
-**My fingers say thank you**
+**A terrific first instrument**
 
-I play better on it, or else I'm listening more kindly.
+It has used up all my excuses for not playing.
 
-*Michael P., 2026-07-19, helpful votes: 1*
+*Michael P., 2026-07-20, helpful votes: 1*
 
 ## 43. Kalouma Starter Kit ★★★★★
 
 **Excellent**
 
-I gave myself a week to find something wrong with it, and the week is over. I bought it to learn three songs, and what I really learned was how to switch off the television.
+Three people told me to get Kalouma Starter Kit, and I owe all three of them a coffee. I tried four others before this one, and I now know my post office very well.
 
-On the plus side: an excellent rebound, pleasant surprises, fast, careful delivery. Buy it, and plan on some late nights.
+On the plus side: an excellent rebound, it makes you want to play, perfect for beginners. You'll have to excuse me, I have a piece to practice.
 
-*mmartinez, 2026-04-18, helpful votes: 0*
+*Daryl S., 2026-01-29, helpful votes: 9*
 
 ## 44. Grumbler Tube 5 ★★★★★
 
 **No hiss, no fuss**
 
-It has already survived four gigs and a county fair.
+I'd wanted one since I was twelve, and it was worth the wait.
 
-*serranojames, 2025-05-24, helpful votes: 0*
+*serranojames, 2025-05-25, helpful votes: 0*
 
 ## 45. Brancourt Electric ★★★★☆
 
-**Pretty tone**
+**One small setup and away you go**
 
-A very good purchase, apart from one detail. The bow grips well, it's nicely balanced, and you soon forget that it was the free one. It's heavy where it should be and solid all over, and you trust it as soon as you pick it up.
+For the price, it's hard to do better. After two days the strings had settled down, and I haven't touched the pegs since. I bought it to learn three songs, and what I really learned was how to switch off the television.
 
-It's ideal to start on, because it encourages you instead of punishing you. My kids like it a little too much, so plan on a high shelf. I'm giving it a good grade, and it did the work.
+I took it to a show in a noisy bar, and it coped better than the singer did. The sound is a bit dry for the first few days, and then it opens up. It does me a service, so I'm returning the favor.
 
-*Whitney R., 2026-02-18, helpful votes: 0*
+*Whitney R., 2026-02-19, helpful votes: 0*
 
 ## 46. Mist Pedal ★☆☆☆☆
 
-**What a waste of time**
+**Money down the drain**
 
-The color is nothing like the photo, because they promised me honey and sent me mustard.
+It's a crackle with an on switch.
 
-*Michael G., 2026-03-03, helpful votes: 1*
+*Michael G., 2026-03-04, helpful votes: 1*
 
 ## 47. Overvolt USB Mic ★★★★★
 
-**Unbeatable for the money**
+**Way better than I expected**
 
-After the first few notes, I stopped reading the manual. My computer recognized it at once, which is more than some of my cousins do. The color is superb, and my living room looks as if it's been taking lessons. Tested, approved and recorded.
+Overvolt USB Mic has restored my faith in online shopping. There are only a few knobs, they're in the right place, and each one really changes something. Even when I push the volume the sound stays clean, and the silence stays silent. Tested, approved and recorded.
 
-*stephanie41, 2025-03-31, helpful votes: 0*
+*stephanie41, 2025-04-01, helpful votes: 0*
 
 ## 48. Brancourt Solid Maple ★★★★☆
 
 **The real thing**
 
-I forget that it's in my bag, and then my bag reminds me. I thought I'd use it once a month, and I'm using it at breakfast. The color is a little brighter in real life, so at least it's easy to find in the dark.
+I wasn't expecting much, and I ended up writing to the seller to apologize. The bow grips well, it's nicely balanced, and you soon forget that it was the free one. It's perfect at home, and a little short of breath on a big stage.
 
-*paul54, 2025-06-04, helpful votes: 0*
+*paul54, 2025-06-05, helpful votes: 0*
 
 ## 49. Brasswick B-Flat Trumpet ★★★★★
 
-**Can't put it down**
+**The ideal companion**
 
-What I liked: a lovely tone, easy to carry, loved by the whole family. You'd have to pry it out of my hands.
+What I liked: a warm sound, fast, careful delivery, a very gentle price. My one regret is that I didn't do this sooner.
 
-*Savannah W., 2025-11-29, helpful votes: 0*
+*Savannah W., 2025-11-30, helpful votes: 0*
 
 ## 50. Tillet Soprano ★★★☆☆
 
-**Fair for the price**
+**Decent**
 
-It answers to the lightest breath, and long notes really do stay long. My sister, who never compliments anything, asked me for the link. Sadly, step four sends you to step seven, which sends you to the website, which no longer exists.
+The sound is round and it has some bite, and I didn't know that the two could live together. It's heavy where it should be and solid all over, and you trust it as soon as you pick it up. Sadly, it's badly balanced, and it always leans toward the side where you aren't expecting it.
 
-*angela73, 2025-02-16, helpful votes: 2*
+*angela73, 2025-02-17, helpful votes: 2*

@@ -1,0 +1,444 @@
+{
+  "subjects": {
+    "pen": {
+      "names": ["Inkwell Blue", "Quillon & Sons", "Feltby 12-Pack", "Inkwell Gel", "Highlightly Pastel", "Ballpoint Barry"],
+      "heads": ["Inkwell", "Quillon & Sons", "Feltby", "Highlightly", "Leadworth", "Scribbleton", "Calligramme", "Sharpenby"],
+      "complements": ["Gel Pen", "Fountain Pen", "Markers", "Highlighters", "Pencils", "Permanent Markers", "20-Pack", "Retractable"]
+    },
+    "paper": {
+      "names": ["Papermere Letter", "Jotwell Dotted", "Snowhite Ream", "Jotwell Leather", "Spiralby 200 Pages", "Agendelle"],
+      "heads": ["Papermere", "Jotwell", "Reamington", "Spiralby", "Agendelle", "Vellumore", "Copywright & Co", "Leafstone"],
+      "complements": ["Letter Paper", "Notebook", "Composition Book", "Planner", "Legal Pad", "Photo Paper", "Envelopes", "Index Cards"]
+    },
+    "printer": {
+      "names": ["Printmax 300", "Cartridgeway Black", "Laserelle Office", "Printmax Photo", "Scanette Duo", "Cartridgeway Pack"],
+      "heads": ["Printmax", "Cartridgeway", "Laserelle", "Scanette", "Tonerby", "Copycatkin", "Jamestown Print", "Pixelink"],
+      "complements": ["Printer", "Ink Cartridges", "Toner", "All-in-One", "Scanner", "Laser", "Photo", "Wireless"]
+    },
+    "organizer": {
+      "names": ["Bindercombe Trio", "Drawerell", "Folderly 10-Pack", "Pot of All Things", "Bindercombe Wall", "Paperclippy"],
+      "heads": ["Bindercombe", "Drawerell", "Folderly", "Fileham", "Paperclippy", "Traymont", "Shelfette", "Tidywell"],
+      "complements": ["Binder", "File Sorter", "Pencil Cup", "Letter Tray", "Folders", "Paper Clips", "Drawer Unit", "Whiteboard"]
+    },
+    "bag": {
+      "names": ["Satchelby Leather", "Casewell Striped", "Laptote 15", "Satchelby Wheels", "Casewell Giant", "Shoulderly"],
+      "heads": ["Satchelby", "Casewell", "Laptote", "Shoulderly", "Briefcombe", "Backwell", "Portfolin", "Zipperidge"],
+      "complements": ["Satchel", "Pencil Case", "Laptop Bag", "Backpack", "Briefcase", "Document Holder", "Sleeve", "Rolling Bag"]
+    },
+    "adhesive": {
+      "names": ["Gluestick & Stone", "Notula Yellow", "Tapely Invisible", "Labelle 500", "Notula Pastel", "Staplet Mini"],
+      "heads": ["Gluestick & Stone", "Notula", "Tapely", "Labelle", "Staplet", "Dotwell", "Ribbonry", "Stickerby"],
+      "complements": ["Glue Stick", "Sticky Notes", "Clear Tape", "Labels", "Stapler", "Dots", "Tape Dispenser", "6-Pack"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Perfect|Simply perfect]",
+      {"text": "My coworkers keep stealing it", "about": ["colleagues"]},
+      "[No complaints|No complaints, noted and filed]",
+      {"text": "[Five stars|Five stars, underlined twice]", "about": ["stars"]},
+      {"text": "My desk can breathe", "about": ["tidy"]},
+      {"text": "Simple and sturdy", "about": ["build"]},
+      {"text": "Better than the company supply", "about": ["comparison"]},
+      {"text": "Ready for back to school", "about": ["school"]},
+      {"text": "It glides on its own", "about": ["writing"], "kinds": ["pen", "paper"]},
+      {"text": "Printed on the first try", "about": ["printing"], "kinds": ["printer"]},
+      {"text": "It sticks, at last", "about": ["sticking"], "kinds": ["adhesive"]}
+    ],
+    "4": [
+      "[Very good|Very good product]",
+      {"text": "Good price, good quality", "about": ["price"]},
+      "Nearly perfect",
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Handy day to day", "about": ["daily"]},
+      "A nice surprise",
+      {"text": "Pretty, a little small", "about": ["size"]},
+      "Does what it's supposed to",
+      {"text": "Good, except for the cap", "about": ["build"], "kinds": ["pen"]}
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Rather average]",
+      "Good for emergencies",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "You get what you pay for", "about": ["price"]},
+      "Fine for short meetings",
+      {"text": "A bit flimsy", "about": ["build"]},
+      "Neither handy nor in the way"
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Broken before the annual report", "about": ["build"]},
+      {"text": "Empty within a week", "about": ["capacity"], "kinds": ["pen", "printer", "adhesive"]},
+      {"text": "Nothing like the photo", "about": ["photo"]},
+      {"text": "Fragile as a Monday", "about": ["build"]},
+      {"text": "A lot of plastic, few ideas", "about": ["material"]},
+      "Back in the drawer"
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "[1/10|1/10, in red ink]", "about": ["stars"]},
+      {"text": "Broken out of the box", "about": ["build"]},
+      {"text": "Money gone", "about": ["price"]},
+      {"text": "My shirt remembers it", "about": ["leak"], "kinds": ["pen", "printer"]},
+      {"text": "Permanently jammed", "about": ["printing"], "kinds": ["printer"]},
+      "Straight into the wastebasket",
+      {"text": "Sticks to fingers only", "about": ["sticking"], "kinds": ["adhesive"]},
+      {"text": "Arrived folded in half", "about": ["delivery"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "I left it on my desk, and three coworkers have since borrowed it.", "about": ["colleagues"]},
+      {"text": "I found a file from last year in ten seconds, and applauded.", "about": ["tidy"]},
+      {"text": "It has survived a term of school, and my son's pencil case.", "about": ["school", "build"]},
+      {"text": "I now write my shopping lists like love letters.", "about": ["writing"], "kinds": ["pen", "paper"]},
+      {"text": "First print, first page, first joy.", "about": ["printing"], "kinds": ["printer"]},
+      {"text": "I ordered it for the office, and it lives at my house.", "about": ["daily"]},
+      {"text": "Simple, sturdy, and no password.", "about": ["build"]},
+      {"text": "My boss inquired about its origins, and I changed the subject.", "about": ["colleagues"]},
+      {"text": "Third order, and accounting has stopped asking.", "about": ["repeat"]},
+      {"text": "The note has been on the wall since March, and the wall will go first.", "about": ["sticking"], "kinds": ["adhesive"]}
+    ],
+    "4": [
+      {"text": "Very good product, in packaging that could have held a bicycle.", "about": ["packaging"]},
+      {"text": "Handy, sturdy, and in a gray I had never noticed before.", "about": ["color"]},
+      {"text": "One star off for the cap, already reported missing.", "about": ["stars", "build"], "kinds": ["pen"]},
+      {"text": "A good price, a good feel, and a good week.", "about": ["price"]},
+      {"text": "It saves me time, which I waste elsewhere.", "about": ["daily"]},
+      {"text": "Almost too pretty for meeting minutes.", "about": ["looks"]},
+      {"text": "Fast and crisp, with the sound of a small train.", "about": ["printing", "noise"], "kinds": ["printer"]},
+      {"text": "Everything fits, except my stapler, who is sulking.", "about": ["size"], "kinds": ["organizer", "bag"]}
+    ],
+    "3": [
+      "It's there, it's used, and we've never really talked.",
+      {"text": "Fine at home, and a little short for an open office.", "about": ["size"]},
+      {"text": "The price is small, and the quality takes after it.", "about": ["price"]},
+      {"text": "It organizes what was already organized.", "about": ["tidy"], "kinds": ["organizer"]},
+      {"text": "Writes well, in the morning.", "about": ["writing"], "kinds": ["pen"]},
+      "Decent, like a meeting that ends on time.",
+      {"text": "The photo was blue, and the product is bluish.", "about": ["photo", "color"]},
+      {"text": "On Mondays it prints, on Tuesdays it ponders.", "about": ["printing"], "kinds": ["printer"]}
+    ],
+    "2": [
+      {"text": "It lasted until the coffee break.", "about": ["build"]},
+      {"text": "It feels like something handed out at a trade show.", "about": ["material"]},
+      {"text": "The paper drinks everything, and now so do I.", "about": ["writing"], "kinds": ["paper"]},
+      {"text": "The drawer opens, and closes by appointment only.", "about": ["build"], "kinds": ["organizer"]},
+      {"text": "Four pages in, it's demanding a new cartridge.", "about": ["capacity"], "kinds": ["printer"]},
+      {"text": "The zipper gave out on a rainy day, with my files inside.", "about": ["build"], "kinds": ["bag"]},
+      {"text": "My notes are falling like leaves, and it's May.", "about": ["sticking"], "kinds": ["adhesive"]},
+      {"text": "Even the intern didn't want it.", "about": ["colleagues"]}
+    ],
+    "1": [
+      {"text": "There's ink everywhere but on the paper.", "about": ["leak"], "kinds": ["pen", "printer"]},
+      {"text": "It broke during a meeting about quality.", "about": ["build"]},
+      {"text": "I signed a contract with it, and the contract is illegible.", "about": ["writing"], "kinds": ["pen"]},
+      {"text": "It jammed on page one, which was the test page.", "about": ["printing"], "kinds": ["printer"]},
+      {"text": "Delivered bent, creased, and with a footprint.", "about": ["delivery"]},
+      {"text": "Too small for a sheet of paper, too big for the trash.", "about": ["size"]},
+      {"text": "The smell emptied the conference room, and I enjoyed the quiet.", "about": ["smell"]},
+      {"text": "Some pages are missing, and I bet they're the best ones.", "about": ["capacity"], "kinds": ["paper"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "{subject} changed my desk, and my desk needed it.", "about": ["tidy"]},
+      "My standards for office supplies are absurd, and {subject} met them.",
+      {"text": "I ordered {subject} for myself, and now the entire floor wants one.", "about": ["colleagues"]},
+      {"text": "{subject} has been at my side for [one year|two years], meetings included.", "about": ["build"]},
+      "You don't often get excited about office supplies, and here we are.",
+      {"text": "{subject} survived my daughter's school bag, which is a serious testing ground.", "about": ["school", "build"]},
+      {"text": "I returned what the company gave me, and kept {subject}.", "about": ["comparison"]},
+      {"text": "With {subject}, I finally look like somebody who has a plan.", "about": ["tidy"]},
+      {"text": "Since {subject}, Monday mornings have had a little something.", "about": ["daily"]},
+      {"text": "{subject} glides across the page, and my meetings seem shorter.", "about": ["writing"], "kinds": ["pen", "paper"]},
+      {"text": "{subject} connected all by itself, and I pinched myself twice.", "about": ["printing", "setup"], "kinds": ["printer"]},
+      {"text": "{subject} swallowed a computer, three files and a sandwich, without complaint.", "about": ["size"], "kinds": ["bag"]}
+    ],
+    "4": [
+      "{subject} is a good office product, and I do realize what I'm saying.",
+      "{subject} does a simple thing very well, and that's rare.",
+      {"text": "A good buy, give or take a shade of color.", "about": ["color"]},
+      {"text": "I thought they were all alike, and {subject} reopened the case.", "about": ["comparison"]},
+      {"text": "{subject} joined my desk in May, and hasn't left its post.", "about": ["build"]},
+      {"text": "For this price, {subject} deserves a raise.", "about": ["price"]},
+      {"text": "{subject} is sober, efficient, and stays out of the gossip.", "about": ["looks"]},
+      {"text": "{subject} takes five minutes to set up, and then it's administrative bliss.", "about": ["setup"]}
+    ],
+    "3": [
+      "{subject} ticks the box, and stays inside it.",
+      {"text": "I use {subject} when I can't find the other one.", "about": ["comparison"]},
+      "{subject} is exactly average, and I admire the precision.",
+      {"text": "Half of my department likes {subject}, and the other half works from home.", "about": ["colleagues"]},
+      {"text": "{subject} got off to a good start this quarter.", "about": ["build"]},
+      "{subject} would be very good, with one more idea in it.",
+      "Nothing to report about {subject}, and I'm reporting it."
+    ],
+    "2": [
+      {"text": "{subject} had it all, in the catalog.", "about": ["photo"]},
+      {"text": "{subject} took early retirement after [two|three] weeks.", "about": ["build"]},
+      {"text": "I tried to get organized with {subject}, and the mess won on points.", "about": ["tidy"]},
+      {"text": "{subject} wastes the very time it was supposed to save me.", "about": ["daily"]},
+      {"text": "At the first important meeting, {subject} ran out of ideas.", "about": ["build"]},
+      {"text": "{subject} is light, and I don't mean that as a compliment.", "about": ["material"]},
+      {"text": "With {subject}, I've rediscovered the humble pencil.", "about": ["comparison"]}
+    ],
+    "1": [
+      {"text": "{subject} broke before I'd found a place to put it.", "about": ["build"]},
+      {"text": "{subject} arrived looking like the end of a long career.", "about": ["delivery"]},
+      {"text": "I've requested a refund for {subject}, in triplicate.", "about": ["service"]},
+      {"text": "{subject} cost me a shirt, a file and my good mood.", "about": ["leak"], "kinds": ["pen", "printer"]},
+      "Nobody at the office understood what {subject} was for, me included.",
+      {"text": "{subject} went from the box to the wastebasket without touching the desk.", "about": ["daily"]},
+      {"text": "I'd sooner write on my hand.", "about": ["comparison"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      "Approved, signed, stamped.",
+      {"text": "Five stars, to be filed at the top of the pile.", "about": ["stars"]},
+      {"text": "I've ordered some for the whole team.", "about": ["colleagues"]},
+      {"text": "At this price, I won't even file an expense report.", "about": ["price"]},
+      "When I leave this job, it's coming with me.",
+      {"text": "Recommended, return receipt requested.", "about": ["advice"]},
+      "Case closed.",
+      "I've put my name on it, in large letters."
+    ],
+    "4": [
+      "Approved, with minor comments.",
+      {"text": "Four stars, with the compliments of the department.", "about": ["stars"]},
+      {"text": "Recommended, copy to the whole team.", "about": ["advice"]},
+      {"text": "Very good value for money.", "about": ["price"]},
+      {"text": "I'll order more next quarter.", "about": ["repeat"]},
+      "One small detail to revise, and it's signed off.",
+      "Its place is to the right of the keyboard."
+    ],
+    "3": [
+      {"text": "To be reviewed at the next budget.", "about": ["price"]},
+      {"text": "Three stars, no comment from management.", "about": ["stars"]},
+      "It'll do for rough drafts.",
+      {"text": "Worth a try, if somebody else is paying.", "about": ["advice", "price"]},
+      "It stays on the desk, out of habit.",
+      "File pending.",
+      "Neither archived nor urgent."
+    ],
+    "2": [
+      "Request denied.",
+      {"text": "Two stars, in pencil.", "about": ["stars"]},
+      {"text": "Take the other one, on the shelf next to it.", "about": ["advice", "comparison"]},
+      {"text": "Spend one more dollar.", "about": ["price"]},
+      "It will end up in the bottom drawer, the one with the old batteries.",
+      "An idea with no follow-up.",
+      "I'm leaving it to the next person at this desk."
+    ],
+    "1": [
+      "Rejected, with no right of appeal.",
+      {"text": "One star, smudged.", "about": ["stars"]},
+      {"text": "Don't order any, not even with the company's money.", "about": ["advice"]},
+      {"text": "Refund requested, form attached.", "about": ["service"]},
+      {"text": "Very expensive, for a paperweight.", "about": ["price"]},
+      "I'm switching to a blackboard.",
+      "Shred after reading."
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "Sadly,", "Then again,", "Also on the agenda,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothers me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "My workplace is [at home|an open office|the town hall], with a desk that's [tiny|shared|overrun by mugs].", "about": ["place", "size"]},
+    {"text": "I work [in accounting|in a middle school|in a doctor's office], and it's in use [all day long|in every class|between phone calls].", "about": ["place", "daily"]},
+    {"text": "It was for [my daughter's|my son's|my students'] first day back, with a supply list [two pages long|of great precision|written by a poet].", "about": ["place", "school"]},
+    {"text": "I ordered it [with all the rest|in a hurry|out of a catalog], [on a Monday morning|the day before a meeting|because the old one had died].", "about": ["place", "delivery"]},
+    {"text": "I write [a lot|seldom, but at length|mostly lists], and I lose [a pen a day|very few things|my train of thought].", "about": ["place", "writing"]},
+    {"text": "There are [five|twelve] of us at the office, where supplies [vanish mysteriously|circulate freely].", "about": ["place", "colleagues"]},
+    {"text": "This was written after [two months|a full quarter|one whole cartridge].", "about": ["place", "build"]}
+  ],
+  "premises": [
+    {"text": "It's sold [singly|in packs|in a sober box], in [black|blue|four colors], and the instructions [don't exist|fit on the wrapper|are mostly about recycling].", "about": ["color", "packaging", "capacity"]},
+    {"text": "It's from [a stationery brand|a small brand|the cheapest page of the catalog], [suggested by a coworker|found by chance|ordered out of habit].", "about": ["price"]},
+    {"text": "It's made of [recycled plastic|thick cardboard|light metal], and weighs [next to nothing|as much as a sandwich].", "about": ["material"]},
+    {"text": "It prints, scans and [copies|blinks], with [two cartridges|four cartridges], and takes [ten minutes|one coffee] to set up.", "about": ["setup", "printing", "capacity"], "kinds": ["printer"]},
+    {"text": "It has [three|four] compartments, [a hidden pocket|a handle|a label for your name], and takes [letter-size paper|letter-size paper, even in a folder].", "about": ["size"], "kinds": ["organizer", "bag"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "build": {
+      "positive": ["It has fallen off the desk about ten times, and always lands in one piece."],
+      "negative": ["One hinge gave way, and then the other did, in solidarity."],
+      "reservation": ["One of the parts is a little light, and all it asks is that you keep your temper."],
+      "concession": ["It lasted an entire week, weekend included."],
+      "pros": ["genuinely sturdy"],
+      "cons": ["as fragile as a cracker"]
+    },
+    "price": {
+      "positive": ["It's cheaper than at the big store, and I didn't have to choose a line."],
+      "negative": ["It has the price of a luxury item, and the feel of a promotional gift."],
+      "reservation": ["It costs a little more than the basic one, and I've already forgotten how much."],
+      "concession": ["It's cheap, and accounting very nearly smiled."],
+      "pros": ["a reasonable price"],
+      "cons": ["a luxury hotel price"]
+    },
+    "colleagues": {
+      "positive": ["My coworkers borrow it so often that I've put up a sign-in sheet."],
+      "negative": ["My coworkers tried it one by one, and went back to their old ways."],
+      "reservation": ["My coworkers call it ordinary, and yet I keep finding it on their desks."],
+      "concession": ["It has never been stolen, in an office where everything is."],
+      "pros": ["popular with the whole team"],
+      "cons": ["the joke of the open office"]
+    },
+    "daily": {
+      "positive": ["I use it twenty times a day, and I haven't had to think about it once."],
+      "negative": ["It complicates a task that took ten seconds, and that now takes forty."],
+      "reservation": ["It takes a day or two to form the reflex, and then your hand goes there by itself."],
+      "concession": ["It's helpful, on quiet days."],
+      "pros": ["useful every day"],
+      "cons": ["more trouble than help"]
+    },
+    "looks": {
+      "positive": ["It's sober and elegant, and makes people think the rest of the desk is tidy."],
+      "negative": ["It has the color of a forgotten file, and the charm to match."],
+      "reservation": ["The style is very office, and it would be odd to hold that against it."],
+      "concession": ["It's pretty, inside its packaging."],
+      "pros": ["a handsome design"],
+      "cons": ["a waiting-room look"]
+    },
+    "size": {
+      "positive": ["The format is well planned, and takes a sheet of paper without folding or offending it."],
+      "negative": ["It's advertised for letter size, which is true, if you trim half an inch."],
+      "reservation": ["It's a little small for my habits, and my habits have shrunk."],
+      "concession": ["It takes up very little room, much like its contribution."],
+      "pros": ["a practical size"],
+      "cons": ["a badly planned size"]
+    },
+    "material": {
+      "positive": ["The material is pleasant, has no sharp edges, and doesn't keep souvenirs of coffee."],
+      "negative": ["The plastic is thin enough to read a clock through."],
+      "reservation": ["The material is plain, and does a very good impression of something better."],
+      "concession": ["The cardboard is sturdy, and by that I mean the packaging."],
+      "pros": ["a pleasant material"],
+      "cons": ["plastic that's too thin"]
+    },
+    "packaging": {
+      "positive": ["The packaging is light, made of cardboard, and opens without calling a meeting."],
+      "negative": ["There was a bag, in a box, in a carton, in another carton."],
+      "reservation": ["The packaging is a little generous, and it now stores my cables."],
+      "concession": ["The packaging did a great job of protecting the packaging."],
+      "pros": ["simple packaging"],
+      "cons": ["three layers of plastic"]
+    },
+    "delivery": {
+      "positive": ["Ordered before noon and received the next day, so nobody had time to forget about it."],
+      "negative": ["Delivery took two weeks, and the meeting went ahead with paper napkins."],
+      "reservation": ["It was delivered to the front desk, who kept it for two days out of affection."],
+      "concession": ["It arrived on time, which remains its only professional achievement."],
+      "pros": ["quick delivery"],
+      "cons": ["a late package"]
+    },
+    "service": {
+      "positive": ["One pack was incomplete, and the seller shipped the rest before the end of the day."],
+      "negative": ["Customer service refers me to a form, which refers me to customer service."],
+      "reservation": ["Customer service answers during office hours, and I'm in no position to criticize."],
+      "concession": ["Customer service took careful note, and the note is still there."],
+      "pros": ["efficient customer service"],
+      "cons": ["bureaucratic customer service"]
+    },
+    "comparison": {
+      "positive": ["I tested the company's, the supermarket's and this one, and I gave the first two back."],
+      "negative": ["The free one from a bank does better, and comes with a smile."],
+      "reservation": ["There are better ones, for triple the price and an Italian name."],
+      "concession": ["It's better than nothing, and I did compare it with nothing."],
+      "pros": ["better than the big brands"],
+      "cons": ["worse than a promotional freebie"]
+    },
+    "photo": {
+      "positive": ["It matches the catalog, even in the light of my office, which flatters nobody."],
+      "negative": ["In the catalog it was made of metal, and on my desk it's made of the memory of metal."],
+      "reservation": [
+        {"text": "The color differs a little from the catalog, and nobody has lodged a complaint.", "about": ["color"]}
+      ],
+      "concession": ["The photo in the catalog was very nicely framed."],
+      "pros": ["true to the catalog"],
+      "cons": ["a flattering photo"]
+    },
+    "school": {
+      "positive": ["My son still has it in December, and he has lost two coats since then."],
+      "negative": ["It lasted until the second week of September, as good intentions do."],
+      "reservation": ["The teacher wanted a different one, and eventually smiled."],
+      "concession": ["My son lost it, and I didn't search for very long."],
+      "pros": ["perfect for school"],
+      "cons": ["not suited to school"]
+    },
+    "repeat": {
+      "positive": ["I've reordered it twice, and the quality hasn't moved from one order to the next."],
+      "negative": ["I had ordered ten of them, and nine are still waiting for an enemy."],
+      "reservation": ["I'll order more, unless the model vanishes like all the others I've loved."],
+      "concession": [],
+      "pros": ["consistent quality"],
+      "cons": ["quality that varies from pack to pack"]
+    },
+    "smell": {
+      "positive": ["It has no smell at all, and in a closed office that's a form of respect."],
+      "negative": ["It smells so strongly of solvent that the potted plant now leans the other way."],
+      "reservation": ["It has a slight new smell, which does a good job of covering the cafeteria."],
+      "concession": [],
+      "pros": ["no smell"],
+      "cons": ["a smell of solvent"]
+    },
+    "noise": {
+      "positive": ["It's so discreet that I can use it during a video call."],
+      "negative": ["It snaps with every use, and the whole floor knows that I'm working."],
+      "reservation": ["It makes a little click, which I like better than the person at the next desk."],
+      "concession": ["It's silent, for want of anything else."],
+      "pros": ["very discreet"],
+      "cons": ["an annoying noise"]
+    },
+    "tidy": {
+      "positive": ["Within a week the pile of papers was gone, and I'd rediscovered the color of my desk."],
+      "negative": ["It was meant to bring order, and has now joined the mess."],
+      "reservation": ["It won't tidy up for me, but it looks at me in a way that helps."],
+      "concession": ["It gives an impression of order, and impressions matter."],
+      "pros": ["a tidy desk at last"],
+      "cons": ["one more thing in the mess"]
+    },
+    "writing": {
+      "kinds": ["pen", "paper"],
+      "positive": ["The line is even, never smears, and makes my handwriting almost legible."],
+      "negative": ["The ink goes through the page, the next one, and part of my schedule."],
+      "reservation": ["The line is a bit thick, and my words have gained some confidence."],
+      "concession": [],
+      "pros": ["smooth writing"],
+      "cons": ["ink that bleeds through"]
+    },
+    "printing": {
+      "kinds": ["printer"],
+      "positive": ["The pages come out fast, crisp and in order, which I took for a legend."],
+      "negative": ["It prints a blank page, thinks it over, and prints another to confirm."],
+      "reservation": ["The first setup is a little long, and it has obeyed ever since."],
+      "concession": [],
+      "pros": ["crisp printing"],
+      "cons": ["endless paper jams"]
+    },
+    "capacity": {
+      "kinds": ["pen", "printer", "adhesive", "paper"],
+      "positive": ["It lasts for months, even in the hands of an entire department."],
+      "negative": ["It ran dry within days, and it hadn't even said very much."],
+      "reservation": ["It won't last forever, so order a spare."],
+      "concession": [],
+      "pros": ["long-lasting"],
+      "cons": ["empty in no time"]
+    },
+    "sticking": {
+      "kinds": ["adhesive"],
+      "positive": ["It sticks well, comes off cleanly, and the wall never noticed."],
+      "negative": ["It holds for ten minutes, and then slides down slowly, with a certain dignity."],
+      "reservation": ["You have to press hard at first, and after that it stays put."],
+      "concession": [],
+      "pros": ["a good hold"],
+      "cons": ["no grip whatsoever"]
+    }
+  }
+}

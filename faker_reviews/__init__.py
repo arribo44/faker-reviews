@@ -136,6 +136,54 @@ class ReviewProvider(BaseProvider):
         """``review()`` of a musical instrument, or of the gear around it."""
         return self.review(topic="instrument", **options)
 
+    def electronics_review(self, **options: Any) -> Review:
+        """``review()`` of an electronic device, or of its accessories."""
+        return self.review(topic="electronics", **options)
+
+    def clothing_review(self, **options: Any) -> Review:
+        """``review()`` of a piece of clothing, shoes or an accessory."""
+        return self.review(topic="clothing", **options)
+
+    def beauty_review(self, **options: Any) -> Review:
+        """``review()`` of a beauty product or appliance."""
+        return self.review(topic="beauty", **options)
+
+    def furniture_review(self, **options: Any) -> Review:
+        """``review()`` of a piece of furniture."""
+        return self.review(topic="furniture", **options)
+
+    def grocery_review(self, **options: Any) -> Review:
+        """``review()`` of food or drink."""
+        return self.review(topic="grocery", **options)
+
+    def app_review(self, **options: Any) -> Review:
+        """``review()`` of a mobile app."""
+        return self.review(topic="app", **options)
+
+    def toy_review(self, **options: Any) -> Review:
+        """``review()`` of a toy or a board game."""
+        return self.review(topic="toy", **options)
+
+    def sport_review(self, **options: Any) -> Review:
+        """``review()`` of sports or outdoor gear."""
+        return self.review(topic="sport", **options)
+
+    def car_review(self, **options: Any) -> Review:
+        """``review()`` of a car part or accessory."""
+        return self.review(topic="car", **options)
+
+    def office_review(self, **options: Any) -> Review:
+        """``review()`` of an office supply."""
+        return self.review(topic="office", **options)
+
+    def tool_review(self, **options: Any) -> Review:
+        """``review()`` of a tool."""
+        return self.review(topic="tool", **options)
+
+    def software_review(self, **options: Any) -> Review:
+        """``review()`` of computer software."""
+        return self.review(topic="software", **options)
+
     def book_review(self, **options: Any) -> Review:
         """``review()`` of a book."""
         return self.review(topic="book", **options)

@@ -442,6 +442,7 @@
       {"text": "On a vu pire, on a vu mieux, souvent le même soir.", "about": ["comparison"]}
     ],
     "2": [
+      "Rien de honteux, rien à raconter non plus.",
       {"text": "Lisez le résumé, vous gagnerez neuf heures.", "about": ["advice", "time"]},
       {"text": "Deux étoiles, pour les acteurs qui n'y sont pour rien.", "about": ["stars", "acting"], "except": ["reality", "animation"]},
       {"text": "Je m'arrête ici, et je crois que personne ne m'en voudra.", "about": ["quit"]},
@@ -451,6 +452,7 @@
       {"text": "Je garde le générique, et je rends le reste.", "about": ["theme"]}
     ],
     "1": [
+      "Neuf épisodes plus tard, mon canapé et moi ne nous parlons plus.",
       {"text": "Fuyez, ou faites une sieste.", "about": ["advice"]},
       {"text": "Une étoile, parce que zéro n'est pas proposé.", "about": ["stars"]},
       {"text": "Si une deuxième saison existe, ne me le dites pas.", "about": ["next", "season"]},

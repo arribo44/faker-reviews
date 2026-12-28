@@ -1,0 +1,455 @@
+{
+  "subjects": {
+    "casual": {
+      "names": ["Bubbles & Company", "Tower of Cubes", "Tiny Kingdom", "Chicken Express", "Orchard Merge", "The Last Cookie"],
+      "heads": ["Bubbles", "Cubeland", "Tiny Kingdom", "Chicken Express", "Orchard Merge", "Zigzagon", "Candyville", "Flying Sheep"],
+      "complements": ["Saga", "Puzzle", "Escape", "Racing", "Challenge", "Word Search", "Adventure", "2"]
+    },
+    "productivity": {
+      "names": ["Notemoon", "Agendo", "Listomatic", "Remind Me Do", "Pad & Quill", "Taskeo"],
+      "heads": ["Notemoon", "Agendo", "Listomatic", "Taskeo", "Jotterly", "Pocketscan", "Plannix", "Memorin"],
+      "complements": ["Notes", "Calendar", "Lists", "Scanner", "Budget", "Reminders", "Pro", "Board"]
+    },
+    "photo": {
+      "names": ["Filterelle", "Snap & Fix", "Collagine", "Photonid", "Pellicula", "Filterelle Portrait"],
+      "heads": ["Filterelle", "Collagine", "Photonid", "Pellicula", "Retouchly", "Framewell", "Montagix", "Blurzoom"],
+      "complements": ["Editor", "Collage", "Filters", "Portrait", "Video", "Montage", "Album", "Studio"]
+    },
+    "health": {
+      "names": ["Step by Step", "Breatheo", "Snoozometer", "Sipwell", "Express Calm", "Trotmeter"],
+      "heads": ["Breatheo", "Snoozometer", "Sipwell", "Trotmeter", "Calmerin", "Muscle & Me", "Calorix", "Stretchella"],
+      "complements": ["Sleep", "Step Counter", "Meditation", "Running", "Yoga", "Hydration", "Coach", "Nutrition"]
+    },
+    "social": {
+      "names": ["Chitterly", "Neighborino", "Gabbia", "Hello Group", "Chatterbox Lane", "Chitterly Video"],
+      "heads": ["Chitterly", "Neighborino", "Gabbia", "Hellogroup", "Chatterbox Lane", "Nightowl Talk", "Messengerin", "Clanwood"],
+      "complements": ["Chat", "Messages", "Groups", "Calls", "Video", "Neighborhood", "Family", "Lite"]
+    },
+    "learning": {
+      "names": ["Polyglotin", "Mathemouse", "Quizonaut", "Alphabubble", "Vocabulon", "Polyglotin Travel"],
+      "heads": ["Polyglotin", "Mathemouse", "Quizonaut", "Alphabubble", "Vocabulon", "Brainetta", "Geopocket", "Spellora"],
+      "complements": ["Languages", "Math", "Quiz", "Reading", "Travel", "Kids", "Trivia", "Flashcards"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Brilliant|Simply brilliant]",
+      "Earned a spot on my first screen",
+      "[No complaints|No complaints whatsoever]",
+      {"text": "[Five stars|Five stars, and nobody had to ask]", "about": ["stars"]},
+      {"text": "Simple and effective", "about": ["design"]},
+      {"text": "Free, and actually free", "about": ["price"]},
+      {"text": "I open it before the coffee", "about": ["habit"]},
+      {"text": "Just one more round", "about": ["addictive"], "kinds": ["casual"]},
+      {"text": "My boss thinks I'm organized", "about": ["results"], "kinds": ["productivity"]},
+      {"text": "My photos say thanks", "kinds": ["photo"]},
+      {"text": "I learn while standing in line", "about": ["habit"], "kinds": ["learning"]}
+    ],
+    "4": [
+      "[Very good|A very good app]",
+      "Nearly perfect",
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Good, with a few ads", "about": ["ads"]},
+      {"text": "Handy every day", "about": ["habit"]},
+      "A nice surprise",
+      {"text": "Lovely, and a bit hungry", "about": ["battery"]},
+      {"text": "Needs a dark mode", "about": ["design"]},
+      {"text": "Funny, slightly repetitive", "about": ["content"], "kinds": ["casual"]}
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Rather average]",
+      "Does in a pinch",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "Fine, between two ads", "about": ["ads"]},
+      "Good idea, unfinished",
+      {"text": "It used to be better", "about": ["updates"]},
+      {"text": "Free up to the useful button", "about": ["price"]},
+      {"text": "Level 12, and that was that", "about": ["levels"], "kinds": ["casual"]}
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Ads with a little app around them", "about": ["ads"]},
+      {"text": "Closes whenever it likes", "about": ["crash"]},
+      {"text": "Too many notifications", "about": ["notifications"]},
+      {"text": "Everything costs extra", "about": ["price"]},
+      {"text": "Slow", "about": ["speed"]},
+      {"text": "It wants to know everything", "about": ["privacy"]},
+      {"text": "Pay or wait", "about": ["price", "levels"], "kinds": ["casual"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "[1/10|1/10, uninstall included]", "about": ["stars"]},
+      "Uninstalled",
+      {"text": "Blank screen", "about": ["crash"]},
+      {"text": "Surprise subscription", "about": ["price"]},
+      {"text": "Nothing but ads", "about": ["ads"]},
+      {"text": "It ate my battery", "about": ["battery"]},
+      {"text": "Wiped everything", "about": ["data"]},
+      {"text": "Won't open", "about": ["crash"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "I installed it to pass the time at the dentist's, and nearly missed my turn.", "about": ["habit"]},
+      {"text": "No account, no ads, no lectures.", "about": ["account", "ads"]},
+      {"text": "It does a single thing, and does it in two seconds.", "about": ["speed"]},
+      {"text": "Four apps are gone from my phone, and this one covers for them all.", "about": ["comparison"]},
+      {"text": "My mother uses it, and my mother turns her phone off by pulling out the battery.", "about": ["family"]},
+      {"text": "Three months, zero crashes, and I have large thumbs.", "about": ["crash"]},
+      {"text": "I swore I'd stop at level 50, and we're at 212.", "about": ["levels"], "kinds": ["casual"]},
+      {"text": "My appointments now arrive before I do.", "about": ["results"], "kinds": ["productivity"]},
+      {"text": "I ordered an omelet in a language I didn't speak in March.", "about": ["results"], "kinds": ["learning"]},
+      {"text": "I sleep better, and the app is proud of me.", "about": ["results"], "kinds": ["health"]}
+    ],
+    "4": [
+      {"text": "Very good app, with an ad that knows my schedule.", "about": ["ads"]},
+      {"text": "Clear, fast, and slightly too happy to see me.", "about": ["notifications"]},
+      {"text": "One star off for the icon, which clashes with all the others.", "about": ["stars", "design"]},
+      {"text": "It's well worth its price, and its price is zero.", "about": ["price"]},
+      {"text": "Everything works, except the button I never use.", "about": ["crash"]},
+      {"text": "Nicely thought out, and only yesterday did I learn what the little star is for.", "about": ["design"]},
+      {"text": "Fun for a long time, and then a bit longer.", "about": ["content"], "kinds": ["casual"]},
+      {"text": "Handy day to day, and a little lost without a signal.", "about": ["connection"]}
+    ],
+    "3": [
+      "It works, I tap, we don't discuss it at dinner.",
+      {"text": "A minute of app, a minute of ads, and so we take turns.", "about": ["ads"]},
+      {"text": "The free version is mostly there to advertise the paid one.", "about": ["price"]},
+      {"text": "Fine on my phone, and odd on my tablet.", "about": ["devices"]},
+      {"text": "I open it when I've already opened everything else.", "about": ["habit"]},
+      {"text": "The latest update moved all the buttons, and my patience with them.", "about": ["updates"]},
+      {"text": "Fun for ten minutes, and they're always the same ten.", "about": ["content"], "kinds": ["casual"]},
+      {"text": "It counts my steps, with some imagination.", "about": ["results"], "kinds": ["health"]}
+    ],
+    "2": [
+      {"text": "It asks for a rating at every launch, so here it is.", "about": ["notifications"]},
+      {"text": "I've seen more commercials here than on television.", "about": ["ads"]},
+      {"text": "Changing the color requires a subscription.", "about": ["price"]},
+      {"text": "It's so slow to open that I forget why I came.", "about": ["speed"]},
+      {"text": "A plain flashlight has no business with my contacts.", "about": ["privacy"]},
+      {"text": "It's all very pretty, and none of it responds.", "about": ["design", "crash"]},
+      {"text": "The next level unlocks tomorrow, or right now with a credit card.", "about": ["levels", "price"], "kinds": ["casual"]},
+      {"text": "The natural filter gave me a third eyebrow.", "about": ["results"], "kinds": ["photo"]}
+    ],
+    "1": [
+      {"text": "I tapped the icon, and got to see my wallpaper again.", "about": ["crash"]},
+      {"text": "Three years of data, one update, and hello, stranger.", "about": ["data", "updates"]},
+      {"text": "The free trial lasted seven days, and the bill lasted a year.", "about": ["price"]},
+      {"text": "My phone was as warm in my pocket as a fresh bun.", "about": ["battery"]},
+      {"text": "The little cross that closes the ad opens another ad.", "about": ["ads"]},
+      {"text": "Support answered with a link to the home page.", "about": ["support"]},
+      "Uninstalling was my favorite feature.",
+      {"text": "It wants my location, my microphone and my address book, and I wanted a kitchen timer.", "about": ["privacy"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "On a new phone, {subject} goes on before anything else.", "about": ["habit"]},
+      {"text": "I downloaded {subject} on a train, and kept going on the platform.", "about": ["habit"]},
+      {"text": "{subject} took over from [three|four] others on my phone.", "about": ["comparison"]},
+      {"text": "I rarely pay for apps, and {subject} changed my mind.", "about": ["price"]},
+      "{subject} keeps its promises, with no drum roll.",
+      {"text": "I never write reviews, and {subject} didn't even ask me for one.", "about": ["notifications"]},
+      {"text": "My daughter showed me {subject}, and had to take her phone back by force.", "about": ["family"]},
+      {"text": "For [one year|two years] now, I've been opening this app every morning.", "about": ["habit"]},
+      {"text": "You can tell that the people behind {subject} use their own app.", "about": ["design"]},
+      {"text": "Just one round of {subject}, I told myself, and then the sun came up.", "about": ["addictive"], "kinds": ["casual"]},
+      {"text": "With {subject}, my shopping list and my life fit in the same pocket.", "about": ["results"], "kinds": ["productivity"]},
+      {"text": "I rescued a failed photo with {subject}, and it now hangs over the fireplace.", "about": ["results"], "kinds": ["photo"]},
+      {"text": "{subject} taught me more words than [three|four] years of classes.", "about": ["results"], "kinds": ["learning"]}
+    ],
+    "4": [
+      "{subject} is a very good app with two or three quirks.",
+      {"text": "I use {subject} almost daily, and I find the almost reassuring.", "about": ["habit"]},
+      {"text": "{subject} gets straight to the point, and then shows an ad.", "about": ["ads"]},
+      {"text": "{subject} takes a good fifteen minutes to tame.", "about": ["design"]},
+      {"text": "{subject} hides its talent well, behind a very ugly icon.", "about": ["design"]},
+      {"text": "For a free app, {subject} is very generous.", "about": ["price"]},
+      {"text": "{subject} improves with each update, and that's rather rare.", "about": ["updates"]},
+      {"text": "{subject} was made for waiting rooms.", "about": ["addictive"], "kinds": ["casual"]}
+    ],
+    "3": [
+      "{subject} helps you out, and then drives you slightly mad.",
+      {"text": "There's a good app inside {subject}, underneath all the pop-ups.", "about": ["ads"]},
+      {"text": "I've uninstalled {subject} twice, and reinstalled it three times.", "about": ["habit"]},
+      {"text": "{subject} works well, on even-numbered days.", "about": ["crash"]},
+      "{subject} is built on an excellent idea, and I have no quarrel with the idea.",
+      {"text": "{subject} was better before it tried to do everything.", "about": ["updates"]},
+      "{subject} does half the work, and congratulates me on the other half."
+    ],
+    "2": [
+      {"text": "I wanted to use {subject}, and {subject} mostly wanted me to subscribe.", "about": ["price"]},
+      {"text": "{subject} asks a lot of questions for an app its size.", "about": ["privacy"]},
+      {"text": "With {subject}, you spend more time closing things than opening them.", "about": ["ads"]},
+      {"text": "{subject} crashes with a regularity I wish I had at the gym.", "about": ["crash"]},
+      {"text": "In the screenshots, {subject} appeared to work.", "about": ["photo"]},
+      {"text": "{subject} sends me more messages than my mother does.", "about": ["notifications"]},
+      {"text": "The good reviews must be about some other version.", "about": ["hype", "updates"]}
+    ],
+    "1": [
+      {"text": "{subject} lasted [four|six] minutes on my phone, download included.", "about": ["speed"]},
+      {"text": "{subject} doesn't open, and maybe that's for the best.", "about": ["crash"]},
+      {"text": "I paid for {subject} once, and {subject} helped itself after that.", "about": ["price"]},
+      {"text": "Only one thing runs smoothly in {subject}, and that's the payment.", "about": ["price"]},
+      {"text": "{subject} lost all that I had entrusted to it.", "about": ["data"]},
+      {"text": "I went looking for the app inside {subject}, between two commercials.", "about": ["ads"]},
+      {"text": "Since the last update, {subject} has been a very pretty gray screen.", "about": ["updates", "crash"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Install it, and warn your loved ones.", "about": ["advice"]},
+      {"text": "Five stars, and I'm the one who offered.", "about": ["stars"]},
+      {"text": "If they start charging for it, I'll pay.", "about": ["price"]},
+      "It isn't leaving my first screen.",
+      {"text": "Thanks to the team, and please don't touch a thing.", "about": ["updates"]},
+      "My next phone will need its approval.",
+      "Excuse me, it's waiting for me."
+    ],
+    "4": [
+      {"text": "Recommended, with the sound off.", "about": ["advice"]},
+      {"text": "Four stars, and I'm saving the fifth for dark mode.", "about": ["stars", "design"]},
+      "A good app, with some room left to grow.",
+      {"text": "At that price, nobody gets to complain.", "about": ["price"]},
+      {"text": "I'm keeping it, and keeping an eye on the updates.", "about": ["updates"]},
+      "It has earned its place in the top folder.",
+      "Two or three fixes, and it will be perfect."
+    ],
+    "3": [
+      "It stays until the next low storage warning.",
+      {"text": "Three stars, and an ad while you wait.", "about": ["stars", "ads"]},
+      {"text": "Give it a try, it only costs time.", "about": ["advice"]},
+      "It sleeps in a folder, next to the compass.",
+      {"text": "I'll look in again in six months.", "about": ["updates"]},
+      "Neither installed nor uninstalled, in my mind.",
+      {"text": "It's bearable, in airplane mode.", "about": ["ads"]}
+    ],
+    "2": [
+      {"text": "I'm going back to paper and pencil.", "about": ["comparison"]},
+      {"text": "Two stars, one per day of use.", "about": ["stars"]},
+      {"text": "Scroll a little further down the list.", "about": ["advice"]},
+      {"text": "I'm waiting for an update, or a miracle.", "about": ["updates"]},
+      "My thumb deserves better.",
+      {"text": "Hold on to your money, and your megabytes.", "about": ["price"]},
+      {"text": "A pity, because the icon was cute.", "about": ["design"]}
+    ],
+    "1": [
+      {"text": "Don't install it, not even out of curiosity.", "about": ["advice"]},
+      {"text": "One star, since the screen won't take zero.", "about": ["stars"]},
+      "I got back some storage and some peace.",
+      {"text": "Refund me, and return my pictures.", "about": ["price", "data"]},
+      "The trash accepted it on the first try.",
+      "My phone has been feeling better since.",
+      {"text": "Run, and take your password with you.", "about": ["advice", "privacy"]}
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "Sadly,", "Then again,", "The trouble is,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothers me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "My phone is [four|five] years old, with [a cracked screen|hardly any memory|a weary battery], and it [picks its friends|needs gentle handling].", "about": ["place", "devices"]},
+    {"text": "It gets used [on the subway|at night, in bed|during breaks], for [ten minutes a day|far longer than I admit].", "about": ["place", "habit"]},
+    {"text": "The tip came from [my nephew|a coworker|an article], [in the middle of a meal|without any pressure|with stars in the eyes].", "about": ["place", "family", "hype"]},
+    {"text": "It lives on [a phone and a tablet|two phones], and [they talk to each other|each leads its own life].", "about": ["place", "devices", "data"]},
+    {"text": "Before this one came [five|six] similar apps, [all deleted|all asking for money within a week].", "about": ["place", "comparison"]},
+    {"text": "Technology and I [respect each other|cross paths], and I [seldom read the terms|never switch notifications on].", "about": ["place", "privacy"]},
+    {"text": "This opinion was formed over [a month|three updates|a full free trial].", "about": ["place", "updates"]}
+  ],
+  "premises": [
+    {"text": "There's a free version and a full one, at [three|five] dollars [a month|once and for all|a year], and I took [the former|the latter].", "about": ["price"]},
+    {"text": "On first launch it shows [three|four] screens of explanations, asks for [an email|a first name|permission to do everything], and takes you [to the menu|straight to the point].", "about": ["account", "privacy"]},
+    {"text": "It comes down to [three tabs|a single screen|one big round button], with [bright colors|plenty of white|a little character who waves].", "about": ["design"]},
+    {"text": "You [line up fruit|drop blocks|build a village], you win [coins|stars|hats], and you start over [slightly faster|with one more sheep].", "about": ["content", "levels"], "kinds": ["casual"]},
+    {"text": "Lessons last [five|ten] minutes, with [a small test at the end|pictures|a very patient voice], and a streak of days you mustn't break.", "about": ["content"], "kinds": ["learning"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "design": {
+      "positive": [
+        "Everything is where it should be, the buttons are large, and I've never had to hunt for a menu."
+      ],
+      "negative": ["The buttons are tiny, gray on gray, and arranged by somebody who hates thumbs."],
+      "reservation": ["The interface is a little crowded, and after two or three days you know your way around."],
+      "concession": ["It's pretty, especially when you touch nothing."],
+      "pros": ["a clear interface"],
+      "cons": ["baffling menus"]
+    },
+    "ads": {
+      "positive": ["There are no ads at all, and at first I took that for a malfunction."],
+      "negative": [
+        "An ad pops up at the slightest gesture, and the cross that closes it is a hair wide.",
+        "I've seen the same ad forty times, and I can now perform it."
+      ],
+      "reservation": ["There are a few ads, just long enough to scratch your nose."],
+      "concession": ["The ads are well made, and one of them even got a laugh out of me."],
+      "pros": ["hardly any ads"],
+      "cons": ["ads all over the place"]
+    },
+    "crash": {
+      "positive": ["It has never crashed, even on the day I had thirty other things open."],
+      "negative": ["It shuts down at the exact moment you save, with an excellent sense of timing."],
+      "reservation": ["It froze once, it restarted, and we both pretended nothing had happened."],
+      "concession": ["It restarts quickly, having had a lot of practice."],
+      "pros": ["real stability"],
+      "cons": ["regular crashes"]
+    },
+    "speed": {
+      "positive": [
+        {"text": "It opens before my finger has left the screen, even on my old phone.", "about": ["devices"]}
+      ],
+      "negative": ["Every page takes ages to appear, with a small spinning circle that judges me."],
+      "reservation": ["The first load is a bit long, and after that it all moves fast."],
+      "concession": ["It's fast enough when showing the price."],
+      "pros": ["very fast"],
+      "cons": ["constantly slow"]
+    },
+    "price": {
+      "positive": ["The free version is complete, and I only bought the other one to say thank you."],
+      "negative": ["Every interesting button wears a little padlock, and the key costs five dollars a week."],
+      "reservation": ["The full version costs a bit, and that payment is also the last."],
+      "concession": ["It costs nothing, and you can feel how carefully they worked that out."],
+      "pros": ["a very complete free version"],
+      "cons": ["an outrageous subscription"]
+    },
+    "updates": {
+      "positive": ["The updates fix what was wrong, and leave alone what was right."],
+      "negative": ["Each update takes away something useful, and adds a purple gradient."],
+      "reservation": ["The updates come a little too often, but none of them has broken a thing."],
+      "concession": ["It's updated often, in every direction."],
+      "pros": ["useful updates"],
+      "cons": ["updates that break everything"]
+    },
+    "battery": {
+      "positive": ["It weighs next to nothing, and my battery never noticed its arrival."],
+      "negative": ["My battery melts as I watch, and the phone could double as a hot-water bottle."],
+      "reservation": ["It uses some power, so I tend to open it near an outlet."],
+      "concession": ["In winter, a lukewarm phone is quite pleasant."],
+      "pros": ["very light"],
+      "cons": ["a battery that melts away"]
+    },
+    "notifications": {
+      "positive": ["It only sends me what I asked for, and keeps quiet the rest of the time."],
+      "negative": ["It writes to me at seven in the morning to say that it misses me."],
+      "reservation": ["There are a lot of notifications, and two settings are enough to calm them."],
+      "concession": ["The notifications are polite, taken one at a time."],
+      "pros": ["discreet notifications"],
+      "cons": ["endless notifications"]
+    },
+    "privacy": {
+      "positive": ["It didn't ask for my contacts, my location or the name of my dog."],
+      "negative": ["It demands access to everything, microphone included, for reasons nobody explains."],
+      "reservation": ["It asks for one or two permissions too many, and runs perfectly well when you refuse."],
+      "concession": ["The privacy page is long, well written and a little sad."],
+      "pros": ["very few permissions"],
+      "cons": ["far too nosy"]
+    },
+    "account": {
+      "positive": ["You can start right away, without creating an account or making up a password."],
+      "negative": ["It takes an account, a code, a second code, and a password containing a hieroglyph."],
+      "reservation": ["You need an account, and it's done within a minute."],
+      "concession": ["The account is quick to create, and takes eleven steps to delete."],
+      "pros": ["no account needed"],
+      "cons": ["an endless sign-up"]
+    },
+    "data": {
+      "positive": ["I changed phones and found all my things again, stored the way I'd left them."],
+      "negative": [
+        {"text": "One morning it was all empty, and the app wished me a warm welcome.", "about": ["crash"]}
+      ],
+      "reservation": ["Backups aren't automatic, so make it a Sunday thing."],
+      "concession": ["Some of my data survived, and I admire it enormously."],
+      "pros": ["reliable backups"],
+      "cons": ["lost data"]
+    },
+    "support": {
+      "positive": ["I reported a bug on a Tuesday, and it was fixed by Friday, with a thank-you."],
+      "negative": ["Support replies with a template, and the template answers another question."],
+      "reservation": ["Support takes a few days to reply, but they really do read the messages."],
+      "concession": ["Support replies quickly, and always with the same sentence."],
+      "pros": ["a team that listens"],
+      "cons": ["silent support"]
+    },
+    "connection": {
+      "positive": ["It works without a signal, and I blessed that detail at the bottom of a parking garage."],
+      "negative": ["Without a perfect connection, it displays an apology and a drawing of a cloud."],
+      "reservation": ["It needs a signal for most things, so plan ahead before a flight."],
+      "concession": ["With a good connection, and the wind behind you, it works."],
+      "pros": ["usable offline"],
+      "cons": ["useless offline"]
+    },
+    "habit": {
+      "positive": ["It settled into my days without a sound, somewhere between the coffee and the bus."],
+      "negative": ["I gave it a week, and we never found the right moment."],
+      "reservation": ["I sometimes forget about it for two days, and it holds no grudge."],
+      "concession": ["I open it now and then, mostly by accident."],
+      "pros": ["useful every day"],
+      "cons": ["quickly forgotten"]
+    },
+    "comparison": {
+      "positive": ["I've tried about ten others like it, and none of those are still around."],
+      "negative": ["The app that came with the phone does the same thing, without asking for anything."],
+      "reservation": ["There are more complete ones out there, and they all lost me along the way."],
+      "concession": ["I've seen worse, and it was the previous version."],
+      "pros": ["better than the others"],
+      "cons": ["worse than the built-in app"]
+    },
+    "family": {
+      "positive": ["My father and my niece both use it, and neither has called me for help."],
+      "negative": ["My eight-year-old told me to delete it, very gently."],
+      "reservation": ["My parents needed a short explanation, and now they give me some."],
+      "concession": ["My nephew likes it, and he also likes cardboard boxes."],
+      "pros": ["simple for the whole family"],
+      "cons": ["too complicated for my parents"]
+    },
+    "content": {
+      "positive": ["There's enough in it for months, and new things turn up regularly."],
+      "negative": ["I'd seen all of it in twenty minutes, counting the terms and conditions."],
+      "reservation": ["The content goes in circles after a while, but it's a pleasant circle."],
+      "concession": ["The little there is has been done rather well."],
+      "pros": ["plenty of content"],
+      "cons": ["content that runs out fast"]
+    },
+    "sound": {
+      "positive": ["The little sounds are soft and well chosen, and one tap turns them off."],
+      "negative": ["The music restarts by itself at full volume, preferably in a waiting room."],
+      "reservation": ["The music is a bit of an earworm, and I hummed it in a meeting."],
+      "concession": ["The mute button works wonderfully."],
+      "pros": ["pleasant sounds"],
+      "cons": ["music that won't switch off"]
+    },
+    "devices": {
+      "positive": ["It's as good on my tablet as on my phone, and hops from one to the other."],
+      "negative": ["On my tablet it all displays sideways, and by now so do I."],
+      "reservation": ["It looks a little stretched on a big screen, but stays readable."],
+      "concession": [],
+      "pros": ["at ease on any screen"],
+      "cons": ["a crooked display"]
+    },
+    "levels": {
+      "kinds": ["casual"],
+      "positive": ["The difficulty climbs gently, and each level makes you curious about the next."],
+      "negative": [
+        {"text": "Level 30 is impossible without paying, and I tried for two weeks.", "about": ["price"]}
+      ],
+      "reservation": ["Some levels are hard, and the satisfaction is just as big."],
+      "concession": ["The first ten levels are very well done."],
+      "pros": ["well-paced levels"],
+      "cons": ["unplayable levels"]
+    },
+    "results": {
+      "kinds": ["photo", "productivity", "learning", "health"],
+      "positive": ["Within a month I saw a real difference, and even the people around me noticed."],
+      "negative": [
+        {"text": "After a month, the only measurable progress is the number of ads I've closed.", "about": ["ads"]}
+      ],
+      "reservation": ["Results come slowly, and they do come."],
+      "concession": ["I've made progress, mostly in patience."],
+      "pros": ["real results"],
+      "cons": ["no results whatsoever"]
+    }
+  }
+}

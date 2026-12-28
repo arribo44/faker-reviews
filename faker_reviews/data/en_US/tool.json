@@ -1,0 +1,457 @@
+{
+  "subjects": {
+    "handtool": {
+      "names": [
+        "Hammersley Ash",
+        "Screwdale 6-Pack",
+        "Plierby Multi",
+        "Hammersley Claw",
+        "Wrenford Adjustable",
+        "Sawyer Folding"
+      ],
+      "heads": ["Hammersley", "Screwdale", "Plierby", "Wrenford", "Sawyer Lane", "Planewell", "Chiselhurst", "Workbench & Sons"],
+      "complements": ["Hammer", "Screwdriver", "Pliers", "Adjustable Wrench", "Hand Saw", "Wrench Set", "Plane", "40-Piece Kit"]
+    },
+    "powertool": {
+      "names": ["Drillaby 18V", "Driverton Compact", "Sanderly Orbital", "Drillaby Hammer", "Circulon 7", "Driverton Duo"],
+      "heads": ["Drillaby", "Driverton", "Sanderly", "Circulon", "Grindleford", "Routerby", "Stripwell", "Blowerton"],
+      "complements": ["18V Drill", "Impact Driver", "Sander", "Circular Saw", "Jigsaw", "Angle Grinder", "Two Batteries", "Compact"]
+    },
+    "measuring": {
+      "names": ["Tapeworth 25 ft", "Bubblemoon 24", "Laserby Cross", "Tapeworth Pocket", "Squarely", "Studfinch Wall"],
+      "heads": ["Tapeworth", "Bubblemoon", "Laserby", "Squarely", "Studfinch", "Compassby", "Plumbline & Co", "Trumeasure"],
+      "complements": ["Tape Measure", "Spirit Level", "Laser Level", "Square", "Metal Detector", "Distance Meter", "Caliper", "Thermometer"]
+    },
+    "garden": {
+      "names": ["Prunella Pro", "Wateringham", "Mowbray Electric", "Rakely Leaves", "Prunella Hedge", "Barrowby"],
+      "heads": ["Prunella", "Wateringham", "Mowbray", "Rakely", "Barrowby", "Hoe & Co", "Hosewell", "Boxwood Tom"],
+      "complements": ["Pruners", "Hedge Trimmer", "Lawn Mower", "Rake", "50 ft Hose", "Spade", "Gloves", "Edger"]
+    },
+    "hardware": {
+      "names": [
+        "Screwington 500-Piece",
+        "Anchorby Concrete",
+        "Padlocke",
+        "Screwington Stainless",
+        "Hingeley Door",
+        "Hookham 20-Pack"
+      ],
+      "heads": ["Screwington", "Anchorby", "Padlocke", "Hingeley", "Hookham", "Boltonia", "Bracketwell", "Knobsworth"],
+      "complements": ["Screws", "Wall Anchors", "Padlock", "Hinges", "Hooks", "Bolts", "Brackets", "Assortment"]
+    },
+    "flashlight": {
+      "names": ["Lampwick Pocket", "Torchwell 1000", "Headlune", "Lampwick Worksite", "Torchwell Mini", "Wandering Lulu"],
+      "heads": ["Lampwick", "Torchwell", "Headlune", "Beamsley", "Brightling", "Watchman Tom", "Lumenby", "Nightfall & Sons"],
+      "complements": ["Flashlight", "Headlamp", "Work Light", "Lantern", "Rechargeable", "Mini", "1000 Lumens", "Magnetic"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Excellent|Excellent tool]",
+      {"text": "My shelf is level", "about": ["precision"]},
+      "[No complaints|No complaints, plenty to fix]",
+      {"text": "[Five stars|Five stars, tightly screwed]", "about": ["stars"]},
+      {"text": "Solid, really solid", "about": ["build"]},
+      {"text": "My neighbor borrows it", "about": ["neighbor"]},
+      {"text": "Better than Dad's", "about": ["comparison"]},
+      {"text": "Unbeatable value", "about": ["price"]},
+      {"text": "Done in an hour", "about": ["time"]},
+      {"text": "The wall gave in first", "about": ["power"], "kinds": ["powertool"]},
+      {"text": "Daylight at midnight", "about": ["brightness"], "kinds": ["flashlight"]},
+      {"text": "My hedge looks combed", "kinds": ["garden"]}
+    ],
+    "4": [
+      "[Very good|Very good tool]",
+      {"text": "Good price, good tool", "about": ["price"]},
+      "Nearly perfect",
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Effective, a little heavy", "about": ["weight"]},
+      {"text": "Great around the house", "about": ["level"]},
+      "A nice surprise",
+      {"text": "Good tool, bad case", "about": ["storage"]},
+      {"text": "Accurate, once adjusted", "about": ["precision"]}
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Rather average]",
+      {"text": "For the Sunday handyman", "about": ["level"]},
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "You get what you pay for", "about": ["price"]},
+      {"text": "For small jobs", "about": ["level"]},
+      "It turns, it'll do",
+      "Neither treasure nor scrap"
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Bent on the first screw", "about": ["build"]},
+      {"text": "The metal is shy", "about": ["material"]},
+      {"text": "Nothing like the photo", "about": ["photo"]},
+      {"text": "More noise than work", "about": ["noise", "power"]},
+      {"text": "Needs fixing, with another tool", "about": ["build"]},
+      {"text": "Badly balanced", "about": ["weight"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "[1/10|1/10, bandage included]", "about": ["stars"]},
+      {"text": "Broke on the first swing", "about": ["build"]},
+      {"text": "Dangerous", "about": ["safety"]},
+      {"text": "Money gone", "about": ["price"]},
+      {"text": "A toy, at best", "about": ["material"]},
+      {"text": "Smoke, then nothing", "about": ["build"], "kinds": ["powertool"]},
+      {"text": "Dead in its box", "about": ["build"]},
+      {"text": "Back to the kitchen knife", "about": ["comparison"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "I assembled three pieces of furniture, and now I'm hunting for some to take apart.", "about": ["time"]},
+      {"text": "My neighbor came to see it, then to try it, then to keep it for a while.", "about": ["neighbor"]},
+      {"text": "It cost as much as a visit from the plumber, without the plumber.", "about": ["price"]},
+      {"text": "My wife has stopped calling her brother.", "about": ["family"]},
+      {"text": "That door had been sticking for ten years, and ten minutes did it.", "about": ["time"]},
+      {"text": "It fell off the ladder, and the ladder has the dent.", "about": ["build"]},
+      {"text": "One hole, one anchor, one picture, and nobody shouted.", "about": ["precision"]},
+      {"text": "The battery outlasted my enthusiasm.", "about": ["battery"], "kinds": ["powertool", "flashlight"]},
+      {"text": "I found a ring we lost in 2011, and a fork.", "about": ["brightness"], "kinds": ["flashlight"]},
+      {"text": "The rose bushes respect me now.", "kinds": ["garden"]}
+    ],
+    "4": [
+      {"text": "Very good tool, with a case that closes when it wants to.", "about": ["storage"]},
+      {"text": "Sturdy, accurate, and a bit heavy for ceilings.", "about": ["weight"]},
+      {"text": "One star off for the manual, which was translated with a hammer.", "about": ["stars", "manual"]},
+      {"text": "Good price, good grip, and a little noise.", "about": ["price", "noise"]},
+      {"text": "It does all that's needed, and I do the rest crooked.", "about": ["precision"]},
+      {"text": "Effective, once you've found which way is up.", "about": ["manual"]},
+      {"text": "Perfect for the house, slightly soft for a building site.", "about": ["level"]},
+      {"text": "It sits well in the hand, even in mine.", "about": ["grip"]}
+    ],
+    "3": [
+      "It screws, it unscrews, and we leave it at that.",
+      {"text": "Decent, so long as the wood is soft and so is my mood.", "about": ["power"]},
+      {"text": "Good for hanging a frame, not for building an empire.", "about": ["level"]},
+      {"text": "It works slowly, and so do I, which is why we get along.", "about": ["time"]},
+      {"text": "The price is light, and so is the metal.", "about": ["price", "material"]},
+      {"text": "Straight, within a sixteenth of an inch of opinion.", "about": ["precision"]},
+      {"text": "It helps out, provided you're in no hurry.", "about": ["time"]},
+      "A good tool for the kitchen drawer."
+    ],
+    "2": [
+      {"text": "The screw was hard, and the tool wasn't.", "about": ["material"]},
+      {"text": "I needed pliers to repair the pliers.", "about": ["build"]},
+      {"text": "The handle turns faster than the head.", "about": ["build"]},
+      {"text": "It roars like a plane and moves like a tractor.", "about": ["noise", "power"]},
+      {"text": "The measurement changes with the time of day.", "about": ["precision"], "kinds": ["measuring"]},
+      {"text": "Mostly the blade cuts your will to go on.", "about": ["build"], "kinds": ["garden", "handtool"]},
+      {"text": "It lights up its own feet.", "about": ["brightness"], "kinds": ["flashlight"]},
+      {"text": "In the photo it was steel, and at my house it's regret.", "about": ["photo", "material"]}
+    ],
+    "1": [
+      {"text": "It came apart in two, and it was mostly air inside.", "about": ["build"]},
+      {"text": "First try, first spark, last try.", "about": ["safety"], "kinds": ["powertool", "flashlight"]},
+      {"text": "The hammer lost its head, and I nearly lost mine.", "about": ["safety"], "kinds": ["handtool"]},
+      {"text": "I finished the job by hand, and then with a spoon.", "about": ["comparison"]},
+      {"text": "It scratched the wall, the floor and a friendship.", "about": ["precision"]},
+      {"text": "Half of the screws have no slot, and the other half have no thread.", "about": ["build"], "kinds": ["hardware"]},
+      {"text": "Guaranteed for life, and life was short.", "about": ["build", "service"]},
+      {"text": "It arrived rusty, and it had never been outside.", "about": ["material"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I bought {subject} for one hole, and I'm now at [forty|sixty].", "about": ["time"]},
+      {"text": "{subject} has had a spot in my toolbox for [three|five] years, right at the top.", "about": ["build"]},
+      {"text": "My father-in-law, who judges people by their tools, nodded at {subject}.", "about": ["family"]},
+      {"text": "I'm bad at repairs, and {subject} very nearly hides it.", "about": ["level"]},
+      {"text": "{subject} replaced a tool that cost twice as much and is now sulking in the garage.", "about": ["comparison", "price"]},
+      {"text": "We redid [the kitchen|the bathroom|the bedroom] with {subject}, and we're still on speaking terms.", "about": ["time"]},
+      {"text": "A professional recommended {subject}, and I now understand his invoices better.", "about": ["hype"]},
+      {"text": "{subject} spent a night in the rain, and started the next morning, unlike me.", "about": ["build"]},
+      "{subject} is simple, well made, and never asks for an update.",
+      {"text": "{subject} went into the concrete as if it were pie.", "about": ["power"], "kinds": ["powertool"]},
+      {"text": "With {subject}, my frames are straight, and it's the house that leans.", "about": ["precision"], "kinds": ["measuring"]},
+      {"text": "{subject} gave the garden back the shape of a garden.", "kinds": ["garden"]},
+      {"text": "A power cut, {subject}, and the entire street came over.", "about": ["brightness"], "kinds": ["flashlight"]}
+    ],
+    "4": [
+      "{subject} is a very good tool, and I'm talking about the tool, not my work.",
+      "{subject} knows its trade, with a squeak or two.",
+      {"text": "At this price I had no great hopes, and {subject} did a little better than that.", "about": ["price"]},
+      {"text": "{subject} is well suited to jobs around the house, one per weekend.", "about": ["level"]},
+      {"text": "I needed time to adapt, and {subject} was patient.", "about": ["manual"]},
+      {"text": "{subject} is robust, and its case is a lot less so.", "about": ["build", "storage"]},
+      {"text": "{subject} has already done [five|ten] favors, two of them for the neighbor.", "about": ["neighbor"]},
+      {"text": "A good buy, which I should have made before the plastering.", "about": ["time"]}
+    ],
+    "3": [
+      {"text": "{subject} gets the job done, if the job isn't too hard.", "about": ["level"]},
+      "{subject} sleeps in the toolbox, and wakes up for emergencies.",
+      {"text": "{subject} isn't the best I've known, or the most expensive.", "about": ["comparison", "price"]},
+      {"text": "{subject} is accurate, roughly.", "about": ["precision"]},
+      {"text": "The handle is very good, and the other end is less so.", "about": ["build"]},
+      {"text": "{subject} does you a favor, and then asks for one.", "about": ["build"]},
+      {"text": "An honest tool, for work without ambition.", "about": ["level"]}
+    ],
+    "2": [
+      {"text": "{subject} got tired before I did.", "about": ["build"]},
+      {"text": "I wanted to save time with {subject}, and gained an extra Saturday of work.", "about": ["time"]},
+      {"text": "{subject} looks like a tool, in the right light.", "about": ["photo"]},
+      {"text": "{subject} bent, and the screw smiled.", "about": ["material"]},
+      {"text": "You have to hold {subject} with both hands, one of them for the pieces.", "about": ["build"]},
+      {"text": "{subject} belongs in a display case, far away from any work.", "about": ["looks"]},
+      {"text": "With {subject}, a small repair turned into a building site.", "about": ["time"]}
+    ],
+    "1": [
+      {"text": "{subject} broke on cardboard.", "about": ["build"]},
+      {"text": "{subject} warmed up, smoked, and went into retirement.", "about": ["build"], "kinds": ["powertool", "flashlight"]},
+      {"text": "I've spent more time repairing {subject} than using it.", "about": ["time"]},
+      {"text": "{subject} cost me a blue thumb and a vase.", "about": ["safety"]},
+      {"text": "The seller speaks of steel, and {subject} has never seen any.", "about": ["material"]},
+      {"text": "{subject} didn't survive its own packaging.", "about": ["delivery"]},
+      {"text": "I threw {subject} quite far, and that was its finest performance.", "about": ["power"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Recommended, with safety goggles on.", "about": ["advice"]},
+      {"text": "Five stars, tightened all the way.", "about": ["stars"]},
+      "I'm already looking for something else to repair.",
+      "My children will inherit it, and argue about it.",
+      {"text": "At this price, get one for the neighbor.", "about": ["price", "neighbor"]},
+      "It's never leaving my toolbox.",
+      "Made to work, and it works.",
+      "The handyman here is the tool."
+    ],
+    "4": [
+      {"text": "Recommended, with a good pencil.", "about": ["advice"]},
+      {"text": "Four stars, and a quarter turn in reserve.", "about": ["stars"]},
+      {"text": "A good tool at a good price.", "about": ["price"]},
+      {"text": "I'd buy it again, without measuring twice.", "about": ["repeat"]},
+      "There are plenty of Sundays left in it.",
+      "A little grease, and all will be well.",
+      "Nothing in this review needs taking apart."
+    ],
+    "3": [
+      {"text": "It'll do for the apartment.", "about": ["level"]},
+      {"text": "Three stars, held on with glue.", "about": ["stars"]},
+      {"text": "Borrow one first.", "about": ["advice"]},
+      {"text": "On sale, it's worth a detour.", "about": ["price"]},
+      "I'm saving it for desperate cases.",
+      "A good supporting role.",
+      "We'll make do with it, and with some tape."
+    ],
+    "2": [
+      {"text": "Buy a known brand, and buy it once.", "about": ["advice", "comparison"]},
+      {"text": "Two stars, one of them wobbly.", "about": ["stars"]},
+      {"text": "Add ten dollars.", "about": ["price"]},
+      "It's now a paperweight in the workshop.",
+      {"text": "I've dug out my grandfather's tool.", "about": ["comparison"]},
+      "A good start, with nothing after it.",
+      "Next time, I'm calling somebody."
+    ],
+    "1": [
+      {"text": "Don't buy this, and keep your fingers.", "about": ["advice", "safety"]},
+      {"text": "One star, for the bandage.", "about": ["stars"]},
+      {"text": "Refunded, no strings and no screws.", "about": ["service"]},
+      "Straight to the scrap heap, which hesitated.",
+      {"text": "A shoe hits harder.", "about": ["comparison"]},
+      {"text": "A lot of money, for a paperweight.", "about": ["price"]},
+      "The leak is doing well, thank you."
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "Sadly,", "Then again,", "The trouble is,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothers me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "I do repairs [on weekends|when something leaks|full time, since retiring], in [a crowded garage|a badly lit basement|the kitchen, for want of better].", "about": ["place", "level"]},
+    {"text": "We're fixing up [an old house|a sixties apartment|a barn], [two years and counting|one room at a time|with no end in sight].", "about": ["place", "time"]},
+    {"text": "My trade is [construction|maintenance|teaching shop class], where tools [never rest|pass from hand to hand].", "about": ["place", "level", "build"]},
+    {"text": "The gift went to [my father|my partner|my son-in-law], an [owner of every tool ever made|absolute beginner|enemy of all that squeaks].", "about": ["place", "family"]},
+    {"text": "It was bought for [a shelf|a gate|a leak], [on a Sunday night|on sale|on a neighbor's advice].", "about": ["place", "price", "neighbor"]},
+    {"text": "My toolbox contains [an inheritance|a lot of duplicates|mostly keys without locks], and [this was the missing piece|an old one needed replacing].", "about": ["place", "comparison"]},
+    {"text": "I'm writing after [three projects|six months|a whole winter].", "about": ["place", "build"]}
+  ],
+  "premises": [
+    {"text": "It's sold [in a case|in a plain box|in a plastic shell], with [a set of bits|a manual in pictures|a small key], and is ready in [five minutes|a quarter of an hour].", "about": ["storage", "manual", "packaging"]},
+    {"text": "The handle is [wood|rubber|two-tone], the metal is [matte|shiny], and the whole thing weighs [about a pound|a good two pounds|less than it seems].", "about": ["material", "weight", "grip"]},
+    {"text": "There are [two|three] sizes, and I took [the medium|the largest|the one they had].", "about": ["size"]},
+    {"text": "It has [two speeds|a variable speed], a battery [included|sold separately], and a little lamp that [really helps|does its best].", "about": ["power", "battery"], "kinds": ["powertool"]},
+    {"text": "It has [three|four] modes, one of them flashing [for emergencies|for no reason I can see], and runs on [a charging cable|ordinary batteries].", "about": ["brightness", "battery"], "kinds": ["flashlight"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "build": {
+      "positive": ["It has taken falls, dust and insults, and works as though it had just left the box."],
+      "negative": ["One part fell off, then another, and the rest followed out of politeness."],
+      "reservation": ["One of its own screws loosens a little, and it's well equipped to tighten it."],
+      "concession": ["It stayed in one piece long enough for a photo."],
+      "pros": ["tough as they come"],
+      "cons": ["broken at the first effort"]
+    },
+    "price": {
+      "positive": ["It paid for itself with the first leak, and the repairman no longer calls."],
+      "negative": ["It's priced for professionals, and works like a decoration."],
+      "reservation": ["There are cheaper ones, and you buy those more often."],
+      "concession": ["For the money, it has at least provided some conversation."],
+      "pros": ["excellent value for money"],
+      "cons": ["an inflated price"]
+    },
+    "material": {
+      "positive": ["The metal is thick and properly treated, with no play in it and no rust."],
+      "negative": ["The metal bends like a promise, and doesn't come back."],
+      "reservation": ["There's a bit of plastic, in the places where it doesn't matter."],
+      "concession": ["The metal is very shiny, and you can see yourself in it while you wait."],
+      "pros": ["good materials"],
+      "cons": ["metal that's too soft"]
+    },
+    "grip": {
+      "positive": ["The handle falls nicely into the hand, and two hours later the hand is still happy."],
+      "negative": ["The handle slips, heats up and sticks, in that order."],
+      "reservation": ["The handle is somewhat large for small hands, and gloves settle the matter."],
+      "concession": ["The handle is comfortable, when the tool is off."],
+      "pros": ["a very good grip"],
+      "cons": ["an uncomfortable handle"]
+    },
+    "weight": {
+      "positive": ["It's well balanced, and you can work with your arms up without cursing the ceiling."],
+      "negative": ["It leans forward, and for a week now so have I."],
+      "reservation": ["It's a little heavy, and that weight does half of the work."],
+      "concession": ["It's very light, which says a lot about what's inside."],
+      "pros": ["well balanced"],
+      "cons": ["heavy and badly balanced"]
+    },
+    "precision": {
+      "positive": ["It all lines up to the hair, and I had to check that I was the one doing it."],
+      "negative": ["It always drifts a little to the left, and my shelves have followed."],
+      "reservation": ["You have to adjust it at the start, and after that it stops arguing."],
+      "concession": ["It's accurate, compared to my eye."],
+      "pros": ["real precision"],
+      "cons": ["approximate precision"]
+    },
+    "time": {
+      "positive": ["What used to take me an afternoon takes half an hour, and I haven't told a soul."],
+      "negative": ["I spent the day doing twice what the tool was doing by halves."],
+      "reservation": ["It isn't the fastest, and nobody is paying me by the hour."],
+      "concession": ["It moves fast, in the wrong direction."],
+      "pros": ["a real time saver"],
+      "cons": ["a waste of time"]
+    },
+    "noise": {
+      "positive": ["It's quiet enough for repairs during a nap, and I've tested that on a real nap."],
+      "negative": ["It sounds like an angry dentist, and the dog has requested asylum."],
+      "reservation": ["It's a bit noisy, so I avoid Sundays before ten."],
+      "concession": ["It has been very quiet since it broke down."],
+      "pros": ["low noise"],
+      "cons": ["the racket of a building site"]
+    },
+    "manual": {
+      "positive": ["The manual is short, and shows you where not to put your fingers."],
+      "negative": ["The manual comes down to three drawings, one of which shows a different tool."],
+      "reservation": ["The manual is thin, and the tool explains itself in ten minutes."],
+      "concession": ["The manual did a fine job of keeping paint off the table."],
+      "pros": ["a clear manual"],
+      "cons": ["an unusable manual"]
+    },
+    "storage": {
+      "positive": ["Each part has its place in the case, and goes back there without a fight."],
+      "negative": ["The case closes, provided you leave out half of the tool."],
+      "reservation": ["The case is a tight fit, and a cookie tin has taken over."],
+      "concession": ["The case is sturdy, and will soon hold a different tool."],
+      "pros": ["a well-organized case"],
+      "cons": ["a case that won't close"]
+    },
+    "safety": {
+      "positive": ["It inspires confidence, and I still have all ten fingers to type this with."],
+      "negative": ["The guard comes off by itself, at the precise moment you need it."],
+      "reservation": ["You have to wear gloves and goggles, and my wife has taken pictures."],
+      "concession": ["There were no serious accidents, and the thumb did go down in the end."],
+      "pros": ["reassuring to use"],
+      "cons": ["a real danger to fingers"]
+    },
+    "delivery": {
+      "positive": ["It came the next day, before the leak could reach the living room."],
+      "negative": ["It came two weeks after the leak, and by then the leak had seen the world."],
+      "reservation": ["Delivery took three days, and a bucket covered the transition."],
+      "concession": ["The package was heavy, tightly sealed, and full of hope."],
+      "pros": ["quick delivery"],
+      "cons": ["far too slow to arrive"]
+    },
+    "service": {
+      "positive": ["One bit was missing, and the seller sent three of them, with apologies."],
+      "negative": ["Customer service would like me to describe the fault, then photograph it, then forget it."],
+      "reservation": ["Customer service is slow, but they do know their tools."],
+      "concession": ["The refund required no tools."],
+      "pros": ["good after-sales service"],
+      "cons": ["no after-sales service"]
+    },
+    "comparison": {
+      "positive": ["I put the big brand away in the closet, and it isn't taking it well."],
+      "negative": ["My old one is thirty, has a split handle, and does a better job."],
+      "reservation": ["A professional will want the next model up, and that professional isn't me."],
+      "concession": ["I've had worse, out of a cereal box."],
+      "pros": ["as good as the big brands"],
+      "cons": ["worse than my old one"]
+    },
+    "photo": {
+      "positive": ["The tool is the one in the photo, including the little groove that nobody can explain."],
+      "negative": ["The photo shows twelve accessories, and I received four and an empty bag."],
+      "reservation": ["The color strays slightly from the listing, and the wall hasn't noticed."],
+      "concession": ["The photo was taken in a magnificent workshop."],
+      "pros": ["true to the description"],
+      "cons": ["a dishonest description"]
+    },
+    "neighbor": {
+      "positive": ["Three neighbors have borrowed it, and only one returned it without being asked."],
+      "negative": ["My neighbor returned it the same day, with a sorry look."],
+      "reservation": ["My neighbor has a bigger one, and lets me know over the hedge."],
+      "concession": ["My neighbor had a good laugh, and then came over to help."],
+      "pros": ["envied by the neighbors"],
+      "cons": ["the joke of the street"]
+    },
+    "family": {
+      "positive": ["My daughter built her desk with it, all alone, and now gives me advice."],
+      "negative": ["My wife looked at the result, and then up the number of a contractor."],
+      "reservation": ["My father would have picked the other model, and said so twice on the phone."],
+      "concession": ["My son finds it excellent, as a microphone."],
+      "pros": ["easy to learn"],
+      "cons": ["only for patient people"]
+    },
+    "looks": {
+      "positive": ["It's a handsome, sober object, and I left it lying around the living room on purpose."],
+      "negative": ["The paint comes off with the first drop of sweat, and stays on your hands."],
+      "reservation": ["It isn't very pretty, and neither was the wall behind it."],
+      "concession": ["It cuts a fine figure, hanging from its nail."],
+      "pros": ["a handsome object"],
+      "cons": ["paint that rubs off"]
+    },
+    "power": {
+      "kinds": ["powertool", "garden"],
+      "positive": ["It goes through oak without slowing down, and I had to teach it to stop."],
+      "negative": ["It stalls on pine, and looks at me as if I were to blame."],
+      "reservation": ["It's a bit short of strength on hard materials, and going gently is enough."],
+      "concession": [],
+      "pros": ["real power"],
+      "cons": ["a lack of power"]
+    },
+    "battery": {
+      "kinds": ["powertool", "flashlight"],
+      "positive": ["The battery lasts a full Saturday, breaks and hesitations included."],
+      "negative": ["The battery lasts for a screw and a half, and the half is still sticking out."],
+      "reservation": ["Charging takes a while, just long enough for a proper lunch."],
+      "concession": [],
+      "pros": ["excellent battery life"],
+      "cons": ["a battery that's dead in ten minutes"]
+    },
+    "brightness": {
+      "kinds": ["flashlight"],
+      "positive": ["It lights up the far end of the garden, and the hedgehog has filed a complaint."],
+      "negative": ["A candle would do better, and smell nicer."],
+      "reservation": ["The brightest mode gets a bit warm, and the middle one is plenty."],
+      "concession": [],
+      "pros": ["powerful light"],
+      "cons": ["far too dim"]
+    }
+  }
+}

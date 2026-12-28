@@ -1,0 +1,488 @@
+{
+  "subjects": {
+    "sofa": {
+      "names": [
+        "Moelworth Three-Seater",
+        "Slouchford Corner",
+        "Siestelle Velvet",
+        "Couchette Studio",
+        "Moelworth Sleeper",
+        "Slipper & Sons Classic"
+      ],
+      "heads": ["Moelworth", "Slouchford", "Siestelle", "Couchette", "Cushingham", "Stuffwell", "Parlorby", "Sundaymoor"],
+      "complements": ["Three-Seater Sofa", "Sectional", "Sleeper Sofa", "Armchair", "Loveseat", "Chaise", "Ottoman", "Recliner"]
+    },
+    "chair": {
+      "names": [
+        "Sitwell Set of 4",
+        "Stoolmere High",
+        "Backrest & Co Office",
+        "Sitwell Oak",
+        "Fourlegs Bistro",
+        "Backrest & Co Armrest"
+      ],
+      "heads": ["Sitwell", "Stoolmere", "Uprighton", "Fourlegs", "Swivelton", "Rushcombe", "Perchley", "Benchford"],
+      "complements": ["Chair", "Set of 4 Chairs", "Office Chair", "Stool", "High Chair", "Bench", "Folding Chair", "Bistro Chair"]
+    },
+    "bed": {
+      "names": [
+        "Dozebury Queen",
+        "Dreamwood Twin",
+        "Dozebury Drawers",
+        "Slumberly Platform",
+        "Nightingham King",
+        "Dreamwood Loft"
+      ],
+      "heads": ["Dozebury", "Dreamwood", "Slumberly", "Nightingham", "Bolster & Co", "Snoreham", "Featherell", "Moonbeck"],
+      "complements": ["Queen Bed", "King Bed", "Storage Bed", "Bed Frame", "Loft Bed", "Bunk Bed", "Headboard", "Guest Bed"]
+    },
+    "table": {
+      "names": [
+        "Tablestead Six-Seat",
+        "Nibblewick Coffee",
+        "Tablestead Round",
+        "Plankford Desk",
+        "Nestlecombe Duo",
+        "Plankford Oak"
+      ],
+      "heads": ["Tablestead", "Nibblewick", "Plankford", "Nestlecombe", "Roundell", "Trestleby", "Aperitine", "Pedestow"],
+      "complements": ["Dining Table", "Coffee Table", "Desk", "Nightstand", "Console", "Extending Table", "Round Table", "Corner Desk"]
+    },
+    "storage": {
+      "names": [
+        "Tidymont Five-Shelf",
+        "Drawerby Dresser",
+        "Cubbington Cubes",
+        "Hangwell Tall",
+        "Tidymont Wall",
+        "Drawerby Hallway"
+      ],
+      "heads": ["Tidymont", "Drawerby", "Cubbington", "Hangwell", "Shelfridge Lane", "Clutterby", "Cupboard Hill", "Bookham"],
+      "complements": ["Bookshelf", "Dresser", "Bookcase", "Wardrobe", "TV Stand", "Shoe Cabinet", "Sideboard", "Cube Organizer"]
+    },
+    "mattress": {
+      "names": ["Cloudmere Foam", "Springley Firm", "Cloudmere Queen", "Backease Memory", "Springley Hybrid", "Lambswell Topper"],
+      "heads": ["Cloudmere", "Springley", "Backease", "Lambswell", "Lullabeth", "Flannelis", "Restonbury", "Quiltingham"],
+      "complements": ["Queen Mattress", "King Mattress", "Memory Foam", "Firm", "Hybrid", "Topper", "Ergonomic", "Kids"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Superb|Truly superb]",
+      "The living room looks different",
+      "[No complaints|No complaints, sitting or standing]",
+      {"text": "[Five stars|Five stars, no leftover screws]", "about": ["stars"]},
+      {"text": "Up before lunch", "about": ["assembly"]},
+      {"text": "Looks made to measure", "about": ["size"]},
+      {"text": "Sturdy as an old oak", "about": ["build"]},
+      {"text": "Better than the big store", "about": ["comparison"]},
+      {"text": "I'm not getting up", "about": ["comfort"], "kinds": ["sofa", "chair"]},
+      {"text": "Eight hours straight", "about": ["comfort"], "kinds": ["mattress", "bed"]},
+      {"text": "Order, at last", "kinds": ["storage"]}
+    ],
+    "4": [
+      "[Very good|A very good piece]",
+      {"text": "Handsome and sturdy", "about": ["looks", "build"]},
+      "Nearly perfect",
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Good furniture, cryptic manual", "about": ["manual"]},
+      {"text": "A very good price", "about": ["price"]},
+      {"text": "Have a friend over", "about": ["assembly"]},
+      {"text": "Pretty, a bit smaller than expected", "about": ["size"]},
+      {"text": "Firm but fair", "about": ["comfort"], "kinds": ["mattress", "sofa", "chair"]}
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Rather average]",
+      {"text": "Pretty from afar", "about": ["looks"]},
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "You get what you pay for", "about": ["price"]},
+      "Fine for a guest room",
+      {"text": "It leans a little, so do I", "about": ["build"]},
+      {"text": "Good, once wedged", "about": ["build"], "kinds": ["table", "chair", "storage"]},
+      {"text": "Soft in the middle", "about": ["comfort"], "kinds": ["mattress", "sofa"]}
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Wobbly", "about": ["build"]},
+      {"text": "Holes in all the wrong places", "about": ["assembly"]},
+      {"text": "Nothing like the photo", "about": ["photo"]},
+      {"text": "Cardboard with ambitions", "about": ["material"]},
+      {"text": "Three evenings for this", "about": ["assembly"]},
+      {"text": "My back votes no", "about": ["comfort"], "kinds": ["mattress", "sofa", "chair"]},
+      {"text": "The shelves take a bow", "kinds": ["storage"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "[1/10|1/10, screws included]", "about": ["stars"]},
+      {"text": "Collapsed", "about": ["build"]},
+      {"text": "Money gone", "about": ["price"]},
+      {"text": "Very expensive kindling", "about": ["material", "price"]},
+      {"text": "Delivered as a jigsaw", "about": ["delivery"]},
+      {"text": "One leg short", "about": ["parts"]},
+      {"text": "I sleep on the floor, and better", "about": ["comfort"], "kinds": ["bed", "mattress"]},
+      {"text": "I eat standing up", "kinds": ["table", "chair"]},
+      {"text": "Return requested, furniture unmovable", "about": ["returns"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Built in an hour, admired ever since.", "about": ["assembly"]},
+      {"text": "My friends think I hired somebody.", "about": ["compliments"]},
+      {"text": "It came on Tuesday, and I canceled my Wednesday.", "about": ["delivery"]},
+      {"text": "The cat approved it before I did.", "about": ["family"]},
+      {"text": "It fits to the inch, and I only measured afterwards.", "about": ["size"]},
+      {"text": "Six people, two kids, a dog, and not one creak.", "about": ["build"], "kinds": ["sofa", "bed"]},
+      {"text": "I sat down to tie my shoes, and missed my bus.", "about": ["comfort"], "kinds": ["sofa", "chair"]},
+      {"text": "I slept through the alarm, and I'd like to thank everyone involved.", "about": ["comfort"], "kinds": ["mattress", "bed"]},
+      {"text": "We eat on it, work on it, argue over it, and it holds.", "about": ["build"], "kinds": ["table"]},
+      {"text": "My books are finally standing up straight, and so am I.", "kinds": ["storage"]}
+    ],
+    "4": [
+      {"text": "A beautiful piece, with a manual drawn by a poet.", "about": ["manual"]},
+      {"text": "Sturdy, well finished, and heavier than my brother-in-law.", "about": ["build", "weight"]},
+      {"text": "One star off for the eighth screw, which never showed up.", "about": ["stars", "parts"]},
+      {"text": "A little darker than planned, and all the better for it.", "about": ["color"]},
+      {"text": "At that price, I forgive a scratch on the back.", "about": ["price"]},
+      {"text": "Comfortable, once you've worn in your spot.", "about": ["comfort"], "kinds": ["sofa", "mattress", "chair"]},
+      {"text": "Pretty and practical, as long as you anchor it to the wall.", "about": ["safety"], "kinds": ["storage"]},
+      {"text": "It took two people, one of them patient.", "about": ["assembly"]}
+    ],
+    "3": [
+      {"text": "It stands up, and I wasn't asking for much more.", "about": ["build"]},
+      {"text": "From the front it looks great, so the front is what we see.", "about": ["looks"]},
+      {"text": "Half of the holes had been drilled where they belong.", "about": ["assembly"]},
+      "Good for a first apartment, and not for a second.",
+      {"text": "Not very pretty, not very ugly, not very straight.", "about": ["looks"]},
+      {"text": "The price is gentle, and the assembly isn't.", "about": ["price", "assembly"]},
+      {"text": "Pleasant for an hour, and then you switch sides.", "about": ["comfort"], "kinds": ["sofa", "chair"]},
+      {"text": "A good mattress, on one side of the bed.", "about": ["comfort"], "kinds": ["mattress"]}
+    ],
+    "2": [
+      {"text": "The photo was taken in a very big house, by a very big talent.", "about": ["photo"]},
+      {"text": "It moves when somebody shuts the door next door.", "about": ["build"]},
+      {"text": "A shelf gave way under three novels, one of them short.", "about": ["material"], "kinds": ["storage"]},
+      {"text": "The drawer opens beautifully, with two hands and a foot.", "kinds": ["storage", "bed"]},
+      {"text": "We all slide toward the middle, and get acquainted.", "about": ["comfort"], "kinds": ["sofa", "mattress"]},
+      {"text": "I finished the job with screws of my own.", "about": ["parts"]},
+      {"text": "One warm plate, and the table still remembers it.", "about": ["material"], "kinds": ["table"]},
+      "It ages ten years per move, and I haven't moved yet."
+    ],
+    "1": [
+      {"text": "It fell over while I was reading the page that said congratulations.", "about": ["build", "manual"]},
+      {"text": "Three boxes out of four arrived, and the fourth had the screws.", "about": ["delivery", "parts"]},
+      {"text": "I sat down, and we finished the conversation on the floor.", "about": ["build"], "kinds": ["sofa", "chair"]},
+      {"text": "It lasted one night, and I wasn't even home.", "about": ["build"], "kinds": ["bed"]},
+      {"text": "The manual was for another piece of furniture, and I preferred that one.", "about": ["manual"]},
+      {"text": "It smells of glue, and the glue doesn't hold.", "about": ["smell", "material"]},
+      {"text": "My last couch, found on a sidewalk, was better.", "about": ["comparison"], "kinds": ["sofa"]},
+      {"text": "It was useful once, to light the fireplace.", "about": ["material"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      "I had been circling {subject} for [months|two house moves], and I should have jumped sooner.",
+      {"text": "{subject} moved into the living room, and now all the rest looks old.", "about": ["looks"]},
+      {"text": "I built {subject} with no help, no shouting and no leftover screws.", "about": ["assembly"]},
+      {"text": "{subject} seems to have been drawn for my house.", "about": ["size"]},
+      {"text": "{subject} has put up with the family for [one year|two years], and never complains.", "about": ["durability", "family"]},
+      {"text": "Guests ask where I bought it before they say hello.", "about": ["compliments"]},
+      {"text": "I was expecting a kit, and {subject} is a proper piece of furniture.", "about": ["material"]},
+      {"text": "With {subject}, the room looks bigger, and the old furniture looks sad.", "about": ["size"]},
+      {"text": "The first Sunday with {subject} lasted until Monday.", "about": ["comfort"], "kinds": ["sofa"]},
+      {"text": "I sit at a screen all day, and my back has stopped writing to me.", "about": ["comfort"], "kinds": ["chair"]},
+      {"text": "After my first night with {subject}, I thought the clock was wrong.", "about": ["comfort"], "kinds": ["mattress", "bed"]},
+      {"text": "{subject} brought the whole family around one dish, and nothing shook.", "about": ["build"], "kinds": ["table"]},
+      {"text": "{subject} swallowed three boxes of stuff without a crack.", "kinds": ["storage"]}
+    ],
+    "4": [
+      {"text": "{subject} is a handsome piece that makes you earn it a little.", "about": ["assembly"]},
+      {"text": "A nice surprise overall, in spite of an evening with a screwdriver.", "about": ["assembly"]},
+      {"text": "{subject} fills its role very well, and most of the wall.", "about": ["size"]},
+      {"text": "I didn't expect to find anything this good at the price.", "about": ["price"]},
+      {"text": "{subject} is prettier in person, and that's rare enough to mention.", "about": ["photo"]},
+      {"text": "Two weeks with {subject}, and I'm starting to forget the old one.", "about": ["comparison"]},
+      {"text": "{subject} is sturdy, sober, and not looking for attention.", "about": ["build", "looks"]},
+      {"text": "{subject} is a little firm at first, and within a week you make friends.", "about": ["comfort"], "kinds": ["sofa", "chair", "mattress"]}
+    ],
+    "3": [
+      "{subject} does the trick, until a better trick comes along.",
+      {"text": "There's a nice piece of furniture in {subject}, with a few shortcuts around it.", "about": ["material"]},
+      {"text": "I put {subject} in a corner, and the corner seems pleased.", "about": ["looks"]},
+      {"text": "{subject} is worth its price, and not a cent more.", "about": ["price"]},
+      {"text": "Painful assembly, honest result, average mood.", "about": ["assembly"]},
+      {"text": "{subject} looks fine, as long as nobody checks the back.", "about": ["looks"]},
+      "I have nothing serious to say against {subject}, and nothing thrilling to say for it."
+    ],
+    "2": [
+      {"text": "{subject} taught me patience, and a few new words.", "about": ["assembly"]},
+      {"text": "In the photo, {subject} was made of wood.", "about": ["photo", "material"]},
+      {"text": "{subject} isn't straight, and I checked that it wasn't the house.", "about": ["build"]},
+      {"text": "{subject} took [three|four] hours to build, and one minute to regret.", "about": ["assembly"]},
+      {"text": "{subject} would make an excellent stage set, seen from the balcony.", "about": ["looks"]},
+      {"text": "They promise furniture for life, without saying whose.", "about": ["durability"]},
+      {"text": "{subject} creaks, which is how it asks for help.", "about": ["noise"]}
+    ],
+    "1": [
+      {"text": "{subject} is still in its box, because that's where it stands up best.", "about": ["build"]},
+      {"text": "{subject} arrived in pieces, and not the planned ones.", "about": ["delivery"]},
+      {"text": "I spent a Saturday with {subject}, and I'd like it back.", "about": ["assembly"]},
+      {"text": "{subject} gave way on the day I had guests.", "about": ["build"]},
+      {"text": "I thought I was buying furniture, and I received an exercise.", "about": ["assembly"]},
+      {"text": "{subject} came without [six|nine] of its parts, and the seller has gone missing too.", "about": ["parts", "service"]},
+      {"text": "I can't recommend {subject} to anybody who weighs something.", "about": ["build", "advice"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Highly recommended, and now I'm going back to it.", "about": ["advice"]},
+      {"text": "Five stars, perfectly level.", "about": ["stars"]},
+      "When I move, it moves with me.",
+      {"text": "I want a second one, and a second room to put it in.", "about": ["repeat"]},
+      "My grandchildren will fight over it.",
+      {"text": "At that price, run.", "about": ["price"]},
+      "The house owes it a lot.",
+      "I have no reason left to go out."
+    ],
+    "4": [
+      {"text": "Recommended, along with a good power drill.", "about": ["advice"]},
+      {"text": "Four stars, firmly attached.", "about": ["stars"]},
+      {"text": "Good furniture for the long run, I believe.", "about": ["durability"]},
+      {"text": "Hard to beat for the money.", "about": ["price"]},
+      {"text": "I'd get it again, and call my brother first.", "about": ["repeat"]},
+      "A few flaws, all of them facing the wall.",
+      "It lives here now."
+    ],
+    "3": [
+      "Good as a stopgap, and a stopgap can last.",
+      {"text": "Three stars, and a folded piece of cardboard.", "about": ["stars"]},
+      {"text": "Wait for a sale.", "about": ["advice", "price"]},
+      "It will end up in the garage one day, and be very happy there.",
+      {"text": "Throw a tablecloth over it, and say no more.", "kinds": ["table", "storage"]},
+      {"text": "I'm keeping it, having thrown away the box.", "about": ["returns"]},
+      {"text": "It will last until the day it doesn't.", "about": ["durability"]}
+    ],
+    "2": [
+      {"text": "Buy something old instead, it has already proved itself.", "about": ["advice", "comparison"]},
+      {"text": "Two stars, one per screw that held.", "about": ["stars"]},
+      "It will finish its career holding paint cans.",
+      {"text": "Spend a little more, and build a little less.", "about": ["price"]},
+      "I tolerate it, without ever looking straight at it.",
+      {"text": "The idea was good, and the plank wasn't.", "about": ["material"]},
+      "Never again, with or without the manual."
+    ],
+    "1": [
+      {"text": "Keep the boxes, they're sturdier.", "about": ["advice"]},
+      {"text": "One star, for the little wrench.", "about": ["stars"]},
+      {"text": "At the very least, refund my Saturday.", "about": ["service"]},
+      "Off to the dump, in two trips.",
+      "You can think very clearly sitting on the floor.",
+      {"text": "My advice: a vegetable crate.", "about": ["comparison"]},
+      {"text": "That's a lot of money for kindling.", "about": ["price"]},
+      "Never again, and I've carved that into it."
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "Sadly,", "Then again,", "The trouble is,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothers me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "Home is [a one-bedroom|an old house|an attic apartment], where [every inch counts|no wall is straight|everything comes up a narrow staircase].", "about": ["place", "size"]},
+    {"text": "There are [four|five] of us at home, plus [a cat|a dog who thinks he's small], so furniture [never gets bored|has a hard life].", "about": ["place", "family"]},
+    {"text": "I've just [moved|redone the living room|left my parents' place], with [a tight budget|two chairs and a lamp|far too many boxes].", "about": ["place", "price"]},
+    {"text": "It takes over from [a family heirloom|a similar model|a plank and two bricks], [retired after eight years|gone without regrets|gone with a small pang].", "about": ["place", "comparison"]},
+    {"text": "This review comes after [two months|a whole winter|a visit from my mother-in-law].", "about": ["place", "durability"]},
+    {"text": "DIY is not [my strong suit|a family tradition], and my toolbox holds [one hammer|three identical screwdrivers|mostly batteries].", "about": ["place", "assembly"]},
+    {"text": "It was [a sale item|a wedding present|a joint decision], settled [in ten minutes|after three weekends of stores].", "about": ["place", "price"]}
+  ],
+  "premises": [
+    {"text": "It ships in [two|three] boxes, with [a small wrench|a well-labeled bag of screws|a manual without a single word], and takes [an hour|two hours|a short evening].", "about": ["assembly", "delivery", "manual", "parts"]},
+    {"text": "It's available in [light oak|black|white] and in [gray|walnut|green], and I took [the former|the latter|whatever was in stock].", "about": ["color"]},
+    {"text": "The style is [rather Scandinavian|fairly classic|slightly industrial], with [simple lines|slim legs|a few metal details].", "about": ["looks"]},
+    {"text": "It seats [two and a half|three real people], with [removable cushions|a storage box underneath] and [gray|blue|sand-colored] fabric.", "about": ["size", "comfort"], "kinds": ["sofa"]},
+    {"text": "It's [eight|ten] inches thick, arrives rolled up, and needs [a day|two days] to find its shape again.", "about": ["size", "delivery"], "kinds": ["mattress"]},
+    {"text": "It has [four|five|six] compartments, [doors|two drawers|a thin back panel], and a bracket for the wall.", "about": ["safety", "size"], "kinds": ["storage"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "assembly": {
+      "positive": ["Assembly is logical, the holes line up, and I only had to undo my work once."],
+      "negative": [
+        "Assembly takes four hands, two spirit levels and excellent health insurance.",
+        "One hole in three was drilled in the wrong place, and I ended up apologizing to the neighbors over my drill."
+      ],
+      "reservation": ["Assembly is on the long side, and all becomes clear after page six."],
+      "concession": ["Assembly is a fine way to fill a rainy Sunday."],
+      "pros": ["easy assembly"],
+      "cons": ["endless assembly"]
+    },
+    "manual": {
+      "positive": ["The manual is clear, the parts are numbered, and the numbers match."],
+      "negative": ["The manual shows a smiling little man at every step, and I believe he's laughing at me."],
+      "reservation": ["The manual is all drawings, and you have to look hard at which way the plank faces."],
+      "concession": ["The drawings in the manual are charming."],
+      "pros": ["a clear manual"],
+      "cons": ["a baffling manual"]
+    },
+    "parts": {
+      "positive": ["Everything was there, down to the last washer, with even a few emergency screws."],
+      "negative": ["One bag of screws was missing, and there was another whose purpose nobody knows."],
+      "reservation": ["One screw was missing, and the bottom of a drawer lent me another."],
+      "concession": [],
+      "pros": ["a complete set of parts"],
+      "cons": ["missing parts"]
+    },
+    "build": {
+      "positive": ["I shook it, pushed it, loaded it up, and it didn't budge by a hair."],
+      "negative": ["It sways in the slightest draft, and I've stopped putting fragile things on it."],
+      "reservation": ["The screws needed tightening after a month, and nothing has moved since."],
+      "concession": ["It's stable, when nobody walks past."],
+      "pros": ["truly solid"],
+      "cons": ["worrying stability"]
+    },
+    "material": {
+      "positive": ["The material is handsome, nice to the touch, and even the hidden parts are clean."],
+      "negative": ["The wood is a sticker, and the sticker is peeling at the corners."],
+      "reservation": ["It isn't solid wood, but you really have to go looking to find out."],
+      "concession": ["The front is real wood, and the front is what you see."],
+      "pros": ["handsome materials"],
+      "cons": ["a peeling veneer"]
+    },
+    "looks": {
+      "positive": ["It warms up the entire room, and I ended up changing the curtains to keep up."],
+      "negative": ["In person it looks tired from day one, as if it had already moved house three times."],
+      "reservation": ["The style is quite neutral, and a cushion or two will do the talking."],
+      "concession": ["From a distance, in dim light, it has plenty of style."],
+      "pros": ["a beautiful design"],
+      "cons": ["a cheap appearance"]
+    },
+    "size": {
+      "positive": ["The dimensions listed are exact, and it went through the door without negotiation."],
+      "negative": ["It arrived so small that I first searched the stairwell for the rest of it."],
+      "reservation": ["It's a little wider than I remembered, so measure twice."],
+      "concession": ["It's too small, which makes it very easy to walk around."],
+      "pros": ["well-planned dimensions"],
+      "cons": ["misleading dimensions"]
+    },
+    "price": {
+      "positive": [
+        {"text": "I saw nearly the same one in a store at double the price, with a salesman in a suit.", "about": ["comparison"]}
+      ],
+      "negative": ["At this price I expected wood, straight screws and a minimum of respect."],
+      "reservation": ["It's a small investment, and I've stopped looking at the receipt."],
+      "concession": ["It wasn't expensive, and I now understand why."],
+      "pros": ["excellent value for money"],
+      "cons": ["an excessive price"]
+    },
+    "delivery": {
+      "positive": ["The movers came up to the fourth floor, smiling, and didn't scratch a single wall."],
+      "negative": ["The boxes were left on the sidewalk, in the rain, with a little wave."],
+      "reservation": ["Delivery took a week longer than planned, but nothing was damaged."],
+      "concession": ["The boxes are sturdy, and the kids have made a cabin out of them."],
+      "pros": ["careful delivery"],
+      "cons": ["a damaged package"]
+    },
+    "color": {
+      "positive": [
+        {"text": "The color is faithful to the photo, and changes beautifully with the light.", "about": ["photo"]}
+      ],
+      "negative": [
+        {"text": "The advertised color was honey, and I received forgotten mustard.", "about": ["photo"]}
+      ],
+      "reservation": [
+        {"text": "The color is a shade darker than expected, and the rug has come to terms with it.", "about": ["photo"]}
+      ],
+      "concession": ["The color is pretty, at night, with a single lamp on."],
+      "pros": ["a faithful color"],
+      "cons": ["a color full of surprises"]
+    },
+    "durability": {
+      "positive": ["Two years, one move and a teenager later, it looks the way it did on day one."],
+      "negative": ["After six weeks the corners are crumbling, as if a mouse were working on them."],
+      "reservation": ["It's early days, but it's aging better than I am."],
+      "concession": ["It lasted until the end of the warranty, with admirable punctuality."],
+      "pros": ["built to last"],
+      "cons": ["worn out too soon"]
+    },
+    "noise": {
+      "positive": ["Not a crack, not a creak, even when you shift around in the middle of the night."],
+      "negative": ["It creaks with every movement, and the whole house knows when I change position."],
+      "reservation": ["It used to crack a little at first, and a drop of oil hushed it."],
+      "concession": ["At night, if you hold your breath, it's silent."],
+      "pros": ["no creaking at all"],
+      "cons": ["constant creaking"]
+    },
+    "smell": {
+      "positive": ["No smell of glue or paint, so it went into service the same evening."],
+      "negative": ["The smell of glue took over the living room for three weeks, and I took the kitchen."],
+      "reservation": ["There was a slight smell on unpacking, and one night with the window open cured it."],
+      "concession": [],
+      "pros": ["no smell out of the box"],
+      "cons": ["a stubborn smell of glue"]
+    },
+    "cleaning": {
+      "positive": ["One wipe of a cloth, and the traces of a snack were gone before anybody saw them."],
+      "negative": ["The tiniest drop of water leaves a ring, and you can trace all my breakfasts."],
+      "reservation": ["Dust shows on it a little, mostly on sunny days."],
+      "concession": ["It dusts in three seconds, because nothing will stay on top of it."],
+      "pros": ["easy to clean"],
+      "cons": ["stains that stay"]
+    },
+    "family": {
+      "positive": ["The kids have turned it into a boat, a castle and a stage, and it survived all three."],
+      "negative": [
+        {"text": "My son leaned on it for one second, and we still can't agree on who should apologize.", "about": ["build"]}
+      ],
+      "reservation": ["The cat has chosen it for her claws, and I can hardly blame the furniture."],
+      "concession": ["My family calls it original, after a short pause."],
+      "pros": ["adopted by the whole family"],
+      "cons": ["not made for children"]
+    },
+    "service": {
+      "positive": [
+        {"text": "A handle was missing, and it came three days after my message, with a note to say sorry.", "about": ["parts"]}
+      ],
+      "negative": [
+        {"text": "Customer service would like me to send photos of the part that's missing.", "about": ["parts"]}
+      ],
+      "reservation": ["Customer service does answer, if you ask one question at a time."],
+      "concession": ["Customer service was very polite, on each of my nine calls."],
+      "pros": ["responsive customer service"],
+      "cons": ["absent customer service"]
+    },
+    "weight": {
+      "positive": ["It's light enough to change places on a Saturday, when the mood takes me."],
+      "negative": ["It weighs as much as a piano, with none of the benefits."],
+      "reservation": ["It's heavy to carry upstairs, which bodes well for the future."],
+      "concession": [],
+      "pros": ["easy to move"],
+      "cons": ["the weight of a bank vault"]
+    },
+    "comfort": {
+      "kinds": ["sofa", "chair", "mattress", "bed"],
+      "positive": [
+        "My back, which has an opinion on everything, has had no further comment.",
+        "You settle in for five minutes, and wake up with a blanket over your knees."
+      ],
+      "negative": [
+        "Within an hour you can feel every spring, and you could give them all names.",
+        "It's about as soft as a train platform, and the wait feels just as long."
+      ],
+      "reservation": ["It's rather firm to begin with, and loosens up in two weeks."],
+      "concession": ["It's comfortable, for the length of one coffee."],
+      "pros": ["genuine comfort"],
+      "cons": ["waiting-room comfort"]
+    },
+    "drawers": {
+      "kinds": ["storage", "table", "bed"],
+      "positive": ["The drawers glide without a sound, all the way out, and come back without being begged."],
+      "negative": ["The drawers jump their rails, and the contents take the chance to tour the bedroom."],
+      "reservation": ["The drawers are a little shallow, but nicely fitted."],
+      "concession": [],
+      "pros": ["drawers that glide"],
+      "cons": ["drawers that derail"]
+    }
+  }
+}

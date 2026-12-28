@@ -1,0 +1,490 @@
+{
+  "subjects": {
+    "fitness": {
+      "names": [
+        "Haltérin 10 kg",
+        "Tapissol Yoga",
+        "Élastonic Lot de 5",
+        "Haltérin Banc",
+        "Pédalune Appartement",
+        "Cordalpin Vitesse"
+      ],
+      "heads": ["Haltérin", "Tapissol", "Élastonic", "Pédalune", "Cordalpin", "Gainetou", "Biscotonus", "Transpirex"],
+      "complements": ["Haltères", "Tapis de Yoga", "Élastiques", "Vélo d'Appartement", "Corde à Sauter", "Banc", "Rameur", "Kettlebell"]
+    },
+    "camping": {
+      "names": ["Bivouakin 3 Places", "Duvelin Zéro", "Lampiotte Frontale", "Bivouakin Éclair", "Réchaudin", "Randosac 40"],
+      "heads": ["Bivouakin", "Duvelin", "Lampiotte", "Réchaudin", "Randosac", "Moustikaire", "Campagnol", "Belle Étoile"],
+      "complements": [
+        "Tente 2 Places",
+        "Tente 4 Places",
+        "Sac de Couchage",
+        "Lampe Frontale",
+        "Réchaud",
+        "Sac à Dos 40",
+        "Gourde",
+        "Matelas Gonflable"
+      ]
+    },
+    "cycling": {
+      "names": ["Pédaloche Ville", "Casquelin Aéro", "Selle Doucette", "Pédaloche Remorque", "Sonnetin Cuivre", "Rayonnel Kit"],
+      "heads": ["Pédaloche", "Casquelin", "Selle Doucette", "Sonnetin", "Rayonnel", "Guidonnet", "Dérailline", "Garde-Boue & Cie"],
+      "complements": ["Casque", "Selle Gel", "Éclairage", "Antivol", "Pompe", "Porte-Bagages", "Sacoche", "Gants"]
+    },
+    "racket": {
+      "names": ["Smashelin 100", "Filet d'Argent", "Volantine Duo", "Smashelin Junior", "Pongiste Pro", "Revers & Fils"],
+      "heads": ["Smashelin", "Volantine", "Pongiste", "Revers & Fils", "Cordélia", "Liftonne", "Balle au Bond", "Filochard"],
+      "complements": ["Raquette", "Raquette Junior", "Lot de Balles", "Badminton Duo", "Ping-Pong", "Grip", "Sac de Tennis", "Volants"]
+    },
+    "water": {
+      "names": ["Palmyre Courte", "Lunettin Lagon", "Paddelin Gonflable", "Lunettin Course", "Palmyre Junior", "Bouéline"],
+      "heads": ["Palmyre", "Lunettin", "Paddelin", "Bouéline", "Combinelle", "Tubaquin", "Plouffette", "Vaguelin"],
+      "complements": ["Lunettes de Natation", "Palmes", "Paddle", "Masque et Tuba", "Combinaison", "Kayak Gonflable", "Bonnet", "Gilet"]
+    },
+    "team": {
+      "names": [
+        "Ballonnière Match",
+        "Crampelin Terrain Gras",
+        "Panier Mural Dunkette",
+        "Gantelin Gardien",
+        "Ballonnière Plage",
+        "Protibia Léger"
+      ],
+      "heads": ["Ballonnière", "Crampelin", "Dunkette", "Gantelin", "Protibia", "Cage & Lucarne", "Sifflotin", "Vestiaire 12"],
+      "complements": [
+        "Ballon de Foot",
+        "Ballon de Basket",
+        "Gants de Gardien",
+        "Protège-Tibias",
+        "Panier",
+        "But Pliable",
+        "Lot de Plots",
+        "Chasubles"
+      ]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Excellent|Excellent matériel]",
+      {"text": "Plus aucune excuse", "about": ["motivation"]},
+      "[Rien à redire|Rien à redire, à bout de souffle]",
+      {"text": "[Cinq étoiles|Cinq étoiles, et des courbatures]", "about": ["stars"]},
+      {"text": "Solide comme promis", "about": ["build"]},
+      {"text": "Mieux que ma salle de sport", "about": ["comparison"]},
+      {"text": "De retour au sport", "about": ["motivation"]},
+      {"text": "Léger et costaud", "about": ["weight", "build"]},
+      {"text": "Sec sous l'orage", "about": ["weather"], "kinds": ["camping"]},
+      {"text": "Je monte la côte en souriant", "kinds": ["cycling"]},
+      {"text": "Mes revers passent le filet", "kinds": ["racket"]}
+    ],
+    "4": [
+      "[Très bien|Très bon matériel]",
+      {"text": "Bon prix, bon produit", "about": ["price"]},
+      "Presque parfait",
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]},
+      {"text": "Solide, un peu lourd", "about": ["build", "weight"]},
+      {"text": "Très bien pour débuter", "about": ["level"]},
+      "Une bonne surprise",
+      {"text": "Monté en dix minutes, démonté en trente", "about": ["setup"], "kinds": ["camping"]},
+      {"text": "Confortable, même le lendemain", "about": ["comfort"]}
+    ],
+    "3": [
+      "[Correct|Correct, sans plus]",
+      "[Moyen|Plutôt moyen]",
+      {"text": "Bien pour le dimanche", "about": ["level"]},
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "On en a pour son argent", "about": ["price"]},
+      "Ni record ni blessure",
+      "Pas pour les grands jours",
+      {"text": "Bien, par beau temps", "about": ["weather"]}
+    ],
+    "2": [
+      "[Décevant|Assez décevant]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Usé avant moi", "about": ["build"]},
+      {"text": "Trop fragile", "about": ["build"]},
+      {"text": "Rien à voir avec la photo", "about": ["photo"]},
+      {"text": "Il glisse", "about": ["grip"]},
+      {"text": "Inconfortable", "about": ["comfort"]},
+      {"text": "Étanche, sauf quand il pleut", "about": ["weather"], "kinds": ["camping"]},
+      {"text": "Dégonflé, comme moi", "about": ["build"], "kinds": ["water", "team", "camping"]}
+    ],
+    "1": [
+      {"text": "[À éviter|À éviter absolument]", "about": ["advice"]},
+      {"text": "[1/10|1/10, échauffement compris]", "about": ["stars"]},
+      {"text": "Cassé au premier essai", "about": ["build"]},
+      {"text": "Dangereux", "about": ["safety"]},
+      {"text": "Argent perdu", "about": ["price"]},
+      {"text": "Abandon au premier kilomètre", "about": ["build"]},
+      {"text": "Retour au vestiaire", "about": ["returns"]},
+      {"text": "Trempé jusqu'aux os", "about": ["weather"], "kinds": ["camping"]},
+      {"text": "Crevé, dans tous les sens", "about": ["build"], "kinds": ["cycling", "team", "water"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Je l'ai acheté pour l'exposer, et je m'en sers trois fois par semaine.", "about": ["motivation"]},
+      {"text": "Il a pris la pluie, la boue et mon mauvais caractère, sans broncher.", "about": ["build"]},
+      {"text": "Mon frère voulait l'essayer, et je le cherche encore.", "about": ["family"]},
+      {"text": "Le meilleur achat de l'année, disent mes mollets.", "about": ["results"]},
+      {"text": "Il pèse trois fois rien, et je m'en rends compte dans la dernière montée.", "about": ["weight"]},
+      {"text": "Deux saisons, zéro réparation, et un peu moins de ventre.", "about": ["build", "results"]},
+      {"text": "Orage toute la nuit, et j'ai dormi comme une pierre sèche.", "about": ["weather"], "kinds": ["camping"]},
+      {"text": "J'ai battu mon beau-frère, et je remercie le matériel.", "about": ["results"], "kinds": ["racket", "team"]},
+      {"text": "Même les longueurs me paraissent plus courtes.", "about": ["results"], "kinds": ["water"]},
+      {"text": "Mes fesses ont retiré leur plainte.", "about": ["comfort"], "kinds": ["cycling"]}
+    ],
+    "4": [
+      {"text": "Très bon matériel, avec une notice pour contorsionnistes.", "about": ["manual"]},
+      {"text": "Solide, bien pensé, et un peu plus lourd que mon courage.", "about": ["build", "weight"]},
+      {"text": "J'enlève une étoile pour le sac de rangement, taillé pour un autre produit.", "about": ["stars", "storage"]},
+      {"text": "Bon prix, bonne prise en main, bonnes courbatures.", "about": ["price", "grip"]},
+      {"text": "Il fait tout ce que je lui demande, et je demande peu.", "about": ["level"]},
+      {"text": "Facile à monter, et mystérieux à replier.", "about": ["setup"], "kinds": ["camping"]},
+      {"text": "Confortable, une fois réglé, et mes horaires aussi.", "about": ["comfort"]},
+      {"text": "Efficace, avec une petite odeur de neuf qui s'en va en courant.", "about": ["smell"]}
+    ],
+    "3": [
+      {"text": "Il est bien, quand je pense à m'en servir.", "about": ["motivation"]},
+      {"text": "Correct pour le jardin, et un peu court pour l'exploit.", "about": ["level"]},
+      {"text": "La couleur est sportive, au moins.", "about": ["color"]},
+      {"text": "Assez solide pour une saison, et la saison finit bientôt.", "about": ["build"]},
+      {"text": "Il ne gêne pas, ce qui est déjà une qualité sportive.", "about": ["comfort"]},
+      {"text": "Moitié équipement, moitié portemanteau.", "about": ["motivation"], "kinds": ["fitness"]},
+      {"text": "Bien pour essayer un sport, et pour arrêter aussi.", "about": ["level"]},
+      {"text": "Il rebondit, un jour sur deux.", "about": ["build"], "kinds": ["team", "racket"]}
+    ],
+    "2": [
+      {"text": "Il a lâché avant moi, et je lâche vite.", "about": ["build"]},
+      {"text": "Je transpire surtout en le montant.", "about": ["setup"]},
+      {"text": "La poignée tourne, la vis tourne, et moi je m'arrête.", "about": ["grip", "build"]},
+      {"text": "La photo montrait une montagne, et il a peur des trottoirs.", "about": ["photo"]},
+      {"text": "On se réveille à l'aube, au niveau du sol.", "about": ["build"], "kinds": ["camping"]},
+      {"text": "L'eau entre par le haut, et ne ressort pas.", "about": ["weather"], "kinds": ["water", "camping"]},
+      {"text": "Il ne supporte ni le soleil, ni la pluie, ni ma tante.", "about": ["weather"]},
+      {"text": "Mes ampoules ont des ampoules.", "about": ["comfort"]}
+    ],
+    "1": [
+      {"text": "Première séance, premier craquement, dernière séance.", "about": ["build"]},
+      {"text": "J'ai fini la randonnée avec de la ficelle.", "about": ["build"]},
+      {"text": "Il promet cent kilos, et il a cédé sous une serviette.", "about": ["build", "safety"]},
+      {"text": "Le seul muscle travaillé a été celui de la patience.", "about": ["results"]},
+      {"text": "Un des boulons a quitté l'aventure avant le départ.", "about": ["safety"]},
+      {"text": "Je l'ai renvoyé, et c'était mon meilleur lancer.", "about": ["returns"]},
+      {"text": "On a dormi dans la voiture, et la voiture n'est pas à moi.", "about": ["weather"], "kinds": ["camping"]},
+      {"text": "Le ballon est ovale, et on joue au foot.", "about": ["build"], "kinds": ["team"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "{subject} m'a fait sortir du canapé, et le canapé m'en veut encore.", "about": ["motivation"]},
+      {"text": "J'ai emporté {subject} [trois|quatre] jours en montagne, et il est revenu comme neuf.", "about": ["build"]},
+      {"text": "J'ai commencé le sport à [quarante|cinquante] ans, et {subject} n'a pas ri.", "about": ["level"]},
+      {"text": "{subject} vaut largement les modèles des grandes marques, le logo en moins.", "about": ["comparison"]},
+      {"text": "Après [un an|deux saisons] de bons et loyaux services, {subject} mérite ses quelques lignes.", "about": ["build"]},
+      {"text": "{subject} est arrivé un vendredi, et j'ai des courbatures depuis le samedi.", "about": ["motivation"]},
+      {"text": "Le vendeur du magasin utilise {subject} lui-même, et maintenant je comprends.", "about": ["hype"]},
+      {"text": "Je pars plus léger depuis {subject}, et je rentre moins fatigué.", "about": ["weight"]},
+      {"text": "{subject} a servi à toute la famille, du grand-père à la petite dernière.", "about": ["family"]},
+      {"text": "On a monté {subject} de nuit, sous la pluie, et en restant mariés.", "about": ["setup", "weather"], "kinds": ["camping"]},
+      {"text": "Avec {subject}, la côte du village a perdu un peu de sa réputation.", "about": ["results"], "kinds": ["cycling"]},
+      {"text": "{subject} a changé mon jeu, et surtout la tête de mon adversaire.", "about": ["results"], "kinds": ["racket"]},
+      {"text": "Je nage avec {subject} chaque mardi, et le maître-nageur ne s'inquiète plus.", "about": ["results"], "kinds": ["water"]}
+    ],
+    "4": [
+      {"text": "{subject} est du bon matériel, et le reste dépend de moi.", "about": ["level"]},
+      "Très bon achat, avec un ou deux détails à surveiller.",
+      {"text": "{subject} a passé l'été sans problème, et l'automne presque.", "about": ["weather"]},
+      {"text": "{subject} est parfait pour quelqu'un qui débute, et qui débute souvent.", "about": ["level"]},
+      {"text": "Je pensais acheter du provisoire, et {subject} s'installe.", "about": ["build"]},
+      "{subject} remplit son contrat, sans médaille et sans tricherie.",
+      {"text": "Pour ce prix, je signe des deux mains, si elles ne glissent pas.", "about": ["price"]},
+      {"text": "{subject} demande un petit réglage, puis il se fait oublier.", "about": ["setup"]}
+    ],
+    "3": [
+      {"text": "{subject} et moi, on se voit surtout le dimanche.", "about": ["motivation"]},
+      {"text": "{subject} fait l'affaire, tant qu'on ne cherche pas l'exploit.", "about": ["level"]},
+      "J'ai utilisé {subject} une dizaine de fois, et j'hésite toujours.",
+      {"text": "{subject} est bien conçu d'un côté, et bâclé de l'autre.", "about": ["build"]},
+      {"text": "Sur le papier, {subject} avait tout d'un champion.", "about": ["hype"]},
+      {"text": "{subject} vaut son prix, et le prix est modeste.", "about": ["price"]},
+      {"text": "Bon esprit, matériel moyen, comme notre équipe.", "about": ["level"]}
+    ],
+    "2": [
+      "{subject} a donné tout ce qu'il avait, et c'était peu.",
+      {"text": "J'ai voulu progresser avec {subject}, et j'ai surtout progressé en bricolage.", "about": ["build"]},
+      {"text": "{subject} est confortable, à l'arrêt.", "about": ["comfort"]},
+      {"text": "Au bout de [trois|quatre] sorties, {subject} avait l'air d'en avoir fait cent.", "about": ["build"]},
+      {"text": "{subject} tient mieux sur la photo que dans la main.", "about": ["photo", "grip"]},
+      {"text": "{subject} promettait la performance, et m'a offert une anecdote.", "about": ["hype"]},
+      {"text": "Avec {subject}, le meilleur moment de l'entraînement, c'est le rangement.", "about": ["comfort"]}
+    ],
+    "1": [
+      {"text": "{subject} a cassé pendant l'échauffement.", "about": ["build"]},
+      {"text": "{subject}, c'est un genou bleu et une histoire à raconter.", "about": ["safety"]},
+      {"text": "J'ai porté {subject} dix kilomètres, et les huit derniers sans raison.", "about": ["weight"]},
+      {"text": "{subject} est resté plat, malgré mes efforts et ceux du voisin.", "about": ["build"], "kinds": ["water", "team", "camping"]},
+      {"text": "{subject} est arrivé avec une pièce en moins, et s'en sert comme excuse.", "about": ["parts"]},
+      {"text": "{subject} a disparu dans une poubelle de parking, à mi-parcours.", "about": ["build"]},
+      {"text": "{subject} avait toute ma confiance, et le sol a eu le reste.", "about": ["safety"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Je recommande, et je file m'entraîner.", "about": ["advice", "motivation"]},
+      {"text": "Cinq étoiles, sans temps mort.", "about": ["stars"]},
+      "Rendez-vous au sommet, ou au moins au parking.",
+      {"text": "Il a gagné sa place dans le coffre de la voiture.", "about": ["storage"]},
+      {"text": "À ce prix, il ne reste plus que la paresse.", "about": ["price"]},
+      {"text": "Mes vieux équipements prennent leur retraite.", "about": ["comparison"]},
+      "Il finira la saison en meilleure forme que moi.",
+      "Je repars avec dès samedi."
+    ],
+    "4": [
+      {"text": "Je recommande, avec un bon échauffement.", "about": ["advice"]},
+      {"text": "Quatre étoiles, et une prolongation.", "about": ["stars"]},
+      "Un bon compagnon pour toute la saison.",
+      {"text": "Le rapport qualité-prix est excellent.", "about": ["price"]},
+      {"text": "Je le rachèterais, sans attendre la crampe.", "about": ["repeat"]},
+      "Il lui manque un petit tour de vis.",
+      "On fera encore du chemin ensemble."
+    ],
+    "3": [
+      "Match nul.",
+      {"text": "Trois étoiles, à petites foulées.", "about": ["stars"]},
+      {"text": "Attendez les soldes de fin de saison.", "about": ["advice", "price"]},
+      "Il ira très bien dans la maison de vacances.",
+      {"text": "Pour s'y mettre, c'est assez, et pour s'y tenir, je ne sais pas.", "about": ["level"]},
+      "Je le garde en remplaçant.",
+      "On verra au printemps."
+    ],
+    "2": [
+      {"text": "Restez sur votre ancien matériel.", "about": ["advice", "comparison"]},
+      {"text": "Deux étoiles, une par sortie.", "about": ["stars"]},
+      "Il sert maintenant à caler la porte du garage.",
+      {"text": "Mettez un peu plus, et tombez un peu moins.", "about": ["price"]},
+      "J'ai repris la marche à pied.",
+      "Carton jaune, et le rouge n'est pas loin.",
+      "L'effort était louable, surtout le mien."
+    ],
+    "1": [
+      {"text": "N'achetez pas ça, courez plutôt.", "about": ["advice"]},
+      {"text": "Une étoile, pour la participation.", "about": ["stars"]},
+      "Carton rouge, sans discussion.",
+      {"text": "Remboursement demandé, retour à pied.", "about": ["returns"]},
+      "J'ai rejoint le club d'échecs.",
+      {"text": "Très cher, pour un bleu.", "about": ["price"]},
+      "Le meilleur sport reste la sieste."
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Hélas,", "À l'inverse,"],
+  "lists": {
+    "pros": ["Les plus : {}.", "Points forts : {}.", "Ce que j'ai aimé : {}.", "On retient : {}."],
+    "cons": ["Les moins : {}.", "Points faibles : {}.", "Ce qui coince : {}.", "Ce que j'ai moins aimé : {}."]
+  },
+  "contexts": [
+    {"text": "Je pratique [une fois par semaine|trois fois par semaine|surtout en vacances], [depuis l'enfance|depuis janvier, comme tout le monde], avec [plus de plaisir que de résultats|un ami qui va trop vite].", "about": ["place", "level"]},
+    {"text": "J'ai [quarante|cinquante|soixante] ans, [un genou capricieux|un dos qui parle|un bon souffle], et [je n'ai rien à prouver|une belle-sœur à battre].", "about": ["place", "level"]},
+    {"text": "J'habite [en montagne|près d'un lac|en ville, au cinquième], donc le matériel [sert souvent|doit prendre peu de place|en voit de toutes les couleurs].", "about": ["place", "storage"]},
+    {"text": "Je l'ai acheté pour [les vacances|une course entre collègues|tenir une promesse], [la veille du départ|en soldes|après une longue comparaison].", "about": ["place", "price"]},
+    {"text": "On s'en sert [en famille|à deux|avec les enfants du quartier], [par tous les temps|dans un parc|au bord d'un champ].", "about": ["place", "family", "weather"]},
+    {"text": "Mon ancien avait [dix|douze] ans, et [il est mort au combat|une odeur bien à lui|je l'ai donné au club].", "about": ["place", "comparison"]},
+    {"text": "J'ai attendu [une dizaine de sorties|deux mois|la fin de la saison] avant d'écrire.", "about": ["place", "build"]}
+  ],
+  "premises": [
+    {"text": "Il arrive [presque monté|en trois morceaux|dans une housse], avec [une petite clé|une notice en images|des attaches de rechange], et il faut [cinq minutes|un quart d'heure] pour le préparer.", "about": ["setup", "manual", "parts"]},
+    {"text": "C'est [le modèle de base|le modèle intermédiaire|la version de l'an dernier], et la marque le destine [aux débutants|aux pratiquants réguliers|à tout le monde].", "about": ["level"]},
+    {"text": "Il existe en [trois|quatre] tailles et en [bleu|jaune vif|gris], et j'ai suivi [le tableau|le conseil du vendeur|mon instinct].", "about": ["size", "color"]},
+    {"text": "Il est prévu pour [deux|trois|quatre] personnes, il pèse [deux|trois] kilos, et il se range dans un sac [cylindrique|à bretelles].", "about": ["size", "weight", "storage"], "kinds": ["camping"]},
+    {"text": "Il se fixe [au guidon|sous la selle|avec deux sangles], sans outil, et il pèse moins qu'[une banane|une paire de clés].", "about": ["setup", "weight"], "kinds": ["cycling"]}
+  ],
+  "upturns": ["Cela dit,", "Tout de même,", "En revanche,", "Heureusement,"],
+  "aspects": {
+    "build": {
+      "positive": ["Il a pris des chocs, de la boue et un voyage en soute, et rien n'a bougé."],
+      "negative": ["Une couture, puis une vis, puis le moral, tout a lâché dans le même mois."],
+      "reservation": ["Les finitions sont simples, mais tout ce qui doit tenir tient."],
+      "concession": ["Il est solide, à condition de le regarder seulement."],
+      "pros": ["une vraie solidité"],
+      "cons": ["une fragilité inquiétante"]
+    },
+    "price": {
+      "positive": [
+        {"text": "J'ai vu l'équivalent deux fois plus cher, avec un champion sur la boîte.", "about": ["comparison"]}
+      ],
+      "negative": ["Pour cette somme, je pensais acheter du sport, et j'ai acheté du plastique."],
+      "reservation": ["Le prix est un peu élevé, et il s'amortit en quelques mois de salle évités."],
+      "concession": ["Il est bon marché, et il ne s'en cache pas."],
+      "pros": ["un très bon rapport qualité-prix"],
+      "cons": ["un prix de professionnel"]
+    },
+    "comfort": {
+      "positive": ["Au bout de deux heures, rien ne frotte, rien ne pince, et je n'y pense même plus."],
+      "negative": ["Ça frotte, ça pince et ça chauffe, parfois au même endroit."],
+      "reservation": ["Les premières séances sont un peu rudes, et tout s'assouplit ensuite."],
+      "concession": ["Il est très confortable pendant les pauses."],
+      "pros": ["un très bon confort"],
+      "cons": ["un inconfort permanent"]
+    },
+    "weight": {
+      "positive": ["Il est si léger que je l'ai oublié au départ, et j'ai dû faire demi-tour."],
+      "negative": ["Il pèse le poids d'un enfant endormi, sans être aussi attachant."],
+      "reservation": ["Il est un peu lourd à transporter, et on dira que ça compte dans l'entraînement."],
+      "concession": ["Son poids le rend très stable, surtout dans le placard."],
+      "pros": ["très léger"],
+      "cons": ["beaucoup trop lourd"]
+    },
+    "setup": {
+      "positive": ["Tout se monte sans outil, en quelques gestes, même avec les doigts gelés."],
+      "negative": ["Le montage est un sport en soi, avec prolongations et tirs au but."],
+      "reservation": ["Le premier montage est un peu long, et le deuxième prend trois minutes."],
+      "concession": ["Il se démonte très facilement, parfois tout seul."],
+      "pros": ["un montage rapide"],
+      "cons": ["un montage épuisant"]
+    },
+    "manual": {
+      "positive": ["La notice est courte, dessinée clairement, et s'adresse à des gens normaux."],
+      "negative": ["La notice montre un athlète qui sourit, et n'explique pas pourquoi."],
+      "reservation": ["La notice est sommaire, et une vidéo de deux minutes complète très bien."],
+      "concession": [],
+      "pros": ["une notice claire"],
+      "cons": ["une notice inutile"]
+    },
+    "grip": {
+      "positive": ["La prise en main est excellente, même avec les paumes moites et le trac."],
+      "negative": ["Dès que les mains transpirent, il cherche à s'échapper, et il y arrive."],
+      "reservation": ["La poignée est un peu glissante au début, et elle s'améliore à l'usage."],
+      "concession": ["Avec des gants, un chiffon et de la volonté, on le tient bien."],
+      "pros": ["une bonne prise en main"],
+      "cons": ["une poignée qui glisse"]
+    },
+    "weather": {
+      "positive": ["Il a connu la pluie, le gel et un mois d'août sur la plage arrière, sans changer d'humeur."],
+      "negative": ["La première averse l'a transformé, et pas dans le sens de l'exploit."],
+      "reservation": ["Il n'aime pas trop l'humidité, donc je le sèche avant de le ranger."],
+      "concession": ["Par temps sec et sans vent, il est irréprochable."],
+      "pros": ["résistant à la pluie"],
+      "cons": ["fâché avec la pluie"]
+    },
+    "size": {
+      "positive": ["La taille correspond au tableau, et le tableau correspond à des humains."],
+      "negative": ["La taille unique convient surtout à une seule personne, que je n'ai jamais rencontrée."],
+      "reservation": ["Il est un peu grand pour moi, et les réglages compensent bien."],
+      "concession": ["Il est trop petit, donc il ira à quelqu'un un jour."],
+      "pros": ["des tailles justes"],
+      "cons": ["des tailles incohérentes"]
+    },
+    "storage": {
+      "positive": ["Il se plie, se glisse sous le lit, et je n'ai plus d'excuse ni de désordre."],
+      "negative": ["Il est entré dans sa housse une seule fois, à l'usine."],
+      "reservation": ["Il prend un peu de place, et il a remplacé une plante qui n'allait pas bien."],
+      "concession": ["Il se range bien, et il y passe le plus clair de son temps."],
+      "pros": ["facile à ranger"],
+      "cons": ["impossible à replier"]
+    },
+    "results": {
+      "positive": ["En deux mois, je monte les escaliers sans faire semblant de regarder mon téléphone."],
+      "negative": ["Après six semaines, le seul progrès est celui de mon vocabulaire."],
+      "reservation": ["Les progrès sont lents, et je soupçonne les biscuits plus que le matériel."],
+      "concession": ["J'ai perdu un kilo, surtout en cherchant la notice."],
+      "pros": ["de vrais progrès"],
+      "cons": ["aucun progrès"]
+    },
+    "motivation": {
+      "positive": [
+        "Il me donne envie d'y aller même quand il pleut, et j'ai pourtant du talent pour les excuses."
+      ],
+      "negative": ["Il me regarde depuis le coin de la pièce, et on évite le sujet."],
+      "reservation": ["L'élan des premiers jours est passé, et il reste une bonne habitude."],
+      "concession": ["Il donne très envie, le temps de lire la boîte."],
+      "pros": ["une vraie motivation"],
+      "cons": ["vite rangé dans un coin"]
+    },
+    "level": {
+      "positive": ["Il convient à une débutante comme ma femme, et à un acharné comme mon voisin."],
+      "negative": ["Trop simple pour progresser, trop capricieux pour débuter, il attend son public."],
+      "reservation": ["Les plus forts voudront mieux, et j'ai encore le temps."],
+      "concession": ["Pour un usage de vacances, sans témoins, il est suffisant."],
+      "pros": ["adapté à tous les niveaux"],
+      "cons": ["mal adapté aux débutants"]
+    },
+    "safety": {
+      "positive": ["On se sent en sécurité dès la première utilisation, et mon assureur aussi."],
+      "negative": ["Un bord coupant, une vis qui dépasse, et j'ai découvert les deux avec la même main."],
+      "reservation": ["Il faut bien vérifier les attaches avant de partir, et c'est vite fait."],
+      "concession": ["Personne n'est tombé, parce que personne n'est monté dessus."],
+      "pros": ["très rassurant"],
+      "cons": ["un risque de blessure"]
+    },
+    "delivery": {
+      "positive": ["Livré en deux jours, bien protégé, et avant la fin de ma motivation."],
+      "negative": ["Il est arrivé après la course, et j'avais couru sans."],
+      "reservation": ["La livraison a pris une semaine, et l'échauffement a été long."],
+      "concession": ["La livraison a été sportive, dans le bon sens du terme."],
+      "pros": ["une livraison rapide"],
+      "cons": ["une livraison en retard"]
+    },
+    "returns": {
+      "positive": [
+        {"text": "L'échange de taille a pris quatre jours, sans débat et sans prolongation.", "about": ["size", "service"]}
+      ],
+      "negative": [
+        {"text": "Pour le retour, il faut le remettre dans son carton, et c'est une épreuve olympique.", "about": ["service"]}
+      ],
+      "reservation": [
+        {"text": "Le service client répond bien, après un petit temps de mise en route.", "about": ["service"]}
+      ],
+      "concession": [
+        {"text": "Le remboursement est arrivé au sprint.", "about": ["service"]}
+      ],
+      "pros": [
+        {"text": "un échange facile", "about": ["service"]}
+      ],
+      "cons": [
+        {"text": "un service client essoufflé", "about": ["service"]}
+      ]
+    },
+    "color": {
+      "positive": ["La couleur se voit de loin, et ma femme me retrouve plus vite."],
+      "negative": ["La couleur est partie avec la première sueur, et elle a choisi mon tee-shirt blanc."],
+      "reservation": ["La couleur est très voyante, et les vaches ont eu l'air d'apprécier."],
+      "concession": ["La couleur est belle, et c'est ce qui court le mieux."],
+      "pros": ["une couleur bien visible"],
+      "cons": ["une couleur qui déteint"]
+    },
+    "smell": {
+      "positive": ["Aucune odeur au déballage, et même après l'effort, il reste fréquentable."],
+      "negative": ["L'odeur de caoutchouc est si forte que je m'entraîne avec la fenêtre ouverte, en janvier."],
+      "reservation": ["Il sentait un peu le neuf, et une journée dehors a suffi."],
+      "concession": [],
+      "pros": ["aucune odeur désagréable"],
+      "cons": ["une odeur de caoutchouc"]
+    },
+    "family": {
+      "positive": ["Les enfants s'y sont mis aussi, et je ne gagne déjà plus."],
+      "negative": ["Mon fils l'a essayé, m'a tapé sur l'épaule, et est retourné à ses jeux vidéo."],
+      "reservation": ["Il faut se le partager, et on a fait un planning sur le frigo."],
+      "concession": ["Toute la famille est venue voir, avec des chaises."],
+      "pros": ["amusant en famille"],
+      "cons": ["sans succès auprès des enfants"]
+    },
+    "space": {
+      "kinds": ["camping"],
+      "positive": ["On tient à l'aise dedans, avec les sacs, le chien et une dispute."],
+      "negative": ["Il est annoncé pour trois personnes, à condition qu'elles s'aiment énormément."],
+      "reservation": ["Il est un peu juste pour les grands, et on dort en diagonale."],
+      "concession": [],
+      "pros": ["beaucoup d'espace"],
+      "cons": ["une place très exagérée"]
+    },
+    "air": {
+      "kinds": ["water", "team", "camping"],
+      "positive": ["Il se gonfle en quelques minutes, et il est encore ferme le lendemain matin."],
+      "negative": ["Il se dégonfle avec un soupir, à peu près au même moment que moi."],
+      "reservation": ["Il perd un peu d'air en une semaine, et trois coups de pompe le réveillent."],
+      "concession": [],
+      "pros": ["un gonflage qui tient"],
+      "cons": ["une fuite dès le premier jour"]
+    }
+  }
+}

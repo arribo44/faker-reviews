@@ -47,6 +47,19 @@ def test_kinds_exist_and_every_fragment_is_unique(content):
         assert not [text for text, count in texts.items() if count > 1]
 
 
+def test_no_review_runs_out_of_sentences(content):
+    """
+    The short text and the opening come right after the title, the conclusion
+    comes last: it needs a sentence without a theme, that nothing can use up.
+    """
+    for kind in (None, *content.kinds):
+        for rating, titles in content.titles.items():
+            assert any(not item.about and item.suits(kind) for item in content.conclusions[rating]), (rating, kind)
+            for title in (title for title in titles if title.suits(kind)):
+                for pool in (content.shorts[rating], content.openings[rating]):
+                    assert any(item.suits(kind) and title.about.isdisjoint(item.about) for item in pool), (title, kind)
+
+
 def test_sentences_are_well_formed(content):
     titles = {fragment.text for items in content.titles.values() for fragment in items}
     for key, fragment in fragments(content):

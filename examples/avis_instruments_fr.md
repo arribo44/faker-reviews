@@ -6,35 +6,35 @@
 
 Mon voisin du dessous a cessé de taper au plafond, et je crois même qu'il tape en rythme. Tout est bien ajusté, rien ne bouge, et on sent que quelqu'un a vérifié avant de fermer la boîte.
 
-*lebretonalain, 2025-05-12, votes utiles : 0*
+*lebretonalain, 2025-05-13, votes utiles : 0*
 
 ## 2. Interface Deux Voies ★★★★★
 
 **Exactement ce qu'il me fallait**
 
-J'ai ouvert la boîte à dix-neuf heures, et j'ai oublié de dîner. C'est lourd là où il faut, solide partout, et ça inspire confiance dès qu'on le prend en main. La notice tient sur une page, elle est claire, et je n'en ai pas eu besoin.
+Je note rarement cinq étoiles, mais là, je ne vois pas quoi retirer. Il est tombé d'une scène, je me suis fait plus de souci que lui, et il fonctionne toujours. Même en poussant le volume, le son reste propre, et le silence reste du silence.
 
-Même en poussant le volume, le son reste propre, et le silence reste du silence. Merci à ceux qui l'ont fabriqué, ça se sent.
+J'ai fait un test à l'aveugle avec un modèle trois fois plus cher, et ma famille a choisi celui-ci. Il est sur le bureau pendant que j'écris, et il me regarde.
 
-*jmary, 2025-12-29, votes utiles : 3*
+*jmary, 2025-12-30, votes utiles : 3*
 
 ## 3. Survolt Ampli Basse 40 ★★★★★
 
 **Je ne le lâche plus**
 
-Je m'étais donné une semaine pour trouver un défaut, et la semaine est finie. On trouve plus cher, on trouve plus connu, et je n'ai pas trouvé mieux. En répétition, tout le monde a voulu l'essayer, et j'ai dû le récupérer à la porte.
+Survolt Ampli Basse 40 redonne confiance dans les achats en ligne. Les finitions sont dignes d'un modèle bien plus cher, même aux endroits que personne ne regarde. Vingt minutes par soir, et mes journées de travail ont raccourci d'autant.
 
-Je l'oublie dans mon sac, et c'est mon sac qui me le rappelle. Je ne regrette rien, à part de ne pas l'avoir acheté plus tôt.
+Je joue le soir à bas volume, et mon voisin m'a demandé le titre du morceau. Il va falloir me l'arracher des mains.
 
-*Cécile P., 2026-01-19, votes utiles : 0*
+*Gérard T., 2025-08-04, votes utiles : 0*
 
 ## 4. Survolt Enceinte Studio ★★★★★
 
 **Bien mieux que prévu**
 
-J'ai comparé pendant des semaines, et Survolt Enceinte Studio méritait bien le détour. Points forts : un plaisir au quotidien, à l'aise en répétition, un vendeur très réactif.
+J'ai ouvert la boîte à dix-huit heures, et j'ai oublié de dîner. Points forts : un plaisir au quotidien, bien accepté par les voisins, une prise en main immédiate.
 
-*gturpin, 2025-06-16, votes utiles : 2*
+*gturpin, 2025-06-17, votes utiles : 2*
 
 ## 5. Aubrac Concert 3 ★★★★★
 
@@ -42,15 +42,15 @@ J'ai comparé pendant des semaines, et Survolt Enceinte Studio méritait bien le
 
 Je l'emporte partout, en train, en vacances, et une fois chez le dentiste. Cinq étoiles, et je les ai comptées deux fois.
 
-*Alexandrie P., 2026-08-07, votes utiles : 14*
+*Alexandrie P., 2026-08-08, votes utiles : 14*
 
 ## 6. Corvelle Dreadnought D3 ★★★☆☆
 
 **Bien, une fois réglé**
 
-Je n'en attendais pas grand-chose, et j'ai écrit au vendeur pour m'excuser. J'ai fait le calcul par heure d'utilisation, et on en est à quelques centimes. Par contre, le service client m'a répondu trois fois la même phrase, de plus en plus poliment.
+J'ai déplacé le canapé pour lui faire de la place, et personne ne regrette le canapé. J'ai fait le calcul par heure d'utilisation, et on en est à quelques centimes. Par contre, le service client m'a répondu trois fois la même phrase, de plus en plus poliment.
 
-*Christelle P., 2026-09-23, votes utiles : 0*
+*Christelle P., 2026-09-24, votes utiles : 0*
 
 ## 7. Ouvéane Ténor 26 ★★★★★
 
@@ -58,27 +58,27 @@ Je n'en attendais pas grand-chose, et j'ai écrit au vendeur pour m'excuser. J'a
 
 Il tient l'accord d'un jour à l'autre, ce que je ne peux pas dire de tous les membres du groupe. La couleur est superbe, et mon salon a l'air d'avoir pris des cours.
 
-J'ai cherché un défaut à la loupe, au sens propre, et je n'ai trouvé que mes empreintes. Je le garde, je ne le prête à personne, et je n'ai même pas honte.
+À ce prix, je m'attendais à un jouet, et j'ai reçu un vrai compagnon de travail. Je le garde, je ne le prête à personne, et je n'ai même pas honte.
 
-*Madeleine B., 2025-02-13, votes utiles : 1*
+*Madeleine B., 2025-02-14, votes utiles : 1*
 
 ## 8. Trépidal Kit d'Entretien ★★★★★
 
 **J'adore**
 
-Ma sœur, qui ne complimente jamais rien, a demandé la référence. Si vous hésitez encore, relisez le début.
+Je l'oublie dans mon sac, et c'est mon sac qui me le rappelle. Si vous hésitez encore, relisez le début.
 
-*Daniel L., 2026-03-11, votes utiles : 0*
+*Daniel L., 2026-03-12, votes utiles : 0*
 
 ## 9. Tamberlin Épicéa ★★★★★
 
 **Parfait**
 
-Je cherchais quelque chose de simple, qui marche, et c'est exactement ça. Il a fait une tournée de quatre dates dans un coffre plein, et il est sorti le premier, sans une égratignure. Les cordes sont basses, rien ne frise, et on joue tout de suite sans se battre.
+Tamberlin Épicéa fait partie des achats que je referais les yeux fermés. Les cordes sont basses, rien ne frise, et on joue tout de suite sans se battre. Pour débuter, il est idéal, il encourage au lieu de punir.
 
-Pour débuter, il est idéal, il encourage au lieu de punir. Si le mien disparaissait, je reprendrais le même le lendemain.
+Mon petit-fils me l'a installé, puis il a voulu le même. Je ne regrette rien, à part de ne pas l'avoir acheté plus tôt.
 
-*jerome47, 2025-12-29, votes utiles : 1*
+*jerome47, 2025-12-30, votes utiles : 1*
 
 ## 10. Serpentin Stand ★★★★★
 
@@ -86,15 +86,15 @@ Pour débuter, il est idéal, il encourage au lieu de punir. Si le mien disparai
 
 Il fait exactement ce qu'on lui demande, et il le fait bien.
 
-*Adrienne B., 2026-04-15, votes utiles : 0*
+*Adrienne B., 2026-04-16, votes utiles : 0*
 
 ## 11. Balisier Baryton ★★★★★
 
 **Le soleil dans une boîte**
 
-Trois personnes m'avaient conseillé Balisier Baryton, et elles ont toutes gagné un café. Après une heure de jeu, j'ai encore dix doigts, et ils sont tous de bonne humeur. Le timbre a du caractère, et il pardonne les soirs de fatigue.
+On est mardi, il pleut, et Balisier Baryton vient de sauver ma soirée. Le manche est fin, bien poncé, et les accords difficiles sont devenus seulement un peu pénibles. Le son a de la rondeur et du mordant, et je ne savais pas que les deux pouvaient cohabiter.
 
-*Julien I., 2025-09-24, votes utiles : 6*
+*Julien I., 2025-09-25, votes utiles : 6*
 
 ## 12. Ysmeral Rouge ★☆☆☆☆
 
@@ -102,17 +102,17 @@ Trois personnes m'avaient conseillé Balisier Baryton, et elles ont toutes gagn�
 
 Les moins : du plastique partout, un son étriqué, des cordes trop hautes. Voilà, c'est écrit, je me sens déjà mieux.
 
-*oseguin, 2025-09-06, votes utiles : 0*
+*oseguin, 2025-09-07, votes utiles : 0*
 
 ## 13. Kalouma Électronique E1 ★★★★★
 
 **Le compagnon idéal**
 
-J'ai commencé à cinquante ans, et j'ai joué une vraie chanson au bout de trois semaines. Je joue tous les jours depuis qu'il est là, alors que l'ancien servait surtout de portemanteau.
+On me demande souvent d'où il vient, et je prends un air mystérieux. Il a fait une tournée de quatre dates dans un coffre plein, et il est sorti le premier, sans une égratignure.
 
-Il manquait une petite pièce, on me l'a envoyée le lendemain, avec un mot écrit à la main. Je vous laisse, j'ai un morceau à travailler.
+J'avais une question idiote, le vendeur a répondu en une heure, et il n'a pas ri. On n'en fait pas beaucoup comme ça à ce prix.
 
-*ljulien, 2025-03-08, votes utiles : 1*
+*ljulien, 2025-03-09, votes utiles : 1*
 
 ## 14. Claviton 88 Touches ★★☆☆☆
 
@@ -120,39 +120,39 @@ Il manquait une petite pièce, on me l'a envoyée le lendemain, avec un mot écr
 
 Il a l'air très bien, et c'est surtout l'air. Un débutant abandonnera en une semaine, et un bon musicien en cinq minutes. Le remboursement est arrivé vite, et c'était la meilleure partie. Je vais faire comme si je ne l'avais jamais vu.
 
-*Jules A., 2026-12-07, votes utiles : 1*
+*Jules A., 2026-12-08, votes utiles : 1*
 
 ## 15. Orlane Piano 88 ★★★★☆
 
 **Presque parfait**
 
-Orlane Piano 88 a deux petits défauts, et je les ai déjà pardonnés. Il est tombé dans l'escalier, je me suis fait plus de souci que lui, et il fonctionne toujours. Les graves manquent un peu de ventre, surtout dans une grande pièce.
+Orlane Piano 88 a deux petits défauts, et je les ai déjà pardonnés. Après un an d'usage quotidien, il a une petite rayure, et elle est de ma faute. On découvre ses petites manies avec le temps, et on finit par les aimer.
 
-*bertrand03, 2026-01-18, votes utiles : 0*
+*bertrand03, 2026-01-19, votes utiles : 0*
 
 ## 16. Larsenne Micro USB ★★★★★
 
 **20/20**
 
-Je suis difficile, et Larsenne Micro USB l'a compris tout de suite. J'ai reçu un message pour savoir si tout allait bien, et tout allait bien. J'ai payé le prix de deux pleins d'essence, et je m'en sers tous les jours. Il est sur le bureau pendant que j'écris, et il me regarde.
+Je l'ai sorti du carton pour l'essayer, et il n'y est jamais retourné. Je pensais m'en servir une fois par mois, et je m'en sers au petit déjeuner. Aucun souffle, aucun grésillement, et pour la première fois on entend seulement ce que je joue. Voilà de l'argent bien rangé.
 
-*Adrienne B., 2025-08-02, votes utiles : 0*
+*monniersylvie, 2025-01-30, votes utiles : 0*
 
-## 17. Tillet Clarinette ★★★★★
+## 17. Ouvéane Pack Plage ★★★★★
 
-**Rapport qualité-prix imbattable**
+**Mes doigts disent merci**
 
-Il a fait taire toutes mes excuses pour ne pas jouer.
+Parfait, je le rachèterais demain.
 
-*Anaïs G., 2025-11-29, votes utiles : 0*
+*Marthe G., 2026-05-19, votes utiles : 1*
 
 ## 18. Balisier Baryton ★★★★☆
 
 **Je recommande**
 
-Le carton était intact, le contenu aussi, et le livreur a demandé si je prenais des leçons. Je l'ai acheté pour apprendre trois chansons, et j'ai surtout appris à éteindre la télévision. La notice est assez vague, une courte vidéo remplace tout.
+Le carton était intact, le contenu aussi, et le livreur a demandé si je prenais des leçons. Je l'ai acheté pour apprendre trois chansons, et j'ai surtout appris à éteindre la télévision. La peinture s'écaille un peu dans un coin, ça lui donne du vécu.
 
-*vroche, 2025-09-24, votes utiles : 0*
+*vroche, 2025-09-25, votes utiles : 0*
 
 ## 19. Tintori Violon 4/4 ★★★☆☆
 
@@ -160,7 +160,7 @@ Le carton était intact, le contenu aussi, et le livreur a demandé si je prenai
 
 Il a une belle voix, et un fichu caractère. Ce que j'ai aimé : un prix très doux, facile à transporter. Points faibles : une couleur trompeuse, un accord qui ne tient pas.
 
-*weberremy, 2025-10-03, votes utiles : 13*
+*weberremy, 2025-10-04, votes utiles : 13*
 
 ## 20. Tonnelier Pack Débutant ★☆☆☆☆
 
@@ -168,25 +168,25 @@ Il a une belle voix, et un fichu caractère. Ce que j'ai aimé : un prix très d
 
 Il a lâché au bout de douze jours, au beau milieu de la seule soirée où l'on m'écoutait. Le tabouret descend doucement pendant qu'on joue, et je finis chaque morceau au ras du sol.
 
-*tristan76, 2026-05-13, votes utiles : 8*
+*tristan76, 2026-05-14, votes utiles : 8*
 
 ## 21. Archenal Violon 3/4 ★★★☆☆
 
 **Dépannage**
 
-Le premier jour, j'aurais mis cinq étoiles, et le dixième, un peu moins. Après deux ans d'usage quotidien, il a une petite rayure, et elle est de ma faute. Par contre, ma femme l'a baptisé, et je ne peux pas écrire le nom ici. Il ira à la maison de campagne, où l'on est moins difficile.
+Le premier jour, j'aurais mis cinq étoiles, et le dixième, un peu moins. J'ai commencé à soixante ans, et j'ai joué une vraie chanson au bout de trois semaines. Par contre, le logo est énorme et déjà de travers, ce qui résume assez bien l'ensemble. Si on vous l'offre, dites merci.
 
-*gabrielleleleu, 2026-09-29, votes utiles : 0*
+*gabrielleleleu, 2026-09-30, votes utiles : 0*
 
 ## 22. Merlandier Violon 1/2 ★★★★★
 
 **Il chante tout seul**
 
-Il a un petit détail que personne ne mentionne, et qui change tout au bout d'une semaine. À ce prix, je m'attendais à un jouet, et j'ai reçu un vrai compagnon de travail.
+Je l'ai emmené en concert dans un bar bruyant, et il s'en est mieux sorti que le chanteur. J'ai cherché un défaut à la loupe, au sens propre, et je n'ai trouvé que mes empreintes.
 
-Le petit dernier l'a testé à sa façon, à coups de camion, et rien n'a bougé. Il va falloir me l'arracher des mains.
+La table vibre jusque dans l'épaule, et on comprend enfin pourquoi les violonistes ferment les yeux. Foncez, et passez le bonjour à vos voisins.
 
-*zmerle, 2026-01-14, votes utiles : 0*
+*zmerle, 2026-01-15, votes utiles : 0*
 
 ## 23. Balisier Bambou ★☆☆☆☆
 
@@ -194,7 +194,7 @@ Le petit dernier l'a testé à sa façon, à coups de camion, et rien n'a bougé
 
 Le manche regarde à gauche, les cordes à droite.
 
-*Laurent T., 2025-06-14, votes utiles : 52*
+*Laurent T., 2025-06-15, votes utiles : 52*
 
 ## 24. Bossard Compact ★☆☆☆☆
 
@@ -202,7 +202,7 @@ Le manche regarde à gauche, les cordes à droite.
 
 Je m'en veux d'autant plus que les avis m'avaient dit la vérité. J'ai payé pour la photo, et l'objet était offert avec.
 
-*Charlotte D., 2025-08-30, votes utiles : 1*
+*Charlotte D., 2025-08-31, votes utiles : 1*
 
 ## 25. Vasselin Coffret Complet ★★☆☆☆
 
@@ -210,39 +210,39 @@ Je m'en veux d'autant plus que les avis m'avaient dit la vérité. J'ai payé po
 
 Il est livré avec un archet qui n'aime pas les cordes. Ce que j'ai aimé : une livraison rapide et soignée. Ce qui coince : une notice incompréhensible, de mauvaises surprises, boudé par toute la famille.
 
-*Dominique G., 2025-01-15, votes utiles : 2*
+*Dominique G., 2025-01-16, votes utiles : 2*
 
 ## 26. Sirelle Compact 61 ★★★★★
 
-**On dirait un vrai piano**
+**Mieux que le précédent, bien plus cher**
 
-Je joue mieux dessus, ou alors je m'écoute plus gentiment.
+J'en parle à des gens qui ne m'ont rien demandé.
 
-*marcgilbert, 2025-12-22, votes utiles : 4*
+*marcgilbert, 2025-12-23, votes utiles : 4*
 
 ## 27. Tabouret Assidu ★★★★★
 
 **Petit objet, grand service**
 
-Je l'ai sorti du carton pour l'essayer, et il n'y est jamais retourné. Je peux l'attacher d'une main et tenir mon café de l'autre, et c'est la vraie définition du confort.
+Je suis difficile, et Tabouret Assidu l'a compris tout de suite. Il n'a pas bougé d'un millimètre en trois répétitions, malgré un batteur très démonstratif.
 
-*Arthur G., 2025-05-30, votes utiles : 0*
+*Arthur G., 2025-05-31, votes utiles : 0*
 
 ## 28. Nocturia 88 Touches ★★★★★
 
-**Mieux que le précédent, bien plus cher**
+**On dirait un vrai piano**
 
-Les plus : un toucher très agréable, parfait pour débuter, adopté par toute la famille. Je lui souhaite une longue vie, et à moi aussi.
+Les plus : une connexion sans histoires, adopté par toute la famille, à l'aise en répétition. Voilà un achat dont je parle trop.
 
-*william80, 2026-01-18, votes utiles : 6*
+*william80, 2026-01-19, votes utiles : 6*
 
 ## 29. Tintori Violon 3/4 ★★★★★
 
-**Mes doigts disent merci**
+**Rapport qualité-prix imbattable**
 
-Pour ce prix, je cherche encore le défaut.
+Je l'ai depuis un an, et il est comme au premier jour.
 
-*xlecomte, 2026-09-03, votes utiles : 0*
+*xlecomte, 2026-09-04, votes utiles : 0*
 
 ## 30. Tonnelier Rock 22 ★★☆☆☆
 
@@ -252,15 +252,15 @@ On m'en avait dit tant de bien que j'ai vérifié la référence. Une pièce a c
 
 Points forts : une très belle finition. Points faibles : un poids décourageant, peu fiable en concert, une odeur tenace. Je le garde pour les pièces.
 
-*ddijoux, 2025-03-20, votes utiles : 0*
+*ddijoux, 2025-03-21, votes utiles : 0*
 
 ## 31. Tonnelier Jazz 18 ★★★★★
 
 **Le salon tremble**
 
-Les plus : une vraie envie de jouer, une prise en main immédiate, une vraie solidité. Achetez-le, et prévoyez de vous coucher tard.
+Les plus : une vraie envie de jouer, un vendeur très réactif, une vraie solidité. Achetez-le, et prévoyez de vous coucher tard.
 
-*Daniel E., 2025-02-22, votes utiles : 2*
+*Daniel E., 2025-02-23, votes utiles : 2*
 
 ## 32. Baluchon Pupitre ★★☆☆☆
 
@@ -268,7 +268,7 @@ Les plus : une vraie envie de jouer, une prise en main immédiate, une vraie sol
 
 Il glisse, et ce n'est pas son rôle.
 
-*Océane G., 2025-06-26, votes utiles : 0*
+*Océane G., 2025-06-27, votes utiles : 0*
 
 ## 33. Harmonel Toucher Lourd ★★★★☆
 
@@ -276,35 +276,35 @@ Il glisse, et ce n'est pas son rôle.
 
 C'est du sérieux, avec une ou deux économies qu'on finit par repérer. Chaque note est claire, et on entend même celles que je n'avais pas prévues.
 
-Points forts : bien accepté par les voisins, une connexion sans histoires, aucune odeur au déballage. Fausses notes : plus d'agacement que de plaisir. Une valeur sûre, sans chichis.
+Points forts : parfait pour débuter, un toucher très agréable, aucune odeur au déballage. Fausses notes : plus d'agacement que de plaisir. Une valeur sûre, sans chichis.
 
-*laportechantal, 2025-06-03, votes utiles : 0*
+*laportechantal, 2025-06-04, votes utiles : 0*
 
 ## 34. Cuivrelle Étude ★★★★★
 
 **Une belle voix de cuivre**
 
-Cuivrelle Étude redonne confiance dans les achats en ligne. Points forts : de bonnes surprises, une fabrication soignée, au niveau de modèles plus chers.
+La première note est sortie ronde et claire, et j'ai regardé derrière moi. Points forts : au niveau de modèles plus chers, une fabrication soignée, une émission facile.
 
-*Patrick P., 2026-11-20, votes utiles : 0*
+*Patrick P., 2026-11-21, votes utiles : 0*
 
 ## 35. Tilouan Soprano ★★★☆☆
 
 **Des hauts et des bas**
 
-Je voulais l'adorer, et on s'entend bien. Je joue le soir à bas volume, et mon voisin m'a demandé le titre du morceau. Il est encore plus beau que sur la photo, et je l'ai posé là où les invités le voient.
+Tilouan Soprano est comme la météo de mars, il faut tomber sur le bon jour. La notice tient sur une page, elle est claire, et je n'en ai pas eu besoin. Mes enfants l'ont adopté, et je dois demander la permission pour le reprendre.
 
-Par contre, il est rangé derrière la porte, et la porte ferme mieux qu'il ne joue. En répétition, tout le groupe s'est arrêté pour le regarder, et ce n'était pas de l'admiration. À prendre en promotion, et sans se raconter d'histoires.
+En revanche, les mécaniques tournent, les notes aussi, et rarement dans le même sens. Il est arrivé dans une boîte grande comme une armoire, sans rien pour l'empêcher de voyager à l'intérieur. À prendre en promotion, et sans se raconter d'histoires.
 
-*renaultlaure, 2025-09-12, votes utiles : 10*
+*renaultlaure, 2025-09-13, votes utiles : 10*
 
 ## 36. Tambrak Pack Débutant ★★★☆☆
 
 **Correct**
 
-On s'amuse beaucoup, et on resserre tout le dimanche. Je le prends pour cinq minutes, et une heure plus tard, les pâtes ont disparu dans la casserole. Par contre, je l'ai prêté à mon beau-frère, qui me l'a rendu le soir même, avec un regard.
+La photo est très flatteuse, l'objet est honnête. En répétition, tout le monde a voulu l'essayer, et j'ai dû le récupérer à la porte. Par contre, je trouve chaque soir une excellente raison de faire plutôt la vaisselle.
 
-*corinneboulay, 2026-04-25, votes utiles : 0*
+*corinneboulay, 2026-04-26, votes utiles : 0*
 
 ## 37. Sangle Bretelle ★☆☆☆☆
 
@@ -312,114 +312,108 @@ On s'amuse beaucoup, et on resserre tout le dimanche. Je le prends pour cinq min
 
 Un objet aussi simple, et pourtant raté. Ce qui coince : une fausse économie, une durée de vie très courte, une utilité douteuse.
 
-*Emmanuel R., 2025-12-29, votes utiles : 1*
+*Emmanuel R., 2025-12-30, votes utiles : 1*
 
 ## 38. Tilouan Acajou ★★★☆☆
 
 **6/10**
 
-Je pensais m'en servir une fois par mois, et je m'en sers au petit déjeuner. En revanche, il manquait une pièce dans la boîte, et elle était dessinée en gros sur la première page de la notice. Il est moyen, avec de bons jours.
+Je le prends pour cinq minutes, et une heure plus tard, les pâtes ont disparu dans la casserole. En revanche, la notice a été traduite par quelqu'un qui était fâché avec les deux langues, et les dessins n'aident pas. Il est moyen, avec de bons jours.
 
-*Jeanne P., 2026-07-03, votes utiles : 0*
+*Jeanne P., 2026-07-04, votes utiles : 0*
 
 ## 39. Tilouan Soprano ★★★★★
 
 **Quel son !**
 
-J'ai repris la musique après quinze ans d'arrêt, et je regrette seulement les années. Les finitions sont dignes d'un modèle bien plus cher, même aux endroits que personne ne regarde. Il est arrivé en deux jours, si bien emballé que j'ai mis plus de temps à le déballer qu'à m'en servir.
+Tilouan Soprano vit sur le canapé, et tout le monde l'attrape en passant. Il est encore plus beau que sur la photo, et je l'ai posé là où les invités le voient.
 
-*capucine16, 2025-01-31, votes utiles : 21*
+*pereiramichel, 2025-04-30, votes utiles : 0*
 
-## 40. Vaubrun Concert 3 ★★★★☆
+## 40. Serpentin Câble 3 m ★★★★☆
 
-**Fait très bien le travail**
+**Un bon 8/10**
 
-Le son est chaud, plein, et il remplit la pièce sans pousser les meubles. La livraison a pris une semaine de plus que prévu, c'est oublié. Un bon choix, et je ne dis pas ça souvent.
+Je l'utilise depuis trois mois, et le bilan est très bon. Les plus : une bonne prise en main, un format très pratique, des matériaux solides. Points faibles : un prix exagéré.
 
-*jacques13, 2026-03-21, votes utiles : 0*
+*madeleine86, 2026-07-30, votes utiles : 0*
 
-## 41. Orsone Jazz 18 ★★★★★
+## 41. Embrune Flûte Traversière ★★★☆☆
 
-**Le compagnon idéal**
+**Avis partagé**
 
-Orsone Jazz 18 fait partie des achats que je referais les yeux fermés. On me demande souvent d'où il vient, et je prends un air mystérieux.
+Je voulais l'adorer, et on s'entend bien. Il est léger, il se transporte d'une main, et mon dos a voté pour lui. Hélas, chaque jour, je lui découvre un nouveau défaut, et je commence à admirer son imagination.
 
-*Marguerite B., 2026-09-27, votes utiles : 0*
+*godarddenise, 2026-04-26, votes utiles : 98*
 
-## 42. Garance Saxo Ténor ★★★★★
+## 42. Merlandier Conservatoire ★★★★☆
 
-**Une belle voix de cuivre**
+**Très bien pour débuter**
 
-J'en parle à des gens qui ne m'ont rien demandé.
+Une bonne surprise, surtout après avoir vu la photo.
 
-*Adèle H., 2026-03-18, votes utiles : 0*
+*Alexandria H., 2025-04-07, votes utiles : 0*
 
-## 43. Kalouma Pack Débutant ★★★★★
+## 43. Pincelle Housse ★★★★☆
 
-**Excellent**
+**Très bien**
 
-Quelle belle surprise ! Je l'ai emmené en concert dans un bar bruyant, et il s'en est mieux sorti que le chanteur.
+Bien fabriqué, bien emballé, vite adopté.
 
-Points forts : un très bon rebond, des matériaux solides, un montage rapide. Voilà un achat dont je parle trop.
+*wbrunel, 2025-09-20, votes utiles : 0*
 
-*albertjosephine, 2026-04-18, votes utiles : 0*
-
-## 44. Grondin Lampes 5 ★★★★★
-
-**Aucun souffle, aucun souci**
-
-Je m'entends enfin sans m'excuser.
-
-*aubertsusanne, 2025-11-18, votes utiles : 0*
-
-## 45. Fracas Fusion ★★★★★
+## 44. Tambrak Électronique E1 ★★★★★
 
 **Mieux que le précédent, bien plus cher**
 
-Une demi-heure de batterie, et la journée de bureau n'a jamais existé. Le rebond est vif, les baguettes remontent toutes seules, et mes poignets m'ont écrit pour me remercier. J'ai fait un test à l'aveugle avec un modèle trois fois plus cher, et ma famille a choisi celui-ci.
+Le rebond est vif, les baguettes remontent toutes seules, et mes poignets m'ont écrit pour me remercier. Je n'en attendais pas grand-chose, et j'ai écrit au vendeur pour m'excuser. Je lui souhaite une longue vie, et à moi aussi.
 
-Mon petit-fils me l'a installé, puis il a voulu le même. Foncez, et passez le bonjour à vos voisins.
+*gerardfernandez, 2026-04-20, votes utiles : 7*
 
-*rousseauanouk, 2026-08-17, votes utiles : 1*
+## 45. Mixeline Ampli 20 ★☆☆☆☆
 
-## 46. Pédale Brume ★☆☆☆☆
+**À éviter**
 
-**Muet dès le deuxième jour**
+Ma femme l'a baptisé, et je ne peux pas écrire le nom ici. Une vis tournait dans le vide dès le premier jour, et une autre se promenait à l'intérieur. Le silence, lui, ne tombe jamais en panne.
 
-Il pèse le poids d'un petit frigo, et il se laisse porter avec la même bonne volonté.
+*adammichele, 2025-11-26, votes utiles : 27*
 
-*Aimée C., 2026-11-02, votes utiles : 4*
+## 46. Pianelle Synthé X2 ★★★★★
 
-## 47. Orlanova Violon 3/4 ★★★★★
+**Tout simplement parfait**
 
-**Bien mieux que prévu**
+Quelle belle surprise ! J'ai rendu un modèle bien plus connu pour garder celui-ci, et je ne l'ai raconté à personne avant vous. Merci à ceux qui l'ont fabriqué, ça se sent.
 
-Dès les premières notes, j'ai arrêté de lire la notice. La table vibre jusque dans l'épaule, et on comprend enfin pourquoi les violonistes ferment les yeux. Vingt minutes par soir, et mes journées de travail ont raccourci d'autant. On n'en fait pas beaucoup comme ça à ce prix.
+*Inès L., 2026-07-11, votes utiles : 1*
 
-*remy41, 2025-03-31, votes utiles : 0*
-
-## 48. Brancourt Érable Massif ★★★★☆
+## 47. Morvane Épicéa ★★★★☆
 
 **Du sérieux**
 
-Tout est si logique que la notice sert maintenant de marque-page. J'ai rendu un modèle bien plus connu pour garder celui-ci, et je ne l'ai raconté à personne avant vous. Il a une légère odeur de vernis au déballage, une nuit fenêtre ouverte et c'est oublié.
+J'en ai essayé quatre avant lui, et je connais maintenant très bien le bureau de poste. C'est lourd là où il faut, solide partout, et ça inspire confiance dès qu'on le prend en main. Il donne envie de jouer, et un peu moins de travailler ses gammes.
 
-*Agathe G., 2025-06-20, votes utiles : 0*
+*Thierry M., 2025-04-01, votes utiles : 0*
 
-## 49. Brisdal Folk 40 ★★★★★
+## 48. Brancourt Érable Massif ★★★★☆
 
-**10/10**
+**Joli timbre**
 
-J'en ai eu six avant, et celui-ci les a tous mis au placard. Commandé le lundi, reçu le mercredi, essayé le mercredi, une minute après.
+Le petit dernier l'a testé à sa façon, à coups de camion, et rien n'a bougé. Je joue tous les jours depuis qu'il est là, alors que l'ancien servait surtout de portemanteau. Un débutant aura besoin d'aide le premier jour, ensuite ça roule.
 
-Ce que j'ai aimé : une bonne tenue d'accord, un beau timbre, réglé dès la sortie du carton. Prenez-le, et jouez dehors dès qu'il fait beau.
+*alice54, 2025-06-05, votes utiles : 0*
 
-*laure87, 2026-10-13, votes utiles : 1*
+## 49. Cuivrelle Trompette Si Bémol ★★★★★
 
-## 50. Pianelle P1 ★★★☆☆
+**Le compagnon idéal**
+
+Ce que j'ai aimé : un son chaleureux, de bonnes surprises, un prix très doux. Si le mien disparaissait, je reprendrais le même le lendemain.
+
+*Laure G., 2026-01-30, votes utiles : 2*
+
+## 50. Tillet Soprano ★★★☆☆
 
 **Correct pour le prix**
 
-Les touches ont du poids et du ressort, et mes doigts ont retrouvé tout seuls une vieille sonatine. Le son a de la rondeur et du mordant, et je ne savais pas que les deux pouvaient cohabiter. Malheureusement, en vrai, la couleur hésite entre le beige et l'excuse.
+Le timbre a du caractère, et il pardonne les soirs de fatigue. Il répond au moindre souffle, et les notes tenues tiennent vraiment. Malheureusement, je l'ai prêté à mon beau-frère, qui me l'a rendu le soir même, avec un regard.
 
-*frederique73, 2025-02-16, votes utiles : 2*
+*frederique73, 2025-02-17, votes utiles : 2*

@@ -10,7 +10,7 @@ What looked like a throwaway detail in chapter two came back near the end and kn
 
 What else can I say? Clear your evening and turn off your phone.
 
-*William J., 2026-04-23, helpful votes: 0*
+*William J., 2026-04-24, helpful votes: 0*
 
 ## 2. The Drowned of Canal Street ★★★★☆
 
@@ -26,7 +26,7 @@ That said, the cover was a little dented on arrival, but the pages are fine. You
 
 A good buy.
 
-*Stephen H., 2025-02-17, helpful votes: 1*
+*Stephen H., 2025-02-18, helpful votes: 1*
 
 ## 3. Seven Keys to Finishing Things ★★★★★
 
@@ -40,7 +40,7 @@ I paid the price of two coffees for it, and I feel as if I owe somebody money. I
 
 10/10, and I'd like the author to know that I was late for work because of them.
 
-*Timothy B., 2026-06-16, helpful votes: 3*
+*Timothy B., 2026-06-17, helpful votes: 3*
 
 ## 4. The Prophecy of Astrelune ★☆☆☆☆
 
@@ -54,7 +54,7 @@ All that for no real ending, and the need to buy volume two. It takes them sixty
 
 I returned it to the library with relief.
 
-*pricecharles, 2025-04-28, helpful votes: 0*
+*pricecharles, 2025-04-29, helpful votes: 0*
 
 ## 5. The Drowned of Old Square ★★★★☆
 
@@ -70,7 +70,7 @@ Sadly, I'd have loved a little more of the place itself, because the few descrip
 
 Don't let my small reservations stop you.
 
-*Zachary F., 2026-09-01, helpful votes: 0*
+*Zachary F., 2026-09-02, helpful votes: 0*
 
 ## 6. The Promise of Fairbank ★★★☆☆
 
@@ -84,7 +84,7 @@ To be fair, I told myself "just one chapter" at nine, and the next time I looked
 
 An honest book, all things considered.
 
-*Anna S., 2026-09-22, helpful votes: 0*
+*Anna S., 2026-09-23, helpful votes: 0*
 
 ## 7. The Silence of Redstone ★★★★★
 
@@ -96,7 +96,7 @@ The style is simple and direct, and perfectly suited to the story. I cried at a 
 
 I'm jealous of everyone who still has it ahead of them.
 
-*Leslie L., 2026-01-24, helpful votes: 0*
+*Leslie L., 2026-01-25, helpful votes: 0*
 
 ## 8. The Honest Way to Speaking in Public ★★★★☆
 
@@ -110,7 +110,7 @@ Unfortunately, some themes are skimmed over, which is a pity. It isn't a miracle
 
 I'd recommend it without hesitation.
 
-*michaelcruz, 2026-07-06, helpful votes: 0*
+*michaelcruz, 2026-07-07, helpful votes: 0*
 
 ## 9. A Practical Handbook to a Tidy Desk ★★★★★
 
@@ -124,7 +124,7 @@ I sleep better, I answer fewer messages, and I've started humming. I'll reread i
 
 Read one chapter, try one thing, and see.
 
-*edunn, 2025-03-13, helpful votes: 0*
+*edunn, 2025-03-14, helpful votes: 0*
 
 ## 10. The Prophecy of the Gray Lands ★★★★★
 
@@ -138,7 +138,7 @@ It broke my heart in the most polite way possible, and then it made me laugh on 
 
 I'm waiting for the next one impatiently.
 
-*Crystal B., 2025-09-11, helpful votes: 4*
+*Crystal B., 2025-09-12, helpful votes: 4*
 
 ## 11. Your Inbox Is Not Your Life ★★★★☆
 
@@ -154,7 +154,7 @@ On the other hand, there's some repetition, but it's easily forgiven. Not everyt
 
 A generous book, and that's not so common.
 
-*Joseph B., 2026-08-27, helpful votes: 0*
+*Joseph B., 2026-08-28, helpful votes: 0*
 
 ## 12. Captain Noodle and the Loudest Sneeze ★★★☆☆
 
@@ -168,7 +168,7 @@ However, the text talks down to children, and mine noticed. The binding gave up 
 
 5/10, and I wouldn't argue with someone who gave it two more, or two less.
 
-*okerr, 2025-01-31, helpful votes: 0*
+*okerr, 2025-02-01, helpful votes: 0*
 
 ## 13. The Taste of Salt ★★★★★
 
@@ -180,7 +180,7 @@ You think you can guess what's next, and the author proves you wrong in every ch
 
 I'd love to forget it, just to read it again.
 
-*ambersmith, 2026-10-19, helpful votes: 0*
+*ambersmith, 2026-10-20, helpful votes: 0*
 
 ## 14. Harvest Time ★★★★★
 
@@ -194,7 +194,7 @@ The humor is subtle, and it always lands at the right time. I laughed until the 
 
 Treat yourself.
 
-*Christina F., 2025-01-15, helpful votes: 2*
+*Christina F., 2025-01-16, helpful votes: 2*
 
 ## 15. Bloodspell ★★★★★
 
@@ -208,7 +208,7 @@ It gets compared to a lot of famous names on the back cover, and for once the fa
 
 I'm going to read everything this author has written.
 
-*shelley22, 2026-06-15, helpful votes: 0*
+*shelley22, 2026-06-16, helpful votes: 0*
 
 ## 16. The Silence of Redstone ★★★★☆
 
@@ -222,7 +222,7 @@ Sadly, although the conversations are fun to read, everyone is a little wittier 
 
 I'll happily read the next one.
 
-*klewis, 2025-12-01, helpful votes: 0*
+*klewis, 2025-12-02, helpful votes: 0*
 
 ## 17. The Days of My Mother ★★★★★
 
@@ -236,7 +236,7 @@ You think you can guess what's next, and the author surprises you in every chapt
 
 A jewel, quite simply.
 
-*Christian M., 2025-11-24, helpful votes: 0*
+*Christian M., 2025-11-25, helpful votes: 0*
 
 ## 18. The King's Apothecary ★★★★★
 
@@ -250,7 +250,7 @@ We're still discussing it at home, a sign that the book hit home. The supporting
 
 It has found its place on the favorites shelf.
 
-*zvaughn, 2026-07-06, helpful votes: 0*
+*zvaughn, 2026-07-07, helpful votes: 0*
 
 ## 19. Nobody Called Her Doctor ★★★★★
 
@@ -262,7 +262,7 @@ It doesn't hide the faults, and it doesn't enjoy them either, and that's rare. T
 
 A huge thank you to whoever wrote this, and to whoever published it.
 
-*Brenda S., 2026-01-28, helpful votes: 0*
+*Brenda S., 2026-01-29, helpful votes: 0*
 
 ## 20. Captain Noodle in the Teapot ★☆☆☆☆
 
@@ -276,7 +276,7 @@ It leans so heavily on the earlier books that I spent the first chapters feeling
 
 I'd ask for my money back, if I hadn't dropped it in the bath.
 
-*Charles H., 2025-11-24, helpful votes: 1*
+*Charles H., 2025-11-25, helpful votes: 1*
 
 ## 21. The Riddle of Gull Bay ★★★★☆
 
@@ -290,7 +290,7 @@ However, you get a little lost among the names at first. It brushes against some
 
 Slip it into your suitcase.
 
-*Marcus S., 2026-10-04, helpful votes: 41*
+*Marcus S., 2026-10-05, helpful votes: 41*
 
 ## 22. The Small Blue Fox Learns to Whistle ★★★★★
 
@@ -304,7 +304,7 @@ My copy has thick paper, a proper ribbon and a cover that three strangers have a
 
 It deserves every award.
 
-*stacy60, 2026-02-06, helpful votes: 0*
+*stacy60, 2026-02-07, helpful votes: 0*
 
 ## 23. The Penguin and the Loudest Sneeze ★★★★★
 
@@ -318,7 +318,7 @@ The hero is grumpy, brave and a little bit ridiculous, and my children adore tha
 
 Five stars, obviously.
 
-*benjamin93, 2026-05-22, helpful votes: 0*
+*benjamin93, 2026-05-23, helpful votes: 0*
 
 ## 24. Bread and Soup from the Old Mill ★★★★★
 
@@ -332,7 +332,7 @@ The author is funny, and admits to having burned the rice for ten years. I had a
 
 I've given a copy to my son, who used to live on cereal.
 
-*Thomas C., 2026-02-13, helpful votes: 0*
+*Thomas C., 2026-02-14, helpful votes: 0*
 
 ## 25. Coffee with You ★★★★☆
 
@@ -348,7 +348,7 @@ On the other hand, you have to swallow one enormous coincidence near the start, 
 
 Four stars and a fond memory.
 
-*valvarez, 2026-10-17, helpful votes: 2*
+*valvarez, 2026-10-18, helpful votes: 2*
 
 ## 26. A Practical Handbook to an Empty Inbox ★★★★☆
 
@@ -362,7 +362,7 @@ On the other hand, the audiobook is a little fast for my taste, but you can slow
 
 It was one small step from a fifth star.
 
-*jared97, 2026-08-31, helpful votes: 0*
+*jared97, 2026-09-01, helpful votes: 0*
 
 ## 27. Nobody Called Her Doctor ★★★★★
 
@@ -376,7 +376,7 @@ The old photographs in the middle are wonderful, and I kept going back to look a
 
 I've already pressed it on my father.
 
-*Amy B., 2025-06-14, helpful votes: 14*
+*Amy B., 2025-06-15, helpful votes: 14*
 
 ## 28. Black Ink ★☆☆☆☆
 
@@ -390,7 +390,7 @@ The characters spend their time telling each other things they already know. The
 
 One star, out of respect for the printer.
 
-*Jennifer J., 2025-01-22, helpful votes: 2*
+*Jennifer J., 2025-01-23, helpful votes: 2*
 
 ## 29. Black Ink ★★★★★
 
@@ -404,7 +404,7 @@ The city has as much personality as the people in it. It gave me back the feelin
 
 A novel that consoles you.
 
-*andreavega, 2026-03-18, helpful votes: 0*
+*andreavega, 2026-03-19, helpful votes: 0*
 
 ## 30. The Inventory of Lost Things ★★☆☆☆
 
@@ -418,7 +418,7 @@ That said, the first thirty pages are good enough to make you turn the next fift
 
 Two stars for the cover.
 
-*Kelly G., 2025-03-28, helpful votes: 0*
+*Kelly G., 2025-03-29, helpful votes: 0*
 
 ## 31. The Riddle of the Estuary ★★★★★
 
@@ -432,7 +432,7 @@ It's the fourth in the series, and the author still isn't coasting. There's an a
 
 Read it soon, really.
 
-*joshualewis, 2025-01-29, helpful votes: 49*
+*joshualewis, 2025-01-30, helpful votes: 49*
 
 ## 32. All This Blue ★★☆☆☆
 
@@ -448,7 +448,7 @@ To be fair, it would be useful for a school essay, I'll say that much. I got it 
 
 My reading pile is too tall to insist.
 
-*melissa41, 2025-09-23, helpful votes: 0*
+*melissa41, 2025-09-24, helpful votes: 0*
 
 ## 33. The Art of Patience ★★★★★
 
@@ -462,7 +462,7 @@ I read the last page twice, closed the book, and sat there in the dark like some
 
 If you only have room for one more book, this is it.
 
-*Aaron B., 2026-12-16, helpful votes: 0*
+*Aaron B., 2026-12-17, helpful votes: 0*
 
 ## 34. Black Ink ★★★★★
 
@@ -476,7 +476,7 @@ You can read it without knowing the others, but I dare you not to buy them after
 
 Have some tissues ready, and enjoy.
 
-*christopher02, 2026-12-07, helpful votes: 0*
+*christopher02, 2026-12-08, helpful votes: 0*
 
 ## 35. Powder and Lace ★☆☆☆☆
 
@@ -490,7 +490,7 @@ There's a missing word on the very first page, and it's not the last one (I star
 
 If you see it on a shelf, admire the spine and keep walking.
 
-*navarropeggy, 2026-08-06, helpful votes: 1*
+*navarropeggy, 2026-08-07, helpful votes: 1*
 
 ## 36. Thirty Days to Spending Less ★★★★★
 
@@ -504,7 +504,7 @@ We're still discussing it days later, a sign that the book hit home. I underline
 
 Buy it, read it, lend it, and buy it again.
 
-*rshannon, 2025-01-04, helpful votes: 0*
+*rshannon, 2025-01-05, helpful votes: 0*
 
 ## 37. Princess Mud Goes to School ★★★★★
 
@@ -518,7 +518,7 @@ You can read it without knowing the others, but I dare you not to buy them after
 
 Put it on your list for every birthday until they're six.
 
-*Samuel B., 2025-01-06, helpful votes: 0*
+*Samuel B., 2025-01-07, helpful votes: 0*
 
 ## 38. Suppers Without a Mixer ★★☆☆☆
 
@@ -532,7 +532,7 @@ To be fair, it did arrive quickly, so I was disappointed ahead of schedule. It d
 
 No hard feelings, these things happen.
 
-*david06, 2026-08-08, helpful votes: 0*
+*david06, 2026-08-09, helpful votes: 0*
 
 ## 39. The Lovers of Hydrangea House ★★★★★
 
@@ -546,7 +546,7 @@ Nothing in it is spectacular, and I believed every word, down to the leaky tap. 
 
 I'm going to give it to everyone.
 
-*carolynking, 2026-10-03, helpful votes: 0*
+*carolynking, 2026-10-04, helpful votes: 0*
 
 ## 40. The Two-Drawer Rule ★★★★★
 
@@ -560,7 +560,7 @@ Even the afterword is fascinating. It's very well organized, and I always find w
 
 I'm keeping it within reach, and I open it whenever things get noisy.
 
-*Russell D., 2026-11-06, helpful votes: 0*
+*Russell D., 2026-11-07, helpful votes: 0*
 
 ## 41. Harvest Time ★★★★☆
 
@@ -574,7 +574,7 @@ On the other hand, it kept me at arm's length for a while, although I did end up
 
 Would I give it to my mother? Yes, and she's harder to please than I am.
 
-*scampbell, 2026-03-11, helpful votes: 0*
+*scampbell, 2026-03-12, helpful votes: 0*
 
 ## 42. The Castaways of the Void ★★★★☆
 
@@ -588,7 +588,7 @@ On the other hand, it's a little expensive for its size, so keep an eye out for 
 
 A book to pass around.
 
-*osbornezachary, 2025-06-02, helpful votes: 0*
+*osbornezachary, 2025-06-03, helpful votes: 0*
 
 ## 43. The Mages of Astrelune ★★★★★
 
@@ -602,7 +602,7 @@ The prizes on the cover had scared me off a little, and I was wrong, because it'
 
 Great for a book club, provided that someone brings tissues.
 
-*christopherdavis, 2026-03-31, helpful votes: 0*
+*christopherdavis, 2026-04-01, helpful votes: 0*
 
 ## 44. The Goldsmith of the Ramparts ★★★★☆
 
@@ -618,7 +618,7 @@ Sadly, I sometimes mixed up the two cousins, although that may say more about me
 
 I'll read the next in the series, no question.
 
-*tyler83, 2026-01-19, helpful votes: 0*
+*tyler83, 2026-01-20, helpful votes: 0*
 
 ## 45. The Bear on the Roof ★★★★★
 
@@ -626,73 +626,71 @@ I'll read the next in the series, no question.
 
 It was a present for a new baby, and I read it first, to be sure. I was wary of its reputation, and it turns out that the reputation is too modest.
 
-My three-year-old turns the pages alone, and comments on everything, including the page numbers. The book itself is a superb object, with a cover that draws you in. The hero is grumpy, brave and a little bit ridiculous, and my children adore that.
+My three-year-old turns the pages alone, and comments on everything, including the page numbers. The book itself is a superb object, with a cover that draws you in. The hero is grumpy, brave and a little bit ridiculous, and my children adore that. It started a long conversation about new schools, and I hadn't planned on that at eight in the evening.
 
-It started a long conversation about new schools, and I hadn't planned on that at eight in the evening. You can read it without knowing the others, but I dare you not to buy them afterwards. I paid the price of two coffees for it, and I feel as if I owe somebody money. It's a joy to read aloud, with a refrain that everyone shouts.
+You can read it without knowing the others, but I dare you not to buy them afterwards. I paid the price of two coffees for it, and I feel as if I owe somebody money. It's a joy to read aloud, with a refrain that everyone shouts. The illustrations are gorgeous, and we find something new every time.
 
 We're off to read it again, I'm being told.
 
-*Anthony J., 2026-08-05, helpful votes: 0*
+*William B., 2025-10-10, helpful votes: 0*
 
-## 46. The Quiet Courage of the Orlanov Sisters ★☆☆☆☆
+## 46. The Lovers of Capoliva ★☆☆☆☆
 
-**Unreadable**
+**How did this get past an editor?**
 
-Never has a book got on my nerves this much.
+We picked it for our book club, where nobody ever agrees. It takes courage to get to the end.
 
-Although each scene is fine on its own, the book has the energy of a queue at the post office. It arrived bent in half, because someone had tried very hard to get it into the mailbox. It settles scores on every page, and I started to feel sorry for people I'd never liked. The message is simplistic.
+The message is simplistic. The writing is full of clichés. Although each scene is fine on its own, the book has the energy of a Sunday afternoon in November. I couldn't bring myself to care about anyone. The text is riddled with typos, at least one per chapter.
 
-It's a long list of prizes and dinners, with a birth at one end and a funeral at the other. There isn't a single source for the juiciest stories, and I began to wonder. There are very few photographs, and they're so dark that they could be of anyone. It costs as much as a decent pair of shoes, and the shoes would have taken me further.
+How many secret letters can one attic hold? I counted four, and I may have dozed off during one. The author pulls on the heartstrings with tiresome insistence. She survives a fire, a flood and a divorce in a single week, and still finds the time to repaint the kitchen? The resolution answers none of our questions. The atmosphere is artificial, the story could take place anywhere.
 
-Count me out.
+Would I recommend it? To an enemy, maybe, and not even my worst one.
 
-*Kristy W., 2026-01-07, helpful votes: 0*
+*Patricia R., 2026-06-15, helpful votes: 0*
 
-## 47. The Secret Years of the Orlanov Sisters ★★★★☆
+## 47. A Short History of Lost Things ★☆☆☆☆
 
-**8/10**
+**I don't get it**
 
-Found it by chance in a little free library, and chance has good taste. It starts at the end, with a badly attended funeral, and goes back to find out how such a famous name could be forgotten.
+It came highly recommended, and I'm rethinking some friendships.
 
-The old photographs in the middle are wonderful, and I kept going back to look at the faces. The author has read every letter, every diary and probably every laundry list, and picks out only the good bits. It came two days early, wrapped as if it were made of glass.
+It arrived bent in half, because someone had tried very hard to get it into the mailbox. The author lectures us for the entire book. The coincidences are so huge that you stop believing. You have to wait until page 200 for something to happen.
 
-It doesn't hide the faults, and it doesn't enjoy them either, and that's rare. Every sentence seems in its place, and yet it all flows. I'll reread it, if only for everything I missed.
+The hero is handsome, brave, tormented and incapable of finishing a sentence, and I wanted to shake him. It leans so heavily on the earlier books that I spent the first chapters feeling like I'd walked in on someone else's family dinner. It costs as much as a decent pair of shoes, and the shoes would have taken me further. The ending is nonsensical. Although terrible things happen on nearly every page, I never felt more than a polite interest.
 
-Unfortunately, it asks for a bit of background knowledge, so keep an encyclopedia nearby. The last years are told a bit quickly, just when it was getting interesting.
+Never again.
 
-If the first chapters don't grab you, hang on, because it pays off.
+*fsalazar, 2025-02-23, helpful votes: 0*
 
-*bconner, 2026-03-03, helpful votes: 2*
+## 48. Easy Feasts Without a Mixer ★★★★★
 
-## 48. The Master of Montrevel ★★★★☆
+**Dinner is saved**
 
-**A page-turner**
+It was a gift from my daughter, and I'm still wondering whether it was a hint. We've been eating out of Easy Feasts Without a Mixer for six weeks, and nobody has asked for takeout. The author learned to cook on a fishing boat, and the recipes show it.
 
-A very nice surprise, this novel. We picked it for our book club, where nobody ever agrees. A governess arrives in a house with too many portraits, with a false name.
+The photos make you hungry, and they look like real food on real plates. The quantities are right, and for once "serves four" means four real people with real appetites. I burn toast, and I managed fresh pasta on the first try.
 
-I cried on the subway, and I make no apologies. I got so attached to the younger brother that I caught myself worrying about him while doing the dishes. The court intrigue is delicious.
+It tells you what to use instead when you're out of something, and that's real kindness. My kids helped, they ate what they'd made, and I took a picture as evidence. It explains why you do things, so I finally know what browning the onions is for.
 
-The audio version is a treat, with a voice you'd happily follow into a tax office. I kept stopping to read bits aloud to the cat, and that's always a good sign. The historical detail is remarkable without being heavy. The novel makes you think without ever lecturing.
+A treasure, quite simply.
 
-That said, I was hoping for a glimpse of what comes next. I probably loved it a little more because it reminded me of my hometown, so adjust accordingly.
+*heidi64, 2026-11-02, helpful votes: 0*
 
-An ideal novel for the summer.
+## 49. The Heiress of Eldrim ★★★★☆
 
-*Jessica S., 2026-04-16, helpful votes: 1*
+**A good start to the series**
 
-## 49. The Little Owl Goes to School ★★★★★
+A lovely read, this novel.
 
-**Already falling apart from use**
+The audio version is a treat, with a voice you'd happily follow into a cave. I got so attached to the younger brother that I caught myself worrying about him while doing the dishes. I had a theory, then another one, then a notebook, and I was wrong all the way through.
 
-I'm a librarian, so I've read a few hundred of these out loud. We've read a lot of bedtime books in this house, and The Little Owl Goes to School is the one that gets asked for by name. It's about a very small giant, and it all happens in a single bathtub.
+I read the last page twice, closed the book, and sat there in the dark like someone who had just missed a train. The story moves along without ever running out of breath. It's funny and sad at once, a hard balance to strike.
 
-The vocabulary is rich without showing off, and my son now says "nevertheless" at breakfast. I'd like to adopt every single character in it, starting with the grandmother. I bought it used, and it arrived in better shape than some of my new books.
+Sadly, it owes a lot to the classics of the genre, although it's the first to wink about it. The setting stays a little in the background.
 
-It started a long conversation about jealousy, and I hadn't planned on that at eight in the evening. I paid the price of two coffees for it, and I feel as if I owe somebody money. The pages are thick, and it has already survived orange juice. The illustrations are gorgeous, and we find something new every time.
+7/10, and the next one can't come soon enough.
 
-A perfect present for a new parent.
-
-*mshaw, 2026-11-07, helpful votes: 0*
+*mshaw, 2026-11-08, helpful votes: 0*
 
 ## 50. The Summer of Clementine ★★★★★
 
@@ -702,8 +700,8 @@ It came with me on a camping trip, and it has the bent corners to prove it. I op
 
 Even the worst person in the book gets one page where you understand them, and I resented that a little. You think you can guess what's next, and the author surprises you in every chapter. I grinned like a fool for entire chapters. The humor is subtle, and it lightens the hardest passages.
 
-The atmosphere is incredible, you feel like you're there. The ending broke my heart. Behind its simplicity, the book says profound things about family. It's light, it fits in a coat pocket, and the print is kind to tired eyes.
+The atmosphere is incredible, you feel like you're there. It came two days early, wrapped as if it were made of glass. The novel makes you think without ever lecturing. I read the last page twice, closed the book, and sat there in the dark like a statue.
 
 A book to keep for a lifetime.
 
-*Juan S., 2025-01-07, helpful votes: 0*
+*Juan S., 2025-01-08, helpful votes: 0*

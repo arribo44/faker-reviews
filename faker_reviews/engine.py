@@ -258,6 +258,8 @@ class Composer:
 
         if chance < 0.25:
             return [[opening(), aspect("positive" if rating >= 3 else "negative")], [*lists(), conclusion()]]
+        # Drawn before the aspects, which could use up all its themes
+        start = [opening()] if chance >= 0.5 else []
         if rating == 3:
             first = [aspect("positive"), aspect("positive")]
             second = [self._contrast(aspect("negative"), content.contrasts), aspect("negative")]
@@ -266,9 +268,7 @@ class Composer:
             second = [aspect(main)]
             if balance:
                 second.append(aspect(balance))
-        if chance < 0.5:
-            return [first, [*second, conclusion()]]
-        return [[opening(), *first], [*second, conclusion()]]
+        return [[*start, *first], [*second, conclusion()]]
 
     def _detailed(self, rating: int, kind: str | None, used: set[str]) -> list[list[str]]:
         """
@@ -303,13 +303,14 @@ class Composer:
         words = sum(len(sentence.split()) for sentence in (*first, *others, *conclusion))
         main: list[str] = []
         while words < target or len(main) < 3:
-            try:
-                # Without this, the short sentences, more numerous, would read like a list
-                pool = self._long(major) if self.random.random() < 0.5 else content.aspects[major]
-                main.append(self._pick(pool, kind, used))
-            except LookupError:  # every aspect was mentioned
+            # Without this, the short sentences, more numerous, would read like a list
+            pool = self._long(major) if self.random.random() < 0.5 else content.aspects[major]
+            # The long sentences run out before the others
+            sentence = self._optional(pool, kind, used) or self._optional(content.aspects[major], kind, used)
+            if sentence is None:  # every aspect was mentioned
                 break
-            words += len(main[-1].split())
+            main.append(sentence)
+            words += len(sentence.split())
         half = len(main) // 2 if len(main) > 4 else len(main)
         return [part for part in (first, main[:half], main[half:], others, conclusion) if part]
 

@@ -1,0 +1,464 @@
+{
+  "subjects": {
+    "pen": {
+      "names": ["Encrelin Bleu", "Plumeau & Fils", "Feutrine Lot de 12", "Encrelin Gel", "Surlignou Pastel", "Bille en Tête"],
+      "heads": ["Encrelin", "Plumeau & Fils", "Feutrine", "Surlignou", "Mineral", "Gribouillard", "Calligramme", "Taillecrayou"],
+      "complements": ["Stylo Gel", "Stylo Plume", "Feutres", "Surligneurs", "Crayons", "Marqueurs", "Lot de 20", "Rétractable"]
+    },
+    "paper": {
+      "names": ["Papirelle A4", "Carnetin Pointillé", "Ramette Blancheneige", "Carnetin Cuir", "Spiralou 200 Pages", "Agendelle"],
+      "heads": ["Papirelle", "Carnetin", "Ramettine", "Spiralou", "Agendelle", "Vélinois", "Copiste & Cie", "Feuillard"],
+      "complements": ["Papier A4", "Carnet", "Cahier", "Agenda", "Bloc-Notes", "Papier Photo", "Enveloppes", "Fiches"]
+    },
+    "printer": {
+      "names": ["Imprimax 300", "Cartouchin Noir", "Laserelle Bureau", "Imprimax Photo", "Scanette Duo", "Cartouchin Pack"],
+      "heads": ["Imprimax", "Cartouchin", "Laserelle", "Scanette", "Tonerin", "Photocopilou", "Bourragine", "Pixelencre"],
+      "complements": ["Imprimante", "Cartouches", "Toner", "Multifonction", "Scanner", "Laser", "Photo", "Sans Fil"]
+    },
+    "organizer": {
+      "names": ["Classorin Trio", "Tiroumel", "Chemisette Lot de 10", "Pot à Tout", "Classorin Mural", "Trombinette"],
+      "heads": ["Classorin", "Tiroumel", "Chemisette", "Dossierou", "Trombinette", "Bacalettres", "Étagelette", "Rangetou"],
+      "complements": ["Classeur", "Trieur", "Pot à Crayons", "Bac à Courrier", "Chemises", "Trombones", "Module à Tiroirs", "Tableau Blanc"]
+    },
+    "bag": {
+      "names": [
+        "Cartablin Cuir",
+        "Trousselle Rayée",
+        "Sacochon 15 Pouces",
+        "Cartablin Roulettes",
+        "Trousselle Géante",
+        "Bandoulard"
+      ],
+      "heads": ["Cartablin", "Trousselle", "Sacochon", "Bandoulard", "Mallettine", "Doudossier", "Portfolin", "Zipette"],
+      "complements": ["Cartable", "Trousse", "Sacoche", "Sac à Dos", "Mallette", "Porte-Documents", "Étui", "à Roulettes"]
+    },
+    "adhesive": {
+      "names": ["Collembâton", "Notula Jaune", "Scotchelin Invisible", "Étiquelle 500", "Notula Pastel", "Agrafin Mini"],
+      "heads": ["Collembâton", "Notula", "Scotchelin", "Étiquelle", "Agrafin", "Pastillou", "Rubanelle", "Gommettine"],
+      "complements": [
+        "Bâton de Colle",
+        "Notes Repositionnables",
+        "Ruban Adhésif",
+        "Étiquettes",
+        "Agrafeuse",
+        "Pastilles",
+        "Dévidoir",
+        "Lot de 6"
+      ]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Parfait|Tout simplement parfait]",
+      {"text": "Mes collègues me le volent", "about": ["colleagues"]},
+      "[Rien à redire|Rien à redire, tout à écrire]",
+      {"text": "[Cinq étoiles|Cinq étoiles, soulignées deux fois]", "about": ["stars"]},
+      {"text": "Mon bureau respire", "about": ["tidy"]},
+      {"text": "Simple et solide", "about": ["build"]},
+      {"text": "Mieux que la fourniture maison", "about": ["comparison"]},
+      {"text": "La rentrée peut venir", "about": ["school"]},
+      {"text": "Il glisse tout seul", "about": ["writing"], "kinds": ["pen", "paper"]},
+      {"text": "Imprimé du premier coup", "about": ["printing"], "kinds": ["printer"]},
+      {"text": "Ça colle, enfin", "about": ["sticking"], "kinds": ["adhesive"]}
+    ],
+    "4": [
+      "[Très bien|Très bon produit]",
+      {"text": "Bon prix, bonne qualité", "about": ["price"]},
+      "Presque parfait",
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]},
+      {"text": "Pratique au quotidien", "about": ["daily"]},
+      "Une bonne surprise",
+      {"text": "Joli, un peu petit", "about": ["size"]},
+      "Fait ce qu'il doit faire",
+      {"text": "Bon, sauf le capuchon", "about": ["build"], "kinds": ["pen"]}
+    ],
+    "3": [
+      "[Correct|Correct, sans plus]",
+      "[Moyen|Plutôt moyen]",
+      "Pour dépanner",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "On en a pour son argent", "about": ["price"]},
+      "Bien, pour des réunions courtes",
+      {"text": "Un peu léger", "about": ["build"]},
+      "Ni pratique ni gênant"
+    ],
+    "2": [
+      "[Décevant|Assez décevant]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Cassé avant le bilan", "about": ["build"]},
+      {"text": "Vide en une semaine", "about": ["capacity"], "kinds": ["pen", "printer", "adhesive"]},
+      {"text": "Rien à voir avec la photo", "about": ["photo"]},
+      {"text": "Fragile comme un lundi", "about": ["build"]},
+      {"text": "Beaucoup de plastique, peu d'idées", "about": ["material"]},
+      "Retour au tiroir"
+    ],
+    "1": [
+      {"text": "[À éviter|À éviter absolument]", "about": ["advice"]},
+      {"text": "[1/10|1/10, en rouge]", "about": ["stars"]},
+      {"text": "Cassé au déballage", "about": ["build"]},
+      {"text": "Argent perdu", "about": ["price"]},
+      {"text": "Ma chemise s'en souvient", "about": ["leak"], "kinds": ["pen", "printer"]},
+      {"text": "Bourrage permanent", "about": ["printing"], "kinds": ["printer"]},
+      "Direct à la corbeille",
+      {"text": "Il ne colle qu'aux doigts", "about": ["sticking"], "kinds": ["adhesive"]},
+      {"text": "Arrivé plié en deux", "about": ["delivery"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Je l'ai posé sur mon bureau, et trois collègues l'ont « emprunté ».", "about": ["colleagues"]},
+      {"text": "J'ai retrouvé un dossier de l'an dernier en dix secondes, et j'ai applaudi.", "about": ["tidy"]},
+      {"text": "Il a survécu à un trimestre d'école, et à la trousse de mon fils.", "about": ["school", "build"]},
+      {"text": "J'écris mes listes de courses comme des lettres d'amour.", "about": ["writing"], "kinds": ["pen", "paper"]},
+      {"text": "Première impression, première feuille, première joie.", "about": ["printing"], "kinds": ["printer"]},
+      {"text": "Je l'ai commandé pour le bureau, et il habite chez moi.", "about": ["daily"]},
+      {"text": "Simple, solide, et sans mot de passe.", "about": ["build"]},
+      {"text": "Mon chef a voulu savoir d'où ça venait, et j'ai changé de sujet.", "about": ["colleagues"]},
+      {"text": "Troisième commande, et la comptabilité ne dit plus rien.", "about": ["repeat"]},
+      {"text": "La note tient au mur depuis mars, et le mur bouge avant elle.", "about": ["sticking"], "kinds": ["adhesive"]}
+    ],
+    "4": [
+      {"text": "Très bon produit, dans un emballage qui aurait pu contenir un vélo.", "about": ["packaging"]},
+      {"text": "Pratique, solide, et d'un gris que je n'avais encore jamais remarqué.", "about": ["color"]},
+      {"text": "J'enlève une étoile pour le capuchon, déjà porté disparu.", "about": ["stars", "build"], "kinds": ["pen"]},
+      {"text": "Un bon prix, une bonne main, et une bonne semaine.", "about": ["price"]},
+      {"text": "Il fait gagner du temps, que je perds ailleurs.", "about": ["daily"]},
+      {"text": "Presque trop joli pour des comptes rendus.", "about": ["looks"]},
+      {"text": "Rapide et net, avec un bruit de petit train.", "about": ["printing", "noise"], "kinds": ["printer"]},
+      {"text": "Tout y rentre, sauf mon agrafeuse, qui boude.", "about": ["size"], "kinds": ["organizer", "bag"]}
+    ],
+    "3": [
+      "Il est là, il sert, et on ne s'est jamais vraiment parlé.",
+      {"text": "Bien pour la maison, un peu court pour un open space.", "about": ["size"]},
+      {"text": "Le prix est petit, et la qualité lui ressemble.", "about": ["price"]},
+      {"text": "Il range ce qui était déjà rangé.", "about": ["tidy"], "kinds": ["organizer"]},
+      {"text": "Écrit bien, le matin.", "about": ["writing"], "kinds": ["pen"]},
+      "Correct, comme une réunion qui finit à l'heure.",
+      {"text": "La photo était bleue, le produit est bleuâtre.", "about": ["photo", "color"]},
+      {"text": "Un jour il imprime, un jour il réfléchit.", "about": ["printing"], "kinds": ["printer"]}
+    ],
+    "2": [
+      {"text": "Il a tenu jusqu'à la pause café.", "about": ["build"]},
+      {"text": "On dirait le cadeau d'un salon professionnel.", "about": ["material"]},
+      {"text": "Le papier boit tout, et moi aussi maintenant.", "about": ["writing"], "kinds": ["paper"]},
+      {"text": "Le tiroir s'ouvre, et ne se referme que sur rendez-vous.", "about": ["build"], "kinds": ["organizer"]},
+      {"text": "Quatre pages, et il réclame une cartouche neuve.", "about": ["capacity"], "kinds": ["printer"]},
+      {"text": "La fermeture a lâché un jour de pluie, avec mes dossiers.", "about": ["build"], "kinds": ["bag"]},
+      {"text": "Mes notes tombent comme des feuilles, et on est en mai.", "about": ["sticking"], "kinds": ["adhesive"]},
+      {"text": "Même le stagiaire n'en a pas voulu.", "about": ["colleagues"]}
+    ],
+    "1": [
+      {"text": "L'encre est partout, sauf sur le papier.", "about": ["leak"], "kinds": ["pen", "printer"]},
+      {"text": "Il s'est cassé pendant une réunion sur la qualité.", "about": ["build"]},
+      {"text": "J'ai signé un contrat avec, et le contrat est illisible.", "about": ["writing"], "kinds": ["pen"]},
+      {"text": "Bourrage papier à la première page, qui était la page de test.", "about": ["printing"], "kinds": ["printer"]},
+      {"text": "Livré plié, corné, et avec une trace de chaussure.", "about": ["delivery"]},
+      {"text": "Trop petit pour une feuille, trop grand pour la poubelle.", "about": ["size"]},
+      {"text": "L'odeur a vidé la salle de réunion, et j'en ai profité.", "about": ["smell"]},
+      {"text": "Il manque des pages, et ce sont sans doute les meilleures.", "about": ["capacity"], "kinds": ["paper"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "{subject} a changé mon bureau, et mon bureau en avait besoin.", "about": ["tidy"]},
+      "J'ai des exigences absurdes sur les fournitures, et {subject} a passé l'examen.",
+      {"text": "J'ai commandé {subject} pour moi, et maintenant tout l'étage en veut.", "about": ["colleagues"]},
+      {"text": "{subject} m'accompagne depuis [un an|deux ans], réunions comprises.", "about": ["build"]},
+      "On ne s'enthousiasme pas souvent pour une fourniture, et voilà.",
+      {"text": "{subject} a survécu au cartable de ma fille, et c'est un terrain d'essai sérieux.", "about": ["school", "build"]},
+      {"text": "J'ai rendu à l'entreprise ce qu'elle me fournissait, et j'ai gardé {subject}.", "about": ["comparison"]},
+      {"text": "Avec {subject}, j'ai enfin l'air de quelqu'un qui a un plan.", "about": ["tidy"]},
+      {"text": "Depuis {subject}, le lundi matin a un petit quelque chose.", "about": ["daily"]},
+      {"text": "{subject} glisse sur la page, et mes réunions ont l'air plus courtes.", "about": ["writing"], "kinds": ["pen", "paper"]},
+      {"text": "{subject} s'est connectée toute seule, et j'ai vérifié deux fois que je ne rêvais pas.", "about": ["printing", "setup"], "kinds": ["printer"]},
+      {"text": "{subject} a avalé un ordinateur, trois dossiers et un sandwich, sans se plaindre.", "about": ["size"], "kinds": ["bag"]}
+    ],
+    "4": [
+      "{subject} est un bon produit de bureau, et je pèse la portée de cette phrase.",
+      "{subject} fait très bien une chose simple, et c'est rare.",
+      {"text": "Un bon achat, à un détail de couleur près.", "about": ["color"]},
+      {"text": "Je pensais que tout se valait, et {subject} a rouvert le dossier.", "about": ["comparison"]},
+      {"text": "{subject} a rejoint mon bureau en mai, et il est toujours à sa place.", "about": ["build"]},
+      {"text": "Pour ce prix, {subject} mérite une augmentation.", "about": ["price"]},
+      {"text": "{subject} est sobre, efficace, et ne participe pas aux potins.", "about": ["looks"]},
+      {"text": "{subject} demande cinq minutes d'installation, et ensuite c'est du bonheur administratif.", "about": ["setup"]}
+    ],
+    "3": [
+      "{subject} remplit la case, sans dépasser.",
+      {"text": "J'utilise {subject} quand l'autre est introuvable.", "about": ["comparison"]},
+      "{subject} est exactement moyen, et j'admire la précision.",
+      {"text": "La moitié du service aime {subject}, et l'autre est en télétravail.", "about": ["colleagues"]},
+      {"text": "{subject} a bien commencé le trimestre.", "about": ["build"]},
+      "{subject} serait très bien, avec une idée en plus.",
+      "Rien à signaler sur {subject}, et je le signale."
+    ],
+    "2": [
+      {"text": "{subject} avait tout pour plaire, dans le catalogue.", "about": ["photo"]},
+      {"text": "{subject} a pris sa retraite au bout de [deux|trois] semaines.", "about": ["build"]},
+      {"text": "J'ai voulu m'organiser avec {subject}, et le désordre a gagné aux points.", "about": ["tidy"]},
+      {"text": "{subject} me fait perdre le temps qu'il devait me faire gagner.", "about": ["daily"]},
+      {"text": "À la première réunion importante, {subject} est tombé en panne d'inspiration.", "about": ["build"]},
+      {"text": "{subject} est léger, et ce n'est pas un compliment.", "about": ["material"]},
+      {"text": "Avec {subject}, j'ai redécouvert le crayon à papier.", "about": ["comparison"]}
+    ],
+    "1": [
+      {"text": "{subject} a cassé avant que je trouve où le poser.", "about": ["build"]},
+      {"text": "{subject} est arrivé dans un état de fin de carrière.", "about": ["delivery"]},
+      {"text": "J'ai demandé à me faire rembourser {subject}, en trois exemplaires.", "about": ["service"]},
+      {"text": "{subject} a coûté une chemise, un dossier et ma bonne humeur.", "about": ["leak"], "kinds": ["pen", "printer"]},
+      "Personne au bureau n'a compris à quoi servait {subject}, moi compris.",
+      {"text": "{subject} est passé du carton à la corbeille sans toucher le bureau.", "about": ["daily"]},
+      {"text": "Je préfère encore écrire sur ma main.", "about": ["comparison"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      "Approuvé, signé, tamponné.",
+      {"text": "Cinq étoiles, à classer en haut de la pile.", "about": ["stars"]},
+      {"text": "J'en ai commandé pour toute l'équipe.", "about": ["colleagues"]},
+      {"text": "Pour ce prix, je ne demanderai même pas de note de frais.", "about": ["price"]},
+      "Il partira avec moi, le jour où je partirai.",
+      {"text": "Je recommande, avec accusé de réception.", "about": ["advice"]},
+      "Dossier clos.",
+      "J'ai mis mon nom dessus, en gros."
+    ],
+    "4": [
+      "Bon pour accord.",
+      {"text": "Quatre étoiles, avec les félicitations du service.", "about": ["stars"]},
+      {"text": "Je recommande, copie à toute l'équipe.", "about": ["advice"]},
+      {"text": "Un très bon rapport qualité-prix.", "about": ["price"]},
+      {"text": "J'en reprendrai au prochain trimestre.", "about": ["repeat"]},
+      "Un petit détail à revoir, et c'est validé.",
+      "Il a sa place à droite du clavier."
+    ],
+    "3": [
+      {"text": "À revoir au prochain budget.", "about": ["price"]},
+      {"text": "Trois étoiles, sans commentaire du chef.", "about": ["stars"]},
+      "Ça ira pour les brouillons.",
+      {"text": "À essayer, si quelqu'un d'autre paie.", "about": ["advice", "price"]},
+      "Il reste sur le bureau, par habitude.",
+      "Dossier en attente.",
+      "Ni archivé ni urgent."
+    ],
+    "2": [
+      "Avis défavorable.",
+      {"text": "Deux étoiles, au crayon.", "about": ["stars"]},
+      {"text": "Prenez l'autre, celui d'à côté.", "about": ["advice", "comparison"]},
+      {"text": "Mettez un euro de plus.", "about": ["price"]},
+      "Il finira dans le tiroir du bas, celui des piles.",
+      "Une idée classée sans suite.",
+      "Je le laisse au prochain occupant du bureau."
+    ],
+    "1": [
+      "Refusé, sans possibilité de recours.",
+      {"text": "Une étoile, tachée.", "about": ["stars"]},
+      {"text": "N'en commandez pas, même avec l'argent de l'entreprise.", "about": ["advice"]},
+      {"text": "Remboursement demandé, formulaire joint.", "about": ["service"]},
+      {"text": "Très cher, pour un presse-papiers.", "about": ["price"]},
+      "Je passe au tableau noir.",
+      "À détruire après lecture."
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Hélas,", "À l'ordre du jour aussi,"],
+  "lists": {
+    "pros": ["Les plus : {}.", "Points forts : {}.", "Ce que j'ai aimé : {}.", "On retient : {}."],
+    "cons": ["Les moins : {}.", "Points faibles : {}.", "Ce qui coince : {}.", "Ce que j'ai moins aimé : {}."]
+  },
+  "contexts": [
+    {"text": "Mon poste est [à la maison|dans un open space|en mairie], avec un bureau [minuscule|partagé|envahi par les tasses].", "about": ["place", "size"]},
+    {"text": "Je travaille [en comptabilité|dans un collège|dans un cabinet médical], et je m'en sers [toute la journée|à chaque cours|entre deux coups de fil].", "about": ["place", "daily"]},
+    {"text": "C'était pour la rentrée de [ma fille|mon fils|mes élèves], avec une liste [de deux pages|très précise|écrite par un poète].", "about": ["place", "school"]},
+    {"text": "Je l'ai commandé [avec le reste|en urgence|sur un catalogue], [un lundi matin|la veille d'une réunion|parce que l'ancien était mort].", "about": ["place", "delivery"]},
+    {"text": "J'écris [beaucoup|peu, mais longtemps|surtout des listes], et je perds [un stylo par jour|rarement les choses|le fil].", "about": ["place", "writing"]},
+    {"text": "On est [cinq|douze] au bureau, et les fournitures [disparaissent mystérieusement|circulent librement].", "about": ["place", "colleagues"]},
+    {"text": "J'ai attendu [deux mois|un trimestre|la fin de la cartouche] avant d'écrire.", "about": ["place", "build"]}
+  ],
+  "premises": [
+    {"text": "Il est vendu [à l'unité|par lot|dans une boîte sobre], en [noir|bleu|quatre couleurs], et la notice [n'existe pas|tient sur l'emballage|parle surtout de recyclage].", "about": ["color", "packaging", "capacity"]},
+    {"text": "C'est [une marque de papeterie|une petite marque|le premier prix du catalogue], [conseillée par une collègue|trouvée par hasard|commandée par habitude].", "about": ["price"]},
+    {"text": "Il est fait [en plastique recyclé|en carton épais|en métal léger], et il pèse [presque rien|le poids d'un sandwich].", "about": ["material"]},
+    {"text": "Elle imprime, numérise et [copie|clignote], avec [deux cartouches|quatre cartouches], et il faut [dix minutes|un café] pour l'installer.", "about": ["setup", "printing", "capacity"], "kinds": ["printer"]},
+    {"text": "Il a [trois|quatre] compartiments, [une poche cachée|une poignée|une étiquette pour le nom], et il accepte le format [A4|A4, même en chemise].", "about": ["size"], "kinds": ["organizer", "bag"]}
+  ],
+  "upturns": ["Cela dit,", "Tout de même,", "En revanche,", "Heureusement,"],
+  "aspects": {
+    "build": {
+      "positive": ["Il est tombé du bureau une dizaine de fois, et il en redescend toujours entier."],
+      "negative": ["Une charnière a cédé, puis l'autre par solidarité."],
+      "reservation": ["Une des parties est un peu légère, et il suffit de ne pas s'énerver dessus."],
+      "concession": ["Il a tenu une semaine entière, week-end compris."],
+      "pros": ["une vraie solidité"],
+      "cons": ["une fragilité de biscotte"]
+    },
+    "price": {
+      "positive": ["C'est moins cher qu'en grande surface, et je n'ai pas eu à choisir une file."],
+      "negative": ["C'est le prix d'un objet de luxe, et la sensation d'un cadeau publicitaire."],
+      "reservation": ["C'est un peu plus cher que l'entrée de gamme, et je l'ai déjà oublié."],
+      "concession": ["C'est bon marché, et la comptabilité a presque souri."],
+      "pros": ["un prix raisonnable"],
+      "cons": ["un prix de grand hôtel"]
+    },
+    "colleagues": {
+      "positive": ["Mes collègues me l'empruntent si souvent que j'ai mis une feuille d'émargement."],
+      "negative": ["Mes collègues l'ont essayé un par un, et ils sont revenus à leurs vieilles habitudes."],
+      "reservation": ["Mes collègues le trouvent banal, et je le retrouve quand même sur leur bureau."],
+      "concession": ["Il n'a jamais été volé, dans un bureau où tout se vole."],
+      "pros": ["apprécié de toute l'équipe"],
+      "cons": ["la risée de l'open space"]
+    },
+    "daily": {
+      "positive": ["Je m'en sers vingt fois par jour, et je n'ai pas eu à y penser une seule fois."],
+      "negative": ["Il complique une tâche qui prenait dix secondes, et il en prend maintenant quarante."],
+      "reservation": ["Il faut un jour ou deux pour prendre le réflexe, et après il vient tout seul."],
+      "concession": ["Il rend service, les jours calmes."],
+      "pros": ["utile tous les jours"],
+      "cons": ["plus gênant qu'utile"]
+    },
+    "looks": {
+      "positive": ["Il est sobre et élégant, et il fait croire que le reste du bureau est rangé."],
+      "negative": ["Il a la couleur d'un dossier oublié, et le charme qui va avec."],
+      "reservation": ["Le style est très « bureau », et on ne peut pas vraiment le lui reprocher."],
+      "concession": ["Il est joli, dans son emballage."],
+      "pros": ["une belle présentation"],
+      "cons": ["un look de salle d'attente"]
+    },
+    "size": {
+      "positive": ["Le format est bien pensé, il accepte une feuille A4 sans la plier ni la vexer."],
+      "negative": ["Il est annoncé pour du A4, et c'est vrai, en coupant un centimètre."],
+      "reservation": ["Il est un peu petit pour mes habitudes, et mes habitudes ont rétréci."],
+      "concession": ["Il prend très peu de place, à l'image de ses services."],
+      "pros": ["un format pratique"],
+      "cons": ["un format mal pensé"]
+    },
+    "material": {
+      "positive": ["La matière est agréable, sans bords coupants, et ne garde pas les traces de café."],
+      "negative": ["Le plastique est si fin qu'on lit l'heure à travers."],
+      "reservation": ["La matière est simple, et elle fait très bien semblant."],
+      "concession": ["Le carton est solide, je parle de l'emballage."],
+      "pros": ["une matière agréable"],
+      "cons": ["un plastique trop fin"]
+    },
+    "packaging": {
+      "positive": ["L'emballage est léger, en carton, et s'ouvre sans convoquer une réunion."],
+      "negative": ["Il y avait un sachet, dans une boîte, dans un carton, dans un autre carton."],
+      "reservation": ["L'emballage est un peu généreux, et il sert maintenant à ranger les câbles."],
+      "concession": ["L'emballage a très bien protégé l'emballage."],
+      "pros": ["un emballage simple"],
+      "cons": ["trois couches de plastique"]
+    },
+    "delivery": {
+      "positive": ["Commandé avant midi, reçu le lendemain, et personne n'a eu le temps de l'oublier."],
+      "negative": ["La livraison a pris deux semaines, et la réunion a eu lieu avec des serviettes en papier."],
+      "reservation": ["La livraison est arrivée à l'accueil, qui l'a gardée deux jours par affection."],
+      "concession": ["Il est arrivé à l'heure, et c'est sa seule réussite professionnelle."],
+      "pros": ["une livraison rapide"],
+      "cons": ["un colis en retard"]
+    },
+    "service": {
+      "positive": ["Un lot était incomplet, et le vendeur a envoyé le reste avant la fin de la journée."],
+      "negative": ["Le service client me renvoie vers un formulaire, qui me renvoie vers le service client."],
+      "reservation": ["Le service client répond aux heures de bureau, et je ne peux pas critiquer."],
+      "concession": ["Le service client a pris bonne note, et la note est restée."],
+      "pros": ["un service client efficace"],
+      "cons": ["un service client kafkaïen"]
+    },
+    "comparison": {
+      "positive": [
+        "J'ai testé celui du bureau, celui du supermarché et celui-ci, et j'ai rendu les deux autres."
+      ],
+      "negative": ["Le modèle gratuit d'une banque fait mieux, et il est livré avec un sourire."],
+      "reservation": ["Il en existe de meilleurs, au triple du prix, avec un nom italien."],
+      "concession": ["C'est mieux que rien, et j'ai comparé avec rien."],
+      "pros": ["mieux que les grandes marques"],
+      "cons": ["moins bien qu'un objet publicitaire"]
+    },
+    "photo": {
+      "positive": [
+        "Il est conforme au catalogue, y compris dans la lumière de mon bureau, qui n'aide personne."
+      ],
+      "negative": ["Sur le catalogue, il était en métal, et chez moi il est en souvenir de métal."],
+      "reservation": [
+        {"text": "La couleur varie un peu par rapport au catalogue, et personne n'a porté plainte.", "about": ["color"]}
+      ],
+      "concession": ["La photo du catalogue était très bien cadrée."],
+      "pros": ["conforme au catalogue"],
+      "cons": ["une photo flatteuse"]
+    },
+    "school": {
+      "positive": ["Mon fils l'a encore en décembre, alors qu'il a perdu deux manteaux."],
+      "negative": ["Il a duré jusqu'à la deuxième semaine de septembre, comme les bonnes résolutions."],
+      "reservation": ["La maîtresse en voulait un autre, et elle a fini par sourire."],
+      "concession": ["Mon fils l'a perdu, et je ne l'ai pas cherché longtemps."],
+      "pros": ["parfait pour l'école"],
+      "cons": ["peu adapté à l'école"]
+    },
+    "repeat": {
+      "positive": ["J'en ai repris deux fois, et la qualité n'a pas bougé d'une commande à l'autre."],
+      "negative": ["J'en avais commandé dix, et neuf attendent encore un ennemi."],
+      "reservation": ["J'en reprendrai, si le modèle ne disparaît pas comme tous ceux que j'aime."],
+      "concession": [],
+      "pros": ["une qualité régulière"],
+      "cons": ["une qualité qui varie d'un lot à l'autre"]
+    },
+    "smell": {
+      "positive": ["Il n'a aucune odeur, et dans un bureau fermé c'est une forme de respect."],
+      "negative": ["Il sent si fort le solvant que la plante verte s'est penchée de l'autre côté."],
+      "reservation": ["Il y a une légère odeur de neuf, qui couvre très bien celle de la cantine."],
+      "concession": [],
+      "pros": ["aucune odeur"],
+      "cons": ["une odeur de solvant"]
+    },
+    "noise": {
+      "positive": ["Il est si discret que je peux m'en servir pendant une visioconférence."],
+      "negative": ["Chaque utilisation fait un claquement, et tout l'étage sait que je travaille."],
+      "reservation": ["Il fait un petit clic, et je l'aime plus que mon voisin de bureau."],
+      "concession": ["Il est silencieux, à défaut d'autre chose."],
+      "pros": ["très discret"],
+      "cons": ["un bruit agaçant"]
+    },
+    "tidy": {
+      "positive": ["En une semaine, la pile de papiers a disparu, et j'ai retrouvé la couleur du bureau."],
+      "negative": ["Il devait mettre de l'ordre, et il fait maintenant partie du désordre."],
+      "reservation": ["Il ne range pas à ma place, mais il me regarde d'une façon qui aide."],
+      "concession": ["Il donne l'impression du rangement, et l'impression compte."],
+      "pros": ["un bureau enfin rangé"],
+      "cons": ["un désordre de plus"]
+    },
+    "writing": {
+      "kinds": ["pen", "paper"],
+      "positive": ["Le trait est régulier, ne bave pas, et rend mon écriture presque lisible."],
+      "negative": ["L'encre traverse la feuille, la suivante, et une partie de mon planning."],
+      "reservation": ["Le trait est un peu épais, et mes mots ont pris de l'assurance."],
+      "concession": [],
+      "pros": ["une écriture fluide"],
+      "cons": ["une encre qui traverse"]
+    },
+    "printing": {
+      "kinds": ["printer"],
+      "positive": ["Les pages sortent vite, nettes, et dans l'ordre, ce que je croyais réservé aux légendes."],
+      "negative": ["Elle imprime une page blanche, réfléchit, puis en imprime une autre pour confirmer."],
+      "reservation": ["Le premier réglage est un peu long, et depuis elle obéit."],
+      "concession": [],
+      "pros": ["une impression nette"],
+      "cons": ["des bourrages sans fin"]
+    },
+    "capacity": {
+      "kinds": ["pen", "printer", "adhesive", "paper"],
+      "positive": ["Il dure des mois, même entre les mains d'un service entier."],
+      "negative": ["Il est vide au bout de quelques jours, et il n'a pourtant pas beaucoup parlé."],
+      "reservation": ["Il ne dure pas éternellement, donc commandez-en un d'avance."],
+      "concession": [],
+      "pros": ["une bonne durée d'utilisation"],
+      "cons": ["vide en un rien de temps"]
+    },
+    "sticking": {
+      "kinds": ["adhesive"],
+      "positive": ["Ça colle bien, ça se décolle proprement, et le mur n'a rien remarqué."],
+      "negative": ["Ça tient dix minutes, puis ça glisse lentement, avec une certaine dignité."],
+      "reservation": ["Il faut bien appuyer au début, et ensuite ça ne bouge plus."],
+      "concession": [],
+      "pros": ["une bonne tenue"],
+      "cons": ["aucune adhérence"]
+    }
+  }
+}

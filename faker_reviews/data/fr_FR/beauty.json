@@ -1,0 +1,533 @@
+{
+  "subjects": {
+    "skincare": {
+      "names": ["Rosémine Nuit", "Laitance Douce", "Aubelle Jour", "Hydralune Légère", "Mielina Visage", "Rosémine Sérum"],
+      "heads": ["Rosémine", "Laitance", "Aubelle", "Hydralune", "Mielina", "Pétalis", "Satinelle", "Bruméa"],
+      "complements": ["Crème de Jour", "Crème de Nuit", "Sérum", "Lotion", "Baume", "Masque", "Gel Nettoyant", "Crème Mains"]
+    },
+    "makeup": {
+      "names": ["Fardelle Rouge", "Cilora Volume", "Poudrine Mate", "Ombrelis Palette", "Fardelle Nude", "Teintalie Légère"],
+      "heads": ["Fardelle", "Cilora", "Poudrine", "Ombrelis", "Teintalie", "Carminette", "Pommelis", "Regardine"],
+      "complements": ["Rouge à Lèvres", "Mascara", "Fond de Teint", "Palette", "Poudre", "Crayon", "Blush", "Anticernes"]
+    },
+    "haircare": {
+      "names": [
+        "Bouclerine Douceur",
+        "Mèchelia Argan",
+        "Tignastic Volume",
+        "Crinoline Brillance",
+        "Bouclerine Enfants",
+        "Capilune Sec"
+      ],
+      "heads": ["Bouclerine", "Mèchelia", "Tignastic", "Crinoline", "Capilune", "Racinelle", "Frisotine", "Moussaline"],
+      "complements": ["Shampoing", "Après-Shampoing", "Masque Capillaire", "Huile", "Laque", "Spray Démêlant", "Mousse", "Shampoing Sec"]
+    },
+    "perfume": {
+      "names": ["Soir de Tilleul", "Vent de Figue", "Ambrelune", "Troisième Jardin", "Poivre et Pluie", "Minuit Verveine"],
+      "heads": ["Ambrelune", "Sillagine", "Néroline", "Boisgivre", "Fleurance", "Musqueline", "Jasminor", "Vétivane"],
+      "complements": ["Eau de Toilette", "Eau de Parfum", "Eau Fraîche", "Intense", "Fleur Blanche", "Bois Clair", "Agrumes", "Voyage"]
+    },
+    "nails": {
+      "names": ["Onglissime Corail", "Vernilac Express", "Lunule Nude", "Griffonne Rouge", "Vernilac Mat", "Onglissime Kit"],
+      "heads": ["Onglissime", "Vernilac", "Lunule", "Griffonne", "Cuticulia", "Laquorine", "Manucia", "Dixdoigts"],
+      "complements": ["Vernis", "Vernis Gel", "Base", "Top Coat", "Kit Manucure", "Séchage Rapide", "Pastel", "Dissolvant"]
+    },
+    "appliance": {
+      "names": ["Soufflard Ionique", "Lissandre Pro", "Boucletta 25", "Rasolin Duo", "Brossilla Visage", "Soufflard Voyage"],
+      "heads": ["Soufflard", "Lissandre", "Boucletta", "Rasolin", "Brossilla", "Miroitine", "Épilune", "Pinceline"],
+      "complements": ["Sèche-Cheveux", "Lisseur", "Fer à Boucler", "Rasoir", "Brosse Visage", "Miroir Lumineux", "Tondeuse", "Lot de Pinceaux"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Un bonheur|Un petit bonheur]",
+      "Ma salle de bain l'a adopté",
+      "[Rien à redire|Vraiment rien à redire]",
+      {"text": "[Cinq étoiles|Cinq étoiles, et bonne mine]", "about": ["stars"]},
+      "Je ne change plus",
+      {"text": "On me demande mon secret", "about": ["compliments"]},
+      {"text": "Déjà racheté", "about": ["repeat"]},
+      {"text": "Tout doux", "about": ["feel"], "kinds": ["skincare", "haircare"]},
+      {"text": "Mieux que les grandes marques", "about": ["comparison"]},
+      {"text": "Le bon rouge, enfin", "about": ["color"], "kinds": ["makeup", "nails"]},
+      {"text": "Il tient, il tient, il tient", "about": ["lasting"], "kinds": ["makeup", "nails", "perfume"]},
+      {"text": "Un parfum qui me ressemble", "about": ["scent"], "kinds": ["perfume"]}
+    ],
+    "4": [
+      "[Très bien|Très bon produit]",
+      "Presque parfait",
+      {"text": "Bonne surprise à petit prix", "about": ["price"]},
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]},
+      {"text": "Efficace, flacon capricieux", "about": ["bottle"], "kinds": ["skincare", "haircare", "perfume"]},
+      "Un bon produit du quotidien",
+      {"text": "Belle couleur, deux couches", "about": ["color", "texture"], "kinds": ["nails", "makeup"]},
+      {"text": "Il faut un peu de patience", "about": ["results"]},
+      {"text": "Bien, sans miracle", "about": ["results"]},
+      {"text": "Rapide et léger", "about": ["speed"], "kinds": ["appliance"]}
+    ],
+    "3": [
+      "[Correct|Correct, sans plus]",
+      "[Moyen|Plutôt moyen]",
+      {"text": "Ni bien ni mal", "about": ["results"]},
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "On en a pour son argent", "about": ["price"]},
+      {"text": "Je finirai le flacon", "about": ["quantity"], "kinds": ["skincare", "haircare", "perfume"]},
+      {"text": "Joli emballage, effet discret", "about": ["looks", "results"]},
+      "Pas pour moi, peut-être pour vous",
+      {"text": "Joli, jusqu'à midi", "about": ["lasting"], "kinds": ["makeup", "perfume"]}
+    ],
+    "2": [
+      "[Décevant|Assez décevant]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Beaucoup de promesses", "about": ["results"]},
+      {"text": "Ça colle", "about": ["texture"], "kinds": ["skincare", "haircare", "makeup"]},
+      {"text": "Ma peau a dit non", "about": ["skin"], "kinds": ["skincare", "makeup"]},
+      {"text": "Tout est dans l'emballage", "about": ["looks"]},
+      {"text": "Écaillé avant le dîner", "about": ["lasting"], "kinds": ["nails"]},
+      {"text": "Évaporé en une heure", "about": ["lasting"], "kinds": ["perfume"]},
+      {"text": "Retour à mon ancien", "about": ["comparison"]},
+      {"text": "Tiède, au mieux", "about": ["speed"], "kinds": ["appliance"]}
+    ],
+    "1": [
+      {"text": "[À éviter|À éviter absolument]", "about": ["advice"]},
+      {"text": "[1/10|1/10, et je me retiens]", "about": ["stars"]},
+      "Poubelle",
+      {"text": "Argent perdu", "about": ["price"]},
+      {"text": "Arrivé ouvert, reparti aussi vite", "about": ["delivery"]},
+      {"text": "Rouge partout, sauf au bon endroit", "about": ["skin"], "kinds": ["skincare", "makeup"]},
+      {"text": "Des cheveux de paille", "about": ["feel"], "kinds": ["haircare"]},
+      {"text": "Une odeur de garage", "about": ["scent"]},
+      {"text": "Aucun effet, sauf sur mon humeur", "about": ["results"]},
+      {"text": "En panne au deuxième matin", "about": ["durability"], "kinds": ["appliance"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "On m'a demandé si je rentrais de vacances, et je sortais d'une réunion.", "about": ["compliments"]},
+      {"text": "Trois semaines d'utilisation, et j'ai rangé tous les autres.", "about": ["comparison"]},
+      {"text": "Mon mari en utilise en cachette, et le niveau le trahit.", "about": ["family", "quantity"], "kinds": ["skincare", "haircare", "perfume"]},
+      {"text": "C'est le seul produit que je rachète avant d'en manquer.", "about": ["repeat"]},
+      {"text": "Une noisette suffit, et je parle d'une petite noisette.", "about": ["quantity"], "kinds": ["skincare", "haircare"]},
+      {"text": "Il a survécu à un mariage, aux larmes et au buffet.", "about": ["lasting"], "kinds": ["makeup"]},
+      {"text": "Une semaine de vaisselle, et pas un éclat.", "about": ["lasting"], "kinds": ["nails"]},
+      {"text": "Mes cheveux sont secs avant la fin de la chanson.", "about": ["speed"], "kinds": ["appliance"]},
+      {"text": "Un inconnu s'est retourné dans l'escalier pour demander le nom.", "about": ["compliments"], "kinds": ["perfume"]},
+      {"text": "Simple, efficace, et joli sur l'étagère.", "about": ["looks"]},
+      {"text": "Mes cheveux ont recommencé à m'obéir.", "about": ["feel"], "kinds": ["haircare"]}
+    ],
+    "4": [
+      {"text": "Très bon produit, avec un bouchon qui a son caractère.", "about": ["bottle"], "kinds": ["skincare", "haircare", "perfume", "nails"]},
+      {"text": "L'effet est réel, discret, et ça me convient très bien.", "about": ["results"]},
+      {"text": "J'enlève une étoile pour la taille du flacon, qui tient dans une poche de poupée.", "about": ["stars", "quantity"], "kinds": ["skincare", "haircare", "perfume", "nails"]},
+      {"text": "Parfait la semaine, un peu sage pour le samedi soir.", "kinds": ["makeup", "perfume", "nails"]},
+      {"text": "Il fait ce qu'il dit, et il le dit un peu fort.", "about": ["promise"]},
+      {"text": "Un bon produit, à condition de lire les trois lignes d'explications.", "about": ["manual"]},
+      {"text": "Bon marché, et ça ne se voit pas.", "about": ["price"]},
+      {"text": "Rapide et léger, avec un bruit de petit avion.", "about": ["speed", "noise"], "kinds": ["appliance"]}
+    ],
+    "3": [
+      {"text": "Ça ne fait pas de mal, et ça ne fait pas grand-chose d'autre.", "about": ["results"]},
+      {"text": "Je l'utilise quand l'autre est vide.", "about": ["comparison"]},
+      {"text": "L'emballage est superbe, et l'intérieur est là aussi.", "about": ["looks"]},
+      {"text": "Un jour sur deux, j'ai l'impression que ça marche.", "about": ["results"]},
+      {"text": "Joli le matin, souvenir l'après-midi.", "about": ["lasting"], "kinds": ["makeup", "perfume"]},
+      {"text": "Correct pour le prix, et le prix est correct.", "about": ["price"]},
+      {"text": "Ça chauffe, ça souffle, ça ira.", "about": ["speed"], "kinds": ["appliance"]},
+      {"text": "Ma sœur l'adore, je le tolère.", "about": ["family"]}
+    ],
+    "2": [
+      {"text": "J'ai suivi la notice pendant un mois, et seule la notice a changé d'aspect.", "about": ["manual", "results"]},
+      {"text": "Ça ne pénètre pas, ça attend.", "about": ["texture"], "kinds": ["skincare"]},
+      {"text": "La couleur du capuchon était très réussie.", "about": ["color"], "kinds": ["makeup", "nails"]},
+      {"text": "Le flacon fait du bruit, et il ne sort que de l'air.", "about": ["bottle"], "kinds": ["skincare", "haircare", "perfume"]},
+      {"text": "Une heure plus tard, il ne restait que le souvenir de la dépense.", "about": ["lasting", "price"], "kinds": ["perfume", "makeup"]},
+      {"text": "Mon oreiller en a davantage profité que moi.", "about": ["texture"], "kinds": ["skincare", "haircare", "makeup"]},
+      {"text": "On m'a demandé si j'avais bien dormi, et j'avais très bien dormi.", "about": ["compliments"]},
+      {"text": "Il tire les cheveux un par un, avec méthode.", "about": ["feel"], "kinds": ["appliance"]}
+    ],
+    "1": [
+      {"text": "Le flacon s'est vidé dans le colis, et le colis sent très bon.", "about": ["delivery"], "kinds": ["skincare", "haircare", "perfume", "nails"]},
+      {"text": "Je l'ai appliqué le soir, et regretté dès le matin.", "about": ["skin"], "kinds": ["skincare", "makeup"]},
+      {"text": "Ça sent le pneu, avec une note de vanille.", "about": ["scent"]},
+      {"text": "Date limite dépassée depuis deux ans, et ça se voyait.", "about": ["quality"], "except": ["appliance"]},
+      {"text": "J'ai mieux réussi avec de la mayonnaise.", "about": ["comparison"], "kinds": ["haircare", "skincare"]},
+      {"text": "Une étincelle, une odeur, un silence.", "about": ["durability"], "kinds": ["appliance"]},
+      {"text": "Le vernis est parti avec le premier savon.", "about": ["lasting"], "kinds": ["nails"]},
+      {"text": "Une perte de temps très joliment emballée.", "about": ["looks"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      "{subject} a gagné sa place sur le bord du lavabo en [trois jours|une semaine].",
+      "J'ai essayé {subject} par curiosité, et je continue par conviction.",
+      {"text": "J'avais un tiroir plein de produits à moitié finis, et {subject} l'a rendu inutile.", "about": ["comparison"]},
+      {"text": "Une amie m'a prêté {subject}, et elle ne l'a jamais revu.", "about": ["family"]},
+      {"text": "{subject} est la seule nouveauté de l'année que je garderai.", "about": ["comparison"]},
+      {"text": "Je me méfie des avant et des après, et pourtant me voilà.", "about": ["results"]},
+      {"text": "C'est mon [troisième|quatrième] achat, et je n'ai toujours rien trouvé à redire.", "about": ["repeat"]},
+      {"text": "Je ne passe que cinq minutes dans la salle de bain, et {subject} en fait bon usage.", "about": ["speed"]},
+      {"text": "Avec {subject}, ma peau a cessé de se plaindre dès la première semaine.", "about": ["skin"], "kinds": ["skincare"]},
+      {"text": "{subject} est resté en place du petit déjeuner au dernier métro.", "about": ["lasting"], "kinds": ["makeup"]},
+      {"text": "Pour la première fois, mes cheveux et moi voulions la même chose.", "about": ["feel"], "kinds": ["haircare"]},
+      {"text": "On me suit dans les couloirs depuis que je porte {subject}.", "about": ["compliments"], "kinds": ["perfume"]},
+      {"text": "{subject} s'applique bien même de la main gauche, et ma main gauche ne sait rien faire.", "about": ["texture"], "kinds": ["nails"]},
+      {"text": "{subject} a remplacé un appareil deux fois plus lourd et trois fois plus bruyant.", "about": ["comparison", "noise"], "kinds": ["appliance"]}
+    ],
+    "4": [
+      {"text": "{subject} est un bon produit, qui ne se prend pas pour un miracle.", "about": ["results"]},
+      {"text": "J'ai eu besoin de quelques essais pour bien doser {subject}.", "about": ["quantity"], "kinds": ["skincare", "haircare", "perfume", "makeup"]},
+      "{subject} gagne à être connu petit à petit, comme les gens sérieux.",
+      {"text": "Très bonne impression après [trois|quatre] semaines, avec une petite réserve.", "about": ["results"]},
+      {"text": "À ce prix, je n'espérais pas autant.", "about": ["price"]},
+      "{subject} fait partie de ma routine, juste derrière le café.",
+      {"text": "Je ne crois pas aux étiquettes, mais celle-ci n'exagère presque pas.", "about": ["promise"]},
+      {"text": "Avec {subject}, la couleur est jolie, et encore plus en deuxième couche.", "about": ["color", "texture"], "kinds": ["nails", "makeup"]},
+      {"text": "{subject} démarre fort, puis devient plus discret.", "about": ["lasting"], "kinds": ["perfume"]},
+      {"text": "{subject} chauffe vite, et il le fait savoir.", "about": ["speed", "noise"], "kinds": ["appliance"]}
+    ],
+    "3": [
+      "{subject} et moi, c'est une relation polie.",
+      "J'ai fini par comprendre {subject}, sans vraiment m'y attacher.",
+      {"text": "{subject} marche sur ma sœur, et beaucoup moins sur moi.", "about": ["family"]},
+      {"text": "Le flacon est magnifique, alors j'ai voulu y croire.", "about": ["looks"]},
+      {"text": "{subject} fait peut-être quelque chose, et je regarde tous les jours.", "about": ["results"]},
+      "Pas de drame avec {subject}, et pas de fête non plus.",
+      {"text": "J'attendais un peu mieux, au vu des avis.", "about": ["hype"]},
+      "{subject} rend service, les matins sans exigence."
+    ],
+    "2": [
+      "{subject} a eu un mois pour me plaire, et le mois est fini.",
+      {"text": "{subject} promet beaucoup sur le devant, et précise tout au dos, en petit.", "about": ["promise"]},
+      "Je voulais une bonne surprise, et j'ai eu la moitié du mot.",
+      {"text": "Tout le monde en parlait, et je comprends mieux pourquoi on n'en parle plus.", "about": ["hype"]},
+      {"text": "{subject} fait surtout travailler le coton.", "about": ["texture"], "kinds": ["skincare", "makeup", "nails"]},
+      {"text": "Après {subject}, il me faut un autre produit pour réparer.", "about": ["comparison"]},
+      {"text": "Le meilleur moment avec {subject}, c'est quand on l'ouvre.", "about": ["looks"]},
+      "{subject} mérite un effort, et j'en ai fait [trois|quatre]."
+    ],
+    "1": [
+      {"text": "{subject} a passé moins de temps chez moi que le livreur.", "about": ["delivery"]},
+      {"text": "Je n'ai utilisé {subject} qu'une fois, et il en a fallu deux pour l'enlever.", "about": ["texture"]},
+      "Je cherche encore à qui {subject} a pu rendre service.",
+      "{subject} m'a coûté une soirée, une serviette et un peu de dignité.",
+      {"text": "Depuis {subject}, je lis la liste des ingrédients, et je n'en dors plus.", "about": ["quality"], "except": ["appliance"]},
+      {"text": "J'ai une photo d'avant, une photo d'après, et je préfère avant.", "about": ["results"]},
+      {"text": "Le contenu ne ressemblait ni à la photo, ni à un cosmétique.", "about": ["quality"], "except": ["appliance"]},
+      {"text": "{subject} a rendu l'âme pendant que j'avais la moitié de la tête faite.", "about": ["durability"], "kinds": ["appliance"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Je le garde, et je cache le flacon.", "kinds": ["skincare", "haircare", "perfume", "nails", "makeup"]},
+      {"text": "Cinq étoiles, avec un teint assorti.", "about": ["stars"]},
+      "Si le fabricant l'arrête, je manifeste.",
+      {"text": "J'en offrirai à Noël, sans demander l'avis de personne.", "about": ["gift"]},
+      {"text": "Un seul conseil : prenez-en deux.", "about": ["advice", "repeat"]},
+      "Mon miroir et moi sommes d'accord.",
+      "Il fait exactement ce qu'il faut, et rien d'autre.",
+      {"text": "À ce prix, je me demande où est le piège.", "about": ["price"]},
+      "Je n'ai plus d'excuse pour avoir mauvaise mine."
+    ],
+    "4": [
+      {"text": "Je recommande, avec un miroir et un peu de patience.", "about": ["advice"]},
+      {"text": "Quatre étoiles, posées délicatement.", "about": ["stars"]},
+      {"text": "Je le rachèterai, sans doute en plus grand.", "about": ["repeat", "quantity"]},
+      "Un bon produit pour tous les jours.",
+      {"text": "Le prix aide beaucoup à l'aimer.", "about": ["price"]},
+      "Il ne lui manque pas grand-chose.",
+      "C'est un oui, prononcé calmement.",
+      "Il a mérité sa place sur l'étagère."
+    ],
+    "3": [
+      "Je le finis, et on se quitte bons amis.",
+      {"text": "Trois étoiles, en couche fine.", "about": ["stars"]},
+      {"text": "Demandez un échantillon avant.", "about": ["advice"]},
+      {"text": "À acheter en promotion, ou à se faire offrir.", "about": ["price", "gift"]},
+      "Il ira dans le sac de sport.",
+      "Je ne le rachèterai pas, et je ne le jetterai pas.",
+      "Peut-être que ça dépend des jours, ou de la lune.",
+      "D'autres en seront plus contents."
+    ],
+    "2": [
+      {"text": "Je retourne à mon savon.", "about": ["comparison"]},
+      {"text": "Deux étoiles, dont une pour le bouchon.", "about": ["stars"]},
+      {"text": "Mettez cet argent dans un bon café.", "about": ["price"]},
+      "Il finira au fond du tiroir, avec les autres.",
+      {"text": "À réserver aux gens très optimistes.", "about": ["advice"]},
+      {"text": "L'idée était jolie, et l'étiquette aussi.", "about": ["looks"]},
+      "Je n'en ferai pas une habitude.",
+      {"text": "Mon miroir n'a rien remarqué.", "about": ["results"]}
+    ],
+    "1": [
+      {"text": "Ne mettez pas ça sur quelqu'un que vous aimez.", "about": ["advice"]},
+      {"text": "Une étoile, parce qu'il en faut une.", "about": ["stars"]},
+      "Tout est parti à la poubelle, y compris mes illusions.",
+      {"text": "Je demande un remboursement, et des excuses à mon lavabo.", "about": ["service"]},
+      {"text": "L'eau claire est moins chère et marche mieux.", "about": ["price", "comparison"]},
+      "Il a trouvé son utilité, je m'en sers pour caler la fenêtre.",
+      "Je préfère encore vieillir.",
+      "Plus jamais, et j'ai bien rincé."
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Dommage,", "Hélas,"],
+  "lists": {
+    "pros": ["Les plus : {}.", "Points forts : {}.", "Ce que j'ai aimé : {}.", "On retient : {}."],
+    "cons": ["Les moins : {}.", "Points faibles : {}.", "Ce qui coince : {}.", "Ce que j'ai moins aimé : {}."]
+  },
+  "contexts": [
+    {"text": "J'ai [trente|quarante|cinquante] ans passés, [peu de temps le matin|deux enfants|un miroir sans pitié], et [une routine très courte|une étagère déjà pleine].", "about": ["place", "family"]},
+    {"text": "Je l'utilise [chaque matin|le soir|deux fois par semaine], depuis [un mois|six semaines|le début de l'année].", "about": ["place", "lasting"]},
+    {"text": "C'est [ma coiffeuse|ma fille|une collègue] qui m'en a parlé, et elle a [souvent raison|très bonne mine].", "about": ["place", "family"]},
+    {"text": "Je l'ai acheté [pour un mariage|avant l'hiver|sur un coup de tête], [en promotion|après avoir lu cinquante avis|sans rien lire].", "about": ["place", "price", "hype"]},
+    {"text": "J'ai la peau [sèche|sensible|grasse au milieu et sèche ailleurs], donc [je me méfie de tout|j'essaie toujours sur le poignet d'abord].", "about": ["place", "skin"], "kinds": ["skincare", "makeup"]},
+    {"text": "J'ai les cheveux [fins|épais|bouclés, et têtus], et [l'eau est très calcaire ici|la pluie ne m'aide pas].", "about": ["place", "feel"], "kinds": ["haircare", "appliance"]},
+    {"text": "Je travaille [en boutique|à l'hôpital|au contact du public], et je dois [tenir jusqu'au soir|avoir l'air de quelqu'un qui a dormi].", "about": ["place"]},
+    {"text": "On est [deux|trois] à se partager la salle de bain, donc [tout se sait|rien ne dure].", "about": ["place", "family"]}
+  ],
+  "premises": [
+    {"text": "Le modèle est vendu [dans une jolie boîte|dans un carton tout simple], avec [une notice en six langues|une petite carte|un échantillon d'autre chose].", "about": ["looks", "manual", "delivery"]},
+    {"text": "C'est [une petite marque|une marque que je ne connaissais pas|une marque de pharmacie], et [le nom est imprononçable|la gamme compte une dizaine de produits].", "about": ["hype"]},
+    {"text": "C'est un flacon de [trente|cinquante] millilitres, avec [une pompe|un couvercle à visser], à appliquer [matin et soir|le soir, sur peau propre].", "about": ["bottle", "quantity"], "kinds": ["skincare"]},
+    {"text": "Il existe en [huit|douze] teintes, et j'ai pris [la plus naturelle|celle du milieu|un rouge qui n'a peur de rien].", "about": ["color"], "kinds": ["makeup", "nails"]},
+    {"text": "Il s'utilise [sur cheveux mouillés|une fois par semaine|sur les pointes], et on laisse poser [deux|cinq] minutes.", "about": ["speed", "quantity"], "kinds": ["haircare"]},
+    {"text": "Ça commence par [un agrume|une figue|une fleur blanche], et ça finit sur [du bois|un peu de vanille|quelque chose de poudré].", "about": ["scent"], "kinds": ["perfume"]},
+    {"text": "Il a [deux|trois] vitesses, un câble [assez long|qui tourne], et [un étui en tissu|deux embouts que je confonds].", "about": ["speed", "build"], "kinds": ["appliance"]}
+  ],
+  "upturns": ["Cela dit,", "Tout de même,", "En revanche,", "Heureusement,"],
+  "aspects": {
+    "results": {
+      "positive": ["J'ai vu la différence au bout de dix jours, et d'habitude je n'en vois jamais."],
+      "negative": ["Au bout d'un mois, le seul changement visible est le niveau de mon compte."],
+      "reservation": ["L'effet met deux ou trois semaines à venir, donc ne jugez pas trop vite."],
+      "concession": ["Il y a un léger mieux, si on allume la bonne lampe."],
+      "pros": ["un résultat visible"],
+      "cons": ["un effet imaginaire"]
+    },
+    "price": {
+      "positive": [
+        {"text": "J'ai longtemps payé trois fois plus pour un joli nom, et je préfère maintenant un joli résultat.", "about": ["comparison"]}
+      ],
+      "negative": [
+        {"text": "Rapporté au litre, c'est plus cher qu'un grand cru, et on ne peut même pas le boire.", "except": ["appliance"]},
+        {"text": "Le prix est celui du haut de gamme, et le reste n'a pas suivi.", "kinds": ["appliance"]}
+      ],
+      "reservation": ["Ce n'est pas le moins cher, mais il me dure longtemps."],
+      "concession": ["Il n'était pas cher, et je me le répète souvent."],
+      "pros": ["un très bon rapport qualité-prix"],
+      "cons": ["un prix sans rapport avec le résultat"]
+    },
+    "scent": {
+      "positive": [
+        {"text": "L'odeur est légère, propre, et s'en va avant de fatiguer tout le monde.", "except": ["perfume"]},
+        {"text": "L'odeur évolue doucement dans la journée, et je l'aime à chaque étape.", "kinds": ["perfume"]}
+      ],
+      "negative": ["L'odeur entre dans la pièce avant moi, et y reste après mon départ."],
+      "reservation": ["Le parfum est un peu présent au début, et il se calme en dix minutes."],
+      "concession": ["L'odeur est agréable, une fois la fenêtre ouverte."],
+      "pros": ["une odeur agréable"],
+      "cons": ["une odeur entêtante"]
+    },
+    "compliments": {
+      "positive": [
+        "Ma mère a dit que j'avais bonne mine, et elle ne distribue pas ce genre de phrase au hasard."
+      ],
+      "negative": ["Une collègue m'a proposé de rentrer chez moi me reposer, et j'allais très bien."],
+      "reservation": ["Personne n'a rien remarqué, mais moi je le vois."],
+      "concession": ["On m'a dit que j'avais changé quelque chose, sans préciser dans quel sens."],
+      "pros": ["des compliments inattendus"],
+      "cons": ["des regards compatissants"]
+    },
+    "repeat": {
+      "positive": ["J'ai fini le premier il y a longtemps, et je garde toujours un exemplaire d'avance."],
+      "negative": ["J'en avais acheté deux pour profiter de l'offre, et je cherche un volontaire."],
+      "reservation": ["Je le rachèterai, en espérant qu'ils n'auront pas changé la formule entre-temps."],
+      "concession": [],
+      "pros": ["un produit que je rachète"],
+      "cons": ["aucune envie d'en reprendre"]
+    },
+    "manual": {
+      "positive": ["Le mode d'emploi tient en trois phrases, et la troisième dit que c'est fini."],
+      "negative": ["La notice est imprimée si petit qu'il faut une loupe, un phare et de la foi."],
+      "reservation": ["La notice manque de détails, et j'ai trouvé mon rythme sans elle."],
+      "concession": ["La notice est bien traduite, et je l'ai lue avec plaisir."],
+      "pros": ["un usage très simple"],
+      "cons": ["une notice illisible"]
+    },
+    "looks": {
+      "positive": ["L'objet est joli, sobre, et ne donne pas à la salle de bain des airs de pharmacie."],
+      "negative": ["Tout l'argent est passé dans l'emballage, et il en a fallu beaucoup."],
+      "reservation": ["La présentation est banale, et je ne l'expose pas, je l'utilise."],
+      "concession": [
+        {"text": "Le flacon est ravissant, et j'y mettrai peut-être une fleur.", "kinds": ["perfume", "skincare", "haircare"]}
+      ],
+      "pros": ["une jolie présentation"],
+      "cons": ["un emballage qui en fait trop"]
+    },
+    "delivery": {
+      "positive": ["Le colis est arrivé en deux jours, protégé comme un vase chinois."],
+      "negative": ["Le colis est arrivé écrasé, trempé, et avec l'étiquette de quelqu'un d'autre."],
+      "reservation": ["La livraison a traîné, mais tout était bien fermé."],
+      "concession": ["Le colis était très bien emballé, c'est même le plus réussi."],
+      "pros": ["une livraison soignée"],
+      "cons": ["un colis malmené"]
+    },
+    "quality": {
+      "positive": ["On sent un produit sérieux, régulier d'un achat à l'autre, sans mauvaise surprise."],
+      "negative": ["D'un achat à l'autre, ce n'est jamais tout à fait le même produit, et jamais mieux."],
+      "reservation": ["Le deuxième était un peu différent du premier, mais tout aussi bien."],
+      "concession": ["La qualité est correcte, au moins sur la moitié du produit."],
+      "pros": ["une qualité constante"],
+      "cons": ["une qualité au petit bonheur"]
+    },
+    "promise": {
+      "positive": [
+        "L'étiquette annonce trois choses, et les trois sont vraies, et c'en est presque inquiétant."
+      ],
+      "negative": ["L'étiquette annonce vingt ans de moins, et j'ai surtout perdu vingt minutes."],
+      "reservation": ["L'étiquette en promet un peu trop, et le produit en donne largement assez."],
+      "concession": ["La moitié des promesses est tenue, et c'est une bonne moyenne pour une étiquette."],
+      "pros": ["des promesses tenues"],
+      "cons": ["une étiquette menteuse"]
+    },
+    "family": {
+      "positive": ["Toute la maison s'en sert, y compris un adolescent qui refuse d'en parler."],
+      "negative": ["Même ma fille, qui essaie absolument tout, me l'a rendu sans un mot."],
+      "reservation": ["Ma sœur préfère une autre marque, et on en parle à chaque repas de famille."],
+      "concession": ["Ma nièce l'aime bien, et elle a six ans."],
+      "pros": ["bien pour toute la famille"],
+      "cons": ["refusé par toute la maison"]
+    },
+    "service": {
+      "positive": ["Un message au vendeur, une réponse le soir même, et un nouvel article dans la semaine."],
+      "negative": ["Le vendeur m'a répondu avec un code de réduction sur le même produit."],
+      "reservation": ["Le vendeur est aimable, et pas très pressé."],
+      "concession": ["Le remboursement a été rapide, et c'est ce qui a le mieux marché."],
+      "pros": ["un vendeur attentif"],
+      "cons": ["un vendeur introuvable"]
+    },
+    "routine": {
+      "positive": ["Il s'est glissé dans ma routine sans rien bousculer, entre les dents et le café."],
+      "negative": ["Il ajoute dix minutes à ma matinée, et je n'en avais déjà pas cinq."],
+      "reservation": ["Il demande un peu de régularité, et ce n'est pas ma plus grande qualité."],
+      "concession": ["Il occupe agréablement les dimanches de pluie."],
+      "pros": ["facile à intégrer au quotidien"],
+      "cons": ["beaucoup trop long à utiliser"]
+    },
+    "skin": {
+      "kinds": ["skincare", "makeup"],
+      "positive": ["Ma peau réagit à tout, même à la météo, et là elle n'a pas bronché."],
+      "negative": ["Le lendemain, j'avais des plaques rouges, réparties avec un certain sens de l'espace."],
+      "reservation": ["Ça picote un peu les premières secondes, puis plus rien."],
+      "concession": ["Ma peau l'a supporté, avec beaucoup de patience."],
+      "pros": ["doux pour les peaux sensibles"],
+      "cons": ["des rougeurs dès le lendemain"]
+    },
+    "texture": {
+      "kinds": ["skincare", "makeup", "nails", "haircare"],
+      "positive": ["La texture est fine, s'étale toute seule, et ne laisse aucune trace sur les vêtements."],
+      "negative": ["La texture est collante, et une mouche pourrait s'y installer pour l'hiver."],
+      "reservation": ["La texture est un peu épaisse, et il suffit d'en mettre moins."],
+      "concession": ["La texture est douce, avant d'être appliquée."],
+      "pros": ["une texture légère"],
+      "cons": ["une texture collante"]
+    },
+    "quantity": {
+      "kinds": ["skincare", "haircare", "perfume", "nails"],
+      "positive": ["Il en faut très peu, et le même flacon me suit depuis le printemps."],
+      "negative": ["Le flacon est à moitié vide dès l'ouverture, et l'autre moitié n'a pas tenu quinze jours."],
+      "reservation": ["Le format est petit, mais il en faut peu."],
+      "concession": [],
+      "pros": ["un flacon qui dure"],
+      "cons": ["un flacon minuscule"]
+    },
+    "bottle": {
+      "kinds": ["skincare", "haircare", "perfume"],
+      "positive": ["La pompe donne la bonne dose à chaque fois, et ne crache jamais sur le miroir."],
+      "negative": ["La pompe s'est bloquée le troisième jour, et je me bats depuis avec un couteau à beurre."],
+      "reservation": ["Le bouchon ferme mal, donc je le range debout."],
+      "concession": [],
+      "pros": ["une pompe bien dosée"],
+      "cons": ["une pompe qui se bloque"]
+    },
+    "lasting": {
+      "kinds": ["makeup", "nails", "perfume"],
+      "positive": ["Le soir, il est encore là, plus frais que moi et de bien meilleure humeur."],
+      "negative": ["Il disparaît avant le déjeuner, sans prévenir et sans laisser d'adresse."],
+      "reservation": ["Il faut une petite retouche en fin de journée, et ça prend dix secondes."],
+      "concession": ["Il tient très bien, pendant qu'on ne bouge pas."],
+      "pros": ["une excellente tenue"],
+      "cons": ["une tenue très courte"]
+    },
+    "color": {
+      "kinds": ["makeup", "nails"],
+      "positive": ["La teinte est exactement celle de la photo, et elle va avec mon teint d'hiver comme d'été."],
+      "negative": ["La teinte s'appelle « Pêche », et elle ressemble surtout au noyau."],
+      "reservation": ["La teinte est un peu plus foncée que prévu, et je m'y suis très bien fait."],
+      "concession": ["La couleur est belle, sur le dos de ma main."],
+      "pros": ["une très belle teinte"],
+      "cons": ["une teinte trompeuse"]
+    },
+    "feel": {
+      "kinds": ["haircare", "appliance"],
+      "positive": ["Mes cheveux sont doux, brillants, et ils restent à leur place même par grand vent."],
+      "negative": ["Mes cheveux ont pris la texture d'un paillasson, en moins accueillant."],
+      "reservation": ["Les pointes demandent encore un peu d'aide, mais le reste est superbe."],
+      "concession": ["Les racines sont très bien, et il me reste tout le reste."],
+      "pros": ["des cheveux doux et brillants"],
+      "cons": ["des cheveux secs et rêches"]
+    },
+    "speed": {
+      "kinds": ["appliance"],
+      "positive": ["Il est prêt en vingt secondes, et j'ai gagné un vrai petit déjeuner."],
+      "negative": ["Il met si longtemps à chauffer que mes cheveux sèchent tout seuls en attendant."],
+      "reservation": ["Il chauffe un peu fort au maximum, donc je reste au milieu."],
+      "concession": [],
+      "pros": ["prêt en quelques secondes"],
+      "cons": ["une chauffe interminable"]
+    },
+    "noise": {
+      "kinds": ["appliance"],
+      "positive": ["Il est assez discret pour s'en servir à six heures sans réveiller la maison."],
+      "negative": ["Il fait le bruit d'une tondeuse à gazon, et le chien a changé de chambre."],
+      "reservation": ["Il est un peu bruyant, et la radio l'est davantage."],
+      "concession": [],
+      "pros": ["un moteur discret"],
+      "cons": ["un bruit de chantier"]
+    },
+    "durability": {
+      "kinds": ["appliance"],
+      "positive": ["Il fonctionne tous les matins depuis un an, sans odeur de brûlé ni caprice."],
+      "negative": ["Il s'est arrêté au bout de trois semaines, avec une petite fumée très élégante."],
+      "reservation": ["Trop tôt pour juger la solidité, mais l'ensemble inspire confiance."],
+      "concession": [],
+      "pros": ["un appareil solide"],
+      "cons": ["une panne au bout de trois semaines"]
+    },
+    "travel": {
+      "positive": [
+        "Il m'accompagne dans tous mes voyages, et c'est la seule chose pour laquelle je ferais demi-tour."
+      ],
+      "negative": ["Je l'ai emporté un week-end, et toute ma valise le porte depuis."],
+      "reservation": ["Il est un peu encombrant pour un bagage à main, alors il voyage au milieu des pulls."],
+      "concession": ["Il voyage bien, et j'ai souvent souhaité qu'il parte sans moi."],
+      "pros": ["facile à emporter"],
+      "cons": ["un danger dans une valise"]
+    },
+    "season": {
+      "positive": ["Il a fait son travail par le gel de janvier et la chaleur d'août, sans demander de congé."],
+      "negative": ["L'hiver il ne fait rien, et l'été il fait le contraire de ce que je veux."],
+      "reservation": ["Il est au mieux en hiver, et à peine moins bon le reste de l'année."],
+      "concession": ["Les jours frais et nuageux, je n'ai rien contre lui."],
+      "pros": ["efficace en toute saison"],
+      "cons": ["perdu dès qu'il fait chaud"]
+    },
+    "gift": {
+      "positive": ["J'en ai offert un à ma meilleure amie, et elle ne m'appelle plus que pour en parler."],
+      "negative": ["J'ai voulu le donner, et trois personnes ont dit merci avant de repartir sans."],
+      "reservation": ["Ce n'est pas un cadeau très glamour, mais on m'en a redemandé."],
+      "concession": ["C'est un joli cadeau pour quelqu'un qu'on voit peu."],
+      "pros": ["un cadeau qui fait plaisir"],
+      "cons": ["impossible à offrir"]
+    }
+  }
+}

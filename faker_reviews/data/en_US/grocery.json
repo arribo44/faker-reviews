@@ -1,0 +1,466 @@
+{
+  "subjects": {
+    "coffee": {
+      "names": ["Millnoir Bold", "Cafferly Morning", "Millnoir Decaf", "Grand Ristrel", "Cafferly Pods", "Harborside Roast"],
+      "heads": ["Millnoir", "Cafferly", "Ristrel", "Kettlecomb Roasters", "Percoline", "Arabelline", "Brownmug", "Beanley & Daughter"],
+      "complements": ["Bold Beans", "Mild Ground", "Pods", "Decaf", "Espresso", "Slow Roast", "Capsules", "Morning Blend"]
+    },
+    "tea": {
+      "names": [
+        "Theodora Bergamot",
+        "Steepwell Evening",
+        "Theodora Green",
+        "Infusette Verbena",
+        "Mistleaf",
+        "Steepwell Digestion"
+      ],
+      "heads": ["Theodora", "Steepwell", "Infusette", "Mistleaf", "Camomellie", "Kettle Garden", "Samovary", "Leafington"],
+      "complements": ["Black Tea", "Green Tea", "Mint Verbena", "Chamomile", "Rooibos", "Earl Bergamot", "Red Berries", "Evening Blend"]
+    },
+    "snack": {
+      "names": [
+        "Crunchley Sea Salt",
+        "Nibblesworth Mix",
+        "Crunchley Paprika",
+        "Nutterby Roasted",
+        "Barlow Almond",
+        "Nibblesworth Party"
+      ],
+      "heads": ["Crunchley", "Nibblesworth", "Nutterby", "Barlow", "Crackerstone", "Popperell", "Pistachew", "Pretzelmoon"],
+      "complements": ["Chips", "Mixed Nuts", "Almond Bars", "Crackers", "Popcorn", "Pretzels", "Granola", "Dried Fruit"]
+    },
+    "candy": {
+      "names": [
+        "Chocolune Dark",
+        "Bonbeline Raspberry",
+        "Chocolune Hazelnut",
+        "Caramellow Sea Salt",
+        "Biscotender Vanilla",
+        "Marshmallory"
+      ],
+      "heads": ["Chocolune", "Bonbeline", "Caramellow", "Biscotender", "Marshmallory", "Nougatelle", "Pralington", "Licoricia"],
+      "complements": ["Dark Chocolate", "Milk Chocolate", "Caramels", "Cookies", "Marshmallows", "Fruit Jellies", "Sour Gummies", "Truffles"]
+    },
+    "pantry": {
+      "names": [
+        "Oliverin First",
+        "Pastarelle Whole Wheat",
+        "Aunt Lucette Sauce",
+        "Honeydale Acacia",
+        "Risotton Round",
+        "Mustardly Old Style"
+      ],
+      "heads": ["Oliverin", "Pastarelle", "Honeydale", "Risotton", "Mustardly", "Jarrington", "Flourish & Sons", "Tomatine"],
+      "complements": ["Olive Oil", "Pasta", "Honey", "Rice", "Mustard", "Tomato Sauce", "Flour", "Jam"]
+    },
+    "spice": {
+      "names": ["Pepperell Black", "Saffronia Pinch", "Currymont Mild", "Smoulder Paprika", "Granny's Herbs", "Vanillary Pods"],
+      "heads": ["Pepperell", "Saffronia", "Currymont", "Smoulder", "Nutmegan", "Cinnamoor", "Clovelly Bay", "Cuminster"],
+      "complements": ["Black Pepper", "Curry", "Smoked Paprika", "Cinnamon", "Herbs", "Chili Flakes", "Cumin", "Vanilla Pods"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Delicious|Truly delicious]",
+      "The cupboard now has a lock",
+      "[A treat|A real treat]",
+      {"text": "[Five stars|Five stars, and some crumbs]", "about": ["stars"]},
+      "I'd eat it standing up",
+      {"text": "Not for sharing", "about": ["family"]},
+      {"text": "Already reordered", "about": ["repeat"]},
+      {"text": "Just like Grandma's", "about": ["memory"]},
+      {"text": "Mornings make sense again", "about": ["taste"], "kinds": ["coffee", "tea"]},
+      {"text": "One bag, one movie", "about": ["quantity"], "kinds": ["snack", "candy"]},
+      {"text": "A pinch will do", "about": ["quantity"], "kinds": ["spice"]}
+    ],
+    "4": [
+      "[Very good|Very good, plain and simple]",
+      "A nice surprise",
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Tasty, and not too expensive", "about": ["price"]},
+      {"text": "Good taste, rebellious bag", "about": ["packaging"]},
+      {"text": "Nearly homemade", "about": ["memory"]},
+      {"text": "A bit salty, very good", "about": ["salt"], "kinds": ["snack", "pantry"]},
+      {"text": "A bit sweet, soon gone", "about": ["sugar", "quantity"], "kinds": ["candy"]},
+      {"text": "Smooth and pleasant", "about": ["taste"], "kinds": ["coffee", "tea"]}
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Rather average]",
+      "Edible",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "You get what you pay for", "about": ["price"]},
+      "Good every other time",
+      {"text": "Shy flavor", "about": ["taste"]},
+      "Fine in an emergency",
+      {"text": "Hot water with ideas", "about": ["taste"], "kinds": ["tea", "coffee"]}
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Cardboard has a taste too", "about": ["taste"]},
+      {"text": "A bag full of air", "about": ["quantity"]},
+      {"text": "Bland", "about": ["taste"]},
+      {"text": "Too much sugar", "about": ["sugar"], "kinds": ["candy", "snack", "pantry"]},
+      {"text": "More crumbs than cookies", "about": ["packaging"], "kinds": ["snack", "candy"]},
+      {"text": "Bitter, and so am I", "about": ["taste"], "kinds": ["coffee", "tea"]},
+      {"text": "Dust in a jar", "about": ["freshness"], "kinds": ["spice"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "[1/10|1/10, trash can included]", "about": ["stars"]},
+      "Inedible",
+      {"text": "Expired on arrival", "about": ["freshness"]},
+      {"text": "Even the dog declined", "about": ["family"]},
+      {"text": "Money gone", "about": ["price"]},
+      {"text": "Rancid", "about": ["freshness"]},
+      {"text": "One bite was plenty", "about": ["taste"]},
+      {"text": "The box tasted better", "about": ["packaging"]},
+      {"text": "Torn bag, decorated kitchen", "about": ["packaging", "delivery"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "I opened the bag for a taste, and I'm writing this next to an empty bag.", "about": ["quantity"]},
+      {"text": "I hide one behind the lentils, because nobody here likes lentils.", "about": ["family"]},
+      {"text": "It tastes like childhood, minus the homework.", "about": ["memory"]},
+      {"text": "I served it to guests, and they asked to take the rest home.", "about": ["guests"]},
+      {"text": "The best part of my day fits in a spoon.", "about": ["taste"]},
+      {"text": "Third order, and I now keep a calendar so I never run out.", "about": ["repeat"]},
+      {"text": "The first sip made peace between me and Monday.", "about": ["taste"], "kinds": ["coffee", "tea"]},
+      {"text": "Crunchy enough to wake the neighbors.", "about": ["texture"], "kinds": ["snack"]},
+      {"text": "Two squares a night, I said.", "about": ["quantity"], "kinds": ["candy"]},
+      {"text": "My pasta finally has something to say.", "about": ["recipe"], "kinds": ["pantry", "spice"]}
+    ],
+    "4": [
+      {"text": "Very good, with an easy-open tab that isn't.", "about": ["packaging"]},
+      {"text": "Real flavor, and a bag slightly too small for my appetite.", "about": ["taste", "quantity"]},
+      {"text": "One star off, because there's none left.", "about": ["stars", "quantity"]},
+      "Good on weekdays, and excellent on Sundays.",
+      {"text": "A little pricey, and I didn't even pretend to hesitate.", "about": ["price"]},
+      {"text": "Mild, fragrant, and ready before my eyes are.", "about": ["taste"], "kinds": ["coffee", "tea"]},
+      {"text": "A bit too much salt, and far too much fun.", "about": ["salt"], "kinds": ["snack"]},
+      {"text": "It works wonders in soup, and even on eggs.", "about": ["recipe"], "kinds": ["spice", "pantry"]}
+    ],
+    "3": [
+      "It isn't bad, and that's the longest sentence I could come up with.",
+      "It fills, it passes, it's forgotten.",
+      {"text": "Good on the first day, and much less so on reopening.", "about": ["freshness"]},
+      {"text": "The flavor is there, standing at the back.", "about": ["taste"]},
+      {"text": "Very good with something else on top.", "about": ["recipe"]},
+      {"text": "My daughter loves it, and I love watching her.", "about": ["family"]},
+      {"text": "It's hot, it's brown, it's fine.", "about": ["taste"], "kinds": ["coffee", "tea"]},
+      {"text": "Not good enough to buy again, and too good to throw out.", "about": ["repeat"]}
+    ],
+    "2": [
+      {"text": "There's a lovely photo of fruit on the box, and that's all the fruit there is.", "about": ["ingredients"]},
+      {"text": "It tastes like food described over the phone.", "about": ["taste"]},
+      {"text": "I shared it with my coworkers, and now they eat elsewhere.", "about": ["guests"]},
+      {"text": "Lots of bag, some air, and three survivors.", "about": ["quantity"], "kinds": ["snack", "candy"]},
+      {"text": "The flavor arrives, looks around, and leaves.", "about": ["taste"]},
+      {"text": "You need four spoonfuls to notice anything, and mostly you notice your arm.", "about": ["quantity"], "kinds": ["spice", "coffee"]},
+      {"text": "It sticks to the pan, to the teeth and to the memory.", "about": ["texture"], "kinds": ["pantry", "candy"]},
+      {"text": "Half of it was powder, and it wasn't sold as a powder.", "about": ["texture", "packaging"], "kinds": ["snack", "candy", "pantry"]}
+    ],
+    "1": [
+      {"text": "I spat it out, very politely.", "about": ["taste"]},
+      {"text": "It had expired over the summer, and the smell had noticed.", "about": ["freshness"]},
+      {"text": "I gave the rest to the pigeons, and they left.", "about": ["family"]},
+      {"text": "The jar arrived in two halves, and the contents in a single puddle.", "about": ["delivery"], "kinds": ["pantry", "spice"]},
+      {"text": "A taste of soap, with a finish of old drawer.", "about": ["taste"]},
+      {"text": "I read the ingredients afterwards, which was a mistake.", "about": ["ingredients"]},
+      {"text": "It tastes like the water that washed a coffee pot.", "about": ["taste"], "kinds": ["coffee"]},
+      {"text": "I didn't finish it, and I always finish.", "about": ["taste"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "{subject} vanished from the cupboard in [two|three] days, and I live alone with a cat.", "about": ["quantity"]},
+      {"text": "I tried {subject} at a friend's house, and ordered some before dessert.", "about": ["guests"]},
+      {"text": "Since {subject}, I've been getting up [ten|fifteen] minutes early, which made the family news.", "about": ["habit"]},
+      "I never planned to review food, and {subject} deserves a poem.",
+      {"text": "{subject} tastes the way the others only look.", "about": ["taste", "photo"]},
+      {"text": "I'd been chasing this flavor since a vacation in [2009|2012].", "about": ["memory"]},
+      {"text": "{subject} is part of the family now, and easier to live with than most.", "about": ["family"]},
+      {"text": "I'd heard good things about {subject}, and not nearly enough of them.", "about": ["hype"]},
+      {"text": "This is my [fourth|fifth] order, so I think I'm allowed an opinion.", "about": ["repeat"]},
+      {"text": "{subject} turns a Tuesday into an actual morning.", "about": ["habit"], "kinds": ["coffee", "tea"]},
+      {"text": "{subject} and I watched a movie together, and only one of us saw the end.", "about": ["quantity"], "kinds": ["snack", "candy"]},
+      {"text": "One pinch of {subject}, and my soup went on vacation.", "about": ["recipe"], "kinds": ["spice"]},
+      {"text": "My guests think I can cook, thanks to {subject}.", "about": ["recipe", "guests"], "kinds": ["pantry", "spice"]}
+    ],
+    "4": [
+      {"text": "{subject} is very good, and I weigh my words, since I'm already weighing everything else.", "about": ["quantity"]},
+      "A good find, except for one small detail.",
+      {"text": "{subject} surprised me, in the nice way, by the second bite.", "about": ["taste"]},
+      {"text": "It was meant to be a one-time thing, and it stayed on the shopping list.", "about": ["repeat"]},
+      {"text": "{subject} may not be the best on earth, but it rules my cupboard.", "about": ["comparison"]},
+      {"text": "For the price, {subject} holds its head high.", "about": ["price"]},
+      {"text": "{subject} is honest, simple, and doesn't overdo it.", "about": ["taste"]},
+      {"text": "{subject} needs a slightly bigger dose than advertised, and pays it back.", "about": ["quantity"], "kinds": ["coffee", "tea", "spice"]}
+    ],
+    "3": [
+      {"text": "{subject} goes down easily, and never speaks up.", "about": ["taste"]},
+      "I finished {subject} on principle, and it was no tragedy.",
+      "{subject} is good, for something bought without my glasses on.",
+      {"text": "I was promised a great moment, and I got a moment.", "about": ["hype"]},
+      {"text": "{subject} depends a lot on what you put next to it.", "about": ["recipe"]},
+      {"text": "Half of the household likes {subject}, and the other half has a point.", "about": ["family"]},
+      {"text": "{subject} looks like the photo, only less convinced.", "about": ["photo"]}
+    ],
+    "2": [
+      {"text": "{subject} smells wonderful, and the taste didn't follow.", "about": ["smell", "taste"]},
+      {"text": "I wanted to like {subject}, and my taste buds voted otherwise.", "about": ["taste"]},
+      {"text": "{subject} looks like something good, seen from across the street.", "about": ["photo"]},
+      {"text": "Three attempts with {subject}, three recipes, and the same silence at the table.", "about": ["recipe"]},
+      {"text": "They must have changed the recipe of {subject}, or else I've changed.", "about": ["comparison"]},
+      {"text": "{subject} is closer to the memory of a taste than to a taste.", "about": ["taste"]},
+      {"text": "The packaging of {subject} makes you hungry, and that's where it ends.", "about": ["packaging"]}
+    ],
+    "1": [
+      {"text": "{subject} is the first thing my fifteen-year-old has ever turned down.", "about": ["family"]},
+      {"text": "I opened {subject}, and closed the kitchen.", "about": ["smell"]},
+      {"text": "{subject} was past its date, and probably past a few borders.", "about": ["freshness"]},
+      {"text": "One bite of {subject}, two glasses of water, and a long think.", "about": ["taste"]},
+      {"text": "I took it for a prank, and then I read the label again.", "about": ["ingredients"]},
+      {"text": "{subject} came already open, and somebody had already given up.", "about": ["delivery"]},
+      {"text": "I eat everything, except {subject}, as of now.", "about": ["taste"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Recommended, on condition that you leave me some.", "about": ["advice"]},
+      {"text": "Five stars, and I'm licking the spoon.", "about": ["stars"]},
+      {"text": "I bought six more, which should see me through to Thursday.", "about": ["repeat"]},
+      "If they ever stop selling it, I'm moving.",
+      "My shopping list now begins with this.",
+      {"text": "The price is tiny next to the pleasure.", "about": ["price"]},
+      "It must be snack time somewhere.",
+      "Please excuse me, I have a cupboard to open."
+    ],
+    "4": [
+      {"text": "Recommended, no special occasion required.", "about": ["advice"]},
+      {"text": "Four stars, and a small thirst.", "about": ["stars"]},
+      {"text": "I'll get it again, in the family size.", "about": ["repeat", "quantity"]},
+      "A good friend to have in the cupboard.",
+      {"text": "For the money, it's a bargain.", "about": ["price"]},
+      "Some little thing is missing, and I can live without it.",
+      "It's good, and sometimes that's plenty."
+    ],
+    "3": [
+      "I'll finish the bag, on some rainy day.",
+      {"text": "Three stars, at room temperature.", "about": ["stars"]},
+      {"text": "Try it at somebody else's house first.", "about": ["advice"]},
+      {"text": "On sale, why not.", "about": ["price"]},
+      {"text": "It will do very well in a cake.", "about": ["recipe"]},
+      {"text": "I won't be crossing the street for more.", "about": ["repeat"]},
+      "No hunger, no regrets."
+    ],
+    "2": [
+      {"text": "I'm returning to my usual brand.", "about": ["comparison"]},
+      {"text": "Two stars, one per bite.", "about": ["stars"]},
+      {"text": "Taste it first, or don't taste it.", "about": ["advice"]},
+      "It will stay at the back of the cupboard, with the quinoa.",
+      {"text": "Spend that money at a real bakery.", "about": ["price"]},
+      {"text": "The box will be nice for buttons.", "about": ["packaging"]},
+      "Another time, or not."
+    ],
+    "1": [
+      {"text": "Don't give it to anyone, not even a neighbor.", "about": ["advice", "guests"]},
+      {"text": "One star, for the compost.", "about": ["stars"]},
+      {"text": "I should have eaten the receipt instead.", "about": ["price"]},
+      "Please return my appetite.",
+      "Even starving, I'd pass.",
+      "My sink had a taste, and it backed up.",
+      {"text": "Refunded, and rinsed.", "about": ["service"]}
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "Sadly,", "Then again,", "The trouble is,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothers me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "I cook [every evening|on Sundays|mostly with a can opener], for [four people|two|a tough crowd].", "about": ["place", "family"]},
+    {"text": "I picked it up [when my usual was sold out|on a coworker's advice|on a hungry evening], in [the small size|a pack of three|a sale].", "about": ["place", "price"]},
+    {"text": "My diet is [low in sugar|gluten-free|more or less everything], and I read [every label|labels when it's too late].", "about": ["place", "ingredients"]},
+    {"text": "Home is [in the country|far from the big stores|right above a bakery], so [I order a lot|the competition is fierce].", "about": ["place", "delivery"]},
+    {"text": "It has become [my snack|my little ritual|the four o'clock break] at [the office|the allotment|the building site].", "about": ["place", "habit"]},
+    {"text": "I tested it on [my parents|the whole team|three children], [without a word of warning|blindfolded|on a Saturday at noon].", "about": ["place", "guests", "family"]},
+    {"text": "The bag was opened [a month ago|last week|last night], and [there's a little left|it lives in the fridge|I'm keeping an eye on it].", "about": ["place", "freshness"]}
+  ],
+  "premises": [
+    {"text": "The pack weighs [nine ounces|a full pound], with [a zip closure|a little ribbon|a lid], and [a recipe on the back|the family history on the back|twelve languages on the back].", "about": ["packaging", "quantity"]},
+    {"text": "The ingredient list is [short|readable|fairly short], and it's made [by hand, says the label|not very far from here|in a way they explain on the side].", "about": ["ingredients"]},
+    {"text": "There are [four|six] versions, and I took [the classic|the strongest|the one with the green label].", "about": ["taste"]},
+    {"text": "It brews in [three|four] minutes, [in a very plain coffee maker|in an old teapot|at the office, in a chipped mug].", "about": ["habit"], "kinds": ["coffee", "tea"]},
+    {"text": "You can put it [in a soup|on eggs|in a marinade] or [on a pizza|in a casserole|straight onto bread].", "about": ["recipe"], "kinds": ["pantry", "spice"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "taste": {
+      "positive": [
+        "The flavor is clean and round, and stays long enough for you to close your eyes.",
+        "Every bite tastes as good as the first, and I checked all the way to the last."
+      ],
+      "negative": [
+        "The flavor reminds me of a photocopy, made on a machine that's running out of ink.",
+        "There's a metallic aftertaste that shows up late and leaves even later."
+      ],
+      "reservation": ["The flavor is a little milder than expected, and within two days I was used to it."],
+      "concession": ["The flavor is pleasant, for the first three seconds."],
+      "pros": ["an honest flavor"],
+      "cons": ["a bland flavor"]
+    },
+    "smell": {
+      "positive": [
+        "The smell gets out of the bag before the spoon goes in, and the whole kitchen turns around."
+      ],
+      "negative": ["The smell brings back a locker room, the day after a rainy game."],
+      "reservation": ["The smell is discreet, and luckily the flavor takes over."],
+      "concession": ["It smells wonderful, as long as the bag is shut."],
+      "pros": ["a delicious smell"],
+      "cons": ["a suspicious smell"]
+    },
+    "freshness": {
+      "positive": ["The date was far off, the contents perfectly fresh, and a month later they still are."],
+      "negative": ["There were four days left before the date, and I had ordered twelve of them."],
+      "reservation": ["Close it properly, or it loses some of its character."],
+      "concession": ["The expiration date was very easy to read."],
+      "pros": ["really fresh"],
+      "cons": ["a short expiration date"]
+    },
+    "packaging": {
+      "positive": ["The bag really does reseal, and nothing has escaped into my cupboard."],
+      "negative": ["The easy-open corner took scissors, a knife, and then an apology to the children."],
+      "reservation": ["The bag tears a little sideways, and a clothespin deals with it."],
+      "concession": ["The box is very pretty, and looked good on the shelf."],
+      "pros": ["practical packaging"],
+      "cons": ["infernal packaging"]
+    },
+    "quantity": {
+      "positive": ["The portion is generous, and I even managed to leave some, once."],
+      "negative": ["The bag is as big as a pillow, and the contents fit in one hand."],
+      "reservation": ["The pack is small, so I use a small plate, for the illusion."],
+      "concession": ["There wasn't much of it, and for once that was better."],
+      "pros": ["a generous size"],
+      "cons": ["portions for a sparrow"]
+    },
+    "price": {
+      "positive": [
+        {"text": "It costs less than my usual brand, and my usual brand ought to be worried.", "about": ["comparison"]}
+      ],
+      "negative": ["By the pound it's the price of jewelry, and jewelry keeps longer."],
+      "reservation": ["It's a bit expensive, so I save it for the days that deserve it."],
+      "concession": ["The price was low, and it was the only satisfying part."],
+      "pros": ["a very good price"],
+      "cons": ["a price that's hard to swallow"]
+    },
+    "ingredients": {
+      "positive": ["The ingredient list fits on one line, and I can pronounce all of it."],
+      "negative": ["The ingredient list is so long that it probably has its own publisher."],
+      "reservation": ["There are one or two ingredients I could do without, in very small print."],
+      "concession": ["The ingredients are fine, taken one by one."],
+      "pros": ["a short ingredient list"],
+      "cons": ["mysterious ingredients"]
+    },
+    "texture": {
+      "positive": ["The texture is exactly the one you hope for, from the first handful to the last."],
+      "negative": ["The texture wavers between sand and glue, and never makes up its mind."],
+      "reservation": ["The texture is a surprise the first time, and then it grows on you."],
+      "concession": ["The texture is consistent, from one end of the disappointment to the other."],
+      "pros": ["a perfect texture"],
+      "cons": ["a strange texture"]
+    },
+    "family": {
+      "positive": ["The kids want more, and have learned to spell the name for the shopping list."],
+      "negative": ["The kids pushed it to the edge of the plate, neatly lined up with the zucchini."],
+      "reservation": ["My husband prefers the other one, which leaves more for me."],
+      "concession": ["The cat thought the box was fantastic."],
+      "pros": ["popular with the kids"],
+      "cons": ["rejected by the kids"]
+    },
+    "guests": {
+      "positive": ["I served some to a friend who likes nothing, and she asked where I'd found it."],
+      "negative": ["I served some to my guests, and conversation stopped while everybody looked for water."],
+      "reservation": ["My guests were polite at first, and then openly interested."],
+      "concession": ["My guests had a lot to say about the tablecloth."],
+      "pros": ["perfect for company"],
+      "cons": ["risky with guests"]
+    },
+    "recipe": {
+      "positive": ["I've used it in [three|four] recipes, and it improved all the ones I usually ruin."],
+      "negative": ["It managed to spoil a casserole, which even my oven had never done."],
+      "reservation": ["It needs some company, such as bread or patience."],
+      "concession": ["Mixed with something else, it's very easy to forget."],
+      "pros": ["easy to cook with"],
+      "cons": ["goes with nothing"]
+    },
+    "delivery": {
+      "positive": ["Ordered on Monday, tasted on Wednesday, and packed with paper on every side."],
+      "negative": ["The package came after a week in full sun, and the contents had changed state."],
+      "reservation": ["Delivery took a while, and the wait made me hungry."],
+      "concession": ["Delivery was quick, and I'd have welcomed a few more days."],
+      "pros": ["quick delivery"],
+      "cons": ["a crushed package"]
+    },
+    "habit": {
+      "positive": ["It has become the little appointment of my day, and I'm never late for it."],
+      "negative": ["I tried to make a habit of it, and my stomach filed an appeal."],
+      "reservation": ["I don't have it daily, and that takes some willpower."],
+      "concession": ["Once a year, I could see myself doing it."],
+      "pros": ["a small daily pleasure"],
+      "cons": ["no desire for seconds"]
+    },
+    "comparison": {
+      "positive": ["I've tasted about ten others, and they all went to my brother."],
+      "negative": ["Any brand from the bottom shelf does better, and without making speeches."],
+      "reservation": ["It doesn't dethrone my favorite, but it sits right beside it."],
+      "concession": ["I've had worse, once, in a school cafeteria."],
+      "pros": ["better than the big brands"],
+      "cons": ["worse than the store brand"]
+    },
+    "memory": {
+      "positive": ["It brought back a taste of summer vacation that I thought had closed for good."],
+      "negative": ["It reminded me of the cafeteria, on a Thursday, and I hadn't asked."],
+      "reservation": ["It isn't quite the one from my childhood, but they must have been neighbors."],
+      "concession": ["It hints at something good, without saying what."],
+      "pros": ["a taste of childhood"],
+      "cons": ["memories of the cafeteria"]
+    },
+    "energy": {
+      "positive": ["It keeps me going until the next meal, with no slump and no emergency toast."],
+      "negative": ["Half an hour later I was hungry again, and slightly queasy."],
+      "reservation": ["It doesn't replace a meal, and I made a serious attempt."],
+      "concession": ["It's filling, in that you no longer want anything."],
+      "pros": ["nice and filling"],
+      "cons": ["heavy on the stomach"]
+    },
+    "service": {
+      "positive": ["One of the packs was damaged, and the seller sent two more without any argument."],
+      "negative": ["The seller answered that this was normal, and I don't know what they meant."],
+      "reservation": ["The seller does reply, with a slight time difference."],
+      "concession": ["The seller refunded me, like somebody with a lot of practice."],
+      "pros": ["a reliable seller"],
+      "cons": ["a silent seller"]
+    },
+    "sugar": {
+      "kinds": ["candy", "snack", "pantry"],
+      "positive": ["It's just sweet enough, and you can taste something besides sugar, which is getting rare."],
+      "negative": ["It's so sweet that my teeth made their own dentist appointment."],
+      "reservation": ["It's a touch too sweet, and a black coffee restores the peace."],
+      "concession": [],
+      "pros": ["not too sweet"],
+      "cons": ["far too sweet"]
+    },
+    "strength": {
+      "kinds": ["coffee", "tea", "spice"],
+      "positive": ["It has body and character, and never raises its voice."],
+      "negative": ["I doubled the dose, then tripled it, and the water hardly noticed."],
+      "reservation": ["It's rather strong, so start small if you're attached to your sleep."],
+      "concession": ["It's very mild, and wakes nobody up."],
+      "pros": ["real character"],
+      "cons": ["a watered-down taste"]
+    }
+  }
+}

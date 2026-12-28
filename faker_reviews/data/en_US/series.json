@@ -442,6 +442,7 @@
       {"text": "I've seen worse, I've seen better, often on the same evening.", "about": ["comparison"]}
     ],
     "2": [
+      "Nothing shameful in it, and nothing to talk about either.",
       {"text": "Read the summary, and save yourself nine hours.", "about": ["advice", "time"]},
       {"text": "Two stars for the actors, who are innocent.", "about": ["stars", "acting"], "except": ["reality", "animation"]},
       {"text": "I'm stopping here, and I don't think anyone will mind.", "about": ["quit"]},
@@ -451,6 +452,7 @@
       {"text": "I'll keep the opening credits, and they can have the rest back.", "about": ["theme"]}
     ],
     "1": [
+      "Nine episodes later, my couch and I are no longer speaking.",
       {"text": "Run, or take a nap.", "about": ["advice"]},
       {"text": "One star, because zero isn't on the menu.", "about": ["stars"]},
       {"text": "If there's a second season, please don't tell me.", "about": ["next", "season"]},

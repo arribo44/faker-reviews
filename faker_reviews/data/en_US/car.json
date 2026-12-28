@@ -1,0 +1,469 @@
+{
+  "subjects": {
+    "tire": {
+      "names": [
+        "Gripmore Winter",
+        "Rollandale 205",
+        "Rimsby Alloy",
+        "Gripmore All-Season",
+        "Pressley Duo",
+        "Rollandale Inflator"
+      ],
+      "heads": ["Gripmore", "Rollandale", "Rimsby", "Tarmacker", "Valvington", "Patchwell", "Adherix", "Hubcapella"],
+      "complements": ["Winter Tire", "Summer Tire", "All-Season", "Hubcaps", "Air Compressor", "Snow Chains", "Repair Kit", "Pressure Gauge"]
+    },
+    "lighting": {
+      "names": ["Beamwell White", "Blinkerton Duo", "Beamwell Fog", "Glowsby Dome", "Blinkerton Rear", "Fireflyer LED"],
+      "heads": ["Beamwell", "Blinkerton", "Glowsby", "Fireflyer", "Lowbeam & Co", "Raymond Bright", "Nightclear", "Greenlight & Sons"],
+      "complements": ["LED Bulbs", "Headlights", "Tail Lights", "Fog Lights", "Turn Signals", "Dome Light", "LED Bar", "Marker Lights"]
+    },
+    "cleaning": {
+      "names": ["Lusterby Wax", "Shinewell Wheels", "Foamington Auto", "Lusterby Dash", "Ragmore 12-Pack", "Vacuroad"],
+      "heads": ["Lusterby", "Shinewell", "Foamington", "Ragmore", "Vacuroad", "Sprayborne", "Tarlift", "Glassette"],
+      "complements": ["Car Shampoo", "Wax", "Wheel Cleaner", "Microfiber Cloths", "Vacuum", "Washer Fluid", "Sponge", "Scratch Remover"]
+    },
+    "interior": {
+      "names": [
+        "Coverley Leather",
+        "Matterhorn Rubber",
+        "Wheelcozy Winter",
+        "Coverley Dog",
+        "Shadewell Windshield",
+        "Matterhorn Trunk"
+      ],
+      "heads": ["Coverley", "Matterhorn", "Wheelcozy", "Shadewell", "Headrestly", "Trunkmate", "Seatmoon", "Cabinette"],
+      "complements": [
+        "Seat Covers",
+        "Floor Mats",
+        "Steering Wheel Cover",
+        "Sun Shade",
+        "Trunk Organizer",
+        "Cushion",
+        "Headrest",
+        "Cargo Liner"
+      ]
+    },
+    "part": {
+      "names": ["Stopwell Front", "Wiperby Duo", "Filterford Air", "Sparkling & Co Ignition", "Wiperby Rear", "Batterson 60"],
+      "heads": ["Stopwell", "Wiperby", "Filterford", "Sparkling & Co", "Batterson", "Beltane", "Shockley", "Jointwell"],
+      "complements": ["Brake Pads", "Wiper Blades", "Air Filter", "Oil Filter", "Spark Plugs", "Battery", "Belt", "Shocks"]
+    },
+    "gadget": {
+      "names": ["Phonecradle", "Dashcamel", "Chargely Double", "Phonecradle Magnetic", "Diagnostix", "Dashcamel Night"],
+      "heads": ["Phonecradle", "Dashcamel", "Chargely", "Diagnostix", "Reversa", "Jumpstarter Joe", "Handsfreely", "Routefinch"],
+      "complements": ["Phone Mount", "Dash Cam", "Car Charger", "Code Reader", "Backup Camera", "Jump Starter", "Hands-Free Kit", "Alarm"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Flawless|Simply flawless]",
+      {"text": "My old car looks younger", "about": ["looks"]},
+      "[No complaints|No complaints, engine on]",
+      {"text": "[Five stars|Five stars, full tank]", "about": ["stars"]},
+      {"text": "Installed in ten minutes", "about": ["setup"]},
+      {"text": "Better than the factory part", "about": ["comparison"]},
+      {"text": "My mechanic nodded", "about": ["mechanic"]},
+      {"text": "Money well saved", "about": ["price"]},
+      {"text": "Quiet on the road", "about": ["noise"]},
+      {"text": "Night fell, and I can see it", "about": ["brightness"], "kinds": ["lighting"]},
+      {"text": "Glued to the road", "about": ["grip"], "kinds": ["tire"]}
+    ],
+    "4": [
+      "[Very good|Very good product]",
+      {"text": "Good price, good part", "about": ["price"]},
+      "Nearly perfect",
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Fits well, thin manual", "about": ["fit", "manual"]},
+      "Gets the job done",
+      "A nice surprise",
+      {"text": "Sturdy, slightly noisy", "about": ["noise", "build"]},
+      {"text": "Pretty, give or take half an inch", "about": ["fit"]}
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Rather average]",
+      "It rolls",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "You get what you pay for", "about": ["price"]},
+      "Good enough until New Year",
+      {"text": "Universal, more or less", "about": ["fit"]},
+      {"text": "Fine, on a dry day", "about": ["weather"]}
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Three holes, two in line", "about": ["fit"]},
+      {"text": "Too fragile", "about": ["build"]},
+      {"text": "Nothing like the photo", "about": ["photo"]},
+      {"text": "Rattles like a saucepan", "about": ["noise"]},
+      {"text": "Worn out before the oil change", "about": ["build"]},
+      {"text": "Poor fit", "about": ["fit"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "[1/10|1/10, towing included]", "about": ["stars"]},
+      {"text": "Dead at the first turn", "about": ["build"]},
+      {"text": "Dangerous", "about": ["safety"]},
+      {"text": "Money gone", "about": ["price"]},
+      {"text": "Not for my car, or any other", "about": ["fit"]},
+      {"text": "Back to the shop", "about": ["returns"]},
+      {"text": "Melted in the sun", "about": ["weather"]},
+      "The bus is fine too"
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "My mechanic asked where I'd bought it, and my mechanic never asks anything.", "about": ["mechanic"]},
+      {"text": "Ten minutes to install, five of them spent finding a flat curb.", "about": ["setup"]},
+      {"text": "It cost less than a tank of gas, and it'll go further.", "about": ["price"]},
+      {"text": "My car is [fifteen|eighteen], and people guess twelve.", "about": ["looks"]},
+      {"text": "Two winters, twenty thousand miles, and never a cross word.", "about": ["build"]},
+      {"text": "It went into place with a small click, and I'm very fond of that click.", "about": ["fit"]},
+      {"text": "My passengers have let go of the handle.", "about": ["safety"]},
+      {"text": "For once, I saw the deer before it saw me.", "about": ["brightness"], "kinds": ["lighting"]},
+      {"text": "The dog has his seat back, and the seat has its color back.", "kinds": ["interior", "cleaning"]},
+      {"text": "Some foam, some sun, and the neighbor put on his glasses.", "about": ["looks"], "kinds": ["cleaning"]}
+    ],
+    "4": [
+      {"text": "Very good part, with a manual by a man of few words.", "about": ["manual"]},
+      {"text": "It all fits except for one clip, and the clip lost.", "about": ["fit"]},
+      {"text": "One star off for the sticker, which will outlive the car.", "about": ["stars", "looks"]},
+      {"text": "Good price, easy install, and a single screw too many.", "about": ["price", "setup"]},
+      {"text": "Effective, and a little less quiet than promised.", "about": ["noise"]},
+      {"text": "Nearly as good as the original, for a quarter of the price.", "about": ["comparison", "price"]},
+      {"text": "Solid on the highway, a bit chatty on cobblestones.", "about": ["noise"]},
+      {"text": "It passed inspection, and I had a lovely day.", "about": ["mechanic"]}
+    ],
+    "3": [
+      {"text": "It's on, it's holding, and we'll see in the spring.", "about": ["build"]},
+      {"text": "Universal, if you own a box cutter.", "about": ["fit"]},
+      "It'll do until the next car.",
+      {"text": "Fine in town, and thoughtful on the highway.", "about": ["noise"]},
+      "The car is no better and no worse.",
+      {"text": "The price of a radio, the quality of a key ring.", "about": ["price"]},
+      "It does what it can, and so does my car.",
+      {"text": "Not bad, from a distance and in motion.", "about": ["looks"]}
+    ],
+    "2": [
+      {"text": "It shakes at thirty, sings at fifty, and I went no further.", "about": ["noise"]},
+      {"text": "It was compatible, according to the website and nobody else.", "about": ["fit"]},
+      {"text": "The suction cup left the windshield in the middle of an intersection.", "about": ["build"], "kinds": ["gadget"]},
+      {"text": "Three washes, and it had gone with the foam.", "about": ["build"]},
+      {"text": "It's held on by tape, and a great deal of optimism.", "about": ["fit", "build"]},
+      {"text": "The warning light came on, and has stayed ever since.", "about": ["mechanic"]},
+      {"text": "A sunny day in May was enough to bend it.", "about": ["weather"]},
+      {"text": "I put the old part back, and it looked young to me.", "about": ["comparison"]}
+    ],
+    "1": [
+      {"text": "It made it to the toll booth.", "about": ["build"]},
+      {"text": "A tow truck costs more, as I now know.", "about": ["price", "build"]},
+      {"text": "It fell off on a hill, and the cyclist behind me has views on it.", "about": ["safety"]},
+      {"text": "What I received was for another car, on another continent.", "about": ["fit"]},
+      {"text": "It scratched the thing it was meant to protect.", "about": ["looks"]},
+      {"text": "A burning smell, and then a very long silence.", "about": ["smell"]},
+      {"text": "The mechanic laughed, and then called a colleague over.", "about": ["mechanic"]},
+      {"text": "Sent back, with traces of anger on the box.", "about": ["returns"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I put on {subject} right in the store's parking lot, and drove off whistling.", "about": ["setup"]},
+      {"text": "My car hadn't smiled since [2015|2017], and {subject} changed that.", "about": ["looks"]},
+      {"text": "{subject} is identical to the factory part, and the bill isn't.", "about": ["comparison", "price"]},
+      {"text": "The garage wanted [three|four] times the price, so I tried {subject}, and I'd do it again.", "about": ["price"]},
+      {"text": "After [one year|two years] and a lot of miles, {subject} hasn't budged.", "about": ["build"]},
+      {"text": "I know nothing about cars, and {subject} didn't notice.", "about": ["setup"]},
+      {"text": "I gave {subject} to my father, who now talks about something other than his engine.", "about": ["family"]},
+      {"text": "{subject} crossed [the country|three states] with us, traffic jams included.", "about": ["build"]},
+      {"text": "My mechanic looked at {subject}, and wrote down the part number.", "about": ["mechanic"]},
+      {"text": "With {subject}, the road at night has both of its sides back.", "about": ["brightness"], "kinds": ["lighting"]},
+      {"text": "First snow, first hill, and {subject} went up without a word.", "about": ["grip", "weather"], "kinds": ["tire"]},
+      {"text": "An hour with {subject}, and you could have eaten off the hood.", "about": ["looks"], "kinds": ["cleaning"]}
+    ],
+    "4": [
+      {"text": "{subject} does its job very well, with a little background noise.", "about": ["noise"]},
+      {"text": "{subject} is easy to install, once you work out which end is the front.", "about": ["setup", "manual"]},
+      {"text": "A good part, apart from one plastic detail.", "about": ["build"]},
+      {"text": "I only wanted to patch up the car, and {subject} nearly improved it.", "about": ["comparison"]},
+      {"text": "For the price, {subject} deserves a small honk.", "about": ["price"]},
+      {"text": "{subject} got through winter without incident, and I trust it with summer.", "about": ["weather"]},
+      {"text": "{subject} matches the listing, except for one shade of gray.", "about": ["photo", "color"]},
+      {"text": "{subject} is sturdy and simple, and so is my car.", "about": ["build"]}
+    ],
+    "3": [
+      {"text": "{subject} suits my car, and my car isn't fussy.", "about": ["fit"]},
+      "{subject} keeps up, without ever using the fast lane.",
+      {"text": "I installed {subject} on a Saturday, and didn't think about it again until the noise.", "about": ["noise"]},
+      {"text": "{subject} works well, in one direction.", "about": ["fit"]},
+      {"text": "The listing said it was just like the original, which must be a distant memory.", "about": ["comparison"]},
+      {"text": "{subject} will do until the next inspection.", "about": ["mechanic"]},
+      "Nothing serious with {subject}, and nothing to celebrate."
+    ],
+    "2": [
+      {"text": "{subject} calls for some strength, some glue and a lot of faith.", "about": ["fit"]},
+      {"text": "{subject} started out well, for the first [two|three] miles.", "about": ["build"]},
+      {"text": "With {subject}, my car makes a new noise, and I already had plenty to choose from.", "about": ["noise"]},
+      {"text": "{subject} is universal, like disappointment.", "about": ["fit"]},
+      {"text": "I spent an afternoon under the car with {subject}, and we didn't grow close.", "about": ["setup"]},
+      {"text": "In the photo, {subject} was shiny.", "about": ["photo", "looks"]},
+      {"text": "{subject} was cheap, and I paid the difference at the garage.", "about": ["price", "mechanic"]}
+    ],
+    "1": [
+      {"text": "{subject} flew off on the highway, and I wish it a safe journey.", "about": ["build"]},
+      {"text": "{subject} passed away before the end of the first tank.", "about": ["build"]},
+      {"text": "I installed {subject} at noon, and called the tow truck at one.", "about": ["build"]},
+      {"text": "{subject} has a great many holes, and none of them has met my car.", "about": ["fit"]},
+      {"text": "{subject} introduced me to the side of the road, which has some pretty flowers.", "about": ["build"]},
+      {"text": "The seller swears that all is well, and {subject} is smoking.", "about": ["service", "smell"]},
+      {"text": "I drive without {subject} now, and the car can breathe.", "about": ["comparison"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Recommended, seat belt on.", "about": ["advice"]},
+      {"text": "Five stars, and a full tank of good mood.", "about": ["stars"]},
+      "The car says thank you, in its own way.",
+      {"text": "There's another on order for the other car.", "about": ["repeat"]},
+      {"text": "At this price, the garage can wait.", "about": ["price"]},
+      "We're good for another sixty thousand miles.",
+      "Safe travels, everybody.",
+      "I'd honk, but it's late."
+    ],
+    "4": [
+      {"text": "Recommended, with a decent wrench.", "about": ["advice"]},
+      {"text": "Four stars, and the pressure is good.", "about": ["stars"]},
+      {"text": "A good part at a good price.", "about": ["price"]},
+      "It will finish the road with us.",
+      {"text": "I'd choose it again for the next one.", "about": ["repeat"]},
+      "One small adjustment, and that's the end of it.",
+      "Nothing that would stop me from going on vacation."
+    ],
+    "3": [
+      {"text": "It'll do until the next service.", "about": ["mechanic"]},
+      {"text": "Three stars, in neutral.", "about": ["stars"]},
+      {"text": "Check the compatibility twice.", "about": ["advice", "fit"]},
+      {"text": "On sale, why not.", "about": ["price"]},
+      "Perfect for a car that sleeps in the garage.",
+      "We'll make do, at moderate speed.",
+      "No breakdown, no miracle."
+    ],
+    "2": [
+      {"text": "Go to an actual store.", "about": ["advice"]},
+      {"text": "Two stars, one per axle.", "about": ["stars"]},
+      {"text": "Spend a bit more, and sleep a bit better.", "about": ["price"]},
+      "It will end up in the trunk, with the jack.",
+      {"text": "The old one is back on, and we've made up.", "about": ["comparison"]},
+      "For a trailer, at a pinch.",
+      "I slow down just thinking about it."
+    ],
+    "1": [
+      {"text": "Don't install this, not even on your neighbor's car.", "about": ["advice"]},
+      {"text": "One star, for the road.", "about": ["stars"]},
+      {"text": "Refunded, and towed.", "about": ["returns"]},
+      "I've taken a liking to bicycles.",
+      "Your car deserves better, and so does mine.",
+      "Straight to the scrapyard, without stopping at the garage.",
+      {"text": "Too expensive for a ditch ornament.", "about": ["price"]}
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "Sadly,", "Then again,", "The trouble is,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothers me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "My car is [ten|fifteen|twenty] years old, with [a lot of miles|one door in a different color|a first name], and [I intend to keep it|it starts when it feels like it].", "about": ["place", "looks"]},
+    {"text": "My commute is [forty|sixty] miles a day, [mostly highway|all back roads|usually behind a tractor].", "about": ["place", "build"]},
+    {"text": "I fix things [a little|on weekends|when I have to], with [an old toolbox|a brother-in-law who's a mechanic|videos on pause].", "about": ["place", "setup"]},
+    {"text": "My car sleeps [outdoors|under a linden tree|by the sea], so [it sees all kinds of weather|nothing stays clean for long].", "about": ["place", "weather"]},
+    {"text": "I bought it [just before inspection|the day before vacation|after a frightening estimate], [online|on sale].", "about": ["place", "price", "mechanic"]},
+    {"text": "The car belongs to [my daughter|the whole family|my company], and [each of us has a theory about it|I always get it back empty].", "about": ["place", "family"]},
+    {"text": "I drove [two months|a whole winter|three thousand miles] before writing this.", "about": ["place", "build"]}
+  ],
+  "premises": [
+    {"text": "It comes with [the screws|four clips|a small tube of something] and [a one-page manual|a blurry diagram|a link to a video], and takes [ten minutes|half an hour].", "about": ["setup", "manual", "parts"]},
+    {"text": "The listing claims it fits [dozens of models|my car, at last|nearly anything with wheels], and [I checked against the registration|I took the risk].", "about": ["fit"]},
+    {"text": "It's sold in [black|gray|two sizes], and I took [the standard model|the next one up|the last one in stock].", "about": ["color", "size"]},
+    {"text": "It plugs into [the lighter socket|a port hidden under the wheel|the battery], and has [a screen|two buttons|a small blue light].", "about": ["setup", "electronics"], "kinds": ["gadget"]},
+    {"text": "You apply it [with a cloth|with a sponge|by hand, in circles], wait [five|ten] minutes, and then [rinse|buff|admire].", "about": ["setup"], "kinds": ["cleaning"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "setup": {
+      "positive": ["It goes on without taking anything else apart, and I kept all my screws and all my calm."],
+      "negative": ["Installing it takes a pit, three hands, and vocabulary I used to save for traffic jams."],
+      "reservation": ["It's a tight fit going in, and a well-placed slap settles it."],
+      "concession": ["Taking it off, on the other hand, is very quick."],
+      "pros": ["easy to install"],
+      "cons": ["impossible to install"]
+    },
+    "fit": {
+      "positive": ["It fits to the millimeter, as if the factory had forgotten it and just handed it back."],
+      "negative": ["It's a finger too wide, two fingers too short, and compatible only on paper."],
+      "reservation": ["One clip didn't line up, and a little filing brought us to an agreement."],
+      "concession": ["It fits the trunk very well, which is where it travels now."],
+      "pros": ["exact dimensions"],
+      "cons": ["imaginary compatibility"]
+    },
+    "build": {
+      "positive": ["The material is thick and well finished, and the local potholes have made no difference."],
+      "negative": ["The plastic split in the first cold snap, with the sound of a cookie."],
+      "reservation": ["One of the covers is a bit flimsy, but it's only there to look pretty."],
+      "concession": ["It stayed whole for the entire installation."],
+      "pros": ["solidly built"],
+      "cons": ["brittle plastic"]
+    },
+    "price": {
+      "positive": ["The garage wanted the price of a weekend at the beach, so I chose the beach."],
+      "negative": ["The price is that of a big name, and the part is that of a toy."],
+      "reservation": ["There are cheaper ones, and I've already tried the cheaper ones."],
+      "concession": ["It cost next to nothing, which is exactly what it's worth."],
+      "pros": ["real savings"],
+      "cons": ["a price unrelated to the quality"]
+    },
+    "noise": {
+      "positive": ["There's nothing to hear at seventy, and I've learned that my radio is weak."],
+      "negative": ["It whistles as soon as you speed up, and always the same note."],
+      "reservation": ["It purrs a little during the first week, and then falls silent."],
+      "concession": ["Parked, with the engine off, it's perfectly quiet."],
+      "pros": ["very quiet"],
+      "cons": ["constant noise"]
+    },
+    "weather": {
+      "positive": ["It has met frost, hail and a heat wave in a black parking lot, without changing shape."],
+      "negative": ["The first summer warped it, and the first winter finished it off."],
+      "reservation": ["It's slightly stiff in deep cold, and loosens up after a few miles."],
+      "concession": ["In a garage, at seventy degrees, it behaves beautifully."],
+      "pros": ["stands up to frost and sun"],
+      "cons": ["weak in the sun"]
+    },
+    "looks": {
+      "positive": ["It gives the car a tidy look, and the neighbor has gone to get his sponge."],
+      "negative": ["It clashes with all the rest, like a straw hat on a tractor."],
+      "reservation": ["It's rather discreet, and my car never cared for the spotlight."],
+      "concession": ["It's pretty, once covered in dust."],
+      "pros": ["a handsome finish"],
+      "cons": ["a cheap look"]
+    },
+    "mechanic": {
+      "positive": ["My mechanic, who criticizes everything, only said huh, not bad."],
+      "negative": ["My mechanic showed it to his apprentice, as a warning for his whole career."],
+      "reservation": ["My mechanic would have picked another brand, and tells me so at every visit."],
+      "concession": ["My mechanic thought the box was nice."],
+      "pros": ["approved by my mechanic"],
+      "cons": ["rejected by my mechanic"]
+    },
+    "safety": {
+      "positive": ["I brake, turn and reverse with a lighter heart, and my passenger has opened her eyes."],
+      "negative": ["It worked itself loose on the road, and I saw my life go by, at fifty-five."],
+      "reservation": ["Check that it's tight after fifty miles, as the manual says, and the manual is right."],
+      "concession": ["When parked, it poses no danger."],
+      "pros": ["a calmer drive"],
+      "cons": ["a real danger on the road"]
+    },
+    "manual": {
+      "positive": ["The manual is clear, with arrows that really do point at something."],
+      "negative": ["The manual explains the installation in four pictures, three of which are identical."],
+      "reservation": ["The manual is a little vague, and a video by a very polite stranger filled in the gaps."],
+      "concession": ["The manual is perfect for wiping your hands."],
+      "pros": ["a useful manual"],
+      "cons": ["a baffling manual"]
+    },
+    "delivery": {
+      "positive": ["Ordered on Thursday, installed on Saturday, and on the road by Sunday."],
+      "negative": ["It took three weeks to arrive, and I took three weeks to rediscover walking."],
+      "reservation": ["Delivery took a day longer than planned, and the bus was on time."],
+      "concession": ["The box was sturdy, and now protects the garage floor."],
+      "pros": ["quick delivery"],
+      "cons": ["never-ending delivery"]
+    },
+    "service": {
+      "positive": [
+        {"text": "I'd picked the wrong model, and it was swapped in three days, without a comment.", "about": ["returns"]}
+      ],
+      "negative": ["The seller assures me the fault lies with my car, which the seller has never met."],
+      "reservation": ["The seller does answer, in short sentences with a lot of part numbers."],
+      "concession": [
+        {"text": "The refund ran like a well-tuned engine.", "about": ["returns"]}
+      ],
+      "pros": ["a seller who knows cars"],
+      "cons": ["an evasive seller"]
+    },
+    "comparison": {
+      "positive": ["I laid it next to the factory part to compare, and ended up mixing the two."],
+      "negative": ["The old part, twelve years old and rusty, was doing a better job."],
+      "reservation": ["It isn't quite factory quality, and by now neither is my car."],
+      "concession": ["I've had worse, on a car that ended up as a cube."],
+      "pros": ["as good as the original"],
+      "cons": ["worse than the old part"]
+    },
+    "photo": {
+      "positive": ["The part I received is exactly the one in the listing, down to the little engraved number."],
+      "negative": ["The photo showed metal, and I received a very good likeness of metal, in plastic."],
+      "reservation": ["The shape differs slightly from the photo, and it installs all the same."],
+      "concession": [],
+      "pros": ["true to the listing"],
+      "cons": ["a misleading listing"]
+    },
+    "smell": {
+      "positive": ["There's no smell in the car, apart from the dog, who was there first."],
+      "negative": ["The smell of hot plastic returns at every red light, and we drive with the windows down."],
+      "reservation": ["It has a slight smell for a few days, and an open window takes care of it."],
+      "concession": [],
+      "pros": ["no smell"],
+      "cons": ["a smell of hot plastic"]
+    },
+    "family": {
+      "positive": ["The kids in the back said the car was new, and I didn't correct them."],
+      "negative": ["My daughter asked if we could park a little farther from the school."],
+      "reservation": ["My wife hadn't noticed, so I walked her around the car three times."],
+      "concession": ["My son really enjoyed the sparks."],
+      "pros": ["popular with passengers"],
+      "cons": ["embarrassing in front of the school"]
+    },
+    "longevity": {
+      "positive": ["Twenty thousand miles later it's the same as on day one, and asking for more."],
+      "negative": ["After two months it looks the same age as the car, and the car is almost twenty."],
+      "reservation": ["We've only shared a few months so far, and the odometer is turning nicely."],
+      "concession": ["It outlived the previous one, which had lasted a week."],
+      "pros": ["built to last"],
+      "cons": ["worn out in a flash"]
+    },
+    "clean": {
+      "kinds": ["cleaning", "interior"],
+      "positive": ["One pass, and three summers of coffee stains disappeared together."],
+      "negative": ["It leaves white marks everywhere, and the car looks as if it had seen a ghost."],
+      "reservation": ["It sometimes takes two passes, mostly for the bugs of July."],
+      "concession": [],
+      "pros": ["a dazzling result"],
+      "cons": ["marks everywhere"]
+    },
+    "brightness": {
+      "kinds": ["lighting"],
+      "positive": ["The road is lit as far as the horizon, and the signs practically leap at me."],
+      "negative": ["Mostly you can see that you can't see, and the moths are disappointed."],
+      "reservation": ["The light is a little white, and by the second night it feels normal."],
+      "concession": [],
+      "pros": ["powerful light"],
+      "cons": ["the glow of a night light"]
+    },
+    "grip": {
+      "kinds": ["tire"],
+      "positive": ["It holds the road in the rain, and my turns have gained some confidence."],
+      "negative": ["At the first wet stoplight the car kept going, and took me along."],
+      "reservation": ["It's a bit slippery for the first few miles, until it's broken in."],
+      "concession": [],
+      "pros": ["excellent road holding"],
+      "cons": ["the grip of a bar of soap"]
+    },
+    "electronics": {
+      "kinds": ["gadget"],
+      "positive": ["It wakes up with the engine, finds my phone, and asks no questions."],
+      "negative": ["It restarts at every speed bump, and my neighborhood has nine of them."],
+      "reservation": ["The first setup is a little long, and best done parked and in a good mood."],
+      "concession": [],
+      "pros": ["simple to use"],
+      "cons": ["cuts out at every bump"]
+    }
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "subjects": {
+    "plush": {
+      "names": [
+        "Oursignol Géant",
+        "Lapinette Oreilles Longues",
+        "Moutonneau Berceuse",
+        "Renardeau Câlin",
+        "Oursignol Mini",
+        "Dragounet Vert"
+      ],
+      "heads": ["Oursignol", "Lapinette", "Moutonneau", "Renardeau", "Dragounet", "Éléphantine", "Hibouli", "Pingoulin"],
+      "complements": ["Peluche", "Peluche Géante", "Doudou", "Veilleuse", "Câlin", "Berceuse", "Mini", "Marionnette"]
+    },
+    "building": {
+      "names": [
+        "Briquoli Château",
+        "Cubelin 200 Pièces",
+        "Briquoli Gare",
+        "Planchettes & Cie",
+        "Aimantix Tours",
+        "Cubelin Pirates"
+      ],
+      "heads": ["Briquoli", "Cubelin", "Planchettes & Cie", "Aimantix", "Boulonnet", "Clipsou", "Tourandel", "Empilou"],
+      "complements": ["Château", "200 Pièces", "500 Pièces", "Bateau Pirate", "Gare", "Fusée", "Ferme", "Boîte de Base"]
+    },
+    "boardgame": {
+      "names": [
+        "Le Trésor de Gaspard",
+        "Moutons en Fuite",
+        "Cartomalin",
+        "La Soupe aux Sorciers",
+        "Dés Pressés",
+        "Grand Bazar Express"
+      ],
+      "heads": ["Cartomalin", "Moutons en Fuite", "Dés Pressés", "Grand Bazar", "Énigmatou", "Mémorigolo", "Pionpion", "Puzzlinette"],
+      "complements": ["Le Jeu", "Junior", "Express", "Famille", "Voyage", "Deuxième Édition", "Cartes", "Puzzle 100 Pièces"]
+    },
+    "figure": {
+      "names": [
+        "Capitaine Boussole",
+        "Clémentine et son Poney",
+        "Robot Ferraillou",
+        "Chevalier Tartine",
+        "Clémentine Vétérinaire",
+        "Dino Croquetout"
+      ],
+      "heads": [
+        "Clémentine",
+        "Capitaine Boussole",
+        "Ferraillou",
+        "Chevalier Tartine",
+        "Dino Croquetout",
+        "Fée Libellune",
+        "Super Grenouille",
+        "Astronaute Lulu"
+      ],
+      "complements": ["Figurine", "Poupée", "Coffret", "et son Vaisseau", "Articulé", "Maison", "Édition Dorée", "Lot de 6"]
+    },
+    "vehicle": {
+      "names": [
+        "Vroumel Bolide",
+        "Camion Gravillon",
+        "Tchou-Tchou Royal",
+        "Vroumel Télécommandé",
+        "Pelleteuse Mimi",
+        "Avionnet Rouge"
+      ],
+      "heads": ["Vroumel", "Gravillon", "Tchou-Tchou", "Avionnet", "Dépannou", "Motorelle", "Pimpom", "Trottacar"],
+      "complements": ["Voiture", "Camion", "Train en Bois", "Circuit", "Télécommandé", "Pompiers", "Pelleteuse", "Lot de Voitures"]
+    },
+    "outdoor": {
+      "names": [
+        "Cerf-Volant Zéphirin",
+        "Bulloscope",
+        "Trottinou Trois Roues",
+        "Ballon Rebondissime",
+        "Piscinette",
+        "Zéphirin Dragon"
+      ],
+      "heads": ["Zéphirin", "Bulloscope", "Trottinou", "Rebondissime", "Piscinette", "Balançoire & Cie", "Arrosator", "Sablounet"],
+      "complements": ["Cerf-Volant", "Trottinette", "Ballon", "Bulles", "Pistolet à Eau", "Cabane", "Bac à Sable", "Raquettes"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Génial|Tout simplement génial]",
+      {"text": "Le cadeau de l'année", "about": ["gift"]},
+      {"text": "Trois heures de silence", "about": ["occupied"]},
+      "[Rien à redire|Rien à redire, il faut rejouer]",
+      {"text": "[Cinq étoiles|Cinq étoiles, dit l'expert de six ans]", "about": ["stars"]},
+      {"text": "Adopté dès l'ouverture", "about": ["first"]},
+      {"text": "Solide, et on a testé", "about": ["build"]},
+      {"text": "J'y joue après le coucher", "about": ["adults"]},
+      {"text": "Impossible de le laver, il dort avec", "about": ["occupied"], "kinds": ["plush"]},
+      {"text": "Encore une partie", "about": ["replay"], "kinds": ["boardgame"]},
+      {"text": "Un château dans le salon", "about": ["occupied"], "kinds": ["building"]}
+    ],
+    "4": [
+      "[Très bien|Très bon jouet]",
+      {"text": "Un joli cadeau", "about": ["gift"]},
+      "Presque parfait",
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]},
+      {"text": "Amusant, un peu bruyant", "about": ["noise"]},
+      {"text": "Bon prix, bonne surprise", "about": ["price"]},
+      {"text": "Prévoyez les piles", "about": ["batteries"], "kinds": ["vehicle", "figure"]},
+      {"text": "Solide, un peu petit", "about": ["size", "build"]},
+      {"text": "Règles longues, parties courtes", "about": ["rules"], "kinds": ["boardgame"]}
+    ],
+    "3": [
+      "[Correct|Correct, sans plus]",
+      "[Moyen|Plutôt moyen]",
+      {"text": "Amusant le premier jour", "about": ["occupied"]},
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "On en a pour son argent", "about": ["price"]},
+      {"text": "Le carton a eu plus de succès", "about": ["packaging"]},
+      {"text": "Plus petit que sur la boîte", "about": ["size"]},
+      "Bien, jusqu'à la sieste",
+      {"text": "Il manque deux pièces", "about": ["parts"], "kinds": ["building", "boardgame"]}
+    ],
+    "2": [
+      "[Décevant|Assez décevant]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Cassé avant le goûter", "about": ["build"]},
+      {"text": "Oublié en une heure", "about": ["occupied"]},
+      {"text": "Joli sur la boîte", "about": ["photo"]},
+      {"text": "Trop fragile", "about": ["build"]},
+      {"text": "Des piles, toujours des piles", "about": ["batteries"], "kinds": ["vehicle", "figure"]},
+      {"text": "Il perd ses poils", "about": ["build"], "kinds": ["plush"]},
+      {"text": "Règles écrites par un avocat", "about": ["rules"], "kinds": ["boardgame"]}
+    ],
+    "1": [
+      {"text": "[À éviter|À éviter absolument]", "about": ["advice"]},
+      {"text": "[1/10|1/10, larmes comprises]", "about": ["stars"]},
+      {"text": "Cassé au déballage", "about": ["build"]},
+      {"text": "Un anniversaire gâché", "about": ["gift"]},
+      {"text": "Argent perdu", "about": ["price"]},
+      {"text": "Bruit infernal, sans bouton d'arrêt", "about": ["noise"]},
+      {"text": "Dangereux", "about": ["safety"]},
+      {"text": "Une odeur de pneu", "about": ["smell"]},
+      {"text": "Rien à voir avec la photo", "about": ["photo"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Mon fils a dit merci sans qu'on le lui rappelle.", "about": ["gift"]},
+      {"text": "Offert à onze heures, toujours en service à l'heure du bain.", "about": ["occupied"]},
+      {"text": "Les enfants ont joué, les parents ont joué, et la tablette a pris la poussière.", "about": ["adults", "occupied"]},
+      {"text": "Il a survécu à trois cousins, ce que même le canapé n'a pas réussi.", "about": ["build"]},
+      {"text": "Ma nièce m'a fait grimper en tête de ses adultes préférés.", "about": ["gift"]},
+      {"text": "J'ai fait semblant de ranger, et j'ai joué une demi-heure.", "about": ["adults"]},
+      {"text": "Il a déjà un prénom, un anniversaire et sa place à table.", "about": ["occupied"], "kinds": ["plush", "figure"]},
+      {"text": "Une partie de dix minutes, qu'on a faite neuf fois.", "about": ["replay"], "kinds": ["boardgame"]},
+      {"text": "La tour touche le lustre, et tout le monde retient son souffle.", "about": ["occupied"], "kinds": ["building"]},
+      {"text": "Le jardin est redevenu une destination.", "about": ["occupied"], "kinds": ["outdoor"]}
+    ],
+    "4": [
+      {"text": "Un très bon jouet, dans une boîte qui résiste aux adultes.", "about": ["packaging"]},
+      {"text": "Drôle, coloré, et un peu plus sonore que prévu.", "about": ["noise"]},
+      {"text": "J'enlève une étoile pour les autocollants, que j'ai posés de travers.", "about": ["stars", "assembly"]},
+      {"text": "Solide pour le prix, et le prix est doux.", "about": ["price", "build"]},
+      {"text": "Ma fille l'adore, et moi je l'aime bien à travers une porte.", "about": ["noise"]},
+      {"text": "Un peu petit, mais il compense par le caractère.", "about": ["size"]},
+      {"text": "On l'aime beaucoup, une fois les règles lues à voix haute deux fois.", "about": ["rules"], "kinds": ["boardgame"]},
+      {"text": "Il manquait les piles, et heureusement la télécommande en avait.", "about": ["batteries"], "kinds": ["vehicle", "figure"]}
+    ],
+    "3": [
+      {"text": "Il a beaucoup plu, puis il a plu dehors, et il a encore plu un peu.", "about": ["occupied"]},
+      {"text": "Les enfants jouent avec, surtout quand c'est à quelqu'un d'autre.", "about": ["occupied"]},
+      {"text": "La boîte est devenue une fusée, et le jouet son passager.", "about": ["packaging"]},
+      "Ni un grand succès, ni un drame, juste un jouet de plus.",
+      {"text": "Bien pour quatre ans, dit celle qui en a six.", "about": ["age"]},
+      {"text": "Il fait une chose, et il l'a faite.", "about": ["occupied"]},
+      {"text": "Correct pour le prix, et tout petit pour la boîte.", "about": ["price", "size"]},
+      {"text": "Le chat l'a pris au sérieux plus longtemps que les enfants.", "about": ["occupied"]}
+    ],
+    "2": [
+      {"text": "Mon fils l'a regardé, m'a regardé, et a demandé la suite.", "about": ["gift"]},
+      {"text": "La roue est partie avant la voiture.", "about": ["build"], "kinds": ["vehicle"]},
+      {"text": "Sur la boîte il vole, et chez nous il tombe.", "about": ["photo"], "kinds": ["outdoor", "vehicle", "figure"]},
+      {"text": "La couture a lâché au premier gros câlin.", "about": ["build"], "kinds": ["plush"]},
+      {"text": "On a passé plus de temps à lire les règles qu'à les respecter.", "about": ["rules"], "kinds": ["boardgame"]},
+      {"text": "Les briques s'emboîtent, avec un marteau.", "about": ["build"], "kinds": ["building"]},
+      {"text": "Il chante la même chanson, et c'est une mauvaise chanson.", "about": ["noise"]},
+      {"text": "Il a fini au fond du coffre, sous les chaussettes orphelines.", "about": ["occupied"]}
+    ],
+    "1": [
+      {"text": "Il s'est cassé pendant que je filmais la surprise.", "about": ["build"]},
+      {"text": "Une petite pièce est restée dans ma main, et j'ai tout repris.", "about": ["safety"]},
+      {"text": "J'ai consolé un enfant et un grand-père, le même matin.", "about": ["gift"]},
+      {"text": "Il ne marche pas, il ne roule pas, et il sent le garage.", "about": ["smell", "build"]},
+      {"text": "La peinture est partie sur les doigts, puis sur les murs.", "about": ["safety", "smell"]},
+      {"text": "Il s'allume tout seul la nuit, et il rit.", "about": ["noise"]},
+      {"text": "Trois piles, deux tournevis, aucun résultat.", "about": ["batteries"], "kinds": ["vehicle", "figure"]},
+      {"text": "Le vendeur l'appelle un jouet, et c'est la seule chose drôle.", "about": ["service"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "J'ai offert {subject} à ma nièce, et je n'ai pas revu ma nièce de l'après-midi.", "about": ["gift", "occupied"]},
+      {"text": "{subject} a fait taire une maison de [quatre|cinq] enfants, et c'est une première.", "about": ["occupied"]},
+      {"text": "On a sorti {subject} pour cinq minutes, avant de passer à table, et le repas a refroidi.", "about": ["occupied"]},
+      {"text": "{subject} est le seul jouet de Noël encore en vie en mars.", "about": ["build"]},
+      {"text": "Mon fils dort avec {subject}, et il a négocié pour l'emmener à l'école.", "about": ["occupied"]},
+      {"text": "{subject} ne vise pas du tout mon âge, et je tiens pourtant le record de la famille.", "about": ["adults"]},
+      {"text": "{subject} a coûté moins cher qu'une place de cinéma, et il a duré bien plus longtemps.", "about": ["price"]},
+      {"text": "La maîtresse m'a demandé où j'avais trouvé {subject}.", "about": ["compliments"]},
+      {"text": "Mes enfants ont [trois|quatre] ans d'écart, et {subject} est leur premier accord de paix.", "about": ["age"]},
+      {"text": "{subject} a été lavé, mâché, traîné, et il sourit toujours.", "about": ["build", "washing"], "kinds": ["plush"]},
+      {"text": "Une partie de rodage, avons-nous dit, et il était minuit.", "about": ["replay"], "kinds": ["boardgame"]},
+      {"text": "{subject} occupe la moitié du salon, et on fait le tour avec respect.", "about": ["size"], "kinds": ["building"]},
+      {"text": "Il a suffi d'un peu de vent et {subject} a sauvé le dimanche.", "about": ["occupied"], "kinds": ["outdoor"]}
+    ],
+    "4": [
+      "{subject} est un très bon jouet, à quelques détails de parents près.",
+      {"text": "{subject} a plu tout de suite, et il plaît encore au bout de [deux|trois] semaines.", "about": ["occupied"]},
+      {"text": "Un cadeau réussi, dans l'ensemble, d'après la principale intéressée.", "about": ["gift"]},
+      {"text": "Je craignais du plastique bas de gamme, et {subject} tient bien la route.", "about": ["build"]},
+      {"text": "{subject} est moins grand que sur la boîte, et tout aussi amusant.", "about": ["size"]},
+      {"text": "{subject} amuse les petits, et occupe les grands plus qu'ils ne l'avouent.", "about": ["adults"]},
+      {"text": "Bonne idée, bonne fabrication, et beaucoup trop de liens en plastique.", "about": ["packaging"]},
+      {"text": "{subject} a demandé un peu d'aide au montage, et beaucoup moins ensuite.", "about": ["assembly"]}
+    ],
+    "3": [
+      {"text": "{subject} a eu son quart d'heure de gloire, presque exactement.", "about": ["occupied"]},
+      "{subject} est un jouet correct, au milieu de quarante autres.",
+      "Mes deux enfants ne sont pas d'accord sur {subject}, et ils ont tous les deux raison.",
+      {"text": "{subject} ressort les jours de pluie, puis retourne dans le coffre.", "about": ["occupied"]},
+      {"text": "On a bien ri avec {subject}, surtout de la notice.", "about": ["rules", "assembly"]},
+      {"text": "La boîte de l'année, et le jouet du mois.", "about": ["packaging"]},
+      {"text": "{subject} serait parfait, avec deux ans de moins ou de plus.", "about": ["age"]}
+    ],
+    "2": [
+      {"text": "{subject} avait l'air formidable, dans les mains d'un enfant de publicité.", "about": ["photo"]},
+      {"text": "{subject} a tenu jusqu'au gâteau, et pas jusqu'aux bougies.", "about": ["build"]},
+      {"text": "J'avais promis une surprise, et {subject} en a été une.", "about": ["gift"]},
+      {"text": "{subject} a besoin d'un adulte, d'un tournevis et d'un miracle.", "about": ["assembly"]},
+      {"text": "Mon fils a très poliment remis {subject} dans sa boîte.", "about": ["occupied"]},
+      {"text": "{subject} fait moins de choses que promis, et plus de bruit.", "about": ["noise", "photo"]},
+      {"text": "On a donné sa chance au jouet, et {subject} l'a perdue sous le canapé.", "about": ["size"]}
+    ],
+    "1": [
+      {"text": "{subject} était déjà cassé dans la boîte, ruban compris.", "about": ["build"]},
+      {"text": "{subject} a fait pleurer [deux|trois] enfants et une grand-mère.", "about": ["gift"]},
+      {"text": "J'ai confisqué {subject} au bout de dix minutes, pour ma santé.", "about": ["noise"]},
+      {"text": "Des petites pièces partout, et {subject} est vendu dès deux ans.", "about": ["safety"]},
+      {"text": "{subject} est arrivé sans la moitié de ce qui le rendait amusant.", "about": ["parts"]},
+      {"text": "J'ai acheté {subject} pour un anniversaire, et j'ai fini par chanter.", "about": ["gift"]},
+      {"text": "Je ne donnerais pas {subject} à un chien, et le chien est d'accord.", "about": ["safety"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Offrez-le, et restez jouer.", "about": ["gift", "advice"]},
+      {"text": "Cinq étoiles, comptées sur de petits doigts.", "about": ["stars"]},
+      {"text": "J'en reprendrai un, pour moi.", "about": ["adults"]},
+      "Il finira au grenier, avec les jouets qu'on ne jette jamais.",
+      {"text": "Le prochain anniversaire est réglé.", "about": ["gift"]},
+      {"text": "À ce prix-là, on peut faire des heureux.", "about": ["price"]},
+      "On m'appelle, c'est mon tour.",
+      "Un vrai jouet, comme on n'en voit plus assez."
+    ],
+    "4": [
+      {"text": "Je recommande, avec un paquet de piles.", "about": ["advice", "batteries"]},
+      {"text": "Quatre étoiles, et un bon point.", "about": ["stars"]},
+      {"text": "Un cadeau sûr pour un petit cousin.", "about": ["gift"]},
+      {"text": "Pour le prix, on ne trouvera pas mieux.", "about": ["price"]},
+      "Il restera dans le panier du salon, celui des favoris.",
+      "Encore un petit effort, et c'était parfait.",
+      "On y rejouera dimanche."
+    ],
+    "3": [
+      "Ça passe, avec un bon goûter.",
+      {"text": "Trois étoiles, et une image.", "about": ["stars"]},
+      {"text": "Attendez les soldes de janvier.", "about": ["price", "advice"]},
+      "Il fera un bon jouet de vacances, chez les grands-parents.",
+      {"text": "Le petit frère en voudra peut-être.", "about": ["age"]},
+      "On le prêtera volontiers.",
+      "Ni caprice ni regret."
+    ],
+    "2": [
+      {"text": "Prenez plutôt un ballon.", "about": ["advice", "comparison"]},
+      {"text": "Deux étoiles, pour les couleurs.", "about": ["stars"]},
+      "Il ira à la brocante, avec un grand sourire.",
+      {"text": "Dépensez plutôt cette somme en crêpes.", "about": ["price"]},
+      "L'enfant a oublié, et moi non.",
+      {"text": "La boîte était bien, gardez la boîte.", "about": ["packaging"]},
+      "Dommage, il partait d'une bonne idée."
+    ],
+    "1": [
+      {"text": "N'offrez ça à personne, même au voisin bruyant.", "about": ["gift", "advice"]},
+      {"text": "Une étoile, parce qu'il faut bien commencer.", "about": ["stars"]},
+      {"text": "Remboursement demandé, dessin de protestation joint.", "about": ["service"]},
+      {"text": "Une casserole et une cuillère font mieux.", "about": ["comparison"]},
+      "J'ai caché les morceaux et changé de sujet.",
+      {"text": "Le père Noël a présenté ses excuses.", "about": ["gift"]},
+      {"text": "C'est cher, pour des larmes.", "about": ["price"]}
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Hélas,", "Côté parents,"],
+  "lists": {
+    "pros": ["Les plus : {}.", "Points forts : {}.", "Ce qu'on a aimé : {}.", "On retient : {}."],
+    "cons": ["Les moins : {}.", "Points faibles : {}.", "Ce qui coince : {}.", "Ce qu'on a moins aimé : {}."]
+  },
+  "contexts": [
+    {"text": "J'ai [deux|trois] enfants, de [trois à huit ans|quatre et sept ans], et [un salon qui en porte les traces|très peu de tapis visible].", "about": ["place", "family", "age"]},
+    {"text": "C'était pour [les cinq ans de ma fille|le Noël de mon filleul|un anniversaire où j'arrivais en retard], [avec un budget raisonnable|et la liste était très précise].", "about": ["place", "gift", "price"]},
+    {"text": "Je garde mes petits-enfants [le mercredi|pendant les vacances], et je cherche [des jeux sans écran|de quoi tenir jusqu'au goûter].", "about": ["place", "family", "occupied"]},
+    {"text": "Je travaille [en maternelle|en centre de loisirs|dans une crèche], donc les jouets [passent un vrai examen|ne font pas de vieux os].", "about": ["place", "build"]},
+    {"text": "On habite [un petit appartement|une maison avec jardin], où [chaque jouet doit se ranger|tout finit dehors].", "about": ["place", "size"]},
+    {"text": "Mon fils a [quatre|six] ans, et sa passion du moment, ce sont [les dinosaures|les camions-poubelles|les nœuds].", "about": ["place", "age"]},
+    {"text": "On a attendu [deux semaines|un mois|la fin des vacances] avant d'écrire, [pour voir s'il tiendrait|enfants consultés].", "about": ["place", "build"]}
+  ],
+  "premises": [
+    {"text": "Il est conseillé dès [trois|quatre|cinq] ans, et [c'est à peu près juste|un peu plus tôt, ça marche aussi|l'emballage le répète six fois].", "about": ["age", "safety"]},
+    {"text": "La boîte contient [le jouet et un petit livret|une dizaine de pièces|plus de ficelles que de jouet], et tout est prêt en [cinq minutes|un quart d'heure].", "about": ["assembly", "packaging", "parts"]},
+    {"text": "Il existe en [trois|quatre] modèles, et mon enfant a choisi [le vert|le plus gros|celui qui n'était plus en stock].", "about": ["color"]},
+    {"text": "Il mesure [trente|quarante] centimètres, il est rempli de [mousse|petites billes], et il a [un ruban|une écharpe|un air un peu surpris].", "about": ["size", "build"], "kinds": ["plush"]},
+    {"text": "On joue à [deux|quatre|six], pendant [un quart d'heure|une demi-heure], et le but est de [ramener ses moutons|vider sa main|bluffer sa grand-mère].", "about": ["rules", "replay"], "kinds": ["boardgame"]},
+    {"text": "Il marche avec [deux|trois] piles, non fournies, et il [avance, recule et klaxonne|clignote en trois couleurs].", "about": ["batteries", "noise"], "kinds": ["vehicle"]}
+  ],
+  "upturns": ["Cela dit,", "Tout de même,", "En revanche,", "Heureusement,"],
+  "aspects": {
+    "occupied": {
+      "positive": [
+        "Il occupe les enfants assez longtemps pour boire un café chaud, et j'avais oublié le goût.",
+        "Chaque jour, ils lui inventent une nouvelle histoire, et on me demande d'y tenir un rôle."
+      ],
+      "negative": [
+        "Au bout de sept minutes, ils jouaient avec le ruban, et le jouet regardait.",
+        "Il fait exactement une chose, et les enfants ont vu tout de suite que c'était la seule."
+      ],
+      "reservation": ["L'enthousiasme est un peu retombé après la première semaine, puis il est revenu."],
+      "concession": ["Il a occupé tout le monde pendant le déballage."],
+      "pros": ["des heures de jeu"],
+      "cons": ["un intérêt de dix minutes"]
+    },
+    "build": {
+      "positive": ["Il est tombé dans l'escalier, dans la baignoire et dans la soupe, et il est entier."],
+      "negative": ["Une pièce a cassé dès la première heure, et la colle n'a convaincu personne."],
+      "reservation": [
+        {"text": "Une patte bouge un peu, et ça lui donne une démarche.", "kinds": ["plush", "figure", "building"]},
+        "Une des attaches est un peu lâche, et un élastique l'a remise dans le droit chemin."
+      ],
+      "concession": ["Il est solide, sur la partie qui ne sert à rien."],
+      "pros": ["une fabrication solide"],
+      "cons": ["une grande fragilité"]
+    },
+    "price": {
+      "positive": ["Pour le prix de deux goûters, on a eu un mois de vacances à domicile."],
+      "negative": ["C'est le prix d'un beau jouet, et la qualité d'une surprise de fête foraine."],
+      "reservation": ["C'est un peu cher pour un jouet, et bien moins qu'une baby-sitter."],
+      "concession": ["En promotion, c'était presque une bonne affaire."],
+      "pros": ["un petit prix"],
+      "cons": ["un prix de collection"]
+    },
+    "size": {
+      "positive": ["La taille est idéale pour de petites mains, et il se glisse dans un sac à dos."],
+      "negative": [
+        {"text": "Il tient dans la paume, alors que sur la boîte il cachait la moitié d'un enfant.", "about": ["photo"]}
+      ],
+      "reservation": ["Il est plus petit que prévu, donc mesurez avant de promettre un géant."],
+      "concession": ["Il est minuscule, et on marche donc moins souvent dessus."],
+      "pros": ["une bonne taille pour les petits"],
+      "cons": ["une taille ridicule"]
+    },
+    "noise": {
+      "positive": ["Il est silencieux, et je voudrais serrer la main de la personne qui a pris cette décision."],
+      "negative": ["Il joue la même mélodie sans arrêt, et je l'entends encore quand il est éteint."],
+      "reservation": ["Il est un peu bruyant, et un morceau de scotch sur le haut-parleur fait des merveilles."],
+      "concession": ["Le son est fort et clair, on ne peut pas lui enlever ça."],
+      "pros": ["un jouet silencieux"],
+      "cons": ["un bruit insupportable"]
+    },
+    "packaging": {
+      "positive": ["L'emballage s'ouvre sans outils et sans gros mots, et le paquet était superbe."],
+      "negative": [
+        "Il a fallu des ciseaux, une pince et vingt minutes, devant un enfant qui comptait à voix haute."
+      ],
+      "reservation": ["Il y a beaucoup d'emballage, et les enfants en ont fait un garage."],
+      "concession": ["La boîte est grande, belle, et très bien imprimée."],
+      "pros": ["un emballage facile à ouvrir"],
+      "cons": ["un emballage impossible"]
+    },
+    "safety": {
+      "positive": ["Les bords sont ronds, rien ne se détache, et j'ai tiré sur tout avant de le donner."],
+      "negative": [
+        {"text": "Une petite pièce se détache toute seule, juste à la taille d'une bouche.", "about": ["build"]}
+      ],
+      "reservation": ["Il y a quelques petites pièces, donc on joue sur la table, loin du plus jeune."],
+      "concession": ["Aucun blessé, si on ne compte pas mon pied."],
+      "pros": ["sans danger pour les petits"],
+      "cons": ["de petites pièces dangereuses"]
+    },
+    "age": {
+      "positive": ["La petite de trois ans et le grand de neuf ans y jouent ensemble, sans arbitre."],
+      "negative": ["Trop compliqué à trois ans, trop simple à cinq, il faut viser l'après-midi des quatre ans."],
+      "reservation": ["L'âge indiqué est un peu optimiste, et l'aide d'un adulte est la bienvenue."],
+      "concession": ["L'âge conseillé est juste, pour des enfants très calmes."],
+      "pros": ["bien pour plusieurs âges"],
+      "cons": ["un âge conseillé fantaisiste"]
+    },
+    "gift": {
+      "positive": ["De tous les cadeaux de la journée, c'est celui qui a fait pousser le plus grand cri."],
+      "negative": ["L'enfant a souri, par gentillesse, et a demandé s'il y avait autre chose."],
+      "reservation": ["Comme cadeau principal c'est un peu court, et comme deuxième c'est parfait."],
+      "concession": ["Le papier cadeau a beaucoup plu."],
+      "pros": ["un cadeau réussi"],
+      "cons": ["un cadeau gênant"]
+    },
+    "photo": {
+      "positive": ["Il est conforme à la photo, dans les moindres détails, et même un peu plus joli."],
+      "negative": ["Sur la photo, il y a un décor, des amis et de la lumière, et dans la boîte il y a du vide."],
+      "reservation": [
+        "Le modèle reçu est un peu différent de la photo, et personne de moins d'un mètre ne l'a vu."
+      ],
+      "concession": ["La photo sur la boîte est très réussie, on l'a découpée."],
+      "pros": ["conforme à la photo"],
+      "cons": ["une photo mensongère"]
+    },
+    "color": {
+      "positive": ["Les couleurs sont vives, joyeuses, et elles ont résisté à la salive et au soleil."],
+      "negative": ["La peinture s'écaille au bout de deux jours, et le héros a maintenant l'air fatigué."],
+      "reservation": ["Les couleurs sont un peu criardes, et mon salon a fini par s'y faire."],
+      "concession": ["Les couleurs sont jolies, de l'autre côté de la pièce."],
+      "pros": ["de belles couleurs"],
+      "cons": ["une peinture qui s'écaille"]
+    },
+    "delivery": {
+      "positive": ["Il est arrivé la veille de l'anniversaire, et j'ai recommencé à respirer."],
+      "negative": ["Il est arrivé une semaine après la fête, et on a dû organiser un deuxième gâteau."],
+      "reservation": ["La livraison était un peu juste, et le suspense a fait partie du cadeau."],
+      "concession": ["Il est arrivé à temps pour l'anniversaire, et on l'a regretté ensemble."],
+      "pros": ["une livraison à temps"],
+      "cons": ["une livraison trop tardive"]
+    },
+    "service": {
+      "positive": [
+        {"text": "Une pièce manquait, et le fabricant l'a envoyée avec un petit mot pour ma fille.", "about": ["parts"]}
+      ],
+      "negative": ["Le vendeur me demande de rapporter le jouet avec un sourire et l'emballage d'origine."],
+      "reservation": ["Le vendeur a mis cinq jours à répondre, puis il a tout réglé."],
+      "concession": ["Le remboursement a été plus rapide que le jouet."],
+      "pros": ["un vendeur arrangeant"],
+      "cons": ["un vendeur aux abonnés absents"]
+    },
+    "storage": {
+      "positive": ["Tout se range dans sa boîte en deux minutes, et un enfant peut le faire, en théorie."],
+      "negative": ["Il ne rentre plus dans sa boîte, ni dans le coffre, ni dans ma patience."],
+      "reservation": ["Il prend un peu de place, donc il a négocié un coin de la chambre."],
+      "concession": ["Il se range facilement, puisqu'on ne le sort plus."],
+      "pros": ["facile à ranger"],
+      "cons": ["impossible à ranger"]
+    },
+    "adults": {
+      "positive": ["Les parents se le prêtent après vingt heures, et personne n'en parle à l'école."],
+      "negative": ["C'est l'adulte qui fait tout, et l'enfant surveille les travaux."],
+      "reservation": ["Il faut jouer avec eux au début, et ce n'est pas la pire partie de la journée."],
+      "concession": ["Mon mari s'est bien amusé pendant une dizaine de minutes."],
+      "pros": ["amusant pour les parents aussi"],
+      "cons": ["épuisant pour les parents"]
+    },
+    "imagination": {
+      "positive": ["Il ne clignote pas, il n'explique rien, et les enfants inventent tout le reste."],
+      "negative": [
+        {"text": "Il parle tout le temps, et il ne reste plus rien à imaginer.", "about": ["noise"]}
+      ],
+      "reservation": ["Il faut un petit coup de pouce au départ, puis l'histoire part toute seule."],
+      "concession": ["Il développe l'imagination, surtout pour lui trouver un usage."],
+      "pros": ["un jouet qui fait imaginer"],
+      "cons": ["un jouet qui joue tout seul"]
+    },
+    "learning": {
+      "positive": ["Ma fille a appris à compter jusqu'à vingt avec, et elle croyait seulement s'amuser."],
+      "negative": ["La boîte promet de développer onze talents, et j'ai surtout développé ma patience."],
+      "reservation": ["Le côté éducatif est léger, et personne ne s'en est plaint."],
+      "concession": ["Mon fils a appris le mot « remboursement »."],
+      "pros": ["éducatif sans en avoir l'air"],
+      "cons": ["un côté éducatif imaginaire"]
+    },
+    "cousins": {
+      "positive": ["Tous les cousins en veulent un, et la liste de Noël est déjà imprimée."],
+      "negative": ["Les cousins l'ont essayé chacun leur tour, et ils sont tous repartis vers le jardin."],
+      "reservation": ["Il en faut presque un par enfant, sinon il faut aussi un juge."],
+      "concession": ["Les cousins en rient encore, et c'est déjà ça."],
+      "pros": ["un succès auprès des copains"],
+      "cons": ["source de disputes"]
+    },
+    "smell": {
+      "positive": ["Aucune odeur de plastique à l'ouverture, et mon nez de parent est très entraîné."],
+      "negative": ["Il sent si fort le plastique qu'il a passé sa première semaine sur le balcon."],
+      "reservation": ["Une petite odeur de neuf, partie en deux jours sur le rebord de la fenêtre."],
+      "concession": [],
+      "pros": ["aucune odeur suspecte"],
+      "cons": ["une forte odeur de plastique"]
+    },
+    "washing": {
+      "kinds": ["plush", "figure", "outdoor"],
+      "positive": ["Il est passé trois fois à la machine, et il en ressort chaque fois plus sympathique."],
+      "negative": ["Après un lavage, il a pris l'air de quelqu'un qui a vu des choses."],
+      "reservation": ["Il se lave à la main, et il sèche pendant une très longue soirée."],
+      "concession": [],
+      "pros": ["facile à laver"],
+      "cons": ["impossible à laver"]
+    },
+    "parts": {
+      "kinds": ["building", "boardgame", "figure"],
+      "positive": ["Toutes les pièces étaient là, dans des sachets numérotés, avec deux ou trois en plus."],
+      "negative": ["Il manquait des pièces dès le départ, et on ne peut même pas accuser l'aspirateur."],
+      "reservation": ["Les pièces sont très petites, donc comptez-les avant de passer l'aspirateur."],
+      "concession": [],
+      "pros": ["un jeu complet"],
+      "cons": ["des pièces manquantes"]
+    },
+    "batteries": {
+      "kinds": ["vehicle", "figure"],
+      "positive": ["Les piles du début tournent encore après deux mois de service intensif."],
+      "negative": ["Il vide un jeu de piles en un après-midi, et je connais maintenant le prix du lot."],
+      "reservation": ["Les piles ne sont pas fournies, et je l'ai appris un dimanche soir."],
+      "concession": [],
+      "pros": ["une bonne autonomie"],
+      "cons": ["une énorme consommation de piles"]
+    },
+    "rules": {
+      "kinds": ["boardgame"],
+      "positive": ["Les règles s'expliquent en deux minutes, même à un grand-père qui triche."],
+      "negative": ["Les règles font seize pages, et la page qui compte est mal traduite."],
+      "reservation": ["Les règles sont un peu floues sur deux points, et on a voté."],
+      "concession": [],
+      "pros": ["des règles simples"],
+      "cons": ["des règles incompréhensibles"]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "subjects": {
+    "security": {
+      "names": ["Gardimax Total", "Virusnet Famille", "Coffrefortia", "Gardimax Solo", "Motdepassou", "Parefeulin"],
+      "heads": ["Gardimax", "Virusnet", "Coffrefortia", "Motdepassou", "Parefeulin", "Cadenassoft", "Vigilor", "Sentinellix"],
+      "complements": ["Antivirus", "Sécurité Totale", "Famille", "3 Postes", "Mots de Passe", "Sauvegarde", "Pro", "Édition Annuelle"]
+    },
+    "finance": {
+      "names": ["Comptalune", "Impôtou Facile", "Budgetor Maison", "Comptalune Pro", "Facturelle", "Sousousse"],
+      "heads": ["Comptalune", "Impôtou", "Budgetor", "Facturelle", "Tirelirix", "Bilanor", "Centimetrix", "Grandlivre"],
+      "complements": ["Comptabilité", "Budget", "Impôts", "Factures", "Auto-Entrepreneur", "Maison", "Pro", "Édition Annuelle"]
+    },
+    "creative": {
+      "names": ["Pinceline Studio", "Montagor Vidéo", "Pinceline Photo", "Mélodium", "Dessinox", "Albumine"],
+      "heads": ["Pinceline", "Montagor", "Mélodium", "Dessinox", "Albumine", "Calquelin", "Pixelard", "Troidé & Fils"],
+      "complements": ["Photo", "Vidéo", "Studio", "Dessin", "Musique", "Album", "Débutant", "Suite Créative"]
+    },
+    "officesuite": {
+      "names": ["Bureaulis Complet", "Tablorin", "Texto & Co", "Bureaulis Étudiant", "Diaporine", "Scribelune"],
+      "heads": ["Bureaulis", "Tablorin", "Scribelune", "Diaporine", "Feuillecalc", "Documentis", "Paragraphe & Fils", "Notarelle"],
+      "complements": ["Complet", "Étudiant", "Maison", "Pro", "Tableur", "Texte", "Présentation", "Licence Unique"]
+    },
+    "system": {
+      "names": ["Fenestrin 12", "Nettoyard Disque", "Sauvegardin", "Fenestrin Maison", "Accélérix", "Pilotou"],
+      "heads": ["Fenestrin", "Nettoyard", "Sauvegardin", "Accélérix", "Pilotou", "Partitionnel", "Démarrix", "Défragmentine"],
+      "complements": ["Nettoyage", "Sauvegarde", "Migration", "Maison", "Pro", "Récupération", "Turbo", "Mise à Niveau"]
+    },
+    "educational": {
+      "names": ["Linguador Espagnol", "Mathibulle CM1", "Dactylou", "Linguador Japonais", "Généalor", "Atlasine"],
+      "heads": ["Linguador", "Mathibulle", "Dactylou", "Généalor", "Atlasine", "Révisator", "Orthographix", "Planétine"],
+      "complements": ["Espagnol", "Anglais", "Maths", "Dactylo", "Collège", "Primaire", "Encyclopédie", "Arbre Généalogique"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Excellent|Excellent logiciel]",
+      {"text": "Installé, oublié, efficace", "about": ["install"]},
+      "[Rien à redire|Rien à redire, tout enregistré]",
+      {"text": "[Cinq étoiles|Cinq étoiles, sans mise à jour]", "about": ["stars"]},
+      {"text": "Simple, enfin", "about": ["interface"]},
+      {"text": "Mieux que la grande marque", "about": ["comparison"]},
+      {"text": "Un achat, pas un abonnement", "about": ["price"]},
+      {"text": "Mon ordinateur a rajeuni", "about": ["speed"], "kinds": ["system", "security"]},
+      {"text": "Mes comptes tombent juste", "about": ["results"], "kinds": ["finance"]},
+      {"text": "Hola, tout va bien", "about": ["results"], "kinds": ["educational"]}
+    ],
+    "4": [
+      "[Très bien|Très bon logiciel]",
+      {"text": "Très complet", "about": ["features"]},
+      "Presque parfait",
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]},
+      {"text": "Puissant, un peu touffu", "about": ["features", "interface"]},
+      {"text": "Bon prix, bon outil", "about": ["price"]},
+      "Une bonne surprise",
+      {"text": "Bien, une fois apprivoisé", "about": ["learning"]},
+      {"text": "Il manque une vraie aide", "about": ["manual"]}
+    ],
+    "3": [
+      "[Correct|Correct, sans plus]",
+      "[Moyen|Plutôt moyen]",
+      {"text": "La version d'avant était mieux", "about": ["updates"]},
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "On en a pour son argent", "about": ["price"]},
+      {"text": "Beaucoup de menus, un seul utile", "about": ["interface"]},
+      "Pour dépanner",
+      "Ni bogue ni miracle"
+    ],
+    "2": [
+      "[Décevant|Assez décevant]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Lent comme un lundi", "about": ["speed"]},
+      {"text": "Trop de fenêtres", "about": ["popups"]},
+      {"text": "Instable", "about": ["crash"]},
+      {"text": "Tout est en supplément", "about": ["price"]},
+      {"text": "Traduit par un grille-pain", "about": ["language"]},
+      {"text": "Une mise à jour pour rien", "about": ["updates"]}
+    ],
+    "1": [
+      {"text": "[À éviter|À éviter absolument]", "about": ["advice"]},
+      {"text": "[1/10|1/10, redémarrage compris]", "about": ["stars"]},
+      {"text": "Impossible à installer", "about": ["install"]},
+      {"text": "Argent perdu", "about": ["price"]},
+      {"text": "Clé refusée", "about": ["activation"]},
+      {"text": "Impossible à désinstaller", "about": ["uninstall"]},
+      {"text": "Il a tout effacé", "about": ["data"]},
+      {"text": "Un écran bleu, très bleu", "about": ["crash"]},
+      {"text": "Renouvelé sans demander", "about": ["price"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Installé en cinq minutes, et je n'ai pas eu à appeler mon neveu.", "about": ["install", "family"]},
+      {"text": "Il fait son travail en silence, comme les bons plombiers.", "about": ["popups"]},
+      {"text": "Un seul paiement, une seule fois, et j'ai vérifié mon relevé.", "about": ["price"]},
+      {"text": "Mon ordinateur démarre avant le café, et le café est vexé.", "about": ["speed"], "kinds": ["system"]},
+      {"text": "Déclaration d'impôts en une soirée, et j'ai même souri.", "about": ["results"], "kinds": ["finance"]},
+      {"text": "J'ai retrouvé les photos du mariage, et le mariage a tenu.", "about": ["results"], "kinds": ["system"]},
+      {"text": "Ma fille tape plus vite que moi, et elle a neuf ans.", "about": ["results"], "kinds": ["educational"]},
+      {"text": "Le menu fait ce que dit le menu.", "about": ["interface"]},
+      {"text": "Deux ans, zéro plantage, un peu d'admiration.", "about": ["crash"]},
+      {"text": "J'ai monté un film de vacances, et la famille a regardé jusqu'au bout.", "about": ["results"], "kinds": ["creative"]}
+    ],
+    "4": [
+      {"text": "Très bon logiciel, avec une icône qui a l'air de s'excuser.", "about": ["looks"]},
+      {"text": "Complet, rapide, et un peu trop fier de ses nouveautés.", "about": ["features"]},
+      {"text": "J'enlève une étoile pour le compte à créer, avant même de dire bonjour.", "about": ["stars", "activation"]},
+      {"text": "Bon prix, bon résultat, et une aide écrite pour des ingénieurs.", "about": ["price", "manual"]},
+      {"text": "Tout est là, derrière un ou deux menus de trop.", "about": ["interface"]},
+      {"text": "Solide au quotidien, un peu lent au réveil.", "about": ["speed"]},
+      {"text": "Il fait tout ce que je veux, et propose le reste chaque matin.", "about": ["popups"]},
+      {"text": "Clair, une fois qu'on a perdu un dimanche dessus.", "about": ["learning"]}
+    ],
+    "3": [
+      "Il marche, je clique, et on garde nos distances.",
+      {"text": "La version précédente faisait pareil, avec moins de bleu.", "about": ["updates"]},
+      {"text": "Bien pour une lettre, un peu perdu pour un livre.", "about": ["features"], "kinds": ["officesuite"]},
+      {"text": "Je connais trois boutons, et ils me suffisent.", "about": ["interface"]},
+      {"text": "Il protège bien, surtout contre l'envie d'ouvrir l'ordinateur.", "about": ["speed"], "kinds": ["security"]},
+      {"text": "Le prix est correct, la barre de progression l'est moins.", "about": ["price", "speed"]},
+      {"text": "Un jour il est rapide, l'autre il médite.", "about": ["speed"]},
+      "Ni assez bon pour en parler, ni assez mauvais pour l'enlever."
+    ],
+    "2": [
+      {"text": "Il m'a demandé de redémarrer, puis de redémarrer après le redémarrage.", "about": ["install"]},
+      {"text": "Une fenêtre pour me dire que tout va bien, toutes les dix minutes.", "about": ["popups"]},
+      {"text": "J'ai cherché le bouton « enregistrer » plus longtemps que je n'ai écrit.", "about": ["interface"]},
+      {"text": "La traduction me propose de « manger les fichiers ».", "about": ["language"]},
+      {"text": "Il accélère l'ordinateur, une fois désinstallé.", "about": ["speed"], "kinds": ["system", "security"]},
+      {"text": "Le total change quand on ferme la fenêtre.", "about": ["results"], "kinds": ["finance"]},
+      {"text": "Il ouvre mes documents, à sa façon.", "about": ["compatibility"]},
+      {"text": "Chaque fonction utile mène à une page de paiement.", "about": ["price"]}
+    ],
+    "1": [
+      {"text": "Barre de progression à 99 %, depuis mardi.", "about": ["install"]},
+      {"text": "La clé fait vingt-cinq caractères, et aucun ne convient.", "about": ["activation"]},
+      {"text": "Il a trouvé un virus, et c'était lui.", "about": ["results"], "kinds": ["security"]},
+      {"text": "Trois mois de travail, un clic, un silence.", "about": ["data"]},
+      {"text": "L'assistance m'a demandé si l'ordinateur était allumé, et il ne l'est plus.", "about": ["support", "crash"]},
+      {"text": "Pour l'enlever, il faut un autre logiciel, vendu par les mêmes.", "about": ["uninstall"]},
+      {"text": "Renouvelé tout seul, au double du prix, pendant mes vacances.", "about": ["price"]},
+      {"text": "Il s'installe en anglais, plante en allemand et s'excuse en rien.", "about": ["language", "crash"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "{subject} est le seul logiciel que j'ai installé sans lire de forum.", "about": ["install"]},
+      {"text": "J'utilise {subject} depuis [un an|trois ans], et je ne connais toujours pas l'assistance.", "about": ["support"]},
+      {"text": "{subject} a remplacé [deux|trois] programmes, et l'ordinateur a poussé un soupir.", "about": ["comparison"]},
+      {"text": "J'ai migré vers {subject} un vendredi soir, et j'ai quand même eu un week-end.", "about": ["install"]},
+      {"text": "{subject} s'ouvre, travaille et se ferme, ce qui est devenu original.", "about": ["popups"]},
+      {"text": "Après des années d'abonnement ailleurs, {subject} est un retour au calme.", "about": ["price", "comparison"]},
+      {"text": "{subject} a été conçu par des gens qui ont déjà vu un utilisateur.", "about": ["interface"]},
+      {"text": "Mon père a installé {subject} seul, et il m'a appelé pour s'en vanter.", "about": ["family"]},
+      {"text": "{subject} trie, classe et range, et mon bureau réel attend son tour.", "about": ["features"]},
+      {"text": "Avec {subject}, mes comptes sont justes, et c'est une première en [dix|quinze] ans.", "about": ["results"], "kinds": ["finance"]},
+      {"text": "{subject} a fait un montage correct de mes vidéos floues.", "about": ["results"], "kinds": ["creative"]},
+      {"text": "{subject} a rendu dix ans de moins à une machine que j'allais donner.", "about": ["speed"], "kinds": ["system"]},
+      {"text": "Grâce au cours signé {subject}, j'ai commandé à dîner à Séville, et j'ai reçu ce que je voulais.", "about": ["results"], "kinds": ["educational"]}
+    ],
+    "4": [
+      {"text": "{subject} est un très bon logiciel, avec un goût prononcé pour les menus.", "about": ["interface"]},
+      {"text": "{subject} fait tout ce que promet la boîte, et la boîte promet beaucoup.", "about": ["features"]},
+      {"text": "Il m'a fallu une semaine pour adopter {subject}, et je ne reviendrai pas en arrière.", "about": ["learning"]},
+      {"text": "{subject} vaut son prix, et je le dis après avoir vu la facture.", "about": ["price"]},
+      {"text": "{subject} est stable, sérieux, et un peu austère, comme un bon notaire.", "about": ["crash", "looks"]},
+      {"text": "Bon logiciel, meilleure mise à jour que la précédente.", "about": ["updates"]},
+      {"text": "{subject} répond à presque tous mes besoins, et j'en avais inventé quelques-uns.", "about": ["features"]},
+      {"text": "{subject} démarre lentement, puis rattrape son retard.", "about": ["speed"]}
+    ],
+    "3": [
+      {"text": "{subject} fait le travail, avec beaucoup de fenêtres autour.", "about": ["popups"]},
+      {"text": "J'ai gardé {subject}, surtout parce que j'avais appris les raccourcis.", "about": ["learning"]},
+      {"text": "{subject} est à moitié excellent, et l'autre moitié est grisée.", "about": ["price"]},
+      {"text": "{subject} ressemble beaucoup à la version d'il y a cinq ans, avec des coins arrondis.", "about": ["updates", "looks"]},
+      {"text": "Pour un usage simple, {subject} suffit, et mon usage est très simple.", "about": ["features"]},
+      {"text": "{subject} marche bien, tant que personne ne met rien à jour.", "about": ["updates"]},
+      "Je ne regrette pas {subject}, et je ne le recommande pas non plus."
+    ],
+    "2": [
+      {"text": "{subject} a transformé une tâche de cinq minutes en projet.", "about": ["interface"]},
+      {"text": "{subject} promettait la simplicité, en quarante pages.", "about": ["manual"]},
+      {"text": "J'ai ouvert {subject} pour travailler, et j'ai surtout fermé des fenêtres.", "about": ["popups"]},
+      {"text": "{subject} avait très bonne allure sur les captures d'écran.", "about": ["photo"]},
+      {"text": "Avec {subject}, mon ventilateur a pris la parole.", "about": ["speed"]},
+      {"text": "{subject} plante peu, mais toujours avant l'enregistrement.", "about": ["crash"]},
+      {"text": "La version d'essai était bien, et {subject} en version payante est une autre histoire.", "about": ["price"]}
+    ],
+    "1": [
+      {"text": "{subject} n'a jamais dépassé l'écran d'installation.", "about": ["install"]},
+      {"text": "{subject}, c'est une soirée perdue, un disque dur et un peu de foi.", "about": ["data"]},
+      {"text": "J'ai acheté {subject} pour régler un problème, et j'en ai deux.", "about": ["results"]},
+      {"text": "{subject} refuse sa propre clé, et je finis par le comprendre.", "about": ["activation"]},
+      {"text": "Depuis {subject}, mon ordinateur fait des phrases très courtes, sur fond bleu.", "about": ["crash"]},
+      {"text": "J'ai désinstallé {subject} quatre fois, et il est toujours là.", "about": ["uninstall"]},
+      {"text": "{subject} s'est renouvelé sans moi, avec ma carte.", "about": ["price"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Je recommande, et je vais fermer l'ordinateur à l'heure.", "about": ["advice"]},
+      {"text": "Cinq étoiles, enregistrées et sauvegardées.", "about": ["stars"]},
+      {"text": "Pourvu qu'ils ne changent pas les menus.", "about": ["updates"]},
+      {"text": "À ce prix, sans abonnement, c'est presque de la nostalgie.", "about": ["price"]},
+      {"text": "Mon neveu peut prendre des vacances.", "about": ["family"]},
+      {"text": "Je l'ai déjà mis sur l'autre machine.", "about": ["repeat"]},
+      "Un logiciel qui laisse travailler, ça se garde.",
+      "Fichier, Enregistrer, Merci."
+    ],
+    "4": [
+      {"text": "Je recommande, avec un café pour l'installation.", "about": ["advice", "install"]},
+      {"text": "Quatre étoiles, la cinquième est en cours de téléchargement.", "about": ["stars"]},
+      {"text": "Un bon outil, pour le prix d'un bon repas.", "about": ["price"]},
+      {"text": "Je le garderai jusqu'à la prochaine version, et après on verra.", "about": ["updates"]},
+      "Il a gagné sa place dans la barre des tâches.",
+      {"text": "Deux menus de moins, et c'était parfait.", "about": ["interface"]},
+      "Du sérieux, avec quelques manies."
+    ],
+    "3": [
+      {"text": "Prenez la version d'essai d'abord.", "about": ["advice"]},
+      {"text": "Trois étoiles, sans extension.", "about": ["stars"]},
+      "Ça ira jusqu'au prochain ordinateur.",
+      {"text": "En promotion, il se défend.", "about": ["price"]},
+      "Je m'en sers, faute d'avoir cherché plus loin.",
+      {"text": "On verra à la prochaine mise à jour.", "about": ["updates"]},
+      "Ni installé avec joie, ni enlevé avec rage."
+    ],
+    "2": [
+      {"text": "Regardez du côté des logiciels gratuits.", "about": ["advice", "comparison"]},
+      {"text": "Deux étoiles, dont une en version d'évaluation.", "about": ["stars"]},
+      {"text": "J'ai retrouvé mon vieux tableur, et il allait bien.", "about": ["comparison"]},
+      {"text": "Votre argent serait mieux dans une clé USB.", "about": ["price"]},
+      {"text": "J'attends un correctif, ou un autre logiciel.", "about": ["updates"]},
+      "Une bonne idée, mal compilée.",
+      "Mon ordinateur et moi, on prend nos distances."
+    ],
+    "1": [
+      "Annuler, annuler, annuler.",
+      {"text": "Une étoile, parce que zéro provoque une erreur.", "about": ["stars"]},
+      {"text": "N'installez pas ça, même sur l'ordinateur d'un ennemi.", "about": ["advice"]},
+      {"text": "Remboursement demandé, ticket numéro neuf mille.", "about": ["support"]},
+      {"text": "J'ai ressorti un cahier et un stylo.", "about": ["comparison"]},
+      {"text": "Très cher, pour une barre de progression.", "about": ["price"]},
+      "Mon ordinateur s'en remet doucement."
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Hélas,", "Côté bogues,"],
+  "lists": {
+    "pros": ["Les plus : {}.", "Points forts : {}.", "Ce que j'ai aimé : {}.", "On retient : {}."],
+    "cons": ["Les moins : {}.", "Points faibles : {}.", "Ce qui coince : {}.", "Ce que j'ai moins aimé : {}."]
+  },
+  "contexts": [
+    {"text": "Mon ordinateur a [cinq|sept|huit] ans, [un ventilateur bavard|très peu de mémoire|des autocollants], et [je le ménage|il me ménage].", "about": ["place", "speed"]},
+    {"text": "Je m'en sers [pour le travail|à la maison|pour une petite association], [tous les jours|une fois par mois|surtout en fin d'année].", "about": ["place", "features"]},
+    {"text": "Il y a eu [trois logiciels du même genre|une grande marque très chère|un tableau sur papier] avant [celui-ci|d'en arriver là].", "about": ["place", "comparison"]},
+    {"text": "L'informatique et moi, on [se tolère|s'entend bien], et mon neveu [est prévenu|ne répond plus].", "about": ["place", "family"]},
+    {"text": "On est [deux|quatre] à l'utiliser, sur [le même poste|trois ordinateurs], avec [des niveaux très différents|un seul mot de passe, hélas].", "about": ["place", "family"]},
+    {"text": "Je l'ai acheté [en téléchargement|en boîte, par nostalgie|en promotion], [un dimanche|la veille d'une échéance|après la mort de l'ancien].", "about": ["place", "price", "delivery"]},
+    {"text": "J'ai attendu [deux mois|trois mises à jour|la fin de l'essai] avant d'écrire.", "about": ["place", "updates"]}
+  ],
+  "premises": [
+    {"text": "Il s'installe sur [un poste|trois postes], avec une licence [à vie|d'un an], et il demande [une clé|un compte|une clé et un compte].", "about": ["install", "activation", "price"]},
+    {"text": "L'écran principal a [quatre|six] onglets, [une grande barre d'outils|une recherche|un assistant qui salue], et un thème [clair|sombre|gris souris].", "about": ["interface", "looks"]},
+    {"text": "La version complète ajoute [des modèles|l'export|une dizaine d'outils], et j'ai pris [celle du milieu|la moins chère|la complète, par prudence].", "about": ["features", "price"]},
+    {"text": "Il analyse tout [chaque nuit|une fois par semaine|quand on le lui demande], et affiche [un bouclier vert|un rapport de deux pages|un score sur cent].", "about": ["results", "popups"], "kinds": ["security"]},
+    {"text": "On avance par leçons de [dix|quinze] minutes, avec [des exercices|une voix enregistrée|un petit personnage], du niveau [débutant|intermédiaire] au suivant.", "about": ["results", "learning"], "kinds": ["educational"]}
+  ],
+  "upturns": ["Cela dit,", "Tout de même,", "En revanche,", "Heureusement,"],
+  "aspects": {
+    "install": {
+      "positive": ["L'installation a pris trois clics, et aucun ne proposait une barre d'outils."],
+      "negative": ["L'installation demande quatre redémarrages, un mot de passe oublié et une forme de prière."],
+      "reservation": ["L'installation est un peu longue, juste le temps de vider le lave-vaisselle."],
+      "concession": ["L'installation s'est très bien passée, contrairement à la suite."],
+      "pros": ["une installation simple"],
+      "cons": ["une installation interminable"]
+    },
+    "interface": {
+      "positive": ["Tout est là où l'on pense, et je n'ai jamais eu à chercher un réglage plus d'une minute."],
+      "negative": ["Les menus ont des sous-menus, qui ont des onglets, qui ont des secrets."],
+      "reservation": ["L'interface est un peu chargée, et on finit par ne voir que l'essentiel."],
+      "concession": ["Les icônes sont jolies, même sans savoir ce qu'elles font."],
+      "pros": ["une interface claire"],
+      "cons": ["des menus sans fin"]
+    },
+    "speed": {
+      "positive": ["Il s'ouvre tout de suite, même avec vingt autres programmes et un vieux processeur."],
+      "negative": ["Il met si longtemps à s'ouvrir que j'ai repris le tricot, et je tricote vite."],
+      "reservation": ["Il est un peu lent au premier lancement, puis il tient un très bon rythme."],
+      "concession": ["Il est rapide, quand il s'agit de proposer un renouvellement."],
+      "pros": ["rapide même sur une vieille machine"],
+      "cons": ["une lenteur pesante"]
+    },
+    "crash": {
+      "positive": ["Il n'a jamais planté, même le jour où j'ai fait tout ce qu'il ne fallait pas."],
+      "negative": ["Il se ferme sans prévenir, et rouvre avec un message d'une politesse exaspérante."],
+      "reservation": ["Il s'est figé une fois, et il a tout récupéré au redémarrage."],
+      "concession": ["Il plante proprement, avec un rapport très bien présenté."],
+      "pros": ["une grande stabilité"],
+      "cons": ["des plantages à répétition"]
+    },
+    "price": {
+      "positive": ["On le paie une fois, on le garde, et plus personne ne vous écrit à ce sujet."],
+      "negative": ["Le prix affiché est celui du premier mois, et le suivant a besoin de s'asseoir."],
+      "reservation": ["Il n'est pas donné, et il a remplacé deux abonnements dès la première semaine."],
+      "concession": ["Il était à moitié prix, et il marche à moitié, donc le compte est bon."],
+      "pros": ["un prix juste"],
+      "cons": ["un abonnement caché"]
+    },
+    "updates": {
+      "positive": ["Les mises à jour sont rares, utiles, et ne déplacent jamais les boutons."],
+      "negative": ["La dernière mise à jour a réparé un détail, et cassé tout ce qui l'entourait."],
+      "reservation": ["Les mises à jour tombent souvent, et on peut les remettre au soir."],
+      "concession": ["Les mises à jour prouvent au moins que quelqu'un y travaille."],
+      "pros": ["des mises à jour utiles"],
+      "cons": ["des mises à jour qui cassent tout"]
+    },
+    "support": {
+      "positive": ["L'assistance a répondu en une heure, avec une vraie phrase et une vraie solution."],
+      "negative": [
+        "L'assistance m'a envoyé vers le forum, où trois personnes attendent la même réponse depuis 2019."
+      ],
+      "reservation": ["L'assistance prend un jour ou deux, et elle lit les captures d'écran."],
+      "concession": ["L'assistance a été charmante, jusqu'au bout de l'échec."],
+      "pros": ["une assistance compétente"],
+      "cons": ["une assistance fantôme"]
+    },
+    "manual": {
+      "positive": ["L'aide est claire, à jour, et montre le même écran que le mien."],
+      "negative": ["L'aide décrit une version que personne n'a jamais vue."],
+      "reservation": ["L'aide est un peu technique, et les vidéos d'inconnus font le reste."],
+      "concession": ["L'aide existe, et elle est très bien rangée."],
+      "pros": ["une aide bien faite"],
+      "cons": ["une documentation périmée"]
+    },
+    "popups": {
+      "positive": ["Il ne me propose rien, ne me félicite de rien, et me laisse finir mes phrases."],
+      "negative": ["Une fenêtre surgit au milieu de chaque tâche pour me vendre la version supérieure."],
+      "reservation": ["Il y a quelques messages au début, et une case à cocher les fait taire."],
+      "concession": ["Les fenêtres qui surgissent sont faciles à fermer, avec de l'entraînement."],
+      "pros": ["aucune fenêtre intempestive"],
+      "cons": ["des publicités permanentes"]
+    },
+    "features": {
+      "positive": ["Il fait tout ce dont j'ai besoin, et deux ou trois choses découvertes avec plaisir."],
+      "negative": [
+        {"text": "La fonction que je voulais existe, dans la version que je n'ai pas.", "about": ["price"]}
+      ],
+      "reservation": ["Il manque une ou deux fonctions, et j'ai fini par m'en passer sans tristesse."],
+      "concession": ["Il a énormément de fonctions, et l'une d'elles marche."],
+      "pros": ["des fonctions très complètes"],
+      "cons": ["des fonctions qui manquent"]
+    },
+    "learning": {
+      "positive": ["On s'y retrouve dès le premier soir, sans formation ni aspirine."],
+      "negative": ["Il faut un mois pour le comprendre, et deux pour l'oublier."],
+      "reservation": ["La prise en main est un peu raide, et la deuxième semaine est bien plus douce."],
+      "concession": ["J'ai beaucoup appris avec, surtout sur mes limites."],
+      "pros": ["une prise en main rapide"],
+      "cons": ["un apprentissage pénible"]
+    },
+    "compatibility": {
+      "positive": ["Il ouvre mes vieux fichiers sans faire de commentaire sur leur âge."],
+      "negative": ["Il ouvre mes documents en déplaçant tout de trois centimètres, y compris ma signature."],
+      "reservation": ["Il a un peu de mal avec les très vieux fichiers, et moi aussi."],
+      "concession": ["Il est compatible avec lui-même, la plupart du temps."],
+      "pros": ["compatible avec tous mes fichiers"],
+      "cons": ["des fichiers illisibles ailleurs"]
+    },
+    "activation": {
+      "positive": ["La clé a été acceptée du premier coup, et j'ai gardé l'écran en photo."],
+      "negative": ["La clé est refusée, la nouvelle clé aussi, et on m'en promet une troisième."],
+      "reservation": ["L'activation demande un compte, et l'affaire est réglée en deux minutes."],
+      "concession": ["L'activation a réussi, au téléphone, en épelant mon nom à un robot."],
+      "pros": ["une activation sans histoire"],
+      "cons": ["une clé refusée"]
+    },
+    "data": {
+      "positive": ["Il sauvegarde tout seul, et il m'a déjà rendu un document que je croyais perdu."],
+      "negative": ["Il a remplacé le bon fichier par le vieux, avec un message de succès."],
+      "reservation": ["La sauvegarde automatique est désactivée au départ, donc commencez par là."],
+      "concession": ["Il a perdu mes fichiers dans l'ordre alphabétique."],
+      "pros": ["une sauvegarde fiable"],
+      "cons": ["des fichiers perdus"]
+    },
+    "language": {
+      "positive": ["La traduction est impeccable, et même les messages d'erreur sont bien écrits."],
+      "negative": ["La moitié des menus est en anglais, et l'autre moitié est une devinette."],
+      "reservation": ["Un ou deux menus ont échappé au traducteur, et le contexte aide."],
+      "concession": ["La traduction est mauvaise, mais elle m'a fait rire deux fois."],
+      "pros": ["une traduction soignée"],
+      "cons": ["une traduction hasardeuse"]
+    },
+    "uninstall": {
+      "positive": ["Il s'enlève en un clic, et je l'ai seulement essayé pour le remettre aussitôt."],
+      "negative": ["Une fois enlevé, il laisse des dossiers, des icônes, et une sorte de présence."],
+      "reservation": ["Il laisse un ou deux fichiers derrière lui, comme tout le monde."],
+      "concession": ["La désinstallation est la fonction la plus aboutie."],
+      "pros": ["facile à retirer"],
+      "cons": ["impossible à retirer"]
+    },
+    "comparison": {
+      "positive": [
+        "La grande marque coûte quatre fois plus cher, et son bouton « imprimer » marche moins bien."
+      ],
+      "negative": ["Un logiciel gratuit fait la même chose, sans la musique au démarrage."],
+      "reservation": ["Il est moins connu que l'autre, et il ne s'en porte pas plus mal."],
+      "concession": ["Il est meilleur que la version d'avant, et la version d'avant était un avertissement."],
+      "pros": ["mieux que la grande marque"],
+      "cons": ["moins bien qu'un logiciel gratuit"]
+    },
+    "family": {
+      "positive": ["Toute la maison s'en sert, et personne ne m'a demandé comment."],
+      "negative": ["Ma femme a essayé dix minutes, puis elle a rouvert son carnet."],
+      "reservation": ["Mes parents ont eu besoin d'une demi-heure d'explications, et d'une part de gâteau."],
+      "concession": ["Mon fils a trouvé ça très drôle, et ce n'est pas un jeu."],
+      "pros": ["facile pour toute la famille"],
+      "cons": ["trop compliqué pour la famille"]
+    },
+    "looks": {
+      "positive": ["L'écran est sobre, reposant, et mes yeux finissent la journée avant moi."],
+      "negative": ["Tout est gris, petit et serré, comme une salle d'attente vue du plafond."],
+      "reservation": ["Le style date un peu, et je date aussi."],
+      "concession": ["L'écran d'accueil est magnifique, et j'ai eu le temps de l'admirer."],
+      "pros": ["un affichage reposant"],
+      "cons": ["un affichage d'un autre âge"]
+    },
+    "results": {
+      "kinds": ["security", "finance", "creative", "educational", "system"],
+      "positive": ["Le résultat est là, visible dès la première semaine, et sans que j'aie rien réglé."],
+      "negative": ["Après un mois complet, le seul résultat est une facture bien présentée."],
+      "reservation": ["Les résultats demandent un peu de patience, et ils sont au rendez-vous."],
+      "concession": ["Le rapport final est très joli, avec des camemberts."],
+      "pros": ["de vrais résultats"],
+      "cons": ["aucun résultat visible"]
+    }
+  }
+}

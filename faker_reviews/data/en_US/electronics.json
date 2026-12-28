@@ -1,0 +1,838 @@
+{
+  "subjects": {
+    "headset": {
+      "names": ["Auralis One", "Velmora Hush", "Tindrel Studio", "Oriphone Lite", "Bramwick Over-Ear", "Sonvale Travel"],
+      "heads": ["Auralis", "Velmora", "Tindrel", "Oriphone", "Bramwick", "Sonvale", "Quietmere", "Lobelane"],
+      "complements": ["Wireless Headset", "Headset 300", "Noise-Canceling", "Gaming Headset", "Foldable", "Pro 2", "Sport", "Junior"]
+    },
+    "speaker": {
+      "names": ["Boxwell Mini", "Thumberlin 20", "Rondavox Garden", "Pebblesound", "Drumlock Tower", "Boxwell Shower"],
+      "heads": ["Boxwell", "Thumberlin", "Rondavox", "Pebblesound", "Drumlock", "Carolune", "Vibrelle", "Humford"],
+      "complements": ["Bluetooth Speaker", "Speaker 40", "Soundbar", "Outdoor", "Mini", "Party", "Shelf Speaker", "Go 2"]
+    },
+    "laptop": {
+      "names": ["Nimbelin 14", "Tessaro Air 13", "Calcutron Office", "Foliobook 15", "Nimbelin Student", "Ardenta Slim"],
+      "heads": ["Nimbelin", "Tessaro", "Calcutron", "Foliobook", "Ardenta", "Kestrion", "Lapwell", "Movanta"],
+      "complements": ["14", "15 Pro", "Air 13", "Student", "Slim", "Studio 16", "Convertible", "Everyday"]
+    },
+    "camera": {
+      "names": ["Lumerel X4", "Ocularis Compact", "Fenwink Zoom", "Lumerel Traveler", "Irisolde 24", "Clickmere Action"],
+      "heads": ["Lumerel", "Ocularis", "Fenwink", "Irisolde", "Clickmere", "Prismond", "Shutterby", "Focalis"],
+      "complements": ["Compact", "Zoom 30", "Mirrorless", "Action Cam", "X200", "Travel", "Webcam", "Mark 2"]
+    },
+    "screen": {
+      "names": ["Vistalor 27", "Panorelle 55", "Clarivue Office", "Brightmoor 32", "Panorelle Curve", "Clarivue 24"],
+      "heads": ["Vistalor", "Panorelle", "Clarivue", "Brightmoor", "Luxavere", "Pixelden", "Glintex", "Windowell"],
+      "complements": ["24", "27 Monitor", "32 Curved", "43 TV", "55 TV", "Gaming Monitor", "Office Monitor", "Portable 15"]
+    },
+    "accessory": {
+      "names": ["Pluggins 65", "Mousetto Silent", "Hubbard 7-in-1", "Wattlebee Pocket", "Keytinker Slim", "Pluggins Trio"],
+      "heads": ["Pluggins", "Mousetto", "Hubbardine", "Wattlebee", "Keytinker", "Cordelan", "Zapwell", "Dongleby"],
+      "complements": ["Charger", "USB Hub", "Wireless Mouse", "Keyboard", "Power Bank", "Charging Cable", "Dock", "Card Reader"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Excellent|Excellent product]",
+      "[Perfect|Just perfect]",
+      "It simply works",
+      {"text": "[Worth every cent|Worth every dollar]", "about": ["price"]},
+      "Should have bought it sooner",
+      {"text": "[Five stars|Five easy stars]", "about": ["stars"]},
+      {"text": "Out of the box and running", "about": ["setup"]},
+      {"text": "Better than the expensive one", "about": ["comparison"]},
+      "My new favorite gadget",
+      {"text": "Peace and quiet at last", "about": ["sound"], "kinds": ["headset"]},
+      {"text": "Huge sound, small box", "about": ["sound", "size"], "kinds": ["speaker"]},
+      {"text": "Fast, light and silent", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "The photos speak for themselves", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "What a picture!", "about": ["picture"], "kinds": ["screen", "camera"]},
+      {"text": "My desk thanks you", "kinds": ["accessory"]}
+    ],
+    "4": [
+      "[Very good|Very good buy]",
+      {"text": "Great value", "about": ["price"]},
+      "Nearly there",
+      "[Solid choice|A solid pick]",
+      "Does what it says",
+      {"text": "Recommended, with a footnote", "about": ["advice"]},
+      {"text": "[8/10|A good 8/10]", "about": ["stars"]},
+      {"text": "Good sound, short cord", "about": ["sound"], "kinds": ["headset", "speaker"]},
+      {"text": "A trusty workhorse", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "Lovely pictures, long menus", "about": ["picture", "menus"], "kinds": ["camera"]},
+      {"text": "Sharp and bright", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "Small and useful", "about": ["size"], "kinds": ["accessory"]}
+    ],
+    "3": [
+      "[Okay|It's okay]",
+      "[Average|Pretty average]",
+      "It has its days",
+      {"text": "You get what you pay for", "about": ["price"]},
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      "Good idea, half finished",
+      "Fine as a spare",
+      "Half happy",
+      {"text": "Good ears, bad battery", "about": ["sound", "battery"], "kinds": ["headset"]},
+      {"text": "Decent picture, tinny sound", "about": ["picture", "sound"], "kinds": ["screen"]},
+      {"text": "It charges, slowly", "about": ["speed"], "kinds": ["accessory"]}
+    ],
+    "2": [
+      "[Disappointing|Quite disappointing]",
+      {"text": "Back to the old one", "about": ["comparison"]},
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      "Great on paper",
+      "Not again",
+      "Too many little problems",
+      {"text": "Needs a restart, and so do I", "about": ["crash"]},
+      {"text": "Muffled", "about": ["sound"], "kinds": ["headset", "speaker"]},
+      {"text": "Slow from day one", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "Blurry memories", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "Works if you hold it just so", "kinds": ["accessory"]}
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "Dead on arrival", "about": ["durability"]},
+      "[Useless|Completely useless]",
+      {"text": "[1/10|1/10, and I'm in a good mood]", "about": ["stars"]},
+      {"text": "Refund, please", "about": ["service"]},
+      {"text": "A very modern brick", "about": ["durability"]},
+      {"text": "Money gone", "about": ["price"]},
+      {"text": "Two weeks, then nothing", "about": ["durability"]},
+      {"text": "All crackle", "about": ["sound"], "kinds": ["headset", "speaker"]},
+      {"text": "A black screen, and I mean always", "about": ["durability"], "kinds": ["screen", "laptop"]},
+      {"text": "I've seen better photos from a potato", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "Warm, then hot, then goodbye", "about": ["heat"], "kinds": ["accessory"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Plugged in, switched on, working: I spent the evening looking for the catch.", "about": ["setup"]},
+      {"text": "My father set it up by himself, and he still calls the remote \"the clicker\".", "about": ["setup", "family"]},
+      "It does its job so quietly that I forgot to write this review.",
+      {"text": "I've bought a second one for the office.", "about": ["repeat"]},
+      {"text": "A year in, and it still behaves like it did on the first morning.", "about": ["durability"]},
+      {"text": "It cost half as much as the one I wanted, and I no longer want the other one.", "about": ["price", "comparison"]},
+      {"text": "The whole train disappeared at the push of a button.", "about": ["sound"], "kinds": ["headset"]},
+      {"text": "It's the size of a grapefruit, and the patio thinks it's a concert hall.", "about": ["size", "sound"], "kinds": ["speaker"]},
+      {"text": "It wakes up faster than I do.", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "Even my photos of soup look good.", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "I can finally read the small print without leaning in.", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "One cable instead of four, and my desk has a surface again.", "kinds": ["accessory"]}
+    ],
+    "4": [
+      {"text": "A very good device, with a manual that tells you nothing.", "about": ["manual"]},
+      "It covers all my needs, plus three features I'll never find.",
+      {"text": "Good, solid, and slightly fond of fingerprints.", "about": ["looks"]},
+      {"text": "For the money, I can live with the missing carrying case.", "about": ["price"]},
+      {"text": "Almost perfect, if only the power light were a little less bright.", "about": ["light"]},
+      {"text": "I took off one star for the cord, which was measured by an optimist.", "about": ["cord", "stars"]},
+      {"text": "Very comfortable for two hours, and fairly comfortable for the third.", "about": ["comfort"], "kinds": ["headset"]},
+      {"text": "Clear voices, decent bass, and neighbors who still wave at me.", "about": ["sound"], "kinds": ["speaker"]},
+      {"text": "Quick and quiet, as long as you don't open fifty tabs.", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "Beautiful in daylight, and a little shy after dark.", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "Lovely colors, once you've turned the factory settings down.", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "It does one thing, and it hasn't missed a day.", "about": ["durability"], "kinds": ["accessory"]}
+    ],
+    "3": [
+      "It works, and I'll leave it at that.",
+      {"text": "Some days it connects at once, and some days we both need a walk.", "about": ["connection"]},
+      {"text": "Neither a bargain nor a robbery.", "about": ["price"]},
+      {"text": "It's fine for email, and for not expecting much.", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "The sound is good, and the band pinches.", "about": ["sound", "comfort"], "kinds": ["headset"]},
+      {"text": "It's loud enough for the kitchen, and lost in the yard.", "about": ["sound"], "kinds": ["speaker"]},
+      {"text": "Pretty pictures outdoors, and porridge indoors.", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "The picture is nice from the front, and I sit slightly to the left.", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "It charges my phone, in its own good time.", "about": ["speed"], "kinds": ["accessory"]},
+      "I expected more buttons to do more things.",
+      "It does half of what's on the box, and does that half properly."
+    ],
+    "2": [
+      {"text": "It works best when it's off.", "about": ["heat"]},
+      {"text": "Setting it up took longer than I've used it since.", "about": ["setup"]},
+      {"text": "The box promised a lot, and the box is all I'd recommend.", "about": ["delivery"]},
+      {"text": "I've learned to restart it with my elbow.", "about": ["crash"]},
+      {"text": "Everyone I call tells me I'm underwater.", "about": ["sound"], "kinds": ["headset"]},
+      {"text": "It distorts at a volume I'd use for a sleeping baby.", "about": ["sound"], "kinds": ["speaker"]},
+      {"text": "It thinks about every click, and rarely in my favor.", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "By the time it focuses, the kids have grown up.", "about": ["speed"], "kinds": ["camera"]},
+      {"text": "The corners glow like a haunted house.", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "The plug fits, provided nobody breathes.", "about": ["build"], "kinds": ["accessory"]}
+    ],
+    "1": [
+      {"text": "It switched on once, to be polite.", "about": ["durability"]},
+      {"text": "Returned in its original box, under its original tape.", "about": ["service"]},
+      {"text": "I obeyed the manual to the letter, and the letter was wrong.", "about": ["manual"]},
+      {"text": "My old one has a crack, a missing key, and my full respect.", "about": ["comparison"], "kinds": ["laptop"]},
+      {"text": "Left ear only, and not for long.", "about": ["sound"], "kinds": ["headset"]},
+      {"text": "It says \"connected\" in a cheerful voice, and then nothing.", "about": ["connection"], "kinds": ["speaker", "headset"]},
+      {"text": "It took eleven pictures, and nine of them were of my thumb by surprise.", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "There's a line down the middle, and it isn't part of the show.", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "It got so hot that I made room for it in the sink.", "about": ["heat"], "kinds": ["accessory"]},
+      {"text": "Three support calls, three different answers, no device.", "about": ["service"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I read [forty|sixty] reviews before buying {subject}, and now here's one more.", "about": ["hype", "gift"]},
+      {"text": "{subject} was running [five|ten] minutes after the delivery van left.", "about": ["setup", "delivery"]},
+      {"text": "I'm not good with technology, and {subject} never made me feel it.", "about": ["setup"]},
+      {"text": "I replaced something [eight|ten] years old, and I'd forgotten that things could be this easy.", "about": ["comparison"]},
+      {"text": "After [three|four] returns of other brands, I've finally kept one.", "about": ["comparison", "service"]},
+      "There's nothing to report, and for electronics that's the best news there is.",
+      "{subject} is what I'd buy again if the house burned down.",
+      {"text": "I usually wait a while before I praise anything with a plug, so it's been [six|eight] months.", "about": ["durability"]},
+      {"text": "I bought {subject} for work, and now the whole family borrows it.", "about": ["family"]},
+      {"text": "The first evening with {subject} ended at two in the morning.", "about": ["repeat"]},
+      {"text": "I put on {subject}, and my open-plan office went silent.", "about": ["sound"], "kinds": ["headset"]},
+      {"text": "One song was enough to know that {subject} was staying.", "about": ["sound"], "kinds": ["speaker", "headset"]},
+      {"text": "{subject} starts before I've had time to pick up my coffee.", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "I took {subject} on vacation, and for once I like the pictures.", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "The first film on {subject} was a western, and I had dust in my eyes.", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "{subject} is a small thing that solved a daily annoyance.", "kinds": ["accessory"]}
+    ],
+    "4": [
+      "{subject} gets nearly everything right, and I can live with the rest.",
+      "Very pleased overall, with one or two things I'd have done differently.",
+      {"text": "I've had {subject} for [two|three|five] months, and it has settled in nicely.", "about": ["durability"]},
+      {"text": "At this price I was suspicious, and I'm slowly letting go of it.", "about": ["price"]},
+      "{subject} isn't the most exciting thing I own, but it's the one I use most.",
+      {"text": "It took me one evening to understand {subject}, and none to like it.", "about": ["setup"]},
+      "I'd call {subject} a sensible choice, and I mean that as praise.",
+      "A good product with a silly name.",
+      {"text": "The sound is a real step up from what I had.", "about": ["sound", "comparison"], "kinds": ["headset", "speaker"]},
+      {"text": "For writing, bills and a film in bed, {subject} is just right.", "kinds": ["laptop"]},
+      {"text": "{subject} gives you good photos without making you study for them.", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "The picture is lovely, and the stand is only a stand.", "about": ["picture", "build"], "kinds": ["screen"]},
+      {"text": "It isn't glamorous, but {subject} gets used every day.", "kinds": ["accessory"]}
+    ],
+    "3": [
+      "{subject} is a mixed bag, and I've been through the whole bag.",
+      "I keep changing my mind about {subject}, usually around the middle of the week.",
+      "It works well enough that I'm keeping it, and badly enough that I'm writing.",
+      {"text": "On paper I should be delighted.", "about": ["hype"]},
+      "{subject} has one great feature, and a few that came along for the ride.",
+      "My expectations were average, and they were met.",
+      "There are good ideas in {subject}, and they needed another month.",
+      {"text": "The sound is good, provided you sit still.", "about": ["sound"], "kinds": ["headset"]},
+      {"text": "It sounds nice enough, but it never fills the room.", "about": ["sound"], "kinds": ["speaker"]},
+      {"text": "{subject} is fast in the morning and tired by the afternoon.", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "Half of my photos are great, and I couldn't tell you why.", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "The picture is fine, and the menus were designed by an enemy.", "about": ["picture", "menus"], "kinds": ["screen"]},
+      {"text": "It does the job of the old one, neither better nor worse.", "about": ["comparison"], "kinds": ["accessory"]}
+    ],
+    "2": [
+      "I really tried to like {subject}.",
+      {"text": "{subject} looks like the future, and works like the late nineties.", "about": ["looks", "speed"]},
+      {"text": "The first week went well, and I should have written this then.", "about": ["durability"]},
+      "Everything about {subject} is almost right, which gets tiring.",
+      {"text": "I bought {subject} because of the reviews, and I'd like a word with some of you.", "about": ["hype"]},
+      "Nothing is seriously wrong, but there are a dozen small things, every day.",
+      "{subject} seems to have been tested by people who don't own one.",
+      {"text": "After an hour, my ears were asking to be let out.", "about": ["comfort"], "kinds": ["headset"]},
+      {"text": "Turn {subject} up past halfway, and it starts to rattle like a drawer.", "about": ["sound"], "kinds": ["speaker"]},
+      {"text": "Much of my working day goes by watching {subject} think.", "about": ["speed"], "kinds": ["laptop"]},
+      {"text": "I missed the birthday candles because {subject} was still saving.", "about": ["speed"], "kinds": ["camera"]},
+      {"text": "Black looks gray, and white looks slightly unwell.", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "It worked for [ten|twelve] days, then only at certain angles.", "about": ["durability"], "kinds": ["accessory"]}
+    ],
+    "1": [
+      {"text": "{subject} never made it past the first weekend.", "about": ["durability"]},
+      {"text": "I've been on hold for [thirty|forty] minutes, so I have time to write this.", "about": ["service"]},
+      "I don't often write bad reviews, but {subject} has given me the energy.",
+      "It's hard to say what's worst, so I'll go in order.",
+      {"text": "{subject} was dead when I opened the box, and has been stable since.", "about": ["durability"]},
+      {"text": "Three weeks of trying, two resets, and one refund.", "about": ["service", "crash"]},
+      {"text": "I'd have been better off buying nothing, which costs less.", "about": ["price"]},
+      {"text": "I bought {subject} to save time.", "about": ["speed"]},
+      {"text": "The microphone sends my breathing to everyone and my voice to nobody.", "about": ["sound"], "kinds": ["headset"]},
+      {"text": "It crackles, it hums, and once in a while there's music.", "about": ["sound"], "kinds": ["speaker"]},
+      {"text": "{subject} froze during the welcome screen, which wasn't very welcoming.", "about": ["crash"], "kinds": ["laptop"]},
+      {"text": "My wedding anniversary is a gray blur with a cake in it.", "about": ["picture"], "kinds": ["camera"]},
+      {"text": "The screen flickers like a candle at a séance.", "about": ["picture"], "kinds": ["screen"]},
+      {"text": "I smelled {subject} before I noticed that it had stopped charging.", "about": ["heat"], "kinds": ["accessory"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "If you're hesitating, stop.", "about": ["advice"]},
+      {"text": "Five stars, and not one of them was a struggle.", "about": ["stars"]},
+      {"text": "I'd buy it again tomorrow, at full price.", "about": ["price"]},
+      "I hope they never improve it.",
+      {"text": "It has earned its place on the desk.", "except": ["screen", "speaker"]},
+      {"text": "My only regret is all the time spent comparing.", "about": ["comparison"]},
+      "I've already told two coworkers, and one of them has ordered it.",
+      "A rare case of a thing that keeps its promises.",
+      "It isn't going anywhere, and neither am I.",
+      {"text": "Goodbye, noisy neighbors on the bus.", "kinds": ["headset"]},
+      {"text": "The party can start.", "kinds": ["speaker"]},
+      {"text": "I'll be using it until the keys wear off.", "kinds": ["laptop"]},
+      {"text": "Now I need a bigger album.", "kinds": ["camera"]},
+      {"text": "Pass the popcorn.", "kinds": ["screen"]},
+      {"text": "I've put one in every bag.", "kinds": ["accessory"]}
+    ],
+    "4": [
+      {"text": "Recommended, and I don't say it often.", "about": ["advice"]},
+      {"text": "Four and a half, rounded down by a grump.", "about": ["stars"]},
+      "Two or three tweaks away from perfect.",
+      "I'd choose it again, with my eyes open.",
+      {"text": "Good value, and good company.", "about": ["price"]},
+      {"text": "Nothing here that would make me send it back.", "about": ["service"]},
+      "The job gets done, and with a certain grace.",
+      "I'll be watching for the next version, but I'm in no hurry.",
+      {"text": "For everyday use, you can stop looking.", "about": ["advice"]},
+      {"text": "A safe present for somebody who hates surprises.", "about": ["gift"]}
+    ],
+    "3": [
+      "It'll do until it doesn't.",
+      {"text": "Three stars, right in the middle, like me.", "about": ["stars"]},
+      {"text": "Wait for a sale.", "about": ["price", "advice"]},
+      {"text": "It isn't bad enough to return, and that's the whole problem.", "about": ["service"]},
+      "I'll give it another month.",
+      {"text": "Fine for occasional use, and I'd stop there.", "about": ["advice"]},
+      "Good for a guest room.",
+      {"text": "I'd borrow one before buying one.", "about": ["advice"]},
+      "Somebody less picky will be happy with it."
+    ],
+    "2": [
+      {"text": "I'd look elsewhere.", "about": ["advice"]},
+      {"text": "Two stars, for the effort and the packaging.", "about": ["stars", "delivery"]},
+      {"text": "It lives in the drawer with the old phones now.", "except": ["screen", "speaker", "laptop"]},
+      "The idea deserved a better product.",
+      {"text": "I'll stick with what I had.", "about": ["comparison"]},
+      {"text": "Next time I'll pay a bit more.", "about": ["price"]},
+      {"text": "I'm out of patience, and still under warranty.", "about": ["service"]},
+      "Maybe the next version, maybe not."
+    ],
+    "1": [
+      {"text": "Don't do it.", "about": ["advice"]},
+      {"text": "One star, because the form insists.", "about": ["stars"]},
+      "I want my evening back.",
+      "It's in the recycling, where it can be useful.",
+      {"text": "Save your money and your nerves.", "about": ["price", "advice"]},
+      {"text": "The refund is the only part that worked.", "about": ["service"]},
+      {"text": "The old one is back on duty, and I've apologized to it.", "about": ["comparison"]},
+      "Life is too short, and so was this.",
+      "I'd warn my worst enemy, after a day or two."
+    ]
+  },
+  "contrasts": [
+    "On the other hand,",
+    "However,",
+    "Sadly,",
+    "That said,",
+    "Unfortunately,"
+  ],
+  "lists": {
+    "pros": [
+      "Pros: {}.",
+      "Strong points: {}.",
+      "What I liked: {}.",
+      "On the plus side: {}."
+    ],
+    "cons": [
+      "Cons: {}.",
+      "Weak points: {}.",
+      "What doesn't work: {}.",
+      "On the minus side: {}."
+    ]
+  },
+  "contexts": [
+    {"text": "It serves [daily at the office|mostly at home|a few hours a week], [in a small apartment with thick walls|between two video calls|after the kids are in bed].", "about": ["place", "family"]},
+    {"text": "It took over from [an elderly model with no will to live|its cousin, chewed by the dog|a famous brand that lasted a year].", "about": ["place", "comparison", "durability"]},
+    {"text": "For context: I'm [a retired teacher|an accountant|a nurse on night shifts], and I know [the basics|enough to be dangerous|which button is which].", "about": ["place"]},
+    {"text": "It came as a gift from [my daughter|my coworkers|my brother, who reads every spec sheet], and [nobody had asked me|several hints had been dropped].", "about": ["place", "gift", "family"]},
+    {"text": "I waited [a month|six weeks|until the return period was over] before writing this.", "about": ["place", "durability", "service"]},
+    {"text": "We're a family of [four|five], so it gets [a lot of use|passed around|very little rest].", "about": ["place", "family"]},
+    {"text": "I'm on the road [twice a month|for work, constantly|by train most weeks], so it lives in [a backpack|a suitcase|my coat] and [takes a few knocks|gets no special care].", "about": ["place", "weight", "size"], "kinds": ["headset", "camera", "accessory", "laptop"]},
+    {"text": "I ordered it during [a sale|a bout of insomnia|a very long meeting], after [an hour of research|comparing five models].", "about": ["place", "price", "comparison"]}
+  ],
+  "premises": [
+    {"text": "In the box there's [the device, a cable and a booklet|everything but a wall plug|a lot of cardboard], and [setup takes ten minutes|you're running within a quarter of an hour].", "about": ["setup", "delivery", "manual", "cord"]},
+    {"text": "It's [the middle model of the range|the basic version|last year's model], covered for [one year|two years], with [no frills|a few extras that I haven't tried].", "about": ["service"]},
+    {"text": "It comes in [black, white and a brave shade of green|two sizes|gray or slightly different gray], and I took [the cheapest|the one in stock].", "about": ["looks", "price"]},
+    {"text": "It folds flat, connects to [two devices at once|a phone and a computer], and has [three buttons|one button that does everything].", "about": ["connection", "size", "menus"], "kinds": ["headset"]},
+    {"text": "It has [two speakers|a single driver|two speakers and a small light show], a carrying strap and [a splash-proof case|an input for a cable].", "about": ["build", "connection"], "kinds": ["speaker"]},
+    {"text": "It has a [fourteen|fifteen]-inch screen, [two|three] ports and [plenty of storage|enough memory for my work].", "about": ["size"], "kinds": ["laptop"]},
+    {"text": "It has [a long zoom|a wide lens|a tilting screen], [forty|sixty] modes, and [an automatic setting that I never leave|a strap with the name in large letters].", "about": ["menus"], "kinds": ["camera"]},
+    {"text": "It has [two|three] inputs, a stand that [tilts|goes up and down|does neither], and a remote [the size of a cracker|with far too many buttons].", "about": ["menus", "build"], "kinds": ["screen"]},
+    {"text": "It's [the size of a matchbox|as flat as a wallet|a little chunky], with a [braided cable|short cable|small blue light].", "about": ["size", "cord", "light"], "kinds": ["accessory"]}
+  ],
+  "upturns": [
+    "That said,",
+    "Still,",
+    "On the other hand,",
+    "To be fair,"
+  ],
+  "aspects": {
+    "setup": {
+      "positive": [
+        "Setting it up took five minutes, and four of those were spent opening the box.",
+        {"text": "I skipped the manual, pressed the big button, and everything fell into place.", "about": ["manual"]},
+        {"text": "My mother got it going without phoning me, which has never happened before.", "about": ["family"]}
+      ],
+      "negative": [
+        "Setup took a whole evening, two accounts and a code sent to an address I no longer have.",
+        "It wanted three updates before it would say hello, and a fourth one to say goodbye."
+      ],
+      "reservation": [
+        "Setup is a little confusing at one point, and a short video clears it up."
+      ],
+      "concession": [
+        "It does at least turn on the first time you ask."
+      ],
+      "pros": ["running in five minutes"],
+      "cons": ["a painful setup"]
+    },
+    "build": {
+      "positive": [
+        "It feels solid and nicely put together, with nothing that creaks or wiggles.",
+        {"text": "I dropped it on the kitchen tile the first week, and the tile came off worse.", "except": ["screen", "laptop", "camera"]}
+      ],
+      "negative": [
+        "The casing flexes under a thumb, and makes a sound like stepping on a cracker.",
+        "One corner didn't quite close, so you can see the electronics hoping for better days."
+      ],
+      "reservation": [
+        "The plastic is ordinary, but it's put together with some care."
+      ],
+      "concession": [
+        "It looks sturdier than it is, so at least people are gentle with it."
+      ],
+      "pros": ["solid construction", "a neat finish"],
+      "cons": ["cheap plastic", "loose parts"]
+    },
+    "price": {
+      "positive": [
+        {"text": "Pay double and you get a famous logo, and nothing else changes.", "about": ["comparison"]},
+        {"text": "I found it on sale, felt clever for a week, and would now pay the full amount.", "about": ["comparison"]}
+      ],
+      "negative": [
+        {"text": "The same money buys a device that works all week, Mondays included.", "about": ["comparison"]},
+        {"text": "It's cheap, but so is the sort of thing you regret buying.", "about": ["comparison"]}
+      ],
+      "reservation": [
+        {"text": "It costs slightly more than its rivals, and I can see where the money went.", "about": ["comparison"]}
+      ],
+      "concession": [
+        {"text": "It didn't cost much, which is the nicest thing on my list.", "about": ["comparison"]}
+      ],
+      "pros": [
+        {"text": "excellent value", "about": ["comparison"]},
+        {"text": "an honest price", "about": ["comparison"]}
+      ],
+      "cons": [
+        {"text": "poor value", "about": ["comparison"]},
+        {"text": "overpriced", "about": ["comparison"]}
+      ]
+    },
+    "sound": {
+      "kinds": ["headset", "speaker"],
+      "positive": [
+        "I hear small things in old songs that I'd never noticed, including a chair in one of them.",
+        "The bass is present without moving in, and voices stay perfectly clear.",
+        "Podcasts sound as if the person were sitting across the table, being interesting."
+      ],
+      "negative": [
+        "The bass covers everything like a wet blanket, and the voices are somewhere under it.",
+        "Music comes out flat and slightly sour, like something forgotten in a hot car.",
+        {"text": "The built-in speakers sound like a wasp in a paper cup, so plan on something else.", "kinds": ["screen", "laptop"]}
+      ],
+      "reservation": [
+        "The bass is a little eager by default, and one slider calms it down.",
+        {"text": "The built-in speakers are thin, and a cheap external one solves the matter.", "kinds": ["screen", "laptop"]}
+      ],
+      "concession": [
+        "For podcasts and the news, the sound is acceptable.",
+        {"text": "The built-in speakers are surprisingly decent.", "kinds": ["screen", "laptop"]}
+      ],
+      "pros": [
+        "clear, balanced sound",
+        "deep bass",
+        {"text": "decent built-in speakers", "kinds": ["screen", "laptop"]}
+      ],
+      "cons": [
+        "tinny sound",
+        "muffled voices",
+        {"text": "tinny speakers", "kinds": ["screen", "laptop"]}
+      ]
+    },
+    "comfort": {
+      "kinds": ["headset"],
+      "positive": [
+        "I wear it through three-hour meetings, and I only remember it when I stand up.",
+        "The pads are soft, the band is light, and my glasses don't mind it at all."
+      ],
+      "negative": [
+        "It squeezes my head like a melon that somebody is thinking of buying.",
+        "My ears get hot after twenty minutes, and they aren't shy about it."
+      ],
+      "reservation": [
+        "It's a bit snug for the first week, and then the band relaxes."
+      ],
+      "concession": [
+        "The ear pads are soft, I'll give them that."
+      ],
+      "pros": ["comfortable for hours"],
+      "cons": ["a tight band"]
+    },
+    "battery": {
+      "kinds": ["headset", "speaker", "laptop", "camera"],
+      "positive": [
+        "The battery lasts longer than I do, and I charge it about as often as I water the cactus.",
+        "I went away for a long weekend, forgot the charger, and never missed it."
+      ],
+      "negative": [
+        "The battery drops from half to nothing while you're looking for the cable.",
+        "They promise ten hours, and I suspect they counted the ones when it's switched off."
+      ],
+      "reservation": [
+        "The battery is a little short of what's on the box, but it gets through my day."
+      ],
+      "concession": [
+        "It does charge quickly, which helps, because it does so often."
+      ],
+      "pros": ["long battery life"],
+      "cons": [
+        "a battery that gives up early"
+      ]
+    },
+    "picture": {
+      "kinds": ["camera"],
+      "positive": [
+        "The colors look the way I remember them, only slightly better behaved.",
+        "I photographed my niece running across a garden, and she's sharp from nose to sneakers.",
+        "I had one printed for the hallway, and visitors ask who the photographer was.",
+        {"text": "The picture is sharp, the colors are calm, and my eyes no longer ache by five o'clock.", "kinds": ["screen", "laptop"]},
+        {"text": "I rewatched an old favorite, and saw for the first time that the hero has freckles.", "kinds": ["screen", "laptop"]}
+      ],
+      "negative": [
+        "Indoors, everybody looks as if they'd been painted in a hurry with a wet brush.",
+        "Faces come out orange, grass comes out blue, and the cat comes out twice.",
+        {"text": "The picture turns pale as soon as you move your head, so I watch sitting very straight.", "kinds": ["screen", "laptop"]},
+        {"text": "There's a bright spot in one corner, and once you've seen it you never see anything else.", "kinds": ["screen", "laptop"]}
+      ],
+      "reservation": [
+        "Pictures get grainy when the light fades, but that's true of cameras that cost far more.",
+        {"text": "The colors are too vivid at first, and ten minutes in the settings fixes that.", "about": ["menus"], "kinds": ["screen", "laptop"]}
+      ],
+      "concession": [
+        "In full sunlight, with nobody moving, the photos are quite nice.",
+        {"text": "The picture is good when you're right in front of it, and alone.", "kinds": ["screen", "laptop"]}
+      ],
+      "pros": [
+        "beautiful colors",
+        {"text": "a sharp picture", "kinds": ["screen", "laptop"]},
+        {"text": "natural colors", "kinds": ["screen", "laptop"]}
+      ],
+      "cons": [
+        "grainy photos",
+        {"text": "washed-out colors", "kinds": ["screen", "laptop"]},
+        {"text": "a dim screen", "kinds": ["screen", "laptop"]}
+      ]
+    },
+    "speed": {
+      "kinds": ["laptop", "camera", "accessory"],
+      "positive": [
+        "It's quick, even when I ask for too many things at once, which is my normal way of working.",
+        "What used to take a coffee break now takes a sip."
+      ],
+      "negative": [
+        "Every command goes through some sort of committee before anything happens.",
+        "I clicked, went to feed the cat, and got back in time to see it respond."
+      ],
+      "reservation": [
+        "Waking up takes it a moment, and I'm in no position to judge."
+      ],
+      "concession": [
+        "It's quick enough if you only want one thing from it."
+      ],
+      "pros": ["very quick"],
+      "cons": ["constant waiting"]
+    },
+    "connection": {
+      "kinds": ["headset", "speaker", "accessory"],
+      "positive": [
+        "It found my phone on the first try, and has recognized it every morning since.",
+        "The connection survives the whole length of the house, bathroom door included."
+      ],
+      "negative": [
+        "It drops the connection whenever I put my hand in my pocket, so I've stopped having pockets.",
+        "It connects to my neighbor's television more readily than to my own phone."
+      ],
+      "reservation": [
+        "It took two tries to pair the first time, and there's been no trouble since."
+      ],
+      "concession": [
+        "When it does connect, it stays connected for a good few minutes."
+      ],
+      "pros": ["a stable connection"],
+      "cons": ["constant dropouts"]
+    },
+    "menus": {
+      "kinds": ["camera", "screen"],
+      "positive": [
+        "The menus make sense, and I found what I wanted without swearing once."
+      ],
+      "negative": [
+        "The menus go down six levels, and the thing you want is always in the basement.",
+        "To change the brightness you press the button for the volume, then regret it."
+      ],
+      "reservation": [
+        "There are a lot of menus, but you only need two of them."
+      ],
+      "concession": [
+        "The menus are at least written in proper English."
+      ],
+      "pros": ["clear menus"],
+      "cons": ["a maze of menus"]
+    },
+    "keys": {
+      "kinds": ["laptop"],
+      "positive": [
+        "The keyboard is such a pleasure that I've been answering messages I could have ignored."
+      ],
+      "negative": [
+        "The space bar works two times out of three, somyemailslooklikethis."
+      ],
+      "reservation": [
+        "The keyboard is a little shallow, and your fingers get used to it within days."
+      ],
+      "concession": [],
+      "pros": ["a comfortable keyboard"],
+      "cons": ["a mushy keyboard"]
+    },
+    "heat": {
+      "positive": [
+        "It never gets more than lukewarm, even after a full day of use."
+      ],
+      "negative": [
+        "It heats up so much that I've considered turning off a radiator.",
+        "After an hour you could keep a cup of tea warm on it, and I speak from experience."
+      ],
+      "reservation": [
+        "It gets slightly warm when it's working hard, and so do I."
+      ],
+      "concession": [
+        "In winter, the heat it gives off is quite welcome."
+      ],
+      "pros": ["it stays cool"],
+      "cons": ["worrying heat"]
+    },
+    "cord": {
+      "kinds": ["headset", "speaker", "screen", "accessory", "laptop"],
+      "positive": [
+        "The cord reaches a real outlet in a real room, and somebody deserves a medal."
+      ],
+      "negative": [
+        "The cord is so short that everything has to live eight inches from the wall."
+      ],
+      "reservation": [
+        "The cord could be longer, but an old extension did the trick."
+      ],
+      "concession": [],
+      "pros": ["a good long cord"],
+      "cons": ["a very short cord"]
+    },
+    "size": {
+      "positive": [
+        "It takes up hardly any room, and it looks at home among the books."
+      ],
+      "negative": [
+        "It's much bigger than the photos suggest, and it now has the shelf to itself."
+      ],
+      "reservation": [
+        "It's a touch bigger than I'd pictured, so get out the tape measure first."
+      ],
+      "concession": [
+        "It's compact, so it's easy to put away and forget."
+      ],
+      "pros": ["a compact size"],
+      "cons": ["bulky"]
+    },
+    "weight": {
+      "kinds": ["headset", "laptop", "camera"],
+      "positive": [
+        "It's light enough that I've twice checked my bag to make sure it was still there."
+      ],
+      "negative": [
+        "It weighs about as much as my lunch, my umbrella and my regrets put together."
+      ],
+      "reservation": [
+        "It weighs on you a little by evening, and feels solid for the same reason."
+      ],
+      "concession": [],
+      "pros": ["a feather in the bag"],
+      "cons": ["tiring to carry"]
+    },
+    "durability": {
+      "positive": [
+        {"text": "It has been running for [a year|eighteen months] without a hiccup, in a house where nothing survives.", "about": ["build"]},
+        {"text": "It's been through two moves and one toddler, and everything still works.", "about": ["family", "build"]}
+      ],
+      "negative": [
+        {"text": "It lasted exactly [five|six] weeks, or one more than the return window.", "about": ["service", "build"]},
+        {"text": "One morning it simply didn't turn on, and nothing I've tried has changed its mind.", "about": ["build"]}
+      ],
+      "reservation": [
+        {"text": "It's too soon to say how it'll age, but so far there's nothing to worry about.", "about": ["build"]}
+      ],
+      "concession": [
+        {"text": "It has outlived my expectations, which were very low by then.", "about": ["build"]}
+      ],
+      "pros": [
+        {"text": "built to last", "about": ["build"]}
+      ],
+      "cons": [
+        {"text": "dead within months", "about": ["build"]}
+      ]
+    },
+    "manual": {
+      "positive": [
+        "The manual is short, readable, and mostly pictures, just the way I like it."
+      ],
+      "negative": [
+        "The manual covers fourteen languages and none of my questions."
+      ],
+      "reservation": [
+        "The manual is a single folded sheet, so expect to look things up online."
+      ],
+      "concession": [
+        "The manual makes an excellent coaster."
+      ],
+      "pros": ["a clear manual"],
+      "cons": ["a useless manual"]
+    },
+    "delivery": {
+      "positive": [
+        "It arrived a day early, in a box that you could have dropped from a plane."
+      ],
+      "negative": [
+        "The box had been opened before me, and somebody had kept the cable.",
+        "It arrived two weeks late, rattling, with a sticker that said \"handle with care\"."
+      ],
+      "reservation": [
+        "Delivery was a bit slow, but nothing was missing and nothing was broken."
+      ],
+      "concession": [
+        "Delivery was quick, and so was the disappointment."
+      ],
+      "pros": ["fast delivery"],
+      "cons": ["careless packaging"]
+    },
+    "service": {
+      "positive": [
+        "The first one was faulty, and its replacement stood on my doorstep two days later.",
+        "Support answered within the hour, and the person seemed to have actually used the thing."
+      ],
+      "negative": [
+        "Support suggested switching it off, then on, by email, over the course of nine days.",
+        "The return form asks for a serial number that's printed inside the part that won't open."
+      ],
+      "reservation": [
+        "Support is friendly but slow, so don't call on a Friday."
+      ],
+      "concession": [
+        "The refund went through without any fuss."
+      ],
+      "pros": ["helpful support"],
+      "cons": ["unreachable support"]
+    },
+    "looks": {
+      "positive": [
+        "Guests assume it cost a fortune, and I haven't corrected anybody."
+      ],
+      "negative": [
+        "The glossy finish collects every fingerprint in the house, and could be used in court."
+      ],
+      "reservation": [
+        "It isn't the prettiest thing on my desk, and it doesn't need to be."
+      ],
+      "concession": [
+        "It's a handsome object, especially when it isn't in use."
+      ],
+      "pros": ["a sleek design"],
+      "cons": [
+        "a finish that loves fingerprints"
+      ]
+    },
+    "light": {
+      "positive": [],
+      "negative": [
+        "The blue light is so strong that ships could use it, and I sleep in the same room."
+      ],
+      "reservation": [
+        "The little light is too bright at night, and a bit of tape has settled it."
+      ],
+      "concession": [],
+      "pros": ["discreet lights"],
+      "cons": ["a blinding status light"]
+    },
+    "crash": {
+      "positive": [
+        "It hasn't frozen once since I bought it, and I've given it every reason to."
+      ],
+      "negative": [
+        "It restarts by itself about twice a day, preferably in the middle of something.",
+        "An update made it worse, and the next update made it consistent."
+      ],
+      "reservation": [
+        "It froze once in the first week, and an update seems to have cured it."
+      ],
+      "concession": [
+        "A restart lasts under a minute, and I have the numbers to prove it."
+      ],
+      "pros": ["very reliable"],
+      "cons": ["random freezes"]
+    },
+    "family": {
+      "positive": [
+        {"text": "My kids figured it out before I'd finished reading the box, and they've been explaining it to me since.", "about": ["setup", "manual"]}
+      ],
+      "negative": [
+        {"text": "My teenager took one look at it, and handed me her old one out of kindness.", "about": ["comparison"]}
+      ],
+      "reservation": [
+        "My husband says that it's just another gadget, but he's always the one using it."
+      ],
+      "concession": [],
+      "pros": [
+        "simple enough for grandparents"
+      ],
+      "cons": [
+        "too fussy for the family"
+      ]
+    },
+    "habit": {
+      "positive": ["Within a week it had become a reflex, and I can't remember how I managed before.", "It gets used every single day, Sundays included, and I've stopped noticing."],
+      "negative": ["After a month of trying I still do everything without it, and I'm rather happier that way."],
+      "reservation": ["You have to change two or three habits, and mine needed the exercise."],
+      "concession": ["I did get used to it, the way you get used to a creaky knee."],
+      "pros": ["part of the routine within days"],
+      "cons": ["a clumsy learning curve"]
+    },
+    "noise": {
+      "positive": ["It's perfectly silent at rest, and the living room clock is back in first place."],
+      "negative": ["Even at rest it gives off a thin whistle that nobody else in the house claims to hear."],
+      "reservation": ["There's a slight hum if you press your ear against it, and nothing forces you to."],
+      "concession": ["At least it's quiet, especially when it's broken."],
+      "pros": ["no stray noise"],
+      "cons": ["a constant whistle"]
+    },
+    "details": {
+      "positive": ["Somebody clearly thought about the small things, right down to a button you can find in the dark."],
+      "negative": ["The main button sits exactly where you rest your hand, and you rest it there often."],
+      "reservation": ["One of the buttons is badly placed, and my thumb has learned the detour."],
+      "concession": ["The off switch is excellent, and gets plenty of exercise."],
+      "pros": ["thoughtful little details"],
+      "cons": ["badly placed buttons"]
+    },
+    "promise": {
+      "positive": ["Everything listed on the product page is really there, and I ticked each line with a pencil."],
+      "negative": ["Half the features on the product page need another purchase, or a great deal of imagination."],
+      "reservation": ["One of the advertised features is useless, but it seems happy to be there."],
+      "concession": ["The main feature, the one in the big letters, does exist."],
+      "pros": ["an honest spec sheet"],
+      "cons": ["promises it doesn't keep"]
+    }
+  }
+}

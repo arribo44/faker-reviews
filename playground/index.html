@@ -155,18 +155,29 @@ const TEXTS = {
     estimate: (n, size, time, seed) => `${n} avis · ${size} · ${time} · graine ${seed}`,
     estimated: text => `Estimation : ${text}`,
     started: (name, text) => `Téléchargement de ${name} lancé (${text}). Suis-le, ou annule-le, dans les téléchargements du navigateur.`,
-    labels: { game: "jeux vidéo", movie: "films", series: "séries", music: "musique", instrument: "instruments", book: "livres", restaurant: "restaurants",
+    labels: { game: "jeux vidéo", movie: "films", series: "séries", music: "musique", instrument: "instruments", electronics: "électronique", clothing: "vêtements", beauty: "beauté", furniture: "meubles", grocery: "épicerie", app: "applications mobiles", toy: "jouets", sport: "sport", car: "auto", office: "bureau", tool: "outils", software: "logiciels", book: "livres", restaurant: "restaurants",
       wine: "vins", red: "rouge", white: "blanc", rose: "rosé", sparkling: "effervescent", sweet: "liquoreux",
       whisky: "whiskies", peated: "tourbé", sherried: "fût de sherry", light: "léger", bourbon: "bourbon", blend: "blend",
       hotel: "hôtels", city: "en ville", seaside: "bord de mer", mountain: "montagne", guesthouse: "maison d'hôtes", budget: "petit budget", luxury: "palace",
       french: "français", italian: "italien", indian: "indien", japanese: "japonais", bistro: "bistrot", burger: "burgers", cafe: "café", bar: "bar",
-      thriller: "thriller", comedy: "comédie", drama: "drame", documentary: "documentaire", sitcom: "sitcom", reality: "téléréalité", rock: "rock", metal: "metal", pop: "pop", hiphop: "hip-hop", electronic: "électro", jazz: "jazz", classical: "classique", folk: "folk", guitar: "guitare", ukulele: "ukulélé", keyboard: "clavier", drums: "batterie", wind: "instrument à vent", violin: "violon", audio: "micro, ampli, effets", accessory: "accessoire", scifi: "science-fiction", animation: "animation",
+      thriller: "thriller", comedy: "comédie", drama: "drame", documentary: "documentaire", sitcom: "sitcom", reality: "téléréalité", rock: "rock", metal: "metal", pop: "pop", hiphop: "hip-hop", electronic: "électro", jazz: "jazz", classical: "classique", folk: "folk", guitar: "guitare", ukulele: "ukulélé", keyboard: "clavier", drums: "batterie", wind: "instrument à vent", violin: "violon", audio: "micro, ampli, effets", accessory: "accessoire",
+      security: "sécurité", finance: "comptabilité", creative: "création", officesuite: "bureautique", system: "système", educational: "éducatif",
+      handtool: "outil à main", powertool: "outil électrique", measuring: "mesure", garden: "jardin", hardware: "quincaillerie", flashlight: "lampe",
+      pen: "stylos et feutres", paper: "papier et carnets", printer: "imprimante", organizer: "classement", bag: "sac et trousse", adhesive: "colle et étiquettes",
+      tire: "pneus et roues", lighting: "éclairage", cleaning: "entretien", interior: "habitacle", part: "pièce détachée", gadget: "gadget",
+      fitness: "musculation et yoga", camping: "camping", cycling: "vélo", racket: "sports de raquette", water: "sports nautiques", team: "sports collectifs",
+      plush: "peluche", building: "construction", boardgame: "jeu de société", figure: "figurine ou poupée", vehicle: "véhicule", outdoor: "plein air",
+      casual: "petit jeu", productivity: "organisation", photo: "photo", health: "santé", social: "messagerie", learning: "apprentissage",
+      coffee: "café en grains ou moulu", tea: "thé et infusions", snack: "à grignoter", candy: "douceurs", pantry: "placard", spice: "épices",
+      sofa: "canapé ou fauteuil", chair: "chaise", bed: "lit", table: "table ou bureau", storage: "rangement", mattress: "matelas",
+      skincare: "soin de la peau", makeup: "maquillage", haircare: "soin des cheveux", perfume: "parfum", nails: "ongles", appliance: "appareil",
+      shirt: "haut", dress: "robe ou jupe", pants: "pantalon", coat: "manteau ou veste", shoes: "chaussures", headset: "casque audio", speaker: "enceinte", laptop: "ordinateur portable", screen: "écran", camera: "caméra", scifi: "science-fiction", animation: "animation",
       crime: "policier", romance: "romance", fantasy: "fantasy", historical: "historique", literary: "littérature générale",
       children: "livre pour enfants", cookbook: "livre de cuisine", selfhelp: "développement personnel", biography: "biographie",
       rpg: "jeu de rôle", action: "action", puzzle: "réflexion", management: "gestion", platformer: "plateforme", horror: "horreur",
       csv: "CSV", json: "JSON", jsonl: "JSON Lines (un avis par ligne)",
       short: "courte", medium: "moyenne", long: "longue", detailed: "détaillée" },
-    singular: { game: "jeu vidéo", movie: "film", series: "série", music: "album", instrument: "instrument", book: "livre", restaurant: "restaurant", wine: "vin", whisky: "whisky", hotel: "hôtel" },
+    singular: { game: "jeu vidéo", movie: "film", series: "série", music: "album", instrument: "instrument", electronics: "appareil", clothing: "vêtement", beauty: "produit de beauté", furniture: "meuble", grocery: "produit d'épicerie", app: "application", toy: "jouet", sport: "article de sport", car: "accessoire auto", office: "fourniture de bureau", tool: "outil", software: "logiciel", book: "livre", restaurant: "restaurant", wine: "vin", whisky: "whisky", hotel: "hôtel" },
   },
   en: {
     numbers: "en-US",
@@ -188,18 +199,29 @@ const TEXTS = {
     estimate: (n, size, time, seed) => `${n} review${n === "1" ? "" : "s"} · ${size} · ${time} · seed ${seed}`,
     estimated: text => `Estimate: ${text}`,
     started: (name, text) => `Download of ${name} started (${text}). Follow or cancel it in your browser's downloads.`,
-    labels: { game: "video games", movie: "movies", series: "TV series", music: "music", instrument: "instruments", book: "books", restaurant: "restaurants",
+    labels: { game: "video games", movie: "movies", series: "TV series", music: "music", instrument: "instruments", electronics: "electronics", clothing: "clothing", beauty: "beauty", furniture: "furniture", grocery: "groceries", app: "mobile apps", toy: "toys", sport: "sports gear", car: "car gear", office: "office supplies", tool: "tools", software: "software", book: "books", restaurant: "restaurants",
       wine: "wines", red: "red", white: "white", rose: "rosé", sparkling: "sparkling", sweet: "sweet",
       whisky: "whiskies", peated: "peated", sherried: "sherry cask", light: "light", bourbon: "bourbon", blend: "blend",
       hotel: "hotels", city: "city", seaside: "seaside", mountain: "mountain", guesthouse: "guesthouse", budget: "budget", luxury: "luxury",
       french: "French", italian: "Italian", indian: "Indian", japanese: "Japanese", bistro: "bistro", burger: "burgers", cafe: "café", bar: "bar",
-      thriller: "thriller", comedy: "comedy", drama: "drama", documentary: "documentary", sitcom: "sitcom", reality: "reality TV", rock: "rock", metal: "metal", pop: "pop", hiphop: "hip-hop", electronic: "electronic", jazz: "jazz", classical: "classical", folk: "folk", guitar: "guitar", ukulele: "ukulele", keyboard: "keyboard", drums: "drums", wind: "wind instrument", violin: "violin", audio: "mic, amp, effects", accessory: "accessory", scifi: "science fiction", animation: "animation",
+      thriller: "thriller", comedy: "comedy", drama: "drama", documentary: "documentary", sitcom: "sitcom", reality: "reality TV", rock: "rock", metal: "metal", pop: "pop", hiphop: "hip-hop", electronic: "electronic", jazz: "jazz", classical: "classical", folk: "folk", guitar: "guitar", ukulele: "ukulele", keyboard: "keyboard", drums: "drums", wind: "wind instrument", violin: "violin", audio: "mic, amp, effects", accessory: "accessory",
+      security: "security", finance: "finance", creative: "creative", officesuite: "office suite", system: "system", educational: "educational",
+      handtool: "hand tool", powertool: "power tool", measuring: "measuring", garden: "garden", hardware: "hardware", flashlight: "flashlight",
+      pen: "pens and markers", paper: "paper and notebooks", printer: "printer", organizer: "organizer", bag: "bag and case", adhesive: "glue and labels",
+      tire: "tires and wheels", lighting: "lighting", cleaning: "car care", interior: "interior", part: "spare part", gadget: "gadget",
+      fitness: "fitness", camping: "camping", cycling: "cycling", racket: "racket sports", water: "water sports", team: "team sports",
+      plush: "plush", building: "building set", boardgame: "board game", figure: "figure or doll", vehicle: "vehicle", outdoor: "outdoor",
+      casual: "casual game", productivity: "productivity", photo: "photo", health: "health", social: "messaging", learning: "learning",
+      coffee: "coffee", tea: "tea", snack: "snacks", candy: "sweets", pantry: "pantry", spice: "spices",
+      sofa: "sofa or armchair", chair: "chair", bed: "bed", table: "table or desk", storage: "storage", mattress: "mattress",
+      skincare: "skincare", makeup: "makeup", haircare: "hair care", perfume: "perfume", nails: "nails", appliance: "appliance",
+      shirt: "top", dress: "dress or skirt", pants: "pants", coat: "coat or jacket", shoes: "shoes", headset: "headset", speaker: "speaker", laptop: "laptop", screen: "screen", camera: "camera", scifi: "science fiction", animation: "animation",
       crime: "crime", romance: "romance", fantasy: "fantasy", historical: "historical", literary: "literary fiction",
       children: "children's book", cookbook: "cookbook", selfhelp: "self-help", biography: "biography",
       rpg: "role-playing", action: "action", puzzle: "puzzle", management: "management", platformer: "platformer", horror: "horror",
       csv: "CSV", json: "JSON", jsonl: "JSON Lines (one review per line)",
       short: "short", medium: "medium", long: "long", detailed: "detailed" },
-    singular: { game: "video game", movie: "movie", series: "TV series", music: "album", instrument: "instrument", book: "book", restaurant: "restaurant", wine: "wine", whisky: "whisky", hotel: "hotel" },
+    singular: { game: "video game", movie: "movie", series: "TV series", music: "album", instrument: "instrument", electronics: "device", clothing: "clothing", beauty: "beauty product", furniture: "furniture", grocery: "grocery", app: "app", toy: "toy", sport: "sports gear", car: "car accessory", office: "office supply", tool: "tool", software: "software", book: "book", restaurant: "restaurant", wine: "wine", whisky: "whisky", hotel: "hotel" },
   },
 };
 const messages = {};  // by element: how to write its status again in the other language
@@ -227,8 +249,13 @@ function translate() {
   fillTopics();
   show();
 }
+const capital = text => text.charAt(0).toLocaleUpperCase(lang) + text.slice(1);
+// The topics and genres are in alphabetical order, the other lists keep their own: from short to detailed...
 function fill(select, values, first) {
-  select.replaceChildren(...(first ? [new Option(first, "")] : []), ...values.map(v => new Option(t.labels[v] || (select.id === "rating" ? "★".repeat(v) : v), v)));
+  const choices = values.map(v => [t.labels[v] ? capital(t.labels[v]) : select.id === "rating" ? "★".repeat(v) : v, v]);
+  if (["topic", "genre"].includes(select.id)) choices.sort(([a], [b]) => a.localeCompare(b, lang));
+  if (first) choices.unshift([capital(first), ""]);
+  select.replaceChildren(...choices.map(([text, value]) => new Option(text, value)));
 }
 // Keeps the current choice when it is still offered
 function refill(id, values, first) {

@@ -1,0 +1,585 @@
+{
+  "subjects": {
+    "shirt": {
+      "names": [
+        "Marlowe Cotton",
+        "Twigmore Striped",
+        "Torsalin Classic",
+        "Bramblecuff Long Sleeve",
+        "Oscarine Linen",
+        "Pimperell Basic"
+      ],
+      "heads": ["Marlowe", "Twigmore", "Torsalin", "Bramblecuff", "Oscarine", "Pimperell", "Colby & Thread", "Buttonwick"],
+      "complements": ["T-Shirt", "Oxford Shirt", "Polo", "Light Sweater", "Blouse", "Tank Top", "Hoodie", "Crew Neck"]
+    },
+    "dress": {
+      "names": ["Waltzine Maxi", "Corolline Summer", "Twirlaby Floral", "Mirabeline Evening", "Ondelys Wrap", "Waltzine Dots"],
+      "heads": ["Waltzine", "Corolline", "Twirlaby", "Mirabeline", "Ondelys", "Frillmore", "Lavendale", "Swishwell"],
+      "complements": [
+        "Summer Dress",
+        "Maxi Dress",
+        "Wrap Dress",
+        "Pleated Skirt",
+        "Evening Dress",
+        "Pencil Skirt",
+        "Shirt Dress",
+        "Dress with Pockets"
+      ]
+    },
+    "pants": {
+      "names": ["Leggerton Straight", "Denimor Raw", "Strideloom Comfort", "Hemsworthy Slim", "Kneeland Work", "Denimor Wide"],
+      "heads": ["Leggerton", "Denimor", "Strideloom", "Hemsworthy", "Kneeland", "Beltway & Sons", "Pantaloon Bay", "Cuffington"],
+      "complements": ["Straight Jeans", "Chinos", "Cargo Pants", "Leggings", "Shorts", "Joggers", "High Rise", "Corduroys"]
+    },
+    "coat": {
+      "names": ["Galewick Winter", "Parapel Short", "Downelin Feather", "Frostmere Long", "Drizzlecombe Rain", "Galewick City"],
+      "heads": ["Galewick", "Parapel", "Downelin", "Frostmere", "Drizzlecombe", "Hoodwell", "Northwool", "Sleetham"],
+      "complements": ["Parka", "Puffer", "Trench", "Windbreaker", "Wool Coat", "Denim Jacket", "Bomber", "Raincoat"]
+    },
+    "shoes": {
+      "names": ["Pavewell Walker", "Solemont City", "Trotterby Run", "Lacewood Leather", "Flipperton Sandal", "Pavewell Boot"],
+      "heads": ["Pavewell", "Solemont", "Trotterby", "Lacewood", "Flipperton", "Heelbrook", "Cobblerin", "Tiptoe Lane"],
+      "complements": ["Sneakers", "Ankle Boots", "Sandals", "Loafers", "Slippers", "Walking Shoes", "Pumps", "Rain Boots"]
+    },
+    "accessory": {
+      "names": [
+        "Scarfell Wool",
+        "Mittenby Duo",
+        "Beretta Lane Classic",
+        "Bucklewood Leather",
+        "Sockford 6-Pack",
+        "Satchelow Crossbody"
+      ],
+      "heads": ["Scarfell", "Mittenby", "Capstow", "Bucklewood", "Sockford", "Satchelow", "Beaniford", "Kerchiefly"],
+      "complements": ["Scarf", "Gloves", "Beanie", "Belt", "Sock Pack", "Handbag", "Sun Hat", "Bandana"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Gorgeous|Absolutely gorgeous]",
+      {"text": "Kept it on after trying it", "about": ["fit"]},
+      "My new uniform",
+      "[No complaints|No complaints, only outfits]",
+      {"text": "[Five stars|Five stars, neatly ironed]", "about": ["stars"]},
+      {"text": "Compliments all day long", "about": ["compliments"]},
+      {"text": "Even better in person", "about": ["photo"]},
+      {"text": "I want one in every color", "about": ["color"]},
+      {"text": "Pockets at last!", "about": ["pockets"], "kinds": ["dress", "pants", "coat"]},
+      {"text": "Warm, finally", "about": ["warmth"], "kinds": ["coat", "accessory"]},
+      {"text": "Slippers you can wear outside", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "A dress that twirls properly", "kinds": ["dress"]}
+    ],
+    "4": [
+      "[Very pretty|Very pretty, give or take a hem]",
+      {"text": "Well cut, well sewn", "about": ["fit", "seams"]},
+      "[A good basic|A very good basic]",
+      {"text": "Nice surprise for the price", "about": ["price"]},
+      {"text": "[8/10|A solid 8/10]", "about": ["stars"]},
+      {"text": "Lovely, but find the iron", "about": ["ironing"], "kinds": ["shirt", "dress", "pants"]},
+      {"text": "Go one size up", "about": ["size"]},
+      {"text": "Comfortable, slightly long", "about": ["comfort", "size"], "kinds": ["pants", "dress", "coat"]},
+      {"text": "Great after three days of breaking in", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "Warm without the bulk", "about": ["warmth"], "kinds": ["coat", "accessory"]},
+      "Almost my favorite"
+    ],
+    "3": [
+      "[Decent|Decent, nothing more]",
+      "[Average|Average, like my size]",
+      "Fine for around the house",
+      "Pretty from a distance",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "You get what you pay for", "about": ["price"]},
+      {"text": "Great color, odd cut", "about": ["color", "fit"]},
+      {"text": "Pretty, just not for walking", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "Good for mild weather", "about": ["warmth"], "kinds": ["coat"]},
+      "Neither a hit nor a miss"
+    ],
+    "2": [
+      "[Disappointing|Rather disappointing]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Only flattering in the photo", "about": ["photo"]},
+      {"text": "Sized for a doll", "about": ["size"]},
+      {"text": "It itches", "about": ["fabric"], "kinds": ["shirt", "dress", "coat", "accessory"]},
+      {"text": "My toes object", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "Too thin to be honest", "about": ["fabric"], "kinds": ["shirt", "dress", "pants"]},
+      {"text": "Not for winter", "about": ["warmth"], "kinds": ["coat", "accessory"]},
+      "A shame, the idea was good",
+      "Good for gardening"
+    ],
+    "1": [
+      {"text": "[Avoid|Avoid this one]", "about": ["advice"]},
+      {"text": "[1/10|1/10, tag included]", "about": ["stars"]},
+      {"text": "Came apart in a day", "about": ["seams"]},
+      {"text": "An overpriced rag", "about": ["price"]},
+      {"text": "Straight back to the sender", "about": ["returns"]},
+      {"text": "Nothing like the picture", "about": ["photo"]},
+      {"text": "Shrank, then went to a doll", "about": ["wash", "size"], "kinds": ["shirt", "dress", "pants"]},
+      {"text": "The sole left without me", "about": ["durability"], "kinds": ["shoes"]},
+      {"text": "A winter coat for July", "about": ["warmth"], "kinds": ["coat"]},
+      "Even the dog said no"
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "I wore it Monday, Tuesday, and had to have a word with myself on Wednesday.", "about": ["wear"]},
+      {"text": "Three compliments before noon, one of them from my mother-in-law.", "about": ["compliments"]},
+      {"text": "Right size, right color, and a rather good day on top.", "about": ["size", "color"]},
+      {"text": "Ten washes in, and it still looks fresh off the rack.", "about": ["wash"]},
+      {"text": "I cut the tag off without even looking for the receipt.", "about": ["returns"]},
+      {"text": "The mirror and I are back on speaking terms.", "about": ["fit"]},
+      {"text": "Six miles on day one, and not a single bandage.", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "It rained, it blew, and I found it all quite interesting.", "about": ["warmth"], "kinds": ["coat"]},
+      {"text": "Pockets big enough for a phone, some keys and a snack.", "about": ["pockets"], "kinds": ["dress", "pants", "coat"]},
+      {"text": "It's as soft as a Sunday morning.", "about": ["fabric"], "kinds": ["shirt", "dress", "accessory"]},
+      {"text": "I danced through a whole wedding, and the dress wanted more.", "about": ["wear"], "kinds": ["dress"]}
+    ],
+    "4": [
+      {"text": "Beautifully cut, with an itchy tag and scissors close at hand.", "about": ["fit", "label"]},
+      {"text": "The color is a little calmer than in the photo, and so am I.", "about": ["color", "photo"]},
+      {"text": "Pretty, sturdy, and slightly too long for my legs.", "about": ["size"], "kinds": ["pants", "dress"]},
+      {"text": "One star off for the spare button, which doesn't exist.", "about": ["stars", "seams"], "kinds": ["shirt", "coat", "pants", "dress"]},
+      {"text": "Comfortable right away, and elegant most of the time.", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "Nice and warm, if a bit noisy when I move my arms.", "about": ["warmth"], "kinds": ["coat"]},
+      {"text": "A very good buy, provided you enjoy ironing.", "about": ["ironing"], "kinds": ["shirt", "dress", "pants"]},
+      {"text": "It goes with nearly everything except my couch.", "about": ["color"]},
+      {"text": "Good work, plus two threads to snip.", "about": ["seams"]}
+    ],
+    "3": [
+      "It goes on, it comes off, and nobody remembers the part in between.",
+      {"text": "Very pretty standing up, and less so sitting down.", "about": ["fit"]},
+      {"text": "The color deserves five stars, and the cut deserves one.", "about": ["color", "fit", "stars"]},
+      "Fine for the house, and the house isn't complaining.",
+      {"text": "The left one fits beautifully.", "about": ["size"], "kinds": ["shoes"]},
+      {"text": "Warm enough to fetch the bread, but not to stand in line for it.", "about": ["warmth"], "kinds": ["coat", "accessory"]},
+      {"text": "Neither tight nor loose, just undecided.", "about": ["fit"]},
+      {"text": "I wear it when everything else is in the wash.", "about": ["wear"]},
+      {"text": "At that price I won't sulk, and I won't clap either.", "about": ["price"]}
+    ],
+    "2": [
+      {"text": "A perfect fit, provided my arms never go up.", "about": ["fit"], "kinds": ["shirt", "coat", "dress"]},
+      {"text": "The photo was stunning, so well done to the photographer.", "about": ["photo"]},
+      {"text": "You can see through it, and the view is excellent.", "about": ["fabric"], "kinds": ["shirt", "dress", "pants"]},
+      {"text": "I walked to the corner and came home barefoot.", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "One size up, and I still look like a sausage.", "about": ["size"], "except": ["shoes", "accessory"]},
+      {"text": "A single glance, and it pills.", "about": ["fabric"], "kinds": ["shirt", "coat", "accessory"]},
+      {"text": "The wind walks right through and says hello.", "about": ["warmth"], "kinds": ["coat", "accessory"]},
+      "My cat found a use for this purchase, which is more than I did.",
+      {"text": "The color stayed behind in the sink.", "about": ["wash", "color"]}
+    ],
+    "1": [
+      {"text": "A seam gave out in the fitting room, and the fitting room was my bedroom.", "about": ["seams"]},
+      {"text": "It went into the machine a grown-up and came out baby clothes.", "about": ["wash", "size"], "kinds": ["shirt", "dress", "pants"]},
+      {"text": "The sole came off in front of everybody, in the middle of a meeting.", "about": ["durability"], "kinds": ["shoes"]},
+      {"text": "The zipper survived two trips up and none down.", "about": ["zip"], "kinds": ["coat", "dress", "pants"]},
+      {"text": "I ordered blue, received green, and saw red.", "about": ["color", "delivery"]},
+      {"text": "It smells of gasoline, and may well contain some.", "about": ["smell"]},
+      {"text": "Size M, as in minuscule.", "about": ["size"]},
+      {"text": "Sent back the same day, folded better than when it came.", "about": ["returns"]},
+      {"text": "My window cloth has better stitching.", "about": ["seams"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      {"text": "I put on {subject} just to try it, and kept it on all day.", "about": ["wear"]},
+      {"text": "{subject} fits as if somebody had measured me in my sleep.", "about": ["fit", "size"]},
+      {"text": "I rarely buy clothes online, and {subject} has just changed the rule.", "about": ["returns"]},
+      {"text": "[Two|Three] people in one week asked me where I found {subject}.", "about": ["compliments"]},
+      {"text": "I'd been looking for this for [two|three] winters, in every store in town.", "about": ["comparison"]},
+      {"text": "{subject} is the only garment I've ever reordered before wearing out the first.", "about": ["repeat"]},
+      {"text": "I opened the package with caution, and closed it with a smile.", "about": ["delivery"]},
+      "There are clothes you own, and clothes you can't wait to put back on.",
+      "{subject} took the best spot in the closet, and nobody argued.",
+      {"text": "I walked around town all day in {subject}, and my feet had nothing to say.", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "First frost, first outing with {subject}, and the first time I ever took the long way.", "about": ["warmth"], "kinds": ["coat"]},
+      {"text": "{subject} has survived a wedding, a buffet and a waltz.", "about": ["durability"], "kinds": ["dress"]},
+      {"text": "I wear {subject} under a jacket, on its own, and sometimes all weekend.", "about": ["wear"], "kinds": ["shirt"]},
+      {"text": "In {subject} I can sit, bend and breathe, often all at once.", "about": ["comfort"], "kinds": ["pants"]},
+      {"text": "{subject} turns an ordinary outfit into one I chose.", "kinds": ["accessory"]}
+    ],
+    "4": [
+      "{subject} is a very good buy, and what's missing hangs by a thread.",
+      {"text": "I was torn between two sizes, and the bigger one was right.", "about": ["size"]},
+      {"text": "The quality is well above what I feared at this price.", "about": ["price", "fabric"]},
+      "{subject} does its job with style, apart from two details.",
+      {"text": "I wore {subject} [five|six] times before writing, and my opinion improves with every outing.", "about": ["wear"]},
+      {"text": "It isn't the outfit of the year, but it's the outfit of the week, every week.", "about": ["wear"]},
+      {"text": "{subject} matches the description, which is rarer than you'd think.", "about": ["photo"]},
+      "A handsome piece that only asks for a little attention.",
+      {"text": "My first steps in {subject} were stiff, and the next ones were lovely.", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "{subject} keeps me warm without making me look like a comforter.", "about": ["warmth"], "kinds": ["coat"]},
+      {"text": "The fabric falls nicely, and the hem falls a bit too far.", "about": ["fabric", "size"], "kinds": ["dress", "pants"]},
+      {"text": "{subject} goes with everything except my flowery shirts.", "about": ["color"], "kinds": ["accessory", "pants"]}
+    ],
+    "3": [
+      {"text": "{subject} looks great on the hanger, and reasonable on me.", "about": ["fit"]},
+      {"text": "I wear {subject} now and then, without excitement and without regret.", "about": ["wear"]},
+      "There's half of a very good garment in {subject}.",
+      {"text": "The color made me buy it, and the cut made me think.", "about": ["color", "fit"]},
+      {"text": "I kept {subject}, mostly because the post office is far away.", "about": ["returns"]},
+      {"text": "For this price I expected this, and exactly this.", "about": ["price"]},
+      "{subject} is the kind of clothing that doesn't take sides.",
+      {"text": "My friends say it suits me, after a short silence.", "about": ["compliments"]},
+      {"text": "Sitting down, all is well, and standing up, we're still in talks.", "about": ["comfort"], "kinds": ["shoes", "pants"]},
+      {"text": "{subject} suits a mild winter and a short walk.", "about": ["warmth"], "kinds": ["coat"]}
+    ],
+    "2": [
+      {"text": "I had big plans for {subject}, and it will end its days painting fences.", "about": ["wear"]},
+      {"text": "{subject} looks like the photo the way I look like my passport.", "about": ["photo"]},
+      {"text": "The size chart must have been written by a great optimist.", "about": ["size"]},
+      {"text": "The moment I tried it on, I understood the discount.", "about": ["price"]},
+      {"text": "It all began when I opened the package, with a smell.", "about": ["smell", "delivery"]},
+      "I wanted to give {subject} a chance, and I gave it [two|three].",
+      {"text": "{subject} would be perfect for somebody with no shoulders and no plans.", "about": ["fit"], "kinds": ["shirt", "coat", "dress"]},
+      {"text": "Two blocks in, {subject} and my heels were no longer speaking.", "about": ["comfort"], "kinds": ["shoes"]},
+      {"text": "{subject} stops the light, but not the cold.", "about": ["warmth"], "kinds": ["coat"]},
+      {"text": "I spend the day pulling it down, and then pulling it up.", "about": ["fit"], "kinds": ["dress", "shirt", "pants"]}
+    ],
+    "1": [
+      {"text": "{subject} lasted a day, counting the night in the closet.", "about": ["durability"]},
+      {"text": "I thought they'd sent the wrong item, but no, it was {subject}.", "about": ["photo", "delivery"]},
+      {"text": "I have never returned anything so fast.", "about": ["returns"]},
+      {"text": "{subject} cost me the price of clothing, and it isn't clothing.", "about": ["price"]},
+      {"text": "There was one hole when it came, and there are two now.", "about": ["seams"]},
+      {"text": "I'd love to know who tried on {subject} before it went on sale.", "about": ["fit"]},
+      {"text": "A single wash, cold, all by itself, and that was the end.", "about": ["wash"]},
+      {"text": "{subject} taught me to read reviews before buying.", "about": ["hype"]},
+      {"text": "The sole of {subject} resigned halfway across a crosswalk.", "about": ["durability"], "kinds": ["shoes"]},
+      {"text": "The back split open while I was saying hello.", "about": ["seams"], "kinds": ["shirt", "dress", "coat"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "I'm wearing it again tomorrow, and I'm not hiding it.", "about": ["wear"]},
+      {"text": "Get it before your size is gone.", "about": ["advice", "size"]},
+      {"text": "Five stars, and not a wrinkle on them.", "about": ["stars"]},
+      {"text": "A second color is already on its way.", "about": ["repeat", "color"]},
+      "My closet finally has a boss.",
+      "I'll wear it down to the last thread.",
+      {"text": "For once the mirror and the photo agree.", "about": ["photo"]},
+      {"text": "At that price, I suspect they weren't paying attention.", "about": ["price"]},
+      {"text": "My feet send their thanks.", "kinds": ["shoes"]},
+      {"text": "Winter can come now.", "about": ["warmth"], "kinds": ["coat"]},
+      {"text": "All I need now is an invitation.", "kinds": ["dress"]}
+    ],
+    "4": [
+      {"text": "Recommended, along with a tape measure.", "about": ["advice", "size"]},
+      {"text": "Four stars, and the fifth is at the tailor's.", "about": ["stars"]},
+      {"text": "I'll get another in a different color.", "about": ["repeat", "color"]},
+      {"text": "A good buy that leaves the closet often.", "about": ["wear"]},
+      {"text": "Hard to do better for the money.", "about": ["price"]},
+      {"text": "Nothing that would justify a return.", "about": ["returns"]},
+      {"text": "Two stitches, and it will be perfect.", "about": ["seams"]},
+      "It's staying, and I'm glad it is.",
+      "We get along fine, the two of us."
+    ],
+    "3": [
+      {"text": "I keep it for days without appointments.", "about": ["wear"]},
+      {"text": "Three stars, neatly folded.", "about": ["stars"]},
+      {"text": "Try it on before you cut the tag.", "about": ["advice", "label"]},
+      {"text": "On sale, why not.", "about": ["price"]},
+      "It will do very nicely under something else.",
+      "Somebody else will like it more, and I know when their birthday is.",
+      "No regrets, and no butterflies.",
+      "It has one season to win me over."
+    ],
+    "2": [
+      "It will end up a rag, and a good one.",
+      {"text": "Two stars, one per sleeve, where there are sleeves.", "about": ["stars"]},
+      {"text": "Walk on by, at a normal pace.", "about": ["advice"]},
+      {"text": "Next time I'm going to a store.", "about": ["returns"]},
+      {"text": "I'm back to my old one, which at least has memories.", "about": ["comparison"]},
+      {"text": "Spend a little more, and wear it a lot longer.", "about": ["price"]},
+      {"text": "A pity about the color, which was pretty.", "about": ["color"]},
+      "Even the donation box deserves better."
+    ],
+    "1": [
+      {"text": "Don't buy this, not even for somebody you dislike.", "about": ["advice"]},
+      {"text": "One star, for the plastic bag.", "about": ["stars"]},
+      {"text": "Give me my money back, and keep the clothes.", "about": ["returns"]},
+      "The moths are welcome to it.",
+      "I'd sooner go out in my pajamas.",
+      {"text": "All of it needs redoing, starting with the thread.", "about": ["seams"]},
+      {"text": "Money thrown away, with buttons around it.", "about": ["price"]},
+      "Even the scarecrow turned it down."
+    ]
+  },
+  "contrasts": ["On the other hand,", "Unfortunately,", "That said,", "Sadly,", "Then again,"],
+  "lists": {
+    "pros": ["The good: {}.", "Strong points: {}.", "What I liked: {}.", "Worth noting: {}."],
+    "cons": ["The bad: {}.", "Weak points: {}.", "What bothers me: {}.", "What I liked less: {}."]
+  },
+  "contexts": [
+    {"text": "I'm [five foot three|five foot seven|six foot one], and I went for [my usual size|one size up|the size they suggested].", "about": ["place", "size"]},
+    {"text": "I bought it for [a new job|a birthday|a week in the snow], with [three days to spare|high hopes|a tight budget].", "about": ["place"]},
+    {"text": "This gift came from [my sister|my son|my grandmother], who [knows my taste|doesn't know my size|always chooses well].", "about": ["place", "gift", "family"]},
+    {"text": "I work [standing up from nine to six|in a school|in an office kept at penguin temperature], so my clothes [see a lot of life|have to keep up].", "about": ["place", "wear"]},
+    {"text": "This review comes after [five washes|a month of wear|a full season], as promised to myself.", "about": ["place", "wash", "durability"]},
+    {"text": "I ordered it [on a sale night|once it came back in stock|because a colleague insisted], in [navy|forest green|gray].", "about": ["place", "price", "color"]},
+    {"text": "My old one was [eight|ten] years old, with [a hole I was fond of|nothing left to prove].", "about": ["place", "comparison"]},
+    {"text": "There are [two|three] of us at home in the same size, so nothing [really belongs to anybody|stays in the closet for long].", "about": ["place", "family", "size"]}
+  ],
+  "premises": [
+    {"text": "It comes in [four|six|eight] colors, and I took [the quietest one|the loudest one|the last one left].", "about": ["color"]},
+    {"text": "It arrived [in a paper bag|in a box|folded in eight], with [a thank-you card|a spare button|a tag as long as a novel].", "about": ["delivery", "label"]},
+    {"text": "It's [a classic shape|a modern cut|a fairly simple model], with [fine topstitching|a discreet logo|a patterned lining].", "about": ["fit", "seams", "looks"]},
+    {"text": "It's [cotton|a cotton blend|a linen blend], [fairly light|on the thick side], with [a plain collar|a seam down the back].", "about": ["fabric"], "kinds": ["shirt", "dress"]},
+    {"text": "It has [four|five] pockets, [an elastic|a regular|a slightly high] waist, and [straight|gently tapered] legs.", "about": ["pockets", "fit"], "kinds": ["pants"]},
+    {"text": "It has a [removable|fixed] hood, [two|four] pockets, and a zipper [made of metal|hidden under a flap].", "about": ["pockets", "zip"], "kinds": ["coat"]},
+    {"text": "The sole is [rubber|fairly thick|stitched], the upper is [canvas|leather|synthetic], and [there's a spare pair of laces|the tongue is padded].", "about": ["fabric"], "kinds": ["shoes"]},
+    {"text": "It's a small piece in [a wool blend|leather|cotton], sold [in a pouch|with a ribbon|on its own].", "about": ["fabric"], "kinds": ["accessory"]}
+  ],
+  "upturns": ["Still,", "That said,", "On the bright side,", "Luckily,"],
+  "aspects": {
+    "fit": {
+      "positive": [
+        "The cut falls exactly where it should, and I had nothing to tug, fold or explain.",
+        "It moves when I move and squeezes nowhere, even after lunch at my aunt's."
+      ],
+      "negative": [
+        "The cut was designed for a hanger, and I sadly lack the shoulders of a hanger.",
+        "It's loose where it ought to hold, and tight where it ought to breathe."
+      ],
+      "reservation": ["The cut is a little boxy, and rolling up a detail or two takes care of it."],
+      "concession": ["From the side, holding your breath, the cut is pretty."],
+      "pros": ["a flattering cut"],
+      "cons": ["a badly planned cut"]
+    },
+    "size": {
+      "positive": ["The size chart tells the truth, and I nearly wrote to thank them."],
+      "negative": [
+        "I ordered my usual size, and received the one I wore in middle school.",
+        "Two items in the same size, and there's room for a child between them."
+      ],
+      "reservation": ["The sizing is stingy, so dessert lovers should go one up."],
+      "concession": [
+        {"text": "The size is the right one, on the label at least.", "about": ["label"]}
+      ],
+      "pros": ["true to the size chart"],
+      "cons": ["sizes made up at random"]
+    },
+    "fabric": {
+      "positive": ["The material is soft, thick enough to trust, and I catch myself touching it in meetings."],
+      "negative": [
+        "The material picks up everything it passes, and I came home with half the sidewalk.",
+        "It's a material that itches, shines, and throws sparks when it comes off at bedtime."
+      ],
+      "reservation": ["The material starts out stiff, and softens over the weeks."],
+      "concession": ["The material feels nice, on the side you don't wear."],
+      "pros": ["a lovely material"],
+      "cons": ["a cheap material"]
+    },
+    "color": {
+      "positive": [
+        {"text": "The color is deep, exactly as pictured, and goes with everything I own.", "about": ["photo"]}
+      ],
+      "negative": [
+        {"text": "The advertised blue is a purple, and it argues with the rest of my closet.", "about": ["photo"]}
+      ],
+      "reservation": [
+        {"text": "The color is a shade darker than on screen, and I almost prefer it that way.", "about": ["photo"]}
+      ],
+      "concession": ["The color is beautiful, and I say so without a grudge."],
+      "pros": ["a beautiful color"],
+      "cons": ["a misleading color"]
+    },
+    "seams": {
+      "positive": [
+        {"text": "The seams run straight, and ten full minutes of hunting turned up no loose thread.", "about": ["build"]}
+      ],
+      "negative": [
+        {"text": "The seams come undone in order, one a day, like an Advent calendar.", "about": ["build"]},
+        {"text": "There are loose threads everywhere, and I no longer dare to pull a single one.", "about": ["build"]}
+      ],
+      "reservation": [
+        {"text": "Two or three threads were sticking out, and one snip dealt with them.", "about": ["build"]}
+      ],
+      "concession": [
+        {"text": "The main seams are holding, and those are the ones that matter.", "about": ["build"]}
+      ],
+      "pros": [
+        {"text": "solid seams", "about": ["build"]}
+      ],
+      "cons": [
+        {"text": "seams that give out", "about": ["build"]}
+      ]
+    },
+    "wash": {
+      "positive": ["After about ten washes it hasn't shrunk, faded or changed its mind."],
+      "negative": [
+        "In the first wash the color went to visit my white towels, and it likes it there.",
+        {"text": "The label wants it washed by hand, cold, flat, in the shade, and probably in silence.", "about": ["label"]}
+      ],
+      "reservation": ["Cold water is the way to go, as I learned from a pink sock."],
+      "concession": ["It dries quickly, I'll give it that."],
+      "pros": ["easy care"],
+      "cons": ["ruined by washing"]
+    },
+    "price": {
+      "positive": ["My previous one was twice the price and half as good, and that era is over."],
+      "negative": ["The price belongs to a big brand, and the quality belongs to a costume."],
+      "reservation": ["It isn't cheap, but it gets out of the closet often enough to earn its keep."],
+      "concession": ["It was on sale, and I cling to that thought."],
+      "pros": ["excellent value for money"],
+      "cons": ["an unjustified price"]
+    },
+    "compliments": {
+      "positive": ["My neighbor, who never notices anything, wanted to know where I bought it."],
+      "negative": ["A colleague asked if I was repainting my living room, and they weren't joking."],
+      "reservation": ["Not everybody notices it, and that suits me fine."],
+      "concession": ["A lady called it original, and I've decided to take that well."],
+      "pros": ["guaranteed compliments"],
+      "cons": ["worried looks from strangers"]
+    },
+    "wear": {
+      "positive": ["I've worn it to work, to the market and to the dentist, and it was right every time."],
+      "negative": ["I wore it in public exactly once, and I kept my coat on."],
+      "reservation": ["It isn't for every occasion, but there's no shortage of occasions."],
+      "concession": ["For taking out the trash, it's perfectly respectable."],
+      "pros": ["easy to match"],
+      "cons": ["hard to wear"]
+    },
+    "durability": {
+      "positive": ["A full season, a cat, two suitcases, and not the slightest sign of wear."],
+      "negative": ["After a month it looks ten years old, and they weren't happy years."],
+      "reservation": ["I'll tell you in a year how it ages, but the start is promising."],
+      "concession": ["It wears out evenly, on both sides at once."],
+      "pros": ["real staying power"],
+      "cons": ["worn out in no time"]
+    },
+    "delivery": {
+      "positive": ["The package came two days early, neatly folded, without a mountain of plastic."],
+      "negative": ["The package came open, after three weeks, with the thing rolled up in a ball inside."],
+      "reservation": ["Delivery took its time, and I ended up forgetting I was waiting for something."],
+      "concession": ["The packaging was very elegant, and I've kept it."],
+      "pros": ["quick delivery"],
+      "cons": ["endless delivery"]
+    },
+    "returns": {
+      "positive": [
+        {"text": "I swapped the size in three days, with no form to fill in and no life story to tell.", "about": ["size", "service"]}
+      ],
+      "negative": [
+        {"text": "To return it you pay for postage, print a label, and keep your temper.", "about": ["service"]}
+      ],
+      "reservation": [
+        {"text": "Exchanges are possible, and they ask for a little patience.", "about": ["service"]}
+      ],
+      "concession": [
+        {"text": "The refund came quickly, and it fit me very well.", "about": ["service"]}
+      ],
+      "pros": [
+        {"text": "an easy exchange", "about": ["service"]}
+      ],
+      "cons": [
+        {"text": "complicated returns", "about": ["service"]}
+      ]
+    },
+    "smell": {
+      "positive": [],
+      "negative": [
+        {"text": "The plastic smell has survived three washes, and it now has its own shelf.", "about": ["wash"]}
+      ],
+      "reservation": ["There was a faint new smell, gone after a night by the window."],
+      "concession": [],
+      "pros": [],
+      "cons": ["a stubborn smell"]
+    },
+    "looks": {
+      "positive": [
+        "The finishing touches are discreet, well placed, and suggest I gave my morning some thought."
+      ],
+      "negative": [
+        {"text": "A huge logo, missing from every photo, runs across it like a highway.", "about": ["photo"]}
+      ],
+      "reservation": ["The style is rather quiet, and I handle the rest with a scarf."],
+      "concession": ["The original idea is elegant, and you can still make it out."],
+      "pros": ["elegant finishing touches"],
+      "cons": ["an oversized logo"]
+    },
+    "comfort": {
+      "positive": [
+        {"text": "Within an hour I'd forgotten I was wearing it, which is all I ask of clothes.", "except": ["shoes"]},
+        {"text": "I wore them brand new on a Saturday of errands, and came home without a limp.", "kinds": ["shoes"]},
+        {"text": "The heel is held, the toes have room, and the cobblestones have gone quiet.", "kinds": ["shoes"]}
+      ],
+      "negative": [
+        {"text": "I spend the day waiting for the evening, when I can take it off.", "except": ["shoes"]},
+        {"text": "The back saws at my heel with every step, and never misses one.", "kinds": ["shoes"]},
+        {"text": "My toes are now roommates, and the mood is bad.", "kinds": ["shoes"]}
+      ],
+      "reservation": ["The first two or three days are an adjustment, and then it slips your mind."],
+      "concession": ["Sitting down, it's perfectly comfortable."],
+      "pros": ["real comfort"],
+      "cons": ["constant discomfort"]
+    },
+    "warmth": {
+      "kinds": ["coat", "accessory"],
+      "positive": ["At twenty degrees, waiting for the bus, I was the only one not hopping up and down."],
+      "negative": ["The cold comes in at the top, leaves at the bottom, and lingers in between."],
+      "reservation": ["Below freezing you need an extra sweater, and I own plenty."],
+      "concession": ["Down to sixty degrees, it keeps you nice and warm."],
+      "pros": ["proper warmth"],
+      "cons": ["no protection from the cold"]
+    },
+    "pockets": {
+      "kinds": ["coat", "pants", "dress"],
+      "positive": ["The pockets are real pockets, and deep, and I found a glove in there I thought was gone."],
+      "negative": ["The pockets are sewn shut for decoration, as I discovered with my keys in my hand."],
+      "reservation": ["The pockets are on the small side, and luckily so is my phone."],
+      "concession": ["There is a pocket, and it works."],
+      "pros": ["real pockets"],
+      "cons": ["fake pockets"]
+    },
+    "zip": {
+      "kinds": ["coat", "pants", "dress"],
+      "positive": ["The zipper glides without effort, even with gloves on or a child in your arms."],
+      "negative": ["The zipper jams halfway, and it has already cost me a train."],
+      "reservation": ["The zipper catches a little at the bottom, and you soon get the knack."],
+      "concession": [],
+      "pros": ["a sturdy zipper"],
+      "cons": ["a zipper that jams"]
+    },
+    "ironing": {
+      "kinds": ["shirt", "dress", "pants"],
+      "positive": ["It leaves the suitcase with hardly a crease, and I wish I traveled that well."],
+      "negative": ["It wrinkles when it walks past a chair, without even sitting down."],
+      "reservation": ["It needs a quick iron, and that's about the only exercise I get."],
+      "concession": [],
+      "pros": ["next to no ironing"],
+      "cons": ["endless ironing"]
+    },
+    "grip": {
+      "kinds": ["shoes"],
+      "positive": ["The sole holds well on wet ground, and the subway stairs are no longer an adventure."],
+      "negative": ["On a damp floor you glide with a grace I never knew I had."],
+      "reservation": ["The sole starts out slippery, and a few sidewalks calm it down."],
+      "concession": [],
+      "pros": ["good grip"],
+      "cons": ["a slippery sole"]
+    },
+    "travel": {
+      "positive": ["It has crossed two borders at the bottom of a backpack, and stepped out ready for dinner."],
+      "negative": ["I took it on vacation, and it spent the week in the suitcase, safe from the public."],
+      "reservation": ["It takes up some room in a suitcase, so I travel with it on."],
+      "concession": ["In a suitcase, it protects the other clothes very well."],
+      "pros": ["perfect for traveling"],
+      "cons": ["a poor travel companion"]
+    },
+    "season": {
+      "positive": ["I wear it in spring with nothing over it, and in the fall with nearly everything."],
+      "negative": ["Too hot in the sun and too cold in the shade, it's still waiting for its weather."],
+      "reservation": ["It won't see you through all four seasons, but it's very good at three of them."],
+      "concession": ["There are about nine days a year when it's ideal."],
+      "pros": ["right for almost any season"],
+      "cons": ["wrong for every season"]
+    },
+    "family": {
+      "positive": ["My daughter has already borrowed it twice, and she only borrows what she plans to keep."],
+      "negative": ["My family voted on it over dinner, and there was no need for a second round."],
+      "reservation": ["My brother finds it a bit plain, and he owns three pairs of orange pants."],
+      "concession": [],
+      "pros": ["approved by the whole family"],
+      "cons": ["laughed at over dinner"]
+    }
+  }
+}

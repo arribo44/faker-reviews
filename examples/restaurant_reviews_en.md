@@ -4,11 +4,11 @@
 
 **Wow, just wow**
 
-What a meal! I'd mentioned a birthday when I booked, and a candle appeared out of nowhere. What we ordered was seasoned just right.
+A friend dragged me to Tumbleweed Grill, and I owe that friend a very big favor. I ordered the small one, and the small one could have fed my whole floor. The team is lovely, from the door to the kitchen.
 
-Our server knew the menu by heart and gave us excellent advice. Five stars, and I'd happily add one for the dishwasher, who sings.
+It's not the cheapest place around, but every cent ends up on the plate. I came home and looked at my own kitchen with real sadness.
 
-*Gina S., 2026-07-27, helpful votes: 0*
+*Gina S., 2026-07-28, helpful votes: 0*
 
 ## 2. The Yawning Bakery ★★★★★
 
@@ -16,25 +16,25 @@ Our server knew the menu by heart and gave us excellent advice. Five stars, and 
 
 The kind of place you want to keep to yourself.
 
-*michael61, 2026-03-11, helpful votes: 0*
+*michael61, 2026-03-12, helpful votes: 0*
 
 ## 3. The Porcelain Pantry ★★★★★
 
 **Come hungry, leave happy**
 
-Everybody at our table went quiet after the first bite, and we're a loud family. You sit down, you look around, and your shoulders drop by a good two inches. I've had it delivered on a lazy Sunday too, and even in a cardboard box it was better than my own cooking.
+We walked in because of the rain, and walked out completely won over. The kitchen is open and spotless, and I wish mine looked like that. The music is just loud enough, and I spent part of the meal looking up the songs.
 
-We sat outside, with a view of the old bridge, and nobody wanted to leave. A big thank you to the whole team!
+The ingredients are fresh, and you can taste it. Five stars, and I'd happily add one for the dishwasher, who sings.
 
-*Melissa M., 2025-08-03, helpful votes: 0*
+*David H., 2025-08-23, helpful votes: 0*
 
 ## 4. The Porcelain Espresso Bar ★★★★★
 
 **I'm still thinking about that sauce**
 
-I'd been meaning to try The Porcelain Espresso Bar for months, and I'm angry with myself for waiting so long. The staff is attentive without ever being in the way. Loosen your belt before you sit down.
+What a meal! The house special deserves its name, and I'd come back just for that. Loosen your belt before you sit down.
 
-*jordanwashington, 2025-12-19, helpful votes: 0*
+*jordanwashington, 2025-12-20, helpful votes: 0*
 
 ## 5. Brasserie Filoche ★★★★★
 
@@ -42,7 +42,7 @@ I'd been meaning to try The Porcelain Espresso Bar for months, and I'm angry wit
 
 It's on a little street where nobody goes by accident, and it's worth getting lost for. We'll be back, and we won't wait long.
 
-*Mitchell L., 2025-04-11, helpful votes: 0*
+*Mitchell L., 2025-04-12, helpful votes: 0*
 
 ## 6. Pastificio Zia Carmelina ★★★★★
 
@@ -50,33 +50,33 @@ It's on a little street where nobody goes by accident, and it's worth getting lo
 
 Ten out of ten, and I'd give an eleventh for the bread.
 
-*elizabeth97, 2025-08-11, helpful votes: 1*
+*elizabeth97, 2025-08-12, helpful votes: 1*
 
 ## 7. Aubergine Street ★★★★★
 
 **I licked the plate (sorry)**
 
-I have an allergy, and for once I didn't feel like a nuisance: they checked everything and came back to tell me. Save room for dessert, whatever happens. What are you still doing here? Go and book!
+I've paid twice as much in places with stars on the door, and I didn't eat half as well. The chocolate cake is warm, dark and dangerous. That's my birthday sorted for the next ten years.
 
-*Pedro J., 2025-04-28, helpful votes: 0*
+*Pedro J., 2025-04-29, helpful votes: 0*
 
 ## 8. Antica Forneria Rosmarinella ★★★★☆
 
 **Great food, small details to fix**
 
-I went in for a snack and came out needing a walk. It's one of the better places of its kind in town, and I've tried most of them. I love the decor, colorful without being too much.
+We didn't know what to expect from Antica Forneria Rosmarinella, and we were pleasantly surprised. Everything is spotless, right down to the restrooms. They told us which farm the eggs came from, and which field, and I believe I met the farmer.
 
-They bring you a little something while you wait, and it set the tone right away. The desserts are a little too sweet for me. Worth a detour, and worth finding a parking spot.
+The dessert was the best part. There's not much for the little ones, but they were happy to split a plate for them. Worth a detour, and worth finding a parking spot.
 
-*brandongardner, 2025-04-24, helpful votes: 0*
+*brandongardner, 2025-04-25, helpful votes: 0*
 
 ## 9. The Crooked Magpie ★★★★★
 
 **Best service in town**
 
-It feels like eating at a friend's house, if that friend had good taste and enough chairs.
+I love the decor, simple and warm.
 
-*yparrish, 2026-05-19, helpful votes: 1*
+*yparrish, 2026-05-20, helpful votes: 1*
 
 ## 10. Le Petit Croquembouche ★★★★☆
 
@@ -84,15 +84,15 @@ It feels like eating at a friend's house, if that friend had good taste and enou
 
 8/10, and I'm hard to please.
 
-*johnsdebbie, 2026-03-05, helpful votes: 0*
+*johnsdebbie, 2026-03-06, helpful votes: 0*
 
 ## 11. Pizzeria Bellafame ★★★★★
 
 **Can I live here?**
 
-I've already sent the address to my entire family. The drinks are original and well balanced.
+I've already sent the address to my entire family. You can have a conversation without shouting, which is becoming a luxury.
 
-*Ellen A., 2025-06-05, helpful votes: 0*
+*Ellen A., 2025-06-06, helpful votes: 0*
 
 ## 12. Rusty Moose Grill ★★★★☆
 
@@ -100,320 +100,324 @@ I've already sent the address to my entire family. The drinks are original and w
 
 What we liked: great value for money, an excellent house special, a spotless room. Downsides: bland food. I recommend it.
 
-*davisann, 2025-01-05, helpful votes: 0*
+*davisann, 2025-01-06, helpful votes: 0*
 
 ## 13. The Blue Whisk Patisserie ★★★★☆
 
 **Tasty and friendly**
 
-We had a really good time at The Blue Whisk Patisserie. It reminded me of a tiny place where I ate as a student, years ago, and which I'd been looking for ever since. We shared four starters, and we could have stopped there and gone home happy.
+We were a table of nine, with seven different opinions, and everyone found something to like. The homemade lemonade is so good that the kids asked for it again the next morning at breakfast. They found us a table on a full night, with a smile.
 
-They told us which farm the vegetables came from, and which field, and I believe I met the farmer. There are only a couple of vegetarian options, but they're good. Go with an appetite and a bit of time.
+It's one of the better places of its kind in town, and I've tried most of them. They serve so much that I couldn't try dessert, and I'm still a bit bitter about it. A good address to keep in your pocket.
 
-*Kayla M., 2026-05-25, helpful votes: 0*
+*bflores, 2025-11-28, helpful votes: 3*
 
-## 14. Le Manoir des Quatre Saules ★★★☆☆
+## 14. Ramen-ya Tanukiya ★★☆☆☆
 
-**Fine, nothing more**
+**Once is enough**
 
-An OK meal at a not quite OK price.
+A meal to forget, and I'm halfway there. The drinks were mostly ice. It's quiet, so you can at least hear yourself think.
 
-*michaelcruz, 2026-07-06, helpful votes: 0*
+*xbates, 2026-09-28, helpful votes: 0*
 
-## 15. The Sunday Cup ★☆☆☆☆
+## 15. Chez Tartempion ★☆☆☆☆
 
-**How is this place still open?**
+**0/10 if I could**
 
-I took my in-laws to The Sunday Cup, and I've been apologizing ever since. There were two drinks on our bill that we'd never ordered, and it took ten minutes to have them removed. Life is short, and so is my patience.
+What we didn't like: impossible parking, uncomfortable chairs, better places next door. At home I had toast, and it was a triumph.
 
-*brian03, 2026-01-18, helpful votes: 0*
+*burtonjohn, 2026-11-16, helpful votes: 0*
 
-## 16. The Buttered Cup ★★★★★
+## 16. Lucky Possum Burger Barn ★★★★★
 
 **We're already planning our next visit**
 
-Some places just get everything right. There's a great atmosphere, relaxed and cheerful. We've also tried the delivery, and it arrives on time and well packed. I only have one regret: not having room for more.
+Everybody at our table went quiet after the first bite, and we're a loud family. Although the place was packed, our server took the time to explain every dish and laugh at my jokes. The kids got a tour of the kitchen, and we got twenty minutes of peace, which is worth more than any dessert. I only have one regret: not having room for more.
 
-*Stephanie C., 2025-04-27, helpful votes: 0*
+*Stephanie C., 2025-04-28, helpful votes: 0*
 
 ## 17. Chutney Weather ★★☆☆☆
 
 **Disappointing**
 
-A meal to forget, and I'm halfway there. Pros: desserts to die for. What we didn't like: deafening music, unfriendly staff, sticky tables.
+Is it just me, or has everyone stopped making an effort here? Pros: desserts to die for. What we didn't like: a lost reservation, unfriendly staff, dirty cutlery.
 
-*Lance M., 2025-08-31, helpful votes: 0*
+*Lance M., 2025-09-01, helpful votes: 0*
 
 ## 18. Le Grand Cornichon ★★★★★
 
 **A full 10/10**
 
-The good: a warm welcome for children, an ideal location, a relaxed atmosphere. Don't change a thing.
+The good: a warm welcome for children, an ideal location, a relaxed atmosphere. What are you still doing here? Go and book!
 
-*robertsonnicole, 2025-09-14, helpful votes: 0*
+*robertsonnicole, 2025-09-15, helpful votes: 0*
 
 ## 19. Robata Kojiro ★★☆☆☆
 
 **Underwhelming**
 
-Is it just me, or has everyone stopped making an effort here? There was a draft all through the meal, and I ate in my coat. The kids liked it, but they also like ketchup on bananas. There are better options on the same street.
+We chose Robata Kojiro for a farewell dinner, and everyone was very polite about it. There was a draft all through the meal, and I ate in my coat. I've certainly had worse, usually at airports. I don't think we'll be back.
 
-*Frances B., 2025-10-26, helpful votes: 0*
+*Frances B., 2025-10-27, helpful votes: 0*
 
 ## 20. The Honest Cellar ★★★☆☆
 
-**OK if you're nearby**
+**Two stars or four?**
 
-I wanted to love this place, and I ended up just liking it. They came by with seconds, without us having to ask, and I may have hugged someone. Unfortunately, nobody said hello, nobody said goodbye. With a little more care, this could be a really good place.
+I wanted to love this place, and I ended up just liking it. We ate like kings and paid less than we do for an ordinary pizza night. On the other hand, our server looked at us as if we'd asked for a loan, when all we wanted was a menu. I won't talk you out of it, but I won't drag you there either.
 
-*Michael D., 2025-10-23, helpful votes: 1*
+*clewis, 2025-07-04, helpful votes: 0*
 
-## 21. Toast Office ★★★★☆
+## 21. Slider Season ★★★☆☆
 
-**Pleasantly full**
+**Pretty room, plain plates**
 
-We were a table of nine, with seven different opinions, and everyone found something to like. The prices are more than fair for this quality.
+Slider Season has potential, but it isn't there yet. Everything is made on the spot, and you can hear it. Unfortunately, the music is so loud that you order by shouting. Not angry, just a little hungry.
 
-What we liked: attentive staff, fresh ingredients, one of the better spots in the neighborhood. Downsides: plates served cold. All in all, a very pleasant time.
+*Mark O., 2026-10-20, helpful votes: 2*
 
-*okerr, 2025-01-31, helpful votes: 0*
+## 22. The Buttered Teapot ★★★★★
 
-## 22. The Brisket Bureau ★★★★★
+**Exceptional**
 
-**A delight from start to finish**
+The staff is warm and efficient without ever being in the way. We sat outside, with a view of the old bridge, and nobody wanted to leave. Bring people you like, or go alone and don't share.
 
-The kitchen is open and spotless, and I wish mine looked like that.
+*Timothy S., 2025-06-24, helpful votes: 0*
 
-*Leah Y., 2026-01-09, helpful votes: 0*
+## 23. Lettuce Pray ★★★★★
 
-## 23. Chez Filoche ★★★★☆
+**A little gem**
 
-**Good value**
+I'd been meaning to try Lettuce Pray for months, and I'm angry with myself for waiting so long. They remembered our names by the end of the meal, and I can't even do that with my own cousins.
 
-The room is full of charm, and the lighting makes everybody look good. There's not much for the little ones, but they were happy to split a plate for them. We'll definitely come back.
-
-*sherryclark, 2025-08-23, helpful votes: 0*
+*Sherry C., 2025-08-24, helpful votes: 0*
 
 ## 24. Midnight Thali ★☆☆☆☆
 
 **I should have made a sandwich**
 
-Downsides: a lack of care, greasy starters, industrial desserts. I want my evening back.
+Downsides: greasy starters, watered-down drinks, nothing for vegetarians. The door handle was nice, I suppose.
 
-*Mary J., 2026-01-04, helpful votes: 0*
+*Benjamin B., 2026-12-13, helpful votes: 3*
 
-## 25. Cork & Dagger ★★★★☆
-
-**A very nice evening**
-
-The ingredients are fresh, and you can taste it. You really have to book, especially on weekends. A good address to keep in your pocket.
-
-*Terri L., 2026-01-04, helpful votes: 0*
-
-## 26. Cantine Croquembouche ★★★★★
-
-**A little gem**
-
-Where do I start? Probably with the bread, since that's where I stopped being polite. They suggested a drink I'd never have picked, and it was perfect with my plate. Everything is spotless, right down to the restrooms.
-
-*Joseph R., 2026-01-05, helpful votes: 0*
-
-## 27. Smoky Joan's Burger Barn ★★★★★
-
-**My new favorite place**
-
-The team is lovely, from the door to the kitchen. I ordered the small one, and the small one could have fed a rugby team.
-
-*Harold A., 2025-11-28, helpful votes: 0*
-
-## 28. Yakitori Akatonbo ★★★★☆
-
-**A really good meal**
-
-Second visit, and just as good as the first. You can have a conversation without shouting, which is becoming a luxury. The service is a little distracted, but always friendly.
-
-*ruizbrian, 2026-04-14, helpful votes: 0*
-
-## 29. Rusty Moose Rib Shack ★★★☆☆
-
-**It depends on what you order**
-
-Rusty Moose Rib Shack has potential, but it isn't there yet. It's not the cheapest place around, but every cent ends up on the plate.
-
-What we liked: generous portions, an easy booking. Downsides: dirty cutlery, better places next door. 6/10, no hard feelings.
-
-*Angelica O., 2025-03-26, helpful votes: 3*
-
-## 30. Eleven Stools ★★★★★
-
-**I'd eat here every day**
-
-Everything we tried was delicious, and we tried a lot.
-
-*raymond78, 2026-01-26, helpful votes: 103*
-
-## 31. Kissaten Komorebi-ya ★★★★☆
-
-**We'll be back**
-
-The broth is deep, rich and a bit smoky, and I drank it to the last drop without any shame. The place is right in the center, with parking nearby. The drinks list is a little short, but it's well chosen.
-
-*Kenneth M., 2026-11-27, helpful votes: 0*
-
-## 32. The Brass Wine Bar ★★☆☆☆
-
-**Long wait, small plate**
-
-Too salty, too slow, too expensive.
-
-*Kaitlyn J., 2025-10-14, helpful votes: 0*
-
-## 33. Soba-ya Neko no Te ★★★★☆
-
-**Nearly perfect**
-
-While it's not the kind of place that will change your life, it will certainly improve your day. I closed my eyes on the first bite, which got me some strange looks from the next table.
-
-What we liked: real vegetarian dishes, a quiet room, a beautiful room. Downsides: reheated food. I already know what I'm ordering next time.
-
-*morenokristen, 2026-05-26, helpful votes: 4*
-
-## 34. Tumbleweed Drive-In ★★★★★
-
-**Book a table now**
-
-Go. Order too much. Thank me later.
-
-*phamlinda, 2026-02-27, helpful votes: 0*
-
-## 35. Brasserie Gaspard ★★★☆☆
-
-**Pretty room, plain plates**
-
-I don't quite know what to make of Brasserie Gaspard. The house special deserves its name, and I'd come back just for that. The chef came out to ask how everything was, and actually listened to the answer.
-
-On the other hand, I'm not a great cook, but I make this at home on a weeknight and nobody complains. We'd booked a table by the window, and we got one under the stairs. Fine for a quick bite, not for a special occasion.
-
-*Joshua S., 2025-10-03, helpful votes: 0*
-
-## 36. Donburi Fukurotei ★★★★☆
-
-**Happy to recommend it**
-
-Do you know those places where you feel comfortable right away? This is one of them. They remembered my name by the end of the meal, and I can't even do that with my own cousins. A pinch less salt wouldn't hurt, although the food is very good.
-
-*alexandercindy, 2026-08-24, helpful votes: 3*
-
-## 37. Au Petit Pampelune ★★★★☆
+## 25. The Brisket Bureau ★★★★☆
 
 **A solid neighborhood spot**
 
-It lost a star for the chairs, not for the food.
+I have an allergy, and for once I didn't feel like a nuisance: they checked everything and came back to tell me. They bring you a little something while you wait, and it set the tone right away. It doesn't quite dethrone my usual spot, although it came very close.
 
-*Thomas S., 2025-08-13, helpful votes: 0*
+*michael18, 2025-04-07, helpful votes: 25*
 
-## 38. Steam & Sugar ★★★★★
-
-**Exceptional**
-
-Steam & Sugar has just gone straight to the top of my list. Although the place was packed, our server took the time to explain every dish and put up with our questions.
-
-*Sherry W., 2025-11-02, helpful votes: 3*
-
-## 39. Casa Capoliva ★★★★★
-
-**I'm still thinking about that sauce**
-
-We ate like kings and paid less than we do for a tank of gas. I dropped my fork twice, and both times a new one appeared before I'd even looked up.
-
-*dylan40, 2026-02-06, helpful votes: 2*
-
-## 40. The Midnight Cellar ★★★★★
-
-**My new favorite place**
-
-Highlights: excellent drinks, quick service, a taste of childhood. Bring people you like, or go alone and don't share.
-
-*Cristian K., 2026-07-31, helpful votes: 71*
-
-## 41. La Cave du Moulin Bavard ★★★☆☆
-
-**5/10**
-
-The welcome was lovely, the food was all right.
-
-*rhonda86, 2025-08-08, helpful votes: 0*
-
-## 42. Izakaya Akatonbo ★★★★★
-
-**I licked the plate (sorry)**
-
-We had a show to catch, we told them, and we were out on time with dessert in our stomachs. There are real vegetarian dishes, and not just a plate of side dishes. One bite took me straight back to my grandmother's kitchen, and I had to pretend that it was the onions.
-
-*Joann M., 2025-12-17, helpful votes: 0*
-
-## 43. Le Vieux Croquembouche ★★★★☆
+## 26. The Cinnamon Elephant Room ★★★★☆
 
 **Surprised, in a good way**
 
-It took me a while to find the door, and I'm glad I kept looking. The menu is short, and that's a good sign.
+Did I need a second dessert? No. Did I have one? Yes.
 
-What we liked: delicious starters, a warm welcome, food full of flavor. What we didn't like: uncomfortable chairs. If they fix the little things, I'll run out of reasons to cook.
+*michael68, 2025-10-05, helpful votes: 1*
 
-*Eric P., 2026-03-29, helpful votes: 0*
+## 27. The Patient Octopus ★★★★★
 
-## 44. Le Pavillon de Dame Hortense ★★★★☆
+**Book a table now**
 
-**A cheerful 8/10**
+We celebrated my mother's birthday at The Patient Octopus, and we couldn't have chosen better. The food came in no time, and piping hot. I could have stayed there for hours, looking at all the little objects on the walls.
 
-I've walked past Le Pavillon de Dame Hortense a hundred times, and I finally went in. Although the recipes sound simple, there's always one little thing that makes you stop and ask what it is. It doesn't quite dethrone my usual spot, although it came very close.
+I checked the bill twice, because I thought they'd forgotten something. Don't change a thing.
 
-*Steven G., 2025-09-14, helpful votes: 4*
+*Erin G., 2025-09-30, helpful votes: 0*
 
-## 45. Aunt Dottie's Diner ★★★★☆
+## 28. L'Hostellerie de Tante Sidonie ★★★★☆
 
-**Great food, small details to fix**
+**Happy to recommend it**
 
-Come early, because the good stuff runs out.
+Do you know those places where you feel comfortable right away? This is one of them. We were late, all of us, and they'd kept our table without a word of reproach. A pinch less salt wouldn't hurt, although the food is very good.
 
-*ehenderson, 2026-02-08, helpful votes: 3*
+*mark02, 2025-12-26, helpful votes: 2*
 
-## 46. Second Breakfast Club ★★★☆☆
+## 29. Tempura Mutantur ★★★☆☆
 
-**Not bad, not memorable**
+**It depends on what you order**
 
-I'd heard a lot about Second Breakfast Club, and I may have been expecting too much. You can see the care in every detail, even in the way the napkins are folded. That said, the dessert was dry as chalk.
+Would I go back? If somebody else picked the place, sure.
 
-*Ryan G., 2026-07-15, helpful votes: 9*
+*Crystal A., 2025-02-05, helpful votes: 11*
 
-## 47. Le Vieux Marcelin ★★★★☆
+## 30. The Painted Curry Rooms ★★★★★
 
-**8/10**
+**My new favorite place**
 
-The timing was perfect: never rushed, never forgotten. It gets a little loud when the room fills up. Would I send my parents there? I already have.
+Save room for dessert, whatever happens.
 
-*jared97, 2026-08-31, helpful votes: 0*
+*Dustin H., 2025-09-21, helpful votes: 0*
 
-## 48. La Poularde Mélancolique ★★★★★
+## 31. Taverna del Pescatore Pigro ★★★★★
+
+**I'd eat here every day**
+
+One bite took me straight back to my grandmother's kitchen, and I had to pretend that it was the onions. I'd mentioned a birthday when I booked, and a candle appeared with the dessert. I closed my eyes on the first bite, which got me some strange looks from the next table.
+
+*Tammy M., 2026-01-20, helpful votes: 0*
+
+## 32. The Butter Bell ★★★★★
 
 **A treat from start to finish**
 
-Nobody leaves hungry, and that's a promise. I don't have a sweet tooth, and I still scraped the dish so hard that the waiter offered me a smaller spoon. They're wonderful with children, and mine are not the easy kind.
+Go. Order too much. Thank me later.
 
-*Molly H., 2025-06-24, helpful votes: 0*
+*Amber H., 2026-05-10, helpful votes: 0*
 
-## 49. Route Nowhere Roadhouse ★★★★★
+## 33. Casa Zia Carmelina ★★★★★
 
-**Worth the trip**
+**A little gem**
 
-You can tell that somebody in that kitchen tastes the food before it goes out.
+Some places just get everything right. We've also tried the delivery, and it arrives hot. We shared three starters, and we could have stopped there and gone home happy. 10/10, and I've already picked what I'm having next time.
 
-*Amy B., 2025-06-14, helpful votes: 14*
+*lwright, 2026-02-11, helpful votes: 1*
 
-## 50. Tre Forchette Storte ★☆☆☆☆
+## 34. Cucina del Forno Blu ★★★★★
 
-**Cold food, colder welcome**
+**We're already planning our next visit**
 
-There was a hair on my plate, and it was longer than mine.
+Although I usually find something to complain about, I left Cucina del Forno Blu with nothing but a smile and a doggy bag. I've had it delivered on a lazy Sunday too, and even in a cardboard box it was better than my own cooking. The tomatoes tasted like tomatoes, and I'd almost forgotten what that was like.
 
-*sawyerjerome, 2025-08-07, helpful votes: 4*
+*David R., 2026-07-23, helpful votes: 0*
+
+## 35. The Lucky Tandoor House ★★★★★
+
+**Outstanding**
+
+Everything we tried was delicious, and we tried a lot.
+
+*Christopher J., 2025-03-03, helpful votes: 0*
+
+## 36. The Crooked Saloon ★★★★★
+
+**Best service in town**
+
+Can you fall in love with a restaurant? I think it just happened to me. The chef came out to ask how everything was, and actually listened to the answer. The menu changes often, which gives you an excellent excuse to come back.
+
+You can tell that somebody in that kitchen tastes the food before it goes out. If you're anywhere near, go.
+
+*Joshua S., 2025-10-04, helpful votes: 0*
+
+## 37. Donburi Fukurotei ★★★★☆
+
+**A really good meal**
+
+Looking for somewhere relaxed, we found Donburi Fukurotei, and we were glad we did. My plate was so good that I refused to share it, and I'm usually the generous one. It all slid out at the first bite, such was the filling.
+
+*alexandercindy, 2026-08-25, helpful votes: 3*
+
+## 38. Au Petit Pampelune ★★★★☆
+
+**We'll be back**
+
+Good, simple and served with a smile.
+
+*Edward L., 2026-08-22, helpful votes: 5*
+
+## 39. The Moonlit Cork ★★★★☆
+
+**Nearly perfect**
+
+A coworker had recommended The Moonlit Cork, and for once we agree on something. The prices are very reasonable for this quality. There's a great atmosphere, relaxed and cheerful.
+
+We had a show to catch, we told them, and we were out on time with dessert in our stomachs. My plate could have been a little spicier. 7/10, and it could easily go up.
+
+*John R., 2025-02-09, helpful votes: 2*
+
+## 40. Uncle's Second Kitchen ★★☆☆☆
+
+**Not what it used to be**
+
+I really wanted to like this place. The food was tasteless, and salt didn't help. The dessert came from the supermarket, and I know because I buy the same one.
+
+They forgot one of our plates, and when we mentioned it we were told that we "must have forgotten to order it". It did remind me of my school cafeteria, and I was rather happy at school. I'll remember the walk home more fondly than the meal.
+
+*Stephanie G., 2026-02-07, helpful votes: 0*
+
+## 41. Half Past Something ★★★★★
+
+**Run, don't walk**
+
+The place is right in the center, with parking nearby.
+
+*Kathleen P., 2025-04-04, helpful votes: 0*
+
+## 42. Tempura Donguri ★★★★☆
+
+**A cheerful 8/10**
+
+The portions are huge, and we took the rest home. The room is beautiful, and the lighting makes everybody look good. The restrooms could use a bit of attention.
+
+*kevinabbott, 2025-08-26, helpful votes: 0*
+
+## 43. Casa del Gatto Rosso ★★★★★
+
+**10/10**
+
+I've eaten in a lot of places, and Casa del Gatto Rosso is something else. The good: excellent drinks, a taste of childhood, food full of flavor.
+
+*Paul S., 2026-04-07, helpful votes: 1*
+
+## 44. The Nervous Gnocchi ★★★☆☆
+
+**5/10**
+
+I'd heard a lot about The Nervous Gnocchi, and I may have been expecting too much. What we ordered was seasoned just right. However, nobody said hello, nobody said goodbye. Fine for a quick bite, not for a special occasion.
+
+*cynthia16, 2026-07-10, helpful votes: 10*
+
+## 45. Yakitori Hanabira ★★★★★
+
+**Book a table now**
+
+I dropped my fork twice, and both times a new one appeared before I'd even looked up. The broth is deep, rich and a bit smoky, and I drank it to the last drop without any shame.
+
+The menu is short, and that's a good sign. Don't change a thing.
+
+*Ruth H., 2025-11-21, helpful votes: 0*
+
+## 46. Clove Actually ★★★★☆
+
+**Good value**
+
+I went in for a snack and came out needing a walk. The curry builds up slowly, one spice after another, and then warms you up for the rest of the day.
+
+Highlights: attentive staff, one of the better spots in the neighborhood, fresh ingredients. Downsides: a gloomy room. A few details to polish, and it will be perfect.
+
+*Carrie M., 2026-06-23, helpful votes: 0*
+
+## 47. Aunt Dottie's Burger Stand ★★★★★
+
+**Can I live here?**
+
+I wanted to order everything, and I changed my mind three times while our server waited patiently.
+
+*Cassidy W., 2026-02-26, helpful votes: 0*
+
+## 48. Maison Cornichon ★★★★★
+
+**Wow, just wow**
+
+This was our third visit in a month, and I'm not even a little embarrassed. The fries are homemade, crisp on the outside, soft on the inside, and there were never enough of them. The cooking is simple and precise. A big thank you to the whole team!
+
+*Susan M., 2026-04-27, helpful votes: 0*
+
+## 49. The Lucky Bazaar ★★★★★
+
+**Come hungry, leave happy**
+
+There's something for everybody, even for the pickiest of us. It reminded me of a tiny place where I ate as a student, years ago, and which I'd been looking for ever since. Although the recipes sound simple, there's always a hint of zest that makes you stop and ask what it is.
+
+*morrisonmichelle, 2026-05-28, helpful votes: 0*
+
+## 50. Smoky Joan's Fry House ★★★★★
+
+**I'd eat here every day**
+
+Smoky Joan's Fry House has just gone straight to the top of my list. It feels like eating at a friend's house, if that friend had good taste and knew how to cook.
+
+Pros: care in every detail, a delivery service that works, a warm welcome. What are you still doing here? Go and book!
+
+*sperez, 2024-12-30, helpful votes: 0*
