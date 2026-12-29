@@ -4,7 +4,7 @@ Toutes les évolutions notables de `faker-reviews` sont documentées dans ce fic
 
 Le format s'inspire de [Keep a Changelog](https://keepachangelog.com/fr-FR/1.1.0/) et les versions suivent [Semantic Versioning](https://semver.org/lang/fr/).
 
-## [Non publié]
+## [0.1.0] - 2026-12-29
 
 ### Ajouté
 

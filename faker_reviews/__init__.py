@@ -11,7 +11,7 @@ from faker.providers import BaseProvider
 from .engine import LENGTHS, RATINGS, Composer, Content, available_topics, load_content
 
 __all__ = ["ReviewProvider"]
-__version__ = "0.1.0.dev0"
+__version__ = "0.1.0"
 
 Review = dict[str, Any]
 

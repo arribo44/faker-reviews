@@ -6,16 +6,14 @@
 **A custom [Faker](https://faker.readthedocs.io/) provider that writes believable reviews, for mockups and demos where *Lorem ipsum* looks empty.**
 Every review is *coherent*: its rating, title and text agree, a sentence about boss fights never lands in a puzzle game, and a review does not praise and criticize the same thing.
 
-> **Status**: early development, not on PyPI yet. Games, movies, TV series, music albums, musical instruments, electronics, clothes and shoes, beauty products, furniture, groceries, mobile apps, toys, sports gear, car accessories, office supplies, tools, software, airlines, online courses, employee evaluations, public services, phone support lines, books, restaurants, wines, whiskies and hotels, in English (`en_US`) and French (`fr_FR`).
+> **Status**: early development (alpha). Games, movies, TV series, music albums, musical instruments, electronics, clothes and shoes, beauty products, furniture, groceries, mobile apps, toys, sports gear, car accessories, office supplies, tools, software, airlines, online courses, employee evaluations, public services, phone support lines, books, restaurants, wines, whiskies and hotels, in English (`en_US`) and French (`fr_FR`).
 
 ---
 
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/arribo44/faker-reviews.git
-cd faker-reviews
-pip install -e .
+pip install faker-reviews
 ```
 
 **Requirements**: Python 3.10+ and `faker>=20.0.0`. The package ships type hints (`py.typed`).
