@@ -1,0 +1,622 @@
+{
+  "subjects": {
+    "identity": {
+      "names": ["Papiéro", "Titres Valdorie", "Guichet Papiers", "Identia", "Tampon & Photo", "Titréo"],
+      "heads": [
+        "Papiéro",
+        "Identia",
+        "Titréo",
+        "Guichet Papiers",
+        "Préfectia",
+        "Cartélia",
+        "Sceau Public",
+        "Espace Titres"
+      ],
+      "complements": ["Valdorie", "Montrevel", "Ostrevie", "Bellegrande", "Clairval", "Pontbrun", "Direct", "Centre"]
+    },
+    "retirement": {
+      "names": [
+        "Trimestra",
+        "Retraite Valdorie",
+        "Pension & Compagnie",
+        "Belâge Services",
+        "Caisse des Beaux Jours",
+        "Carriéra"
+      ],
+      "heads": [
+        "Trimestra",
+        "Carriéra",
+        "Pensiolis",
+        "Belâge",
+        "Caisse Retraite",
+        "Annuita",
+        "Repos Public",
+        "Point Pension"
+      ],
+      "complements": ["Valdorie", "Montrevel", "Ostrevie", "Bellegrande", "Clairval", "Pontbrun", "Services", "Sud"]
+    },
+    "tax": {
+      "names": ["Fiscalia", "Trésor Valdorien", "Impôts Ostrevie", "Déclaréo", "Guichet Fiscal", "Centime Public"],
+      "heads": [
+        "Fiscalia",
+        "Déclaréo",
+        "Guichet Fiscal",
+        "Centre Fiscal",
+        "Trésorelle",
+        "Contribéo",
+        "Percepta",
+        "Impôts Services"
+      ],
+      "complements": [
+        "Valdorie",
+        "Montrevel",
+        "Ostrevie",
+        "Bellegrande",
+        "Clairval",
+        "Pontbrun",
+        "Particuliers",
+        "Nord"
+      ]
+    },
+    "benefits": {
+      "names": [
+        "Allocalia",
+        "Caisse Familles Valdorie",
+        "Coup de Pouce Public",
+        "Solidaréa",
+        "Aides & Foyers",
+        "Point Allocations"
+      ],
+      "heads": [
+        "Allocalia",
+        "Solidaréa",
+        "Point Allocations",
+        "Caisse Familles",
+        "Foyéo",
+        "Aidélia",
+        "Espace Droits",
+        "Entraide Publique"
+      ],
+      "complements": ["Valdorie", "Montrevel", "Ostrevie", "Bellegrande", "Clairval", "Pontbrun", "Services", "Ouest"]
+    },
+    "health": {
+      "names": [
+        "Santélia",
+        "Caisse Santé Valdorie",
+        "Remboursia",
+        "Carte Pastel",
+        "Soins & Droits",
+        "Assurance Santé Ostrevie"
+      ],
+      "heads": [
+        "Santélia",
+        "Remboursia",
+        "Caisse Santé",
+        "Assurance Santé",
+        "Point Santé",
+        "Curalis",
+        "Mutuéa",
+        "Espace Soins"
+      ],
+      "complements": ["Valdorie", "Montrevel", "Ostrevie", "Bellegrande", "Clairval", "Pontbrun", "Assurés", "Est"]
+    },
+    "consulate": {
+      "names": [
+        "Consulat de Valdorie",
+        "Consulat d'Ostrevie",
+        "Consulia",
+        "Ambassade de Montrevel",
+        "Bureau des Expatriés",
+        "Consulat de Sylvanie"
+      ],
+      "heads": [
+        "Consulat",
+        "Consulat Général",
+        "Ambassade",
+        "Section Consulaire",
+        "Antenne Consulaire",
+        "Bureau Consulaire"
+      ],
+      "complements": [
+        "de Valdorie",
+        "de Montrevel",
+        "d'Ostrevie",
+        "de Sylvanie",
+        "de Caldovie",
+        "de Bellegrande",
+        "de Norlande",
+        "de Marabelle"
+      ]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Impeccable|Un service impeccable]",
+      "[Rien à redire|Rien à redire, et j'ai cherché]",
+      {"text": "Réglé en trois jours", "about": ["delay"]},
+      {"text": "[Cinq étoiles|Cinq étoiles, dûment tamponnées]", "about": ["stars"]},
+      {"text": "Des agents en or", "about": ["agent"]},
+      {"text": "Enfin une démarche claire", "about": ["clarity"]},
+      {"text": "Quelqu'un a décroché", "about": ["phone"]},
+      {"text": "Un site public qui marche", "about": ["site"]},
+      "Réconciliation avec l'administration",
+      {"text": "Dossier complet du premier coup", "about": ["documents"]}
+    ],
+    "4": [
+      "[Très bien|Très bon service]",
+      {"text": "[8/10|Un bon 8/10]", "about": ["stars"]},
+      "Presque parfait",
+      {"text": "Efficace, un peu lent", "about": ["delay"]},
+      {"text": "Bon accueil, vieux fauteuils", "about": ["agent", "premises"]},
+      "Une bonne surprise",
+      {"text": "Bon site, à deux clics près", "about": ["site"]},
+      {"text": "Au téléphone, c'est mieux", "about": ["phone"]},
+      "Mieux que sa réputation"
+    ],
+    "3": [
+      "[Correct|Correct, sans plus]",
+      "[Mitigé|Avis mitigé]",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      {"text": "Aimable, mais lent", "about": ["agent", "delay"]},
+      {"text": "Bien au guichet, moins en ligne", "about": ["agent", "site"]},
+      "Ça finit par aboutir",
+      "Tout dépend du jour",
+      {"text": "Il faut savoir insister", "about": ["followup"]}
+    ],
+    "2": [
+      "[Décevant|Assez décevant]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Long, très long", "about": ["delay"]},
+      {"text": "Encore une pièce à fournir", "about": ["documents"]},
+      "[Compliqué|Bien trop compliqué]",
+      {"text": "Le site a ses humeurs", "about": ["site"]},
+      {"text": "Une réponse à côté de la question", "about": ["message"]},
+      {"text": "Aucune nouvelle de mon dossier", "about": ["tracking"]}
+    ],
+    "1": [
+      {"text": "[Injoignables|Totalement injoignables]", "about": ["phone"]},
+      {"text": "[1/10|1/10, en trois exemplaires]", "about": ["stars"]},
+      {"text": "Des mois d'attente", "about": ["delay"]},
+      {"text": "Dossier perdu, deux fois", "about": ["lost"]},
+      {"text": "Un site en panne permanente", "about": ["site"]},
+      "Un parcours du combattant",
+      {"text": "Renvoi de bureau en bureau", "about": ["transfer"]},
+      "[Épuisant|Absolument épuisant]",
+      {"text": "Aucun rendez-vous avant l'hiver", "about": ["appointment"]}
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Demande envoyée le lundi, réglée le jeudi, et j'ai vérifié l'année.", "about": ["delay"]},
+      {"text": "Une vraie personne a décroché, et elle connaissait la réponse.", "about": ["phone"]},
+      {"text": "L'agent a trouvé mon erreur avant moi, et n'en a rien dit de désagréable.", "about": ["agent", "error"]},
+      {"text": "Le site m'a demandé trois choses, et je les avais toutes les trois.", "about": ["site", "documents"]},
+      {"text": "Rendez-vous à dix heures, sortie à dix heures douze, café compris.", "about": ["appointment"]},
+      {"text": "J'avais pris un livre pour la salle d'attente, et je n'ai pas lu une ligne.", "about": ["queue"]},
+      {"text": "Une lettre de l'administration que j'ai comprise à la première lecture.", "about": ["mail"]},
+      {"text": "On m'a rappelé le jour dit, à l'heure dite.", "about": ["followup"]},
+      "Simple, rapide, humain : j'ai dû relire le nom du service.",
+      {"text": "Ma grand-mère a fait la démarche seule, et depuis elle donne des cours.", "about": ["seniors"]}
+    ],
+    "4": [
+      {"text": "Très bon accueil, dans une salle d'attente qui date de mon baptême.", "about": ["agent", "premises"]},
+      {"text": "Dossier réglé en trois semaines, dont deux de silence.", "about": ["delay", "tracking"]},
+      {"text": "Le site est clair, une fois passé le mot de passe à seize caractères.", "about": ["site", "login"]},
+      {"text": "Bonne réponse, au deuxième appel.", "about": ["phone"]},
+      {"text": "J'enlève une étoile pour le formulaire, qui m'a demandé deux fois mon âge.", "about": ["stars", "form"]},
+      "Tout est en ordre, et c'est exactement ce que je demandais.",
+      {"text": "Conseillère très compétente, horaires très courts.", "about": ["agent", "hours"]},
+      {"text": "Un courrier un peu sec, pour une très bonne nouvelle.", "about": ["mail"]}
+    ],
+    "3": [
+      "Le dossier a abouti, et ma patience aussi.",
+      {"text": "Le guichet est parfait, et le site semble tenu par quelqu'un d'autre.", "about": ["agent", "site"]},
+      {"text": "Un appel sur deux aboutit, et une réponse sur deux est la bonne.", "about": ["phone"]},
+      {"text": "Accueil charmant, délais beaucoup moins.", "about": ["agent", "delay"]},
+      "Ni scandale ni miracle, une administration.",
+      {"text": "Il manquait une pièce, puis une autre, puis plus rien.", "about": ["documents"]},
+      {"text": "On me tient au courant, surtout du fait qu'il faut attendre.", "about": ["tracking"]},
+      {"text": "J'ai eu mon rendez-vous, à soixante kilomètres.", "about": ["appointment"]}
+    ],
+    "2": [
+      {"text": "Mon dossier est en cours de traitement, comme l'année dernière.", "about": ["delay", "tracking"]},
+      {"text": "Le site a planté à la dernière page, juste après la signature.", "about": ["site"]},
+      {"text": "On m'a réclamé un document que ce même service doit m'envoyer.", "about": ["documents"]},
+      {"text": "La réponse était polie, automatique, et sans rapport avec ma question.", "about": ["message"]},
+      {"text": "Ouvert le mardi matin, sauf les mardis où l'on vient.", "about": ["hours"]},
+      {"text": "Mon mot de passe a expiré pendant que je le tapais.", "about": ["login"]},
+      {"text": "Trois agents, trois réponses, et la mienne n'y était pas.", "about": ["agent"]},
+      {"text": "Le formulaire refuse mon adresse, où je reçois pourtant tous ses courriers.", "about": ["form", "mail"]}
+    ],
+    "1": [
+      {"text": "Quarante-deux appels, et je connais la musique d'attente par cœur.", "about": ["phone"]},
+      {"text": "Six mois sans réponse, et une relance pour me demander d'être rapide.", "about": ["delay"]},
+      {"text": "Dossier perdu, renvoyé, perdu de nouveau.", "about": ["lost"]},
+      {"text": "Le prochain rendez-vous libre n'existe pas encore.", "about": ["appointment"]},
+      {"text": "Un service m'envoie vers l'autre, et l'autre me renvoie le bonjour.", "about": ["transfer"]},
+      {"text": "La page affiche une erreur, et c'est la seule chose qui s'affiche.", "about": ["site"]},
+      "J'ai rempli toutes les cases, sauf celle de l'espoir.",
+      {"text": "Ma réclamation a été classée avant d'être lue.", "about": ["claim"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      "{subject} m'a fait changer d'avis sur l'administration, et j'y tenais beaucoup, à cet avis.",
+      {"text": "J'ai contacté {subject} [un lundi matin|un vendredi soir|la veille d'un jour férié], et le problème était réglé [le lendemain|avant la fin de la semaine].", "about": ["delay"]},
+      {"text": "{subject} répond au téléphone, et je pèse chacun de ces mots.", "about": ["phone"]},
+      {"text": "Je redoutais cette démarche depuis [des mois|deux ans], et {subject} l'a expédiée en un quart d'heure.", "about": ["form"]},
+      {"text": "Chez {subject}, on m'a parlé comme à une personne, et pas comme à un numéro de dossier.", "about": ["agent"]},
+      {"text": "{subject} a un site clair, et je n'aurais jamais cru écrire cette phrase un jour.", "about": ["site"]},
+      {"text": "J'ai déjà eu affaire à [trois|quatre|cinq] administrations cette année, et {subject} arrive largement en tête.", "about": ["comparison"]},
+      {"text": "Mon dossier était un sac de nœuds, et {subject} a tiré sur le bon fil.", "about": ["error"]},
+      {"text": "Mon passeport expirait dix jours avant le départ, et {subject} a sauvé les vacances.", "about": ["delay"], "kinds": ["identity", "consulate"]},
+      {"text": "{subject} a retrouvé un emploi d'été de mes dix-sept ans, que j'avais oublié moi-même.", "about": ["career"], "kinds": ["retirement"]},
+      {"text": "{subject} m'a expliqué ma déclaration ligne par ligne, et j'ai presque eu envie d'en faire une autre.", "about": ["clarity"], "kinds": ["tax"]},
+      {"text": "À la naissance de ma fille, {subject} a été plus rapide que les cartes de félicitations.", "about": ["delay"], "kinds": ["benefits", "health"]}
+    ],
+    "4": [
+      "{subject} fait bien son travail, sans tambour, et avec un peu de paperasse.",
+      {"text": "{subject} mérite mieux que les plaintes qu'on entend dans sa file d'attente.", "about": ["queue"]},
+      {"text": "Bonne expérience avec {subject}, une fois le bon numéro trouvé.", "about": ["phone"]},
+      {"text": "{subject} a réglé mon problème, un peu moins vite que promis.", "about": ["delay"]},
+      {"text": "Les agents sont excellents chez {subject}, et leur site essaie de suivre.", "about": ["agent", "site"]},
+      "J'ai fait [deux|trois] démarches avec {subject} cette année, et toutes ont abouti.",
+      {"text": "{subject} demande beaucoup de papiers, et en fait bon usage.", "about": ["documents"]},
+      {"text": "Je m'attendais à une matinée perdue, et {subject} ne m'en a pris que la moitié.", "about": ["queue"]}
+    ],
+    "3": [
+      "Avec {subject}, tout finit par arriver, dans un ordre difficile à prévoir.",
+      "{subject} a de la bonne volonté, et beaucoup de formulaires.",
+      {"text": "{subject} est très bien au guichet, et beaucoup moins à distance.", "about": ["agent", "phone"]},
+      {"text": "{subject} m'a donné ce que je demandais, après trois demandes.", "about": ["followup"]},
+      "Je n'ai pas de reproche grave à faire, seulement une petite collection.",
+      {"text": "{subject} promet dix jours sur son site, sans dire lesquels.", "about": ["delay"]},
+      {"text": "Une moitié de ma demande a été traitée très vite, et l'autre réfléchit encore.", "about": ["tracking"]}
+    ],
+    "2": [
+      {"text": "{subject} m'a envoyé quatre courriers, qui se contredisent avec courtoisie.", "about": ["mail"]},
+      {"text": "J'attends une réponse simple depuis [deux mois|onze semaines|le début du printemps], et {subject} me remercie de ma patience.", "about": ["delay"]},
+      {"text": "{subject} a tout mis en ligne, sauf ce que je cherchais.", "about": ["site"]},
+      {"text": "Chez {subject}, il manque toujours une pièce, et rarement la même.", "about": ["documents"]},
+      {"text": "{subject} répond vite, mais jamais à la question posée.", "about": ["message"]},
+      "Rien de tragique avec {subject}, seulement une fatigue qui s'installe.",
+      {"text": "Pour joindre {subject}, il faut du temps, un chargeur et un bon fauteuil.", "about": ["phone"]}
+    ],
+    "1": [
+      {"text": "{subject} ne répond ni au téléphone, ni aux courriels, ni aux prières.", "about": ["phone", "message"]},
+      {"text": "Ma demande dort chez {subject} depuis [sept mois|huit mois|plus d'un an], et personne n'ose la réveiller.", "about": ["delay"]},
+      {"text": "{subject} a perdu mon dossier, puis m'a reproché de ne pas l'avoir envoyé.", "about": ["lost"]},
+      "J'ai de la patience, et {subject} a réussi à l'épuiser.",
+      {"text": "{subject} m'a appris qu'un site peut être en maintenance toute une saison.", "about": ["site"]},
+      {"text": "Je tourne en rond entre trois services, et {subject} est le point de départ et d'arrivée.", "about": ["transfer"]},
+      {"text": "J'ai raconté mon histoire à neuf personnes chez {subject}, et aucune n'avait pris de notes.", "about": ["agent"]},
+      {"text": "{subject} exige une réponse sous huit jours, et s'accorde six mois pour la lire.", "about": ["delay"]}
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Cinq étoiles, et le tampon qui va avec.", "about": ["stars"]},
+      {"text": "Merci aux agents, qui font honneur au service public.", "about": ["agent"]},
+      "Que personne ne réforme ce service.",
+      {"text": "Je conseille de venir sur place, ne serait-ce que pour y croire.", "about": ["advice"]},
+      {"text": "Si seulement mon opérateur téléphonique pouvait y faire un stage.", "about": ["comparison"]},
+      "Voilà à quoi servent nos impôts, et je les paierai avec un peu plus d'entrain.",
+      {"text": "J'ai presque hâte de la prochaine démarche.", "about": ["again"]},
+      "Mon dossier est clos, et je garde le sourire."
+    ],
+    "4": [
+      {"text": "Quatre étoiles, et la cinquième est en cours d'instruction.", "about": ["stars"]},
+      {"text": "Je recommande, avec une photocopie de tout.", "about": ["advice", "documents"]},
+      "Un service sérieux, à qui il manque un petit coup de jeune.",
+      {"text": "Quelques jours de moins, et c'était parfait.", "about": ["delay"]},
+      "L'essentiel est fait, et bien fait.",
+      {"text": "Pour la prochaine démarche, j'irai sans crainte.", "about": ["again"]},
+      {"text": "Bien des entreprises privées ne font pas aussi bien.", "about": ["comparison"]}
+    ],
+    "3": [
+      {"text": "Trois étoiles, une par relance.", "about": ["stars", "followup"]},
+      {"text": "Prévoyez du temps, et un double de chaque papier.", "about": ["advice", "documents"]},
+      "Le résultat est là, le chemin est à revoir.",
+      {"text": "Je reviendrai, faute de concurrence.", "about": ["again", "comparison"]},
+      "Avec un peu plus de moyens, ce serait un bon service.",
+      {"text": "Allez au guichet, si vous en trouvez un ouvert.", "about": ["advice", "hours"]},
+      "On s'en sort, avec de la méthode."
+    ],
+    "2": [
+      {"text": "Deux étoiles, pour les agents, qui n'y sont pour rien.", "about": ["stars", "agent"]},
+      {"text": "Gardez une copie de tout, y compris de votre calme.", "about": ["advice", "documents"]},
+      "Il y a sûrement une logique, et j'aimerais la rencontrer.",
+      {"text": "Pour la prochaine démarche, je poserai une semaine de congé.", "about": ["again"]},
+      "Dommage, car l'idée de départ était bonne.",
+      {"text": "Même mon syndic est plus réactif.", "about": ["comparison"]},
+      "Simplifier, c'est aussi enlever quelque chose."
+    ],
+    "1": [
+      {"text": "Une étoile, parce que le formulaire l'exige.", "about": ["stars"]},
+      "Je ne demande pas un miracle, seulement une réponse.",
+      {"text": "Commencez vos démarches très tôt, disons à la naissance.", "about": ["advice"]},
+      "Derrière un dossier, il y a quelqu'un qui attend.",
+      {"text": "Ma réclamation est partie, et je lui souhaite bon courage.", "about": ["claim"]},
+      {"text": "Un pigeon voyageur ferait mieux, et il reviendrait.", "about": ["comparison"]},
+      "J'ai honte pour eux, et beaucoup de fatigue pour moi.",
+      {"text": "Si je dois recommencer un jour, je déménagerai plutôt.", "about": ["again"]}
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Hélas,", "Côté paperasse,"],
+  "lists": {
+    "pros": ["Les plus : {}.", "Points forts : {}.", "Ce que j'ai apprécié : {}.", "À retenir : {}."],
+    "cons": ["Les moins : {}.", "Points faibles : {}.", "Ce qui m'a gêné : {}.", "À améliorer : {}."]
+  },
+  "contexts": [
+    {"text": "Je faisais la démarche [pour moi|pour ma mère|pour mon fils], [entre midi et deux|un samedi matin|depuis mon canapé].", "about": ["place"]},
+    {"text": "C'était ma [première|deuxième|troisième] demande, et [j'avais tout préparé|je partais de zéro|on m'avait prédit le pire].", "about": ["place", "again"]},
+    {"text": "J'habite [à la campagne|dans une petite ville|loin du premier guichet], et [je me déplace en bus|la connexion y est capricieuse|chaque trajet compte].", "about": ["place"]},
+    {"text": "Je venais de [déménager|changer de travail|me marier], et il fallait [tout mettre à jour|prévenir tout le monde|refaire plusieurs papiers].", "about": ["place"]},
+    {"text": "J'aide [une voisine|mon père|un ami] dans ses papiers, et [je connais bien la maison|j'ai une chemise par service|nous avançons à deux].", "about": ["place", "seniors"]},
+    {"text": "Je travaille [en horaires décalés|la semaine entière|de nuit], alors [les démarches attendent leur tour|je fais tout en ligne|chaque appel se prépare].", "about": ["place"]}
+  ],
+  "premises": [
+    {"text": "La démarche commence [en ligne|par un formulaire|par un compte à créer], puis demande [trois justificatifs|une signature|un rendez-vous].", "about": ["form"]},
+    {"text": "On peut passer par [le site|le téléphone|le guichet], et le délai annoncé est de [dix jours|trois semaines|deux mois].", "about": ["delay"]},
+    {"text": "Il s'agissait [d'une simple mise à jour|d'un changement d'adresse|d'une attestation], avec [deux pages à remplir|un document à joindre|une case à cocher].", "about": ["form"]},
+    {"text": "Il me fallait [une carte d'identité|un passeport|un titre au bon nom], avec [une photo récente|un justificatif de domicile|un acte de naissance].", "about": ["documents", "photo"], "kinds": ["identity", "consulate"]},
+    {"text": "Je préparais mon départ pour [l'automne|le printemps|la fin de l'année], après [quarante ans de travail|cinq employeurs|deux métiers différents].", "about": ["career"], "kinds": ["retirement"]},
+    {"text": "Je devais déclarer [un petit loyer|un changement de situation|des frais de garde], et comprendre [la bonne case|le bon formulaire|le nouveau calcul].", "about": ["calculation"], "kinds": ["tax"]},
+    {"text": "Je demandais [une aide au logement|une allocation familiale|un complément pour la garde], après [une naissance|une séparation|une baisse de revenus].", "about": ["payment"], "kinds": ["benefits"]},
+    {"text": "J'attendais le remboursement [de lunettes|de séances de kiné|d'une opération], sur présentation [d'une feuille de soins|d'une facture|d'une ordonnance].", "about": ["payment"], "kinds": ["health"]}
+  ],
+  "upturns": ["Cela dit,", "Malgré tout,", "Côté positif,", "Heureusement,"],
+  "aspects": {
+    "delay": {
+      "positive": [
+        "Ma demande a été traitée en quatre jours, alors que j'avais prévu d'y penser pendant tout l'hiver."
+      ],
+      "negative": [
+        "Le délai annoncé était de trois semaines, et au bout de quatre mois on m'a conseillé de compter autrement."
+      ],
+      "reservation": ["Le traitement a pris une dizaine de jours de plus que prévu, sans conséquence."],
+      "concession": ["Ce fut long, et j'ai eu le temps de retrouver tous les originaux."],
+      "pros": ["un traitement rapide"],
+      "cons": ["des délais sans fin"]
+    },
+    "phone": {
+      "positive": [
+        "Au téléphone, on m'a répondu en deux minutes, et la personne est restée en ligne jusqu'à la dernière case."
+      ],
+      "negative": [
+        "La ligne sonne, une voix vous annonce une attente de quatre minutes, puis raccroche au bout de quarante."
+      ],
+      "reservation": ["Il faut appeler tôt le matin, et ensuite tout va vite."],
+      "concession": ["Le jour où la ligne a fini par répondre, l'échange a été très utile."],
+      "pros": ["une ligne qui répond"],
+      "cons": ["un téléphone qui sonne dans le vide"]
+    },
+    "site": {
+      "positive": ["Le site va droit au but, et chaque bouton fait ce qu'il annonce."],
+      "negative": ["Le site s'est figé à l'étape sept sur huit, et m'a proposé de tout reprendre à la première."],
+      "reservation": ["Le site est un peu austère, mais rien ne manque."],
+      "concession": ["Le site est lent, ce qui laisse le temps de lire les mentions légales."],
+      "pros": ["un site bien pensé"],
+      "cons": ["un site qui plante"]
+    },
+    "login": {
+      "positive": ["La connexion se fait avec un seul compte, et pour une fois je connaissais le mot de passe."],
+      "negative": [
+        "La connexion demande un code envoyé sur mon ancien numéro, et pour changer de numéro il faut ce code."
+      ],
+      "reservation": ["La connexion passe par deux codes de suite, et l'on s'y habitue."],
+      "concession": ["Il a fallu créer trois comptes, et ma mémoire s'en trouve très exercée."],
+      "pros": ["une connexion simple"],
+      "cons": ["une connexion impossible"]
+    },
+    "documents": {
+      "positive": [
+        "La liste des pièces à fournir était exacte, courte, et personne n'en a inventé une de plus en route."
+      ],
+      "negative": [
+        "J'ai envoyé le même justificatif quatre fois, et chaque fois il était trop clair, trop sombre ou trop vieux."
+      ],
+      "reservation": ["La liste des pièces est longue, alors mieux vaut la lire avant de partir."],
+      "concession": ["Il manquait toujours un papier, et mon classeur n'a jamais été aussi bien rangé."],
+      "pros": ["peu de pièces à fournir"],
+      "cons": ["des justificatifs réclamés en boucle"]
+    },
+    "agent": {
+      "positive": [
+        "L'agent a tout relu avec moi, sans regarder l'heure, et m'a signalé un droit dont j'ignorais l'existence."
+      ],
+      "negative": ["L'agent m'a répondu sans lever les yeux, et l'écran avait l'air de l'ennuyer tout autant."],
+      "reservation": ["L'agent débutait et vérifiait tout deux fois, ce qui est plutôt une qualité."],
+      "concession": ["Une personne, au fond du couloir, s'est vraiment intéressée à mon cas."],
+      "pros": ["des agents à l'écoute"],
+      "cons": ["un accueil glacial"]
+    },
+    "clarity": {
+      "positive": ["Les explications sont écrites en français courant, et je n'ai appelé personne pour les traduire."],
+      "negative": ["Les explications renvoient à un article, qui renvoie à une annexe, qui renvoie aux explications."],
+      "reservation": ["Certains termes restent obscurs, et un lexique aiderait bien."],
+      "concession": ["Je n'ai pas tout compris, mais j'ai appris six sigles."],
+      "pros": ["des explications claires"],
+      "cons": ["un jargon incompréhensible"]
+    },
+    "tracking": {
+      "positive": ["On suit l'avancée du dossier étape par étape, et chaque étape correspond à quelque chose de réel."],
+      "negative": ["Le suivi affiche « en cours » depuis le premier jour, et je le soupçonne d'être une image."],
+      "reservation": ["Le suivi saute parfois une étape, et le dossier avance quand même."],
+      "concession": ["Le suivi ne dit pas grand-chose, mais il le dit en couleurs."],
+      "pros": ["un suivi très lisible"],
+      "cons": ["aucun suivi du dossier"]
+    },
+    "appointment": {
+      "positive": ["J'ai eu un rendez-vous dans la semaine, près de chez moi, et il a commencé à l'heure."],
+      "negative": ["Les rendez-vous s'ouvrent à minuit et disparaissent à minuit une, comme les places de concert."],
+      "reservation": ["Les rendez-vous partent vite, et il s'en libère souvent le matin."],
+      "concession": ["Le rendez-vous était à une heure de route, dans une très jolie ville."],
+      "pros": ["un rendez-vous obtenu facilement"],
+      "cons": ["aucun rendez-vous disponible"]
+    },
+    "mail": {
+      "positive": ["Le courrier est arrivé avec la réponse, la marche à suivre et le nom de quelqu'un à appeler."],
+      "negative": ["Le courrier daté du trois est arrivé le vingt, et me laissait jusqu'au quinze pour répondre."],
+      "reservation": ["Les courriers sont un peu longs, et l'important se cache en deuxième page."],
+      "concession": ["Les lettres arrivaient en double, et j'ai pu en encadrer une."],
+      "pros": ["des courriers compréhensibles"],
+      "cons": ["des courriers contradictoires"]
+    },
+    "message": {
+      "positive": ["J'ai posé ma question par messagerie, et la réponse du lendemain y répondait vraiment."],
+      "negative": [
+        "La messagerie m'a envoyé un texte tout prêt, signé d'un prénom, à propos d'une démarche que je ne fais pas."
+      ],
+      "reservation": ["Les messages sont limités à quelques lignes, et cela oblige à être bref."],
+      "concession": ["La réponse automatique était hors sujet, mais elle me souhaitait une excellente journée."],
+      "pros": ["de vraies réponses par messagerie"],
+      "cons": ["des réponses automatiques"]
+    },
+    "form": {
+      "positive": ["Le formulaire était déjà à moitié rempli, et sans la moindre faute dans mon nom."],
+      "negative": ["Le formulaire exige un deuxième prénom, et refuse d'admettre que tout le monde n'en a pas."],
+      "reservation": ["Le formulaire pose deux ou trois questions en trop, par politesse sans doute."],
+      "concession": ["Le formulaire fait douze pages, dont une entièrement blanche et très reposante."],
+      "pros": ["un formulaire prérempli"],
+      "cons": ["un formulaire interminable"]
+    },
+    "queue": {
+      "positive": ["Toutes les chaises étaient prises, et mon numéro est passé avant qu'une seule se libère."],
+      "negative": ["J'ai pris le ticket quatre-vingt-douze, et le tableau est resté au dix-sept jusqu'au déjeuner."],
+      "reservation": ["Il y a un peu d'attente, et le tableau annonce honnêtement combien."],
+      "concession": ["L'attente a duré deux heures, et j'y ai rencontré un voisin que je ne connaissais pas."],
+      "pros": ["presque pas d'attente"],
+      "cons": ["une file décourageante"]
+    },
+    "hours": {
+      "positive": ["Le guichet reste ouvert un soir par semaine, et cela change la vie de ceux qui travaillent."],
+      "negative": ["Le guichet ouvre deux matinées par semaine, et ferme pour inventaire la troisième."],
+      "reservation": ["Les horaires sont courts, mais ils sont respectés."],
+      "concession": ["Les horaires sont affichés sur la porte, qui est elle-même très bien entretenue."],
+      "pros": ["des horaires pratiques"],
+      "cons": ["un guichet rarement ouvert"]
+    },
+    "error": {
+      "positive": [
+        "Une erreur s'était glissée dans mon dossier, et elle a été corrigée pendant que j'étais encore en ligne."
+      ],
+      "negative": ["Mon nom est mal écrit depuis le début, et il faut mon nom bien écrit pour le faire corriger."],
+      "reservation": ["Une petite faute de frappe a été corrigée sur simple demande."],
+      "concession": ["On m'a changé de date de naissance, et j'y ai gagné trois ans."],
+      "pros": ["des erreurs vite corrigées"],
+      "cons": ["des erreurs jamais corrigées"]
+    },
+    "transfer": {
+      "positive": ["La première personne contactée a tout réglé elle-même, sans me transférer nulle part."],
+      "negative": ["Le premier bureau m'envoie au deuxième, le deuxième au site, et le site au premier bureau."],
+      "reservation": ["Il a fallu un second interlocuteur, à qui le premier avait déjà tout expliqué."],
+      "concession": ["À force de changer de bureau, je connais maintenant tout le bâtiment."],
+      "pros": ["un seul interlocuteur"],
+      "cons": ["des services qui se renvoient la balle"]
+    },
+    "followup": {
+      "positive": [
+        "Une conseillère m'a rappelé d'elle-même, une semaine plus tard, pour savoir si tout était en ordre."
+      ],
+      "negative": [
+        "On devait me rappeler sous quarante-huit heures, et je garde depuis mon téléphone à portée de main."
+      ],
+      "reservation": ["J'ai dû relancer une fois, et la réponse est arrivée dans la journée."],
+      "concession": ["Mes relances restaient sans effet, mais on en accusait toujours réception."],
+      "pros": ["un rappel comme promis"],
+      "cons": ["des relances sans effet"]
+    },
+    "upload": {
+      "positive": ["J'ai envoyé mes documents depuis mon téléphone, et ils ont été acceptés du premier coup."],
+      "negative": ["Le site refuse mon fichier parce qu'il est trop lourd, puis parce qu'il est trop léger."],
+      "reservation": ["L'envoi des fichiers est limité en taille, et il suffit de les réduire."],
+      "concession": ["J'ai fini par tout déposer sur papier, et cela m'a fait une belle promenade."],
+      "pros": ["un envoi de fichiers sans souci"],
+      "cons": ["des fichiers toujours refusés"]
+    },
+    "seniors": {
+      "positive": ["On a proposé à mon père, qui n'a pas d'ordinateur, de tout remplir avec lui sur place."],
+      "negative": ["Ma mère n'a pas d'ordinateur, et on lui a remis un papier avec l'adresse du site."],
+      "reservation": ["Sans internet, la démarche demande un déplacement, et l'on vous aide très bien sur place."],
+      "concession": ["Rien n'est prévu sans internet, alors ma tante a eu droit à mes visites."],
+      "pros": ["une aide pour ceux qui n'ont pas internet"],
+      "cons": ["rien pour ceux qui n'ont pas internet"]
+    },
+    "premises": {
+      "positive": ["Les locaux sont clairs, bien fléchés, et la plante verte est une vraie."],
+      "negative": ["Il n'y avait que deux chaises pour trente personnes, et l'une servait à caler la porte."],
+      "reservation": ["Les locaux auraient besoin de peinture, mais on y trouve son chemin."],
+      "concession": ["Le bâtiment est sombre, et la fontaine à eau fonctionne à merveille."],
+      "pros": ["des locaux accueillants"],
+      "cons": ["des locaux vétustes"]
+    },
+    "lost": {
+      "positive": ["Un de mes papiers s'était égaré, et on l'a retrouvé dans l'heure, avec des excuses."],
+      "negative": [
+        "Mon dossier envoyé en recommandé n'est jamais arrivé, et on m'a montré la signature de celui qui l'a reçu."
+      ],
+      "reservation": ["Une pièce a mis du temps à rejoindre le dossier, et elle a fini par le trouver."],
+      "concession": ["Mon dossier a été perdu, et la seconde version était bien meilleure."],
+      "pros": ["un dossier bien tenu"],
+      "cons": ["un dossier perdu"]
+    },
+    "claim": {
+      "positive": ["J'ai contesté une décision, et on m'a donné raison par écrit, avec les motifs."],
+      "negative": ["Ma réclamation a reçu un numéro, puis un second numéro, et toujours aucune réponse."],
+      "reservation": ["Le service des réclamations est difficile à trouver, mais il travaille bien."],
+      "concession": ["Ma réclamation n'a rien changé, et j'ai soigné mon style."],
+      "pros": ["des réclamations prises au sérieux"],
+      "cons": ["des réclamations ignorées"]
+    },
+    "photo": {
+      "kinds": ["identity", "consulate"],
+      "positive": ["Ma photo a été acceptée tout de suite, et je n'y ressemble même pas à un suspect."],
+      "negative": ["Ma photo a été refusée pour un sourire, puis pour une ombre, puis pour un col."],
+      "reservation": ["Les règles pour la photo sont strictes, et un photographe les connaît."],
+      "concession": ["Après quatre photos refusées, j'en ai assez pour toute la famille."],
+      "pros": ["une photo acceptée du premier coup"],
+      "cons": ["des photos toujours refusées"]
+    },
+    "career": {
+      "kinds": ["retirement"],
+      "positive": ["Mon relevé de carrière était complet, jusqu'aux vendanges de mes vingt ans."],
+      "negative": [
+        "Il manque huit ans à mon relevé de carrière, et l'on me réclame des fiches de paie de l'autre siècle."
+      ],
+      "reservation": ["Deux trimestres manquaient au relevé, et une attestation a suffi."],
+      "concession": [
+        "J'ai dû fouiller tout le grenier pour un bulletin de salaire, et j'y ai retrouvé mes lettres d'amour."
+      ],
+      "pros": ["un relevé de carrière complet"],
+      "cons": ["des trimestres oubliés"]
+    },
+    "calculation": {
+      "kinds": ["tax", "retirement", "benefits"],
+      "positive": ["Le calcul est détaillé ligne par ligne, et ma calculette est tombée sur le même total."],
+      "negative": ["Le montant a changé trois fois en un mois, sans que rien ne change dans ma vie."],
+      "reservation": ["Le calcul demande un peu de concentration, et le simulateur aide beaucoup."],
+      "concession": ["Le calcul reste un mystère, mais il tombait juste au centime."],
+      "pros": ["un calcul bien expliqué"],
+      "cons": ["un calcul incompréhensible"]
+    },
+    "payment": {
+      "kinds": ["benefits", "health", "retirement"],
+      "positive": ["Le versement est arrivé à la date prévue, au centime près, sans que j'aie à le réclamer."],
+      "negative": ["Le versement s'est arrêté sans prévenir, et mon loyer n'a pas eu la même souplesse."],
+      "reservation": ["Le premier versement tarde un peu, et les suivants tombent à date fixe."],
+      "concession": ["Le versement a eu deux mois de retard, et il est arrivé en une seule belle fois."],
+      "pros": ["des versements à l'heure"],
+      "cons": ["des versements interrompus"]
+    },
+    "distance": {
+      "kinds": ["consulate"],
+      "positive": ["Tout s'est réglé par courrier et par courriel, ce qui m'a évité neuf cents kilomètres."],
+      "negative": ["Il fallait venir en personne, deux fois, et le consulat est à une nuit de train."],
+      "reservation": ["Il faut se déplacer une fois, et tout est regroupé le même jour."],
+      "concession": ["Le trajet était long, mais entendre parler français dans la file m'a fait du bien."],
+      "pros": ["peu de déplacements"],
+      "cons": ["un trajet immense pour une signature"]
+    }
+  }
+}

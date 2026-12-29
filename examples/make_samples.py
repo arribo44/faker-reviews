@@ -89,6 +89,26 @@ FILES = {
     ),
     ("en_US", "employee", None): ("employee_reviews_en.md", "50 employee reviews"),
     ("en_US", "employee", "detailed"): ("employee_reviews_detailed_en.md", "50 detailed employee reviews"),
+    ("fr_FR", "public_service", None): ("avis_services_publics_fr.md", "50 avis de services publics"),
+    ("fr_FR", "public_service", "detailed"): (
+        "avis_services_publics_detailles_fr.md",
+        "50 avis détaillés de services publics",
+    ),
+    ("en_US", "public_service", None): ("public_service_reviews_en.md", "50 public service reviews"),
+    ("en_US", "public_service", "detailed"): (
+        "public_service_reviews_detailed_en.md",
+        "50 detailed public service reviews",
+    ),
+    ("fr_FR", "phone_support", None): ("avis_support_telephonique_fr.md", "50 avis de support téléphonique"),
+    ("fr_FR", "phone_support", "detailed"): (
+        "avis_support_telephonique_detailles_fr.md",
+        "50 avis détaillés de support téléphonique",
+    ),
+    ("en_US", "phone_support", None): ("phone_support_reviews_en.md", "50 phone support reviews"),
+    ("en_US", "phone_support", "detailed"): (
+        "phone_support_reviews_detailed_en.md",
+        "50 detailed phone support reviews",
+    ),
     ("fr_FR", "electronics", None): ("avis_electronique_fr.md", "50 avis d'électronique"),
     ("fr_FR", "electronics", "detailed"): ("avis_electronique_detailles_fr.md", "50 avis détaillés d'électronique"),
     ("en_US", "electronics", None): ("electronics_reviews_en.md", "50 electronics reviews"),

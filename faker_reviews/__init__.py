@@ -20,6 +20,8 @@ RATING_WEIGHTS = {1: 9, 2: 6, 3: 12, 4: 28, 5: 45}
 LENGTH_WEIGHTS = {"short": 25, "medium": 55, "long": 20}
 # Written by a manager about a colleague: a full name, and neither purchase nor votes
 MANAGER_TOPICS = {"employee"}
+# Nobody buys these: never a verified purchase
+UNPURCHASED_TOPICS = MANAGER_TOPICS | {"public_service"}
 # Attempts at a new text: before giving up in reviews(), before repeating one in iter_reviews()
 MAX_ATTEMPTS = 50
 SOFT_ATTEMPTS = 5
@@ -198,6 +200,14 @@ class ReviewProvider(BaseProvider):
         """``review()`` of an employee, written by a manager."""
         return self.review(topic="employee", **options)
 
+    def public_service_review(self, **options: Any) -> Review:
+        """``review()`` of a public service: an office, its website, its phone line."""
+        return self.review(topic="public_service", **options)
+
+    def phone_support_review(self, **options: Any) -> Review:
+        """``review()`` of the phone support of a company."""
+        return self.review(topic="phone_support", **options)
+
     def book_review(self, **options: Any) -> Review:
         """``review()`` of a book."""
         return self.review(topic="book", **options)
@@ -314,7 +324,7 @@ class ReviewProvider(BaseProvider):
                 "text": text,
                 "author": self._full_name() if by_manager else self._author(),
                 "date": self._date(),
-                "verified": not by_manager and random.random() < 0.8,
+                "verified": chosen not in UNPURCHASED_TOPICS and random.random() < 0.8,
                 # Most reviews get no or few votes, a few get many
                 "helpful_votes": 0 if by_manager or random.random() >= 0.6 else int(random.paretovariate(0.9)) - 1,
             }

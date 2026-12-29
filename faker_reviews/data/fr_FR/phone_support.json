@@ -1,0 +1,556 @@
+{
+  "subjects": {
+    "telecom": {
+      "names": ["Allofil", "Fibrelune", "Mobizou", "Tonalia", "Réseau Pinson", "Quatre Barres"],
+      "heads": ["Allofil", "Fibrelune", "Mobizou", "Tonalia", "Ondéo", "Sonnerix", "Antennéa", "Grésillo"],
+      "complements": ["Mobile", "Télécom", "Fibre", "Box", "Connect", "Assistance"]
+    },
+    "bank": {
+      "names": [
+        "Banque Tirelire",
+        "Crédit Bellegrande",
+        "Épargnéa",
+        "Banque du Bas de Laine",
+        "Monéclair",
+        "Comptoir Valdorien"
+      ],
+      "heads": ["Banque", "Crédit", "Comptoir", "Épargne", "Caisse", "Monéclair"],
+      "complements": [
+        "Bellegrande",
+        "Valdorie",
+        "Montrevel",
+        "Pontbrun",
+        "Clairval",
+        "du Vieux Port",
+        "des Trois Ponts",
+        "Ostrevie"
+      ]
+    },
+    "insurance": {
+      "names": [
+        "Paratuile",
+        "Assurances Montrevel",
+        "Sinistréo",
+        "Mutuelle du Parapluie",
+        "Bris & Compagnie",
+        "Zéro Souci Assurances"
+      ],
+      "heads": ["Paratuile", "Sinistréo", "Garantéa", "Parapluie", "Prudentia", "Tranquilis", "Constatéo", "Abrisûr"],
+      "complements": ["Assurances", "Mutuelle", "Protection", "Auto", "Habitation", "Prévoyance"]
+    },
+    "energy": {
+      "names": ["Kilowatt & Fils", "Énergie Valdorie", "Lumenville", "Watt Matin", "Chaudélec", "Compteur Bleu Nuit"],
+      "heads": ["Lumenville", "Chaudélec", "Wattéo", "Ampéria", "Volta Verte", "Calorine", "Courantis", "Étincelia"],
+      "complements": ["Énergie", "Électricité", "Gaz", "Particuliers", "Services", "Valdorie"]
+    },
+    "delivery": {
+      "names": ["Colibringue", "Trottin Express", "Paquéo", "Carton Volant", "Sonne Deux Fois", "Relais Pigeon"],
+      "heads": ["Colibringue", "Trottin", "Paquéo", "Cartonéo", "Livrazur", "Pigeonnet", "Ficelia", "Palettia"],
+      "complements": ["Express", "Colis", "Livraison", "Relais", "Logistique", "Transport"]
+    },
+    "tech": {
+      "names": ["Dépannéo", "Allô Souris", "Bitubi Assistance", "Écran Bleu Services", "Redémarrix", "Pixel Secours"],
+      "heads": ["Dépannéo", "Bitubi", "Redémarrix", "Octéa", "Pixelune", "Cliquéo", "Virgulix", "Routéa"],
+      "complements": ["Assistance", "Support", "Informatique", "Numérique", "Services", "Secours"]
+    }
+  },
+  "titles": {
+    "5": [
+      "[Parfait|Un appel parfait]",
+      {"text": "Décroché à la deuxième sonnerie", "about": ["hold"]},
+      {"text": "[10/10|Un beau 10/10]", "about": ["stars"]},
+      {"text": "Une vraie personne, enfin", "about": ["agent"]},
+      {"text": "Problème réglé en un seul appel", "about": ["solution"]},
+      "[Bravo|Bravo, et merci]",
+      {"text": "Ils ont rappelé, eux", "about": ["callback"]},
+      "Un modèle de service client",
+      {"text": "Patience d'ange au bout du fil", "about": ["agent"]},
+      "J'ai raccroché de bonne humeur"
+    ],
+    "4": [
+      "[Très bon support|Un très bon support]",
+      {"text": "[8/10|Un solide 8/10]", "about": ["stars"]},
+      {"text": "Un peu d'attente, bonne réponse", "about": ["hold", "solution"]},
+      "Efficace, à un détail près",
+      {"text": "Compétents et aimables", "about": ["agent", "knowledge"]},
+      {"text": "Bon conseil, mauvaise musique", "about": ["music"]},
+      "Agréablement étonnant",
+      {"text": "Le bon service au deuxième essai", "about": ["transfer"]},
+      "Du sérieux"
+    ],
+    "3": [
+      "[Moyen|Moyen, sans drame]",
+      {"text": "[5/10|6/10]", "about": ["stars"]},
+      "Cela dépend de qui décroche",
+      {"text": "Gentils, mais pas magiciens", "about": ["agent", "solution"]},
+      "Une fois sur deux",
+      {"text": "Long, puis utile", "about": ["hold"]},
+      "Peut mieux faire",
+      {"text": "À moitié réglé", "about": ["solution"]}
+    ],
+    "2": [
+      "[Peu convaincant|Vraiment peu convaincant]",
+      {"text": "[3/10|4/10]", "about": ["stars"]},
+      {"text": "Attendre, encore attendre", "about": ["hold"]},
+      {"text": "Tout répéter à chaque appel", "about": ["repeat"]},
+      {"text": "Poli, mais inutile", "about": ["agent", "solution"]},
+      {"text": "Un menu sans fin", "about": ["menu"]},
+      {"text": "On devait me rappeler", "about": ["callback"]},
+      "Beaucoup de paroles"
+    ],
+    "1": [
+      {"text": "[À fuir|À fuir, téléphone en main]", "about": ["advice"]},
+      {"text": "[1/10|0/10 si je pouvais]", "about": ["stars"]},
+      {"text": "Une heure pour se faire raccrocher au nez", "about": ["hold", "cutoff"]},
+      {"text": "Personne au bout du fil", "about": ["hold"]},
+      {"text": "Transféré dans le vide", "about": ["transfer"]},
+      "[Lamentable|Tout simplement lamentable]",
+      {"text": "Le robot n'a rien compris", "about": ["menu"]},
+      {"text": "Remboursement promis, jamais vu", "about": ["refund"]},
+      "Un numéro à oublier"
+    ]
+  },
+  "shorts": {
+    "5": [
+      {"text": "Deux sonneries, une réponse, un merci, et c'était fini.", "about": ["hold", "solution"]},
+      {"text": "La conseillère a ri à ma blague, puis a réparé le reste.", "about": ["agent"]},
+      {"text": "On m'a rappelé dix minutes avant l'heure, avec des excuses pour l'avance.", "about": ["callback"]},
+      {"text": "Un seul appel, une seule personne, un seul récit de mes malheurs.", "about": ["transfer", "repeat"]},
+      {"text": "Le technicien a deviné la panne au bruit que je faisais avec la bouche.", "about": ["knowledge"], "kinds": ["telecom", "tech"]},
+      {"text": "Remboursement lancé pendant l'appel, reçu avant le week-end.", "about": ["refund"]},
+      {"text": "J'avais préparé un discours de colère, et il ne m'a servi à rien.", "about": ["agent", "solution"]},
+      {"text": "Pas de menu, pas de robot, juste quelqu'un qui dit bonjour.", "about": ["menu"]},
+      "J'ai failli rappeler le lendemain, pour le plaisir.",
+      {"text": "Appel gratuit, conseil précieux.", "about": ["cost", "knowledge"]}
+    ],
+    "4": [
+      {"text": "Huit minutes d'attente, trois minutes pour tout régler.", "about": ["hold", "solution"]},
+      {"text": "Très bon conseiller, sur une ligne qui grésille comme une friture.", "about": ["agent", "sound"]},
+      {"text": "La solution était la bonne, et la musique ne l'était pas.", "about": ["solution", "music"]},
+      {"text": "Il m'a fallu deux appels, dont un pour trouver le bon numéro.", "about": ["number"]},
+      {"text": "J'enlève une étoile pour le questionnaire final, plus long que l'appel.", "about": ["stars", "survey"]},
+      "Rien d'extraordinaire, et tout fonctionne de nouveau.",
+      {"text": "Un conseiller efficace, qui voulait quand même me vendre une option.", "about": ["agent", "upsell"]},
+      {"text": "Réponse claire et courtoise, mais pas après dix-huit heures.", "about": ["clarity", "hours"]}
+    ],
+    "3": [
+      {"text": "La première personne ne savait pas, la seconde savait trop vite.", "about": ["knowledge"]},
+      {"text": "Accueil très doux, solution très provisoire.", "about": ["agent", "solution"]},
+      {"text": "On m'a bien rappelé, un jour où je n'attendais plus rien.", "about": ["callback"]},
+      "Un bon appel, un mauvais, et le match retour est pour bientôt.",
+      {"text": "Vingt minutes de flûte pour une réponse de dix secondes.", "about": ["music", "hold"]},
+      {"text": "Le problème est réglé, jusqu'à la prochaine facture.", "about": ["bill", "solution"]},
+      "Ils font ce qu'ils peuvent, avec ce qu'on leur laisse.",
+      {"text": "Un menu tortueux, puis un conseiller très droit.", "about": ["menu", "agent"]}
+    ],
+    "2": [
+      {"text": "Mon appel est important pour eux, d'après l'enregistrement.", "about": ["hold"]},
+      {"text": "On m'a conseillé d'éteindre et de rallumer, y compris ma patience.", "about": ["solution", "script"], "kinds": ["telecom", "tech"]},
+      {"text": "Quatre appels, quatre fois mon histoire, et je la raconte de mieux en mieux.", "about": ["repeat"]},
+      {"text": "Le conseiller lisait une fiche, et ce n'était pas la mienne.", "about": ["script"]},
+      {"text": "J'ai appelé pour une panne, et on m'a proposé un abonnement plus cher.", "about": ["upsell"], "kinds": ["telecom", "energy", "tech"]},
+      {"text": "La ligne a coupé au moment précis où l'on allait m'aider.", "about": ["cutoff"]},
+      {"text": "On me rappelle demain, et cela fait neuf demains.", "about": ["callback"]},
+      {"text": "Tapez un, tapez deux, tapez du poing sur la table.", "about": ["menu"]}
+    ],
+    "1": [
+      {"text": "Cinquante-trois minutes d'attente, puis une tonalité.", "about": ["hold", "cutoff"]},
+      {"text": "Le robot m'a demandé d'épeler mon nom, et m'a appelé Jean-Bernard Erreur.", "about": ["menu"]},
+      {"text": "On m'a transféré si souvent que j'ai fini par retomber sur le premier.", "about": ["transfer"]},
+      {"text": "Six appels, zéro réponse, et un sondage pour savoir si tout allait bien.", "about": ["survey", "solution"]},
+      {"text": "Le conseiller a soupiré, et ce fut sa meilleure explication.", "about": ["agent"]},
+      {"text": "J'ai demandé un responsable, et la ligne est devenue très calme.", "about": ["manager"]},
+      "J'ai vieilli pendant cet appel, et mon problème aussi.",
+      {"text": "Remboursement confirmé quatre fois, et reçu aucune.", "about": ["refund"]}
+    ]
+  },
+  "openings": {
+    "5": [
+      "J'ai appelé {subject} avec les dents serrées, et j'ai raccroché avec le sourire.",
+      {"text": "{subject} décroche, écoute et répare, dans cet ordre.", "about": ["solution"]},
+      {"text": "J'ai appelé {subject} [un dimanche soir|un jour de pluie|entre deux réunions], et quelqu'un a répondu [avant la fin du jingle|en moins d'une minute|tout de suite].", "about": ["hold"]},
+      {"text": "Chez {subject}, la personne au bout du fil avait l'air contente d'y être.", "about": ["agent"]},
+      {"text": "J'ai testé les supports de [trois|quatre|cinq] entreprises ce mois-ci, et {subject} les bat à plate couture.", "about": ["comparison"]},
+      "Je ne pensais pas écrire un jour un avis joyeux sur une ligne d'assistance.",
+      {"text": "{subject} m'a rappelé le jour même, alors que je n'osais plus y croire.", "about": ["callback"]},
+      {"text": "Ma connexion était morte depuis deux jours, et {subject} l'a ressuscitée par téléphone.", "about": ["outage"], "kinds": ["telecom"]},
+      {"text": "On avait piraté ma carte un samedi soir, et {subject} l'a bloquée avant que je finisse ma phrase.", "about": ["card"], "kinds": ["bank"]},
+      {"text": "Un tuyau a transformé ma cuisine en piscine, et {subject} a trouvé un plombier avant moi.", "about": ["claim"], "kinds": ["insurance"]},
+      {"text": "Mon colis visitait la mauvaise région, et {subject} l'a ramené à la raison.", "about": ["parcel"], "kinds": ["delivery"]},
+      {"text": "Mon ordinateur boudait depuis le matin, et {subject} a su lui parler.", "about": ["remote"], "kinds": ["tech"]}
+    ],
+    "4": [
+      "{subject} a un bon support, avec deux ou trois réglages à revoir.",
+      {"text": "Il faut un peu de patience pour joindre {subject}, et elle est récompensée.", "about": ["hold"]},
+      {"text": "{subject} a trouvé la cause au deuxième appel, après un premier plutôt prometteur.", "about": ["solution"]},
+      "J'ai eu {subject} au téléphone [trois|quatre] fois cette année, et toujours avec un bon résultat.",
+      {"text": "Les conseillers sont très bons chez {subject}, bien meilleurs que leur standard.", "about": ["agent", "menu"]},
+      {"text": "{subject} explique bien, sans prendre personne pour un ingénieur ni pour un enfant.", "about": ["clarity"]},
+      {"text": "J'appelais {subject} pour râler, et l'appel s'est terminé par des remerciements.", "about": ["agent"]},
+      "Un support solide, malgré un démarrage un peu laborieux."
+    ],
+    "3": [
+      "Avec {subject}, chaque appel est une loterie, et il y a de petits lots.",
+      {"text": "{subject} a réglé la moitié du problème, la plus facile.", "about": ["solution"]},
+      {"text": "{subject} répond toujours, sans toujours répondre à la question.", "about": ["clarity"]},
+      {"text": "J'ai attendu longtemps chez {subject}, pour une réponse honnête et courte.", "about": ["hold"]},
+      "Je garde de cet appel un souvenir tiède.",
+      {"text": "Chez {subject}, tout le monde est aimable, et personne n'a la clé du placard.", "about": ["agent"]},
+      "{subject} fait le minimum, et le fait correctement."
+    ],
+    "2": [
+      {"text": "J'ai passé plus de temps au téléphone avec {subject} qu'avec ma propre famille, ce mois-ci.", "about": ["hold"]},
+      {"text": "{subject} a un standard qui ressemble à un escape game.", "about": ["menu"]},
+      {"text": "À chaque appel, {subject} me découvre comme au premier jour.", "about": ["repeat"]},
+      {"text": "{subject} avait promis de rappeler, sans préciser le siècle.", "about": ["callback"]},
+      "J'espérais un coup de main, et {subject} m'a surtout tenu compagnie.",
+      {"text": "{subject} a des conseillers polis, armés d'une fiche et de rien d'autre.", "about": ["script"]},
+      {"text": "J'appelais {subject} pour une question simple, et j'ai fait le tour des services.", "about": ["transfer"]}
+    ],
+    "1": [
+      {"text": "Joindre {subject} est un sport d'endurance, sans médaille à l'arrivée.", "about": ["hold"]},
+      {"text": "{subject} m'a raccroché au nez trois fois, dont une avec les vœux de la maison.", "about": ["cutoff"]},
+      {"text": "Le support {subject} se compose d'un robot, d'une musique et d'un grand silence.", "about": ["menu", "music"]},
+      {"text": "Depuis [cinq|six|huit] semaines, {subject} me promet un remboursement par téléphone, et seulement par téléphone.", "about": ["refund"]},
+      "J'ai appelé {subject} pour un problème, et j'en ai maintenant deux.",
+      {"text": "Chez {subject}, on m'a expliqué que mon problème n'existait pas.", "about": ["solution"]},
+      {"text": "{subject} m'a passé sept conseillers, et le septième m'a proposé de rappeler.", "about": ["transfer"]},
+      "Je ne souhaite ce numéro à personne, pas même à mon voisin du dessus."
+    ]
+  },
+  "conclusions": {
+    "5": [
+      {"text": "Cinq étoiles, et elles sonnent juste.", "about": ["stars"]},
+      {"text": "Merci à la personne qui a pris mon appel, elle se reconnaîtra.", "about": ["agent"]},
+      "Voilà un support qui porte bien son nom.",
+      {"text": "Appelez-les, même si tout va bien.", "about": ["advice"]},
+      {"text": "Les autres devraient les écouter, et prendre des notes.", "about": ["comparison"]},
+      "Problème oublié, bon souvenir gardé.",
+      {"text": "Rien que pour ce support, je reste chez eux.", "about": ["again"]},
+      "Que tous les appels se terminent ainsi."
+    ],
+    "4": [
+      {"text": "Quatre étoiles, et la cinquième est en ligne avec un autre client.", "about": ["stars"]},
+      {"text": "Je conseille d'appeler le matin, café en main.", "about": ["advice"]},
+      "Du bon travail, avec une petite marge.",
+      {"text": "S'il faut rappeler un jour, ce sera sans soupirer.", "about": ["again"]},
+      {"text": "C'est déjà mieux que chez la plupart de leurs concurrents.", "about": ["comparison"]},
+      "Au bout du compte, tout remarche.",
+      {"text": "Changez la musique, et ce sera parfait.", "about": ["music"]}
+    ],
+    "3": [
+      {"text": "Trois étoiles, une par conseiller.", "about": ["stars"]},
+      {"text": "Appelez avec un livre et une question très précise.", "about": ["advice"]},
+      "Pas de quoi se fâcher, ni de quoi applaudir.",
+      {"text": "J'essaierai la messagerie la prochaine fois.", "about": ["again", "email"]},
+      "Le potentiel est là, quelque part sur la ligne.",
+      {"text": "Ailleurs, ce n'est guère mieux.", "about": ["comparison"]},
+      "On fera avec."
+    ],
+    "2": [
+      {"text": "Deux étoiles, une pour la politesse et une pour l'effort.", "about": ["stars", "agent"]},
+      {"text": "Prévoyez un chargeur et un repas froid.", "about": ["advice"]},
+      "Il reste du travail, et il reste mon problème.",
+      {"text": "Mon neveu de douze ans dépanne plus vite.", "about": ["comparison"]},
+      "Dommage, on sentait presque l'envie d'aider.",
+      {"text": "La prochaine fois, j'enverrai une carte postale.", "about": ["again"]},
+      "Un support, c'est fait pour soutenir."
+    ],
+    "1": [
+      {"text": "Une étoile, pour la tonalité, qui était très nette.", "about": ["stars"]},
+      {"text": "Gardez votre forfait et votre santé, n'appelez pas.", "about": ["advice"]},
+      "Mon problème va bien, merci de demander.",
+      {"text": "Une bouteille à la mer aurait déjà reçu une réponse.", "about": ["comparison"]},
+      {"text": "Je résilie, dès que quelqu'un décroche.", "about": ["again", "cancel"]},
+      "J'ai raccroché, et c'est le meilleur moment de l'appel.",
+      "Il ne me reste que le numéro de dossier.",
+      {"text": "Mon argent est chez eux, et il ne décroche pas non plus.", "about": ["refund"]}
+    ]
+  },
+  "contrasts": ["En revanche,", "Par contre,", "Malheureusement,", "Hélas,", "Petit bémol :"],
+  "lists": {
+    "pros": ["Les plus : {}.", "Points forts : {}.", "Ce qui m'a plu : {}.", "À retenir : {}."],
+    "cons": ["Les moins : {}.", "Points faibles : {}.", "Ce qui m'a déplu : {}.", "À revoir : {}."]
+  },
+  "contexts": [
+    {"text": "J'appelais [pendant ma pause|depuis ma voiture à l'arrêt|depuis mon canapé], avec [un carnet|le numéro de client sous les yeux|une tasse de thé].", "about": ["place"]},
+    {"text": "C'était mon [premier|deuxième|cinquième] appel, et [je connaissais déjà le menu|j'avais préparé mes questions|je n'attendais pas grand-chose].", "about": ["place", "menu"]},
+    {"text": "J'ai tenté ma chance [un lundi matin|un vendredi après-midi|un samedi], après [deux courriels sans suite|une nuit blanche|avoir tout essayé].", "about": ["place", "email"]},
+    {"text": "Je téléphonais [pour ma grand-mère|pour mes parents|pour mon association], qui [n'aime pas les robots|entend mal|perd vite patience].", "about": ["place"]},
+    {"text": "J'ai un contrat chez eux depuis [un an|six ans|toujours], et [je n'avais jamais appelé|j'appelle rarement|je connais presque tout le monde].", "about": ["place"]},
+    {"text": "Il était [neuf heures|midi|presque dix-neuf heures], et j'avais [un quart d'heure devant moi|la journée devant moi|déjà mal au crâne].", "about": ["place", "hours"]}
+  ],
+  "premises": [
+    {"text": "Le support est joignable [six jours sur sept|du lundi au vendredi|tous les jours], [de huit heures à vingt heures|aux heures de bureau|sauf les jours fériés].", "about": ["hours"]},
+    {"text": "On tombe d'abord sur [un menu à quatre choix|une voix enregistrée|un assistant vocal], puis sur [un conseiller|une file d'attente|un second menu].", "about": ["menu"]},
+    {"text": "Je voulais [corriger une adresse|comprendre un message d'erreur|modifier mon contrat], et [le site ne le permettait pas|la page d'aide n'en parlait pas|le chat m'avait renvoyé vers ce numéro].", "about": ["email"]},
+    {"text": "Il s'agissait [d'une ligne coupée|d'une box qui clignote|d'un forfait mal réglé], [depuis la veille|depuis un orage|après un déménagement].", "about": ["outage"], "kinds": ["telecom"]},
+    {"text": "Il s'agissait [d'un virement bloqué|d'un prélèvement inconnu|d'un code oublié], pour [un compte joint|un compte courant|un livret].", "about": ["card"], "kinds": ["bank"]},
+    {"text": "Il fallait déclarer [un dégât des eaux|une vitre brisée|un pare-chocs enfoncé], avec [trois photos|un constat|un devis].", "about": ["claim"], "kinds": ["insurance"]},
+    {"text": "Il s'agissait [d'un relevé absurde|d'une mensualité doublée|d'une mise en service], dans [une petite maison|un studio|un appartement ancien].", "about": ["bill"], "kinds": ["energy"]},
+    {"text": "Je cherchais [un colis annoncé comme livré|une commande coupée en deux|un paquet parti sans moi], attendu [depuis lundi|pour un anniversaire|depuis dix jours].", "about": ["parcel"], "kinds": ["delivery"]},
+    {"text": "J'avais [une imprimante muette|un ordinateur très lent|un mot de passe refusé], et [un rapport à rendre|des photos à sauver|une réunion une heure plus tard].", "about": ["remote"], "kinds": ["tech"]}
+  ],
+  "upturns": ["Cela dit,", "Malgré tout,", "Côté positif,", "Heureusement,"],
+  "aspects": {
+    "hold": {
+      "positive": ["Quelqu'un a décroché avant que j'aie trouvé comment activer le haut-parleur."],
+      "negative": [
+        "On m'annonçait la quatrième place dans la file, et une demi-heure plus tard j'étais toujours quatrième."
+      ],
+      "reservation": ["Il y a cinq à dix minutes d'attente, annoncées dès le début."],
+      "concession": ["L'attente fut longue, et mes placards n'ont jamais été aussi bien rangés."],
+      "pros": ["très peu d'attente"],
+      "cons": ["une attente interminable"]
+    },
+    "music": {
+      "positive": ["Même la musique d'attente était agréable, et j'ai regretté de ne pas entendre la fin du morceau."],
+      "negative": ["La musique d'attente tient en huit notes, et je les entends encore en me brossant les dents."],
+      "reservation": ["La musique d'attente fatigue un peu, alors posez le téléphone à côté."],
+      "concession": ["La musique d'attente tournait en boucle, et mon chat l'a beaucoup aimée."],
+      "pros": ["une musique d'attente supportable"],
+      "cons": ["une musique d'attente entêtante"]
+    },
+    "menu": {
+      "positive": ["Le menu tient en trois choix, et le premier était déjà le bon."],
+      "negative": ["J'ai dit « problème » à l'assistant vocal, et il m'a passé le service des nouvelles offres."],
+      "reservation": ["Le menu vocal est un peu long, et la touche zéro permet d'en sortir."],
+      "concession": ["Le menu comptait neuf options, et je peux maintenant le réciter en société."],
+      "pros": ["un menu simple"],
+      "cons": ["un robot qui ne comprend rien"]
+    },
+    "agent": {
+      "positive": [
+        "La personne au bout du fil avait une patience infinie, même quand j'ai dicté le mauvais numéro de client."
+      ],
+      "negative": ["Le conseiller m'a coupé la parole quatre fois, puis m'a reproché de ne pas avoir tout dit."],
+      "reservation": ["Le conseiller parlait un peu vite, et il a répété sans soupirer."],
+      "concession": ["La conseillère n'y pouvait rien, mais elle a sincèrement compati."],
+      "pros": ["des conseillers charmants"],
+      "cons": ["des conseillers désagréables"]
+    },
+    "knowledge": {
+      "positive": ["Le conseiller connaissait son sujet par cœur, jusqu'à la note en bas de page que personne ne lit."],
+      "negative": ["J'en savais plus que mon interlocuteur, et je ne savais rien."],
+      "reservation": ["Le premier conseiller a dû demander à un collègue, et il l'a dit franchement."],
+      "concession": ["Personne n'avait la réponse, mais plusieurs avaient une belle théorie."],
+      "pros": ["de vraies compétences techniques"],
+      "cons": ["des conseillers mal formés"]
+    },
+    "solution": {
+      "positive": ["Tout a été réglé pendant l'appel, et on a attendu que je vérifie avant de raccrocher."],
+      "negative": [
+        "On m'a affirmé que tout était réparé, et le problème m'attendait à la maison comme un vieux chien."
+      ],
+      "reservation": ["La première solution n'a pas tenu, et la deuxième tient toujours."],
+      "concession": ["Le problème est resté entier, mais nous l'avons très bien décrit."],
+      "pros": ["un problème vraiment résolu"],
+      "cons": ["aucune solution concrète"]
+    },
+    "callback": {
+      "positive": ["On m'avait promis un rappel à quinze heures, et le téléphone a sonné à quinze heures."],
+      "negative": ["On m'a promis quatre rappels, et j'ai emporté mon téléphone sous la douche pour rien."],
+      "reservation": ["Le rappel est venu le lendemain plutôt que le soir, avec la bonne réponse."],
+      "concession": ["On ne m'a jamais rappelé, et j'ai enfin compris comment régler ma sonnerie."],
+      "pros": ["un rappel à l'heure dite"],
+      "cons": ["des rappels jamais reçus"]
+    },
+    "transfer": {
+      "positive": ["Une seule personne a suivi mon affaire du premier bonjour au dernier merci."],
+      "negative": ["Chaque service me passe au suivant, et j'ai reconnu deux fois la même voix."],
+      "reservation": ["J'ai changé une fois de service, et le second était déjà au courant."],
+      "concession": ["J'ai visité cinq services sans quitter mon fauteuil."],
+      "pros": ["aucun transfert inutile"],
+      "cons": ["des transferts à n'en plus finir"]
+    },
+    "repeat": {
+      "positive": ["Mon dossier s'affichait déjà à l'écran, et je n'ai pas eu à raconter ma vie."],
+      "negative": [
+        "À chaque nouvelle voix, il faut redonner le nom, l'adresse, le problème et le début de l'histoire."
+      ],
+      "reservation": ["Il a fallu résumer la situation une deuxième fois, en deux phrases."],
+      "concession": ["À force de la répéter, mon histoire a gagné en rythme."],
+      "pros": ["un historique bien tenu"],
+      "cons": ["une histoire à répéter sans cesse"]
+    },
+    "cutoff": {
+      "positive": ["La communication a coupé une fois, et on m'a rappelé dans la minute sans que je demande rien."],
+      "negative": ["L'appel a coupé au bout de quarante minutes, juste après la phrase « ne quittez surtout pas »."],
+      "reservation": ["Une petite coupure au milieu, et la conversation a repris où elle en était."],
+      "concession": ["La ligne a coupé deux fois, ce qui m'a permis de boire un verre d'eau."],
+      "pros": ["une ligne qui ne coupe pas"],
+      "cons": ["des appels coupés en plein milieu"]
+    },
+    "sound": {
+      "positive": ["Le son était si net que j'entendais les touches du clavier à l'autre bout."],
+      "negative": ["On entendait trente conversations derrière la mienne, et certaines semblaient mieux avancer."],
+      "reservation": ["Le son était un peu lointain, et rien ne s'est perdu en route."],
+      "concession": ["La ligne grésillait beaucoup, et cela donnait un charme de vieux film."],
+      "pros": ["un son très clair"],
+      "cons": ["un brouhaha permanent"]
+    },
+    "script": {
+      "positive": ["Le conseiller a laissé sa fiche de côté, et a cherché avec moi comme un voisin bricoleur."],
+      "negative": ["J'ai expliqué avoir déjà suivi la page d'aide, et l'on m'a lu la page d'aide."],
+      "reservation": ["Les premières questions sentent un peu la fiche, et la suite est plus naturelle."],
+      "concession": ["La fiche était récitée avec beaucoup d'expression."],
+      "pros": ["une vraie conversation"],
+      "cons": ["des réponses récitées"]
+    },
+    "clarity": {
+      "positive": ["Les étapes m'ont été dictées une par une, avec des mots que même mon père aurait suivis."],
+      "negative": ["On m'a parlé de protocole, de passerelle et de niveau deux, et j'ai dit oui par politesse."],
+      "reservation": ["Un ou deux mots techniques m'ont échappé, et il suffisait de demander."],
+      "concession": ["Je n'ai pas saisi l'explication, mais elle avait l'air très complète."],
+      "pros": ["des explications à la portée de tous"],
+      "cons": ["un vocabulaire obscur"]
+    },
+    "email": {
+      "positive": ["Un message a suivi l'appel, avec le résumé, les étapes et une adresse directe."],
+      "negative": ["On m'a renvoyé vers une adresse de messagerie, qui m'a renvoyé vers ce numéro."],
+      "reservation": ["Le résumé par courriel est arrivé un peu tard, et il était complet."],
+      "concession": ["Mes courriels sont restés sans réponse, et j'ai au moins gardé les copies."],
+      "pros": ["un récapitulatif par écrit"],
+      "cons": ["des courriels sans réponse"]
+    },
+    "hours": {
+      "positive": ["La ligne reste ouverte tard le soir, au moment précis où les ennuis choisissent d'arriver."],
+      "negative": ["La ligne ferme à dix-sept heures, et mon attente a commencé à seize heures quinze."],
+      "reservation": ["La ligne n'ouvre pas le dimanche, et le lundi matin tout le monde appelle."],
+      "concession": ["La ligne était fermée, et le message d'accueil m'a souhaité de belles fêtes en mars."],
+      "pros": ["des horaires très larges"],
+      "cons": ["des horaires trop courts"]
+    },
+    "cost": {
+      "positive": ["L'appel est gratuit, et c'est dit avant même le bonjour."],
+      "negative": ["L'appel est surtaxé à la minute, et tout le monde y parle très lentement."],
+      "reservation": ["L'appel est au prix d'une communication normale, et une ligne gratuite serait un joli geste."],
+      "concession": ["L'appel m'a coûté quelques euros, moins qu'une place de théâtre."],
+      "pros": ["un appel gratuit"],
+      "cons": ["un numéro surtaxé"]
+    },
+    "number": {
+      "positive": ["Le numéro est affiché en grand sur le site, là où l'on pense à regarder."],
+      "negative": [
+        "Le numéro est caché au fond d'une page d'aide, sous six questions fréquentes qui ne sont pas les miennes."
+      ],
+      "reservation": ["Le numéro se cache un peu sur le site, alors notez-le une fois pour toutes."],
+      "concession": ["J'ai mis une heure à trouver le numéro, et beaucoup appris sur leurs conditions générales."],
+      "pros": ["un numéro facile à trouver"],
+      "cons": ["un numéro bien caché"]
+    },
+    "manager": {
+      "positive": ["Une responsable a pris le relais sans que j'aie à hausser le ton, et a tranché en deux minutes."],
+      "negative": ["Le responsable est toujours en réunion, et je commence à croire que la réunion est à mon sujet."],
+      "reservation": ["Il a fallu l'accord d'un responsable, obtenu avant la fin de l'appel."],
+      "concession": ["Le responsable a dit non, avec une voix de velours."],
+      "pros": ["des responsables accessibles"],
+      "cons": ["un responsable toujours absent"]
+    },
+    "refund": {
+      "positive": ["Le geste commercial est venu d'eux, avant même que je cherche comment le demander."],
+      "negative": [
+        "Le remboursement est validé, d'après chaque conseiller, et mon compte en banque attend d'être prévenu."
+      ],
+      "reservation": ["Le remboursement a demandé une dizaine de jours, comme annoncé au téléphone."],
+      "concession": ["On m'a offert un mois gratuit sur un service qui ne marchait pas."],
+      "pros": ["un geste commercial spontané"],
+      "cons": ["un remboursement qui traîne"]
+    },
+    "upsell": {
+      "positive": ["On ne m'a rien vendu, et l'on m'a même conseillé une formule moins chère."],
+      "negative": ["Entre deux silences, le conseiller a tenté de me vendre trois options, dont une contre l'attente."],
+      "reservation": ["Une petite offre est glissée à la fin, et un simple non suffit."],
+      "concession": ["On m'a proposé une montre connectée, et j'ai apprécié l'audace."],
+      "pros": ["aucune vente forcée"],
+      "cons": ["des offres commerciales au pire moment"]
+    },
+    "survey": {
+      "positive": ["Le questionnaire après l'appel tenait en une question, et j'ai mis la note maximale."],
+      "negative": [
+        "Le questionnaire de satisfaction est arrivé avant la solution, et redemande mon avis chaque matin."
+      ],
+      "reservation": ["Le questionnaire de satisfaction insiste un peu, et on peut l'ignorer."],
+      "concession": ["Le questionnaire de satisfaction avait une case libre, et j'en ai fait bon usage."],
+      "pros": ["un questionnaire très court"],
+      "cons": ["des sondages à répétition"]
+    },
+    "security": {
+      "positive": ["Deux questions ont suffi pour vérifier mon identité, et la suite est allée très vite."],
+      "negative": ["On m'a demandé le nom de mon premier animal, et ma réponse a été jugée incorrecte."],
+      "reservation": ["Les vérifications d'identité prennent deux minutes, et je les préfère à l'inverse."],
+      "concession": ["Les questions de sécurité m'ont rappelé mon premier hamster."],
+      "pros": ["des vérifications rapides"],
+      "cons": ["des vérifications absurdes"]
+    },
+    "cancel": {
+      "kinds": ["telecom", "insurance", "energy"],
+      "positive": ["La résiliation a pris six minutes, sans chantage et sans violons."],
+      "negative": [
+        "Pour souscrire, un clic suffit, et pour résilier il faut un appel, une lettre et une grande force d'âme."
+      ],
+      "reservation": ["On essaie un peu de vous retenir avant de résilier, sans insister."],
+      "concession": ["La résiliation a traîné, et l'on m'a regretté chaque semaine par courrier."],
+      "pros": ["une résiliation sans histoire"],
+      "cons": ["une résiliation impossible"]
+    },
+    "bill": {
+      "kinds": ["telecom", "energy", "bank"],
+      "positive": ["L'erreur de facture a été reconnue tout de suite, et corrigée sur la suivante."],
+      "negative": ["Ma facture a doublé, et l'on m'a expliqué que c'était la bonne depuis le début."],
+      "reservation": ["La facture restait un peu obscure, et le conseiller l'a lue avec moi."],
+      "concession": ["Ma facture n'a pas baissé, mais je sais enfin la lire."],
+      "pros": ["des erreurs de facture corrigées"],
+      "cons": ["des factures inexplicables"]
+    },
+    "outage": {
+      "kinds": ["telecom", "energy"],
+      "positive": ["La panne du quartier était déjà connue, et l'heure du retour annoncée était la bonne."],
+      "negative": ["Toute la rue était en panne, et l'on m'a demandé si j'avais bien branché la prise."],
+      "reservation": ["La panne a duré un jour de plus que prévu, avec des nouvelles régulières."],
+      "concession": ["La panne a duré quatre jours, et nous avons ressorti les jeux de cartes."],
+      "pros": ["des pannes suivies de près"],
+      "cons": ["des pannes niées"]
+    },
+    "card": {
+      "kinds": ["bank"],
+      "positive": ["Ma carte a été bloquée en une minute, et la nouvelle est arrivée avant la fin de la semaine."],
+      "negative": ["Ma carte a été bloquée par précaution, à la caisse, avec un chariot plein."],
+      "reservation": ["La nouvelle carte a mis une semaine à venir, un délai annoncé dès l'appel."],
+      "concession": ["Ma carte est restée bloquée tout le mois, et j'ai fait de belles économies."],
+      "pros": ["une carte bloquée sans délai"],
+      "cons": ["une carte bloquée sans raison"]
+    },
+    "claim": {
+      "kinds": ["insurance"],
+      "positive": ["Le sinistre a été ouvert pendant l'appel, et l'expert avait déjà mon numéro le lendemain."],
+      "negative": ["Mon sinistre est couvert, sauf l'eau, le mur et tout ce que l'eau a touché."],
+      "reservation": ["L'expert est passé un peu tard, et l'indemnité a suivi rapidement."],
+      "concession": ["Mon sinistre n'est pas couvert, et la clause en question est joliment écrite."],
+      "pros": ["un sinistre bien suivi"],
+      "cons": ["un sinistre mal pris en charge"]
+    },
+    "parcel": {
+      "kinds": ["delivery"],
+      "positive": [
+        "Le colis a été localisé pendant que j'étais en ligne, et livré le lendemain chez la bonne personne."
+      ],
+      "negative": ["Le colis est marqué livré, et l'on m'a suggéré de regarder encore une fois dans la haie."],
+      "reservation": ["Le colis a eu deux jours de retard, et j'ai su où il était."],
+      "concession": ["Le colis n'est jamais arrivé, mais son voyage a été passionnant à suivre."],
+      "pros": ["un colis vite retrouvé"],
+      "cons": ["un colis introuvable"]
+    },
+    "remote": {
+      "kinds": ["tech"],
+      "positive": [
+        "Le technicien a pris la main sur mon écran, et a tout remis en place sans commenter mon fond d'écran."
+      ],
+      "negative": ["Le technicien a pris les commandes de mon ordinateur, et depuis tous les menus sont en finnois."],
+      "reservation": ["La prise en main à distance est un peu lente, et l'on apprend en regardant."],
+      "concession": ["Le dépannage à distance a échoué, et j'y ai gagné un bureau bien rangé."],
+      "pros": ["un dépannage à distance efficace"],
+      "cons": ["un dépannage qui aggrave tout"]
+    }
+  }
+}

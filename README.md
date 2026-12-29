@@ -6,7 +6,7 @@
 **A custom [Faker](https://faker.readthedocs.io/) provider that writes believable reviews, for mockups and demos where *Lorem ipsum* looks empty.**
 Every review is *coherent*: its rating, title and text agree, a sentence about boss fights never lands in a puzzle game, and a review does not praise and criticize the same thing.
 
-> **Status**: early development, not on PyPI yet. Games, movies, TV series, music albums, musical instruments, electronics, clothes and shoes, beauty products, furniture, groceries, mobile apps, toys, sports gear, car accessories, office supplies, tools, software, airlines, online courses, employee evaluations, books, restaurants, wines, whiskies and hotels, in English (`en_US`) and French (`fr_FR`).
+> **Status**: early development, not on PyPI yet. Games, movies, TV series, music albums, musical instruments, electronics, clothes and shoes, beauty products, furniture, groceries, mobile apps, toys, sports gear, car accessories, office supplies, tools, software, airlines, online courses, employee evaluations, public services, phone support lines, books, restaurants, wines, whiskies and hotels, in English (`en_US`) and French (`fr_FR`).
 
 ---
 
@@ -49,23 +49,23 @@ fake.review()
 
 | Key | Type | Description |
 |-----|------|-------------|
-| `topic` | `str` | What is reviewed: `"game"`, `"movie"`, `"series"`, `"music"`, `"instrument"`, `"electronics"`, `"clothing"`, `"beauty"`, `"furniture"`, `"grocery"`, `"app"`, `"toy"`, `"sport"`, `"car"`, `"office"`, `"tool"`, `"software"`, `"airline"`, `"course"`, `"employee"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` |
+| `topic` | `str` | What is reviewed: `"game"`, `"movie"`, `"series"`, `"music"`, `"instrument"`, `"electronics"`, `"clothing"`, `"beauty"`, `"furniture"`, `"grocery"`, `"app"`, `"toy"`, `"sport"`, `"car"`, `"office"`, `"tool"`, `"software"`, `"airline"`, `"course"`, `"employee"`, `"public_service"`, `"phone_support"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` |
 | `subject` | `str` | Name of the reviewed work, invented unless you give one |
 | `rating` | `int` | 1 to 5; mostly 4 and 5, like on a real site |
 | `title` | `str` | Title of the review |
 | `text` | `str` | The review; paragraphs are separated by a blank line |
 | `author` | `str` | A pseudonym, or a first name and an initial; the full name of the manager for `employee` |
 | `date` | `str` | ISO date within the last two years |
-| `verified` | `bool` | Verified purchase (80% of the reviews, never for `employee`) |
+| `verified` | `bool` | Verified purchase (80% of the reviews, never for `employee` and `public_service`) |
 | `helpful_votes` | `int` | Often 0, sometimes many, always 0 for `employee` |
 
 ### Options
 
-`review()`, `game_review()`, `movie_review()`, `series_review()`, `music_review()`, `instrument_review()`, `electronics_review()`, `clothing_review()`, `beauty_review()`, `furniture_review()`, `grocery_review()`, `app_review()`, `toy_review()`, `sport_review()`, `car_review()`, `office_review()`, `tool_review()`, `software_review()`, `airline_review()`, `course_review()`, `employee_review()`, `book_review()`, `restaurant_review()`, `wine_review()`, `whisky_review()`, `hotel_review()` and `reviews()` accept the same options:
+`review()`, `game_review()`, `movie_review()`, `series_review()`, `music_review()`, `instrument_review()`, `electronics_review()`, `clothing_review()`, `beauty_review()`, `furniture_review()`, `grocery_review()`, `app_review()`, `toy_review()`, `sport_review()`, `car_review()`, `office_review()`, `tool_review()`, `software_review()`, `airline_review()`, `course_review()`, `employee_review()`, `public_service_review()`, `phone_support_review()`, `book_review()`, `restaurant_review()`, `wine_review()`, `whisky_review()`, `hotel_review()` and `reviews()` accept the same options:
 
 | Option | Meaning |
 |--------|---------|
-| `topic` | `"game"`, `"movie"`, `"series"`, `"music"`, `"instrument"`, `"electronics"`, `"clothing"`, `"beauty"`, `"furniture"`, `"grocery"`, `"app"`, `"toy"`, `"sport"`, `"car"`, `"office"`, `"tool"`, `"software"`, `"airline"`, `"course"`, `"employee"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` (only for `review()` and `reviews()`); any of them by default |
+| `topic` | `"game"`, `"movie"`, `"series"`, `"music"`, `"instrument"`, `"electronics"`, `"clothing"`, `"beauty"`, `"furniture"`, `"grocery"`, `"app"`, `"toy"`, `"sport"`, `"car"`, `"office"`, `"tool"`, `"software"`, `"airline"`, `"course"`, `"employee"`, `"public_service"`, `"phone_support"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` (only for `review()` and `reviews()`); any of them by default |
 | `rating` | 1 to 5; 3 always gives a mixed review, with good and bad points |
 | `length` | `"short"` (one sentence, or nearly), `"medium"` (one paragraph), `"long"` (two paragraphs) or `"detailed"` (100 to 200 words, only when asked for) |
 | `subject` | your own name instead of an invented one |
@@ -99,6 +99,8 @@ fake.movie_review(genre="comedy")
 | `airline` | `lowcost`, `national`, `regional`, `longhaul`, `leisure`, `premium` |
 | `course` | `coding`, `datascience`, `entrepreneurship`, `language`, `arts`, `wellness` |
 | `employee` | `sales`, `developer`, `support`, `accounting`, `logistics`, `marketing` |
+| `public_service` | `identity`, `retirement`, `tax`, `benefits`, `health`, `consulate` |
+| `phone_support` | `telecom`, `bank`, `insurance`, `energy`, `delivery`, `tech` |
 | `book` | `crime`, `romance`, `fantasy`, `scifi`, `historical`, `literary`, `children`, `cookbook`, `selfhelp`, `biography` |
 | `restaurant` | `italian`, `indian`, `japanese`, `french`, `bistro`, `burger`, `cafe`, `bar` |
 | `wine` | `red`, `white`, `rose`, `sparkling`, `sweet` |
@@ -139,7 +141,7 @@ write_file("reviews.csv", fake.iter_reviews(500_000), "csv")  # or "json", "json
 ### Listing the possible values
 
 ```python
-fake.all_topics()  # ['airline', 'app', 'beauty', 'book', 'car', 'clothing', 'course', 'electronics', 'employee', 'furniture', 'game', 'grocery', 'hotel', 'instrument', 'movie', 'music', 'office', 'restaurant', 'series', 'software', 'sport', 'tool', 'toy', 'whisky', 'wine']
+fake.all_topics()  # ['airline', 'app', 'beauty', 'book', 'car', 'clothing', 'course', 'electronics', 'employee', 'furniture', 'game', 'grocery', 'hotel', 'instrument', 'movie', 'music', 'office', 'phone_support', 'public_service', 'restaurant', 'series', 'software', 'sport', 'tool', 'toy', 'whisky', 'wine']
 fake.all_genres("game")  # ['action', 'horror', 'management', 'platformer', 'puzzle', 'rpg']
 fake.all_lengths("game")  # ['short', 'medium', 'long']
 fake.all_subjects(genre="horror")  # every name that can be invented for a genre
@@ -188,7 +190,7 @@ python playground/app.py    # http://127.0.0.1:8001
 
 ## ⚠️ Fair Use
 
-These reviews are test data. Do not publish them as real customer opinions: fake reviews are illegal in many countries. Do not use an `employee` review to assess a real person either. The invented game names were not checked against existing games, nor the albums, instruments, devices, clothes and other products, restaurants, wines, whiskies and hotels against existing ones.
+These reviews are test data. Do not publish them as real customer opinions: fake reviews are illegal in many countries. Do not use an `employee` review to assess a real person either. The invented game names were not checked against existing games, nor the albums, instruments, devices, clothes and other products, public services, companies, restaurants, wines, whiskies and hotels against existing ones.
 
 ---
 

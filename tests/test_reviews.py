@@ -44,6 +44,8 @@ TOPICS = {
         "movie",
         "music",
         "office",
+        "phone_support",
+        "public_service",
         "restaurant",
         "series",
         "software",
@@ -94,6 +96,10 @@ def test_employees_are_reviewed_by_their_manager(fake):
     for review in fake.reviews(50, topic="employee"):
         assert len(review["author"].split()) >= 2 and not review["author"].endswith(".")
         assert review["verified"] is False and review["helpful_votes"] == 0
+
+
+def test_a_public_service_is_not_a_purchase(fake):
+    assert not any(review["verified"] for review in fake.reviews(50, topic="public_service"))
 
 
 def test_a_method_by_topic(fake):
