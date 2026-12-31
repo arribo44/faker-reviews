@@ -1,12 +1,25 @@
 # Faker Reviews Provider
 
+[![PyPI version](https://badge.fury.io/py/faker-reviews.svg)](https://badge.fury.io/py/faker-reviews)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 **A custom [Faker](https://faker.readthedocs.io/) provider that writes believable reviews, for mockups and demos where *Lorem ipsum* looks empty.**
 Every review is *coherent*: its rating, title and text agree, a sentence about boss fights never lands in a puzzle game, and a review does not praise and criticize the same thing.
 
-> **Status**: early development (alpha). Games, movies, TV series, music albums, musical instruments, electronics, clothes and shoes, beauty products, furniture, groceries, mobile apps, toys, sports gear, car accessories, office supplies, tools, software, airlines, online courses, employee evaluations, public services, phone support lines, books, restaurants, wines, whiskies and hotels, in English (`en_US`) and French (`fr_FR`).
+> **Status**: early development (alpha). 27 topics covered, in English (`en_US`) and French (`fr_FR`).
+
+---
+
+## 🌍 Supported Locales
+
+| Locale | Language | Example Review |
+|--------|----------|----------------|
+| `en_US` | English (US) | "Great game, couldn't put it down!" |
+| `fr_FR` | French (France) | "Un vrai coup de cœur, impossible de décrocher." |
+
+> **Regional variants**: `en_GB`, `en_CA`… use `en_US` texts; `fr_CA`, `fr_BE`… use `fr_FR` texts.
+> **Default locale**: `en_US` (if no locale is specified).
 
 ---
 
@@ -16,28 +29,49 @@ Every review is *coherent*: its rating, title and text agree, a sentence about b
 pip install faker-reviews
 ```
 
+Or install from the repository:
+
+```bash
+cd /path/to/project
+git clone https://github.com/arribo44/faker-reviews.git
+cd faker-reviews
+pip install -e ".[dev]"
+```
+
 **Requirements**: Python 3.10+ and `faker>=20.0.0`. The package ships type hints (`py.typed`).
 
 ---
 
 ## 🚀 Usage
 
+### Basic Setup
+
 ```python
 from faker import Faker
 from faker_reviews import ReviewProvider
 
-fake = Faker("fr_FR")  # or "en_US", the default of Faker
+# Use default locale (en_US)
+fake = Faker()
 fake.add_provider(ReviewProvider)
 
-fake.review()
+# Or specify a locale
+fake_fr = Faker('fr_FR')
+fake_fr.add_provider(ReviewProvider)
+
+fake_en = Faker('en_US')
+fake_en.add_provider(ReviewProvider)
+```
+
+### 📝 One Review
+
+```python
+review = fake.review()
 # {
 #     'topic': 'game',
 #     'subject': 'Myrhaven',
 #     'rating': 2,
 #     'title': 'Pas convaincant',
-#     'text': "Quel dommage de gâcher une si bonne idée. Même après trois mises à jour, il reste
-#              injouable par moments. Les menus sont clairs, c'est toujours ça de pris. Je passe
-#              mon tour pour la suite.",
+#     'text': "Quel dommage de gâcher une si bonne idée...",
 #     'author': 'jpoirier',
 #     'date': '2025-06-15',
 #     'verified': False,
@@ -47,7 +81,7 @@ fake.review()
 
 | Key | Type | Description |
 |-----|------|-------------|
-| `topic` | `str` | What is reviewed: `"game"`, `"movie"`, `"series"`, `"music"`, `"instrument"`, `"electronics"`, `"clothing"`, `"beauty"`, `"furniture"`, `"grocery"`, `"app"`, `"toy"`, `"sport"`, `"car"`, `"office"`, `"tool"`, `"software"`, `"airline"`, `"course"`, `"employee"`, `"public_service"`, `"phone_support"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` |
+| `topic` | `str` | What is reviewed (see table below) |
 | `subject` | `str` | Name of the reviewed work, invented unless you give one |
 | `rating` | `int` | 1 to 5; mostly 4 and 5, like on a real site |
 | `title` | `str` | Title of the review |
@@ -57,23 +91,73 @@ fake.review()
 | `verified` | `bool` | Verified purchase (80% of the reviews, never for `employee` and `public_service`) |
 | `helpful_votes` | `int` | Often 0, sometimes many, always 0 for `employee` |
 
-### Options
+---
 
-`review()`, `game_review()`, `movie_review()`, `series_review()`, `music_review()`, `instrument_review()`, `electronics_review()`, `clothing_review()`, `beauty_review()`, `furniture_review()`, `grocery_review()`, `app_review()`, `toy_review()`, `sport_review()`, `car_review()`, `office_review()`, `tool_review()`, `software_review()`, `airline_review()`, `course_review()`, `employee_review()`, `public_service_review()`, `phone_support_review()`, `book_review()`, `restaurant_review()`, `wine_review()`, `whisky_review()`, `hotel_review()` and `reviews()` accept the same options:
+### 🎮 Reviews by Topic
+
+Each topic has its own helper method:
+
+```python
+# Entertainment
+fake.game_review()       # video game
+fake.movie_review()      # movie
+fake.series_review()     # TV series
+fake.music_review()      # music album
+fake.book_review()       # book
+
+# Products & Shopping
+fake.electronics_review()  # electronic device
+fake.clothing_review()     # clothes and shoes
+fake.beauty_review()       # beauty product
+fake.furniture_review()    # furniture
+fake.grocery_review()      # food and drink
+fake.toy_review()          # toy or board game
+fake.sport_review()        # sports gear
+fake.car_review()          # car accessory
+fake.office_review()       # office supply
+fake.tool_review()         # tool
+fake.software_review()     # software
+fake.instrument_review()   # musical instrument
+
+# Services
+fake.airline_review()       # airline
+fake.course_review()        # online course
+fake.employee_review()      # employee (written by a manager)
+fake.public_service_review() # public service
+fake.phone_support_review()  # phone support line
+fake.restaurant_review()     # restaurant, café or bar
+fake.hotel_review()          # hotel
+
+# Drinks
+fake.wine_review()   # wine
+fake.whisky_review() # whisky or bourbon
+fake.app_review()    # mobile app
+```
+
+---
+
+### ⚙️ Options
+
+All methods accept the same options:
 
 | Option | Meaning |
 |--------|---------|
-| `topic` | `"game"`, `"movie"`, `"series"`, `"music"`, `"instrument"`, `"electronics"`, `"clothing"`, `"beauty"`, `"furniture"`, `"grocery"`, `"app"`, `"toy"`, `"sport"`, `"car"`, `"office"`, `"tool"`, `"software"`, `"airline"`, `"course"`, `"employee"`, `"public_service"`, `"phone_support"`, `"book"`, `"restaurant"`, `"wine"`, `"whisky"` or `"hotel"` (only for `review()` and `reviews()`); any of them by default |
+| `topic` | Topic name (only for `review()` and `reviews()`); any of them by default |
 | `rating` | 1 to 5; 3 always gives a mixed review, with good and bad points |
-| `length` | `"short"` (one sentence, or nearly), `"medium"` (one paragraph), `"long"` (two paragraphs) or `"detailed"` (100 to 200 words, only when asked for) |
+| `length` | `"short"` (one sentence), `"medium"` (one paragraph), `"long"` (two paragraphs) or `"detailed"` (100 to 200 words) |
 | `subject` | your own name instead of an invented one |
-| `genre` | depends on the topic, see below |
+| `genre` | depends on the topic, see table below |
 
 ```python
 fake.game_review(rating=5, length="short")
 fake.game_review(subject="Mon jeu", genre="puzzle")
 fake.movie_review(genre="comedy")
+fake.book_review(rating=3, length="detailed")
 ```
+
+---
+
+### 🏷️ Topics & Genres
 
 | Topic | Genres |
 |-------|--------|
@@ -81,8 +165,8 @@ fake.movie_review(genre="comedy")
 | `movie` | `thriller`, `comedy`, `drama`, `scifi`, `horror`, `animation`, `action`, `romance`, `historical`, `documentary` |
 | `series` | `crime`, `sitcom`, `drama`, `fantasy`, `scifi`, `historical`, `reality`, `animation` |
 | `music` | `rock`, `metal`, `pop`, `hiphop`, `electronic`, `jazz`, `classical`, `folk` |
-| `instrument` | `guitar`, `ukulele`, `keyboard`, `drums`, `wind`, `violin`, `audio` (microphones, amps, effects), `accessory` |
-| `electronics` | `headset`, `speaker`, `laptop`, `camera`, `screen`, `accessory` (chargers, mice, keyboards, hubs) |
+| `instrument` | `guitar`, `ukulele`, `keyboard`, `drums`, `wind`, `violin`, `audio`, `accessory` |
+| `electronics` | `headset`, `speaker`, `laptop`, `camera`, `screen`, `accessory` |
 | `clothing` | `shirt`, `dress`, `pants`, `coat`, `shoes`, `accessory` |
 | `beauty` | `skincare`, `makeup`, `haircare`, `perfume`, `nails`, `appliance` |
 | `furniture` | `sofa`, `chair`, `bed`, `table`, `storage`, `mattress` |
@@ -105,9 +189,11 @@ fake.movie_review(genre="comedy")
 | `whisky` | `peated`, `sherried`, `light`, `bourbon`, `japanese`, `blend` |
 | `hotel` | `city`, `seaside`, `mountain`, `guesthouse`, `budget`, `luxury` |
 
-Give `topic` and `genre` along with your own `subject`: without a topic, your game may be reviewed as a book, and without a genre only the sentences that suit any genre are used, which gives less varied reviews. An invalid option raises a `ValueError`.
+> **Note**: Give `topic` and `genre` along with your own `subject`: without a topic, your game may be reviewed as a book, and without a genre only the sentences that suit any genre are used. An invalid option raises a `ValueError`.
 
-### A page of reviews
+---
+
+### 📄 A Page of Reviews
 
 ```python
 fake.reviews(12, topic="movie")  # 12 different movies, or almost
@@ -122,13 +208,13 @@ Prefer `reviews(n)` to `n` calls to `review()`: no text comes twice, and the lea
 | 50 | 0% | 1 to 5% |
 | 200 | 17 to 30% | 44 to 51% |
 
-The second column counts the sentences written from an already used template, identical ones included.
-
 When the options leave too few different texts (thousands of short 1-star reviews), a `ValueError` is raised.
 
-### Large volumes
+---
 
-`iter_reviews(n)` takes the options of `reviews()` and gives the reviews one at a time, so that hundreds of thousands of them never sit in memory. A text comes back when no new one is found, instead of a `ValueError`.
+### 🌊 Large Volumes
+
+`iter_reviews(n)` gives reviews one at a time, so that hundreds of thousands of them never sit in memory:
 
 ```python
 from faker_reviews.export import write_file
@@ -136,22 +222,34 @@ from faker_reviews.export import write_file
 write_file("reviews.csv", fake.iter_reviews(500_000), "csv")  # or "json", "jsonl"
 ```
 
-### Listing the possible values
+---
+
+### 📋 Listing Possible Values
 
 ```python
-fake.all_topics()  # ['airline', 'app', 'beauty', 'book', 'car', 'clothing', 'course', 'electronics', 'employee', 'furniture', 'game', 'grocery', 'hotel', 'instrument', 'movie', 'music', 'office', 'phone_support', 'public_service', 'restaurant', 'series', 'software', 'sport', 'tool', 'toy', 'whisky', 'wine']
-fake.all_genres("game")  # ['action', 'horror', 'management', 'platformer', 'puzzle', 'rpg']
-fake.all_lengths("game")  # ['short', 'medium', 'long']
+fake.all_topics()           # all 27 topic names
+fake.all_genres("game")     # ['action', 'horror', 'management', 'platformer', 'puzzle', 'rpg']
+fake.all_lengths("game")    # ['short', 'medium', 'long', 'detailed']
 fake.all_subjects(genre="horror")  # every name that can be invented for a genre
 ```
 
-### Reproducible results
+---
 
-`Faker.seed()` and `fake.seed_instance()` work as usual. Only `date` also depends on the current day. The same seed may give other texts after an update of the package, since sentences are added.
+### 🔒 Reproducible Results
 
-### Locales
+`Faker.seed()` and `fake.seed_instance()` work as usual. Only `date` also depends on the current day.
 
-Regional variants use the texts of their language: `en_GB`, `en_CA`… those of `en_US`, `fr_CA`, `fr_BE`… those of `fr_FR`. Any other locale raises a `ValueError` in `add_provider()`.
+```python
+fake.seed_instance(42)
+review1 = fake.review()
+fake.seed_instance(42)
+review2 = fake.review()
+assert review1 == review2  # same seed, same review
+```
+
+---
+
+### 🌐 Multiple Locales
 
 Faker refuses `add_provider()` with several locales, use `register()`:
 
@@ -159,6 +257,7 @@ Faker refuses `add_provider()` with several locales, use `register()`:
 fake = Faker(["fr_FR", "en_US"])
 ReviewProvider.register(fake)
 fake["en_US"].review()
+fake["fr_FR"].review()
 ```
 
 ---
@@ -166,11 +265,17 @@ fake["en_US"].review()
 ## 💻 Command Line
 
 ```bash
+# Generate reviews in the terminal
 python -m faker_reviews -n 5 --rating 2       # or: faker-reviews -n 5 --rating 2
 python -m faker_reviews -n 5 --seed 42 --format json
-python -m faker_reviews -n 100 -o reviews.csv    # or .json, .jsonl: the format follows the name
-python -m faker_reviews --locale en_US           # fr_FR by default
-python -m faker_reviews --list genres
+python -m faker_reviews --locale en_US        # fr_FR by default
+
+# Export to file
+python -m faker_reviews -n 100 -o reviews.csv    # or .json, .jsonl
+
+# List possible values
+python -m faker_reviews --list topics
+python -m faker_reviews --list genres --topic game
 python -m faker_reviews --help
 ```
 
@@ -178,10 +283,40 @@ python -m faker_reviews --help
 
 ## 🖥️ Playground
 
-A local web page to try the provider without writing code: reviews shown as cards, JSON, CSV or the equivalent Python code. A second tab exports up to a million reviews as CSV, JSON or JSON Lines, with a preview and an estimate of the size and duration. The FR / EN switch at the top right changes the language of the page, not that of the reviews.
+A local web page to try the provider without writing code: reviews shown as cards, JSON, CSV or the equivalent Python code. A second tab exports up to a million reviews as CSV, JSON or JSON Lines, with a preview and an estimate of the size and duration.
 
 ```bash
 python playground/app.py    # http://127.0.0.1:8001
+```
+
+The FR / EN switch at the top right changes the language of the page, not that of the reviews.
+
+---
+
+## 🎯 Demo
+
+Run a full demo to see all features:
+
+```bash
+python -c "
+from faker import Faker
+from faker_reviews import ReviewProvider
+
+for locale in ['en_US', 'fr_FR']:
+    fake = Faker(locale)
+    fake.add_provider(ReviewProvider)
+    print(f'\n=== {locale} ===')
+    print(f'Topics: {len(fake.all_topics())}')
+    review = fake.game_review(rating=5, length='short')
+    print(f'Game: {review[\"subject\"]} — {review[\"rating\"]}/5')
+    print(f'  {review[\"title\"]}')
+"
+```
+
+Or generate sample reviews for all topics:
+
+```bash
+python examples/make_samples.py    # rewrites the 50 reviews of each topic to proofread
 ```
 
 ---
@@ -196,43 +331,58 @@ These reviews are test data. Do not publish them as real customer opinions: fake
 
 ```bash
 pip install -e ".[dev]"
-pytest
-ruff check .
-mypy
-python examples/make_samples.py    # rewrites the 50 reviews of each topic to proofread
+pytest                          # run all tests
+ruff check .                    # lint
+mypy                            # type check
+python examples/make_samples.py # regenerate example reviews
 ```
+
+### Project Structure
 
 ```
 faker_reviews/
-├── __init__.py          # ReviewProvider
-├── __main__.py          # command line
-├── engine.py            # assembles the sentences, knows nothing about the topics or French
-├── export.py            # JSON, JSON Lines and CSV
+├── __init__.py          # ReviewProvider (public API)
+├── __main__.py          # command line interface
+├── engine.py            # sentence assembly engine (topic-agnostic)
+├── export.py            # JSON, JSON Lines and CSV export
 └── data/
-    ├── en_US/           # same files
-    └── fr_FR/
-        ├── book.json    # names, titles and sentences
-        ├── game.json
-        └── movie.json
+    ├── en_US/           # 27 topic files (JSON)
+    └── fr_FR/           # 27 topic files (JSON)
 playground/              # local web page
 tools/                   # originality check, statistics of real reviews
+tests/                   # pytest test suite
 ```
 
-To add sentences, edit the content file. A sentence is a string, or an object restricting its use: `kinds` lists the genres it suits, `except` those it does not, `about` the aspects it already covers, so that no other sentence of the review comes back to them.
+### Adding Sentences
+
+Edit the content file (`data/<locale>/<topic>.json`). A sentence is a string, or an object restricting its use:
 
 ```json
 {"text": "Les sauts sont d'une précision [exemplaire|parfaite].", "kinds": ["platformer"]}
 ```
 
-One of the alternatives between brackets is drawn each time. The `pros` and `cons` of an aspect are noun phrases, for the « Les plus : … » lists. `tests/test_content.py` checks most of these rules.
+- `kinds`: only for these genres
+- `except`: for any kind but these
+- `about`: aspects it already covers (prevents contradictory sentences)
+- `[alt1|alt2]`: one alternative is drawn each time
 
 The optional `contexts`, `premises` and `upturns` of a topic make its `"detailed"` reviews possible.
 
-`tools/check_originality.py` compares the English sentences with real reviews that you keep in `DATAS/` (ignored by git; `.txt`, `.csv`, `.tsv`, `.json` or `.jsonl` files, also gzipped), and lists those sharing 8 words in a row.
+### Originality Tools
 
-`tools/analyze_reviews.py DATAS/wines.csv` describes such a file before writing a new topic: columns, ratings, lengths, turns of phrase, typical words of good and bad reviews. It prints statistics only.
+```bash
+# Check that no English sentence is copied from real reviews
+python tools/check_originality.py
 
-Write whole, original sentences (never copied from real reviews), directly in the language rather than translated. In French, avoid any agreement with the reviewer's gender, and `de {subject}` or `que {subject}`, which break before « Le Manoir » or « Archipel ».
+# Analyze a file of real reviews before writing a new topic
+python tools/analyze_reviews.py DATAS/wines.csv
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Open a PR or issue to suggest improvements, add new topics, add new locales (Spanish, Italian, German are planned), or fix bugs.
 
 ---
 
