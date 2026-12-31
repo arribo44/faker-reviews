@@ -9,7 +9,7 @@ from faker import Faker
 from faker_reviews import ReviewProvider
 from faker_reviews.__main__ import main
 from faker_reviews.engine import LENGTHS, RATINGS, load_content
-from faker_reviews.export import FIELDS
+from faker_reviews.export import FIELDS, write_file
 
 
 @pytest.fixture(scope="module", params=["fr_FR", "en_US"])
@@ -251,6 +251,19 @@ def test_command_line_writes_files(tmp_path, capsys):
     with open(tmp_path / "a.csv", encoding="utf-8-sig", newline="") as file:
         assert len(list(csv.DictReader(file))) == 4
     assert len(json.loads((tmp_path / "a.json").read_text(encoding="utf-8"))) == 4
+
+
+def test_csv_records_fit_on_one_line(tmp_path):
+    """The paragraphs of a text become spaces: the file holds no empty line."""
+    fake = Faker("en_US")
+    fake.add_provider(ReviewProvider)
+    fake.seed_instance(42)
+    path = tmp_path / "reviews.csv"
+    write_file(path, fake.iter_reviews(50, length="detailed"), "csv")
+    assert len(path.read_text(encoding="utf-8-sig").splitlines()) == 51  # the header, then 50 reviews
+    with open(path, encoding="utf-8-sig", newline="") as file:
+        rows = list(csv.DictReader(file))
+    assert len(rows) == 50 and all("\n" not in row["text"] for row in rows)
 
 
 def test_a_seed_gives_the_same_texts_on_windows(monkeypatch):

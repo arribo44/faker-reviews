@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import re
 from collections.abc import Callable, Iterable, Iterator, Sequence
 from itertools import islice
 from pathlib import Path
@@ -18,7 +19,7 @@ def to_json(reviews: Sequence[dict[str, Any]]) -> str:
 
 
 def to_csv(reviews: Sequence[dict[str, Any]]) -> str:
-    """A header, then a record per review; the text of a long one spans several lines, in quotes."""
+    """A header, then one line per review: the line breaks of a text become simple spaces."""
     return "".join(csv_chunks(reviews))
 
 
@@ -32,8 +33,17 @@ def csv_chunks(reviews: Iterable[dict[str, Any]]) -> Iterator[str]:
     yield ",".join(FIELDS) + "\n"
     for batch in _batches(reviews):
         output = io.StringIO()
-        csv.DictWriter(output, FIELDS, lineterminator="\n").writerows(batch)
+        writer = csv.DictWriter(output, FIELDS, lineterminator="\n")
+        writer.writerows(_on_one_line(review) for review in batch)
         yield output.getvalue()
+
+
+def _on_one_line(review: dict[str, Any]) -> dict[str, Any]:
+    """A record on a single line: the paragraphs of a text are separated by a space."""
+    return {
+        key: re.sub(r"\s*\n\s*", " ", value) if isinstance(value, str) else value
+        for key, value in review.items()
+    }
 
 
 def jsonl_chunks(reviews: Iterable[dict[str, Any]]) -> Iterator[str]:
